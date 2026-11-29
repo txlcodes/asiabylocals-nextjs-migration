@@ -2847,7 +2847,13 @@ export default function CityPageClient({ tours: initialTours, city, country, h1,
   // Suppliers pinned to the top of a city's Recommended sort (Talha, 2026-09-19:
   // "suppliers tours upar karde, only in Mumbai"). Mumbai Discovery Tours = 121.
   const PINNED_SUPPLIERS: Record<string, string[]> = { mumbai: ['121'], bengaluru: ['8'], bangalore: ['8'] };  // 8 = Taj Tour Guide (papa's own tours)
+  // Single tours pinned to the very top of a city (papa, 2026-11-29: Jaipur
+  // official guide tour in 1st position). These rank above pinned suppliers.
+  const PINNED_TOUR_SLUGS: Record<string, string[]> = { jaipur: ['amber-fort-official-guided-tour'] };
   const pinnedRank = (t: any) => {
+    const slugs = PINNED_TOUR_SLUGS[citySlug] || [];
+    const si = slugs.indexOf(String(t.slug ?? ''));
+    if (si !== -1) return si - slugs.length;
     const list = PINNED_SUPPLIERS[citySlug] || [];
     const i = list.indexOf(String(t.supplierId ?? ''));
     return i === -1 ? list.length : i;
