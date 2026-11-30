@@ -1200,6 +1200,42 @@ export function getTaiwanInfoContent(slug: string): CityInfoData | null {
         ]
       };
 
+    case "best-night-market-tour-taipei":
+      return {
+        title: "Which Is the Best Night Market Tour in Taipei?",
+        seoTitle: "Best Night Market Tour Taipei 2026",
+        description: "A standard Ningxia Night Market food walk, a Raohe walking tour, a private food tour, or a combo with Taipei 101 and Din Tai Fung: an honest comparison of Taipei night market tours.",
+        heroImage: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/7c8399cee9bc65701334fc01ba202f23617501aa373e0d49966d2a9f04f6f488.jpeg",
+        sections: [
+          {
+            title: "The Short Answer",
+            content: "For most travelers the best night market tour covers Ningxia Night Market with 10 food tastings, since it's one of Taipei's most traditional markets and a guided food walk helps navigate the stalls worth eating at.",
+            tourCard: { slug: "taipei-ningxia-night-market-food-walking-tourincl", title: "Taipei Ningxia Night Market Food Walking Tour (incl. 10 Food)", description: "A guided food walking tour of Ningxia Night Market with 10 tastings.", price: "From $63", duration: "2 hours", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/7c8399cee9bc65701334fc01ba202f23617501aa373e0d49966d2a9f04f6f488.jpeg" },
+          },
+          {
+            title: "If you want Raohe Night Market instead",
+            content: "This version focuses on Raohe Night Market, worth it for travelers who want a different market with its own distinct food stalls and atmosphere.",
+            tourCard: { slug: "taipei-2-hour-raohe-night-market-walking-tour", title: "Taipei: 2-Hour Raohe Night Market Walking Tour", description: "A walking tour of Raohe Night Market.", price: "From $78", duration: "2 hours", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/9a93e9c213f8958b4ec19e656eddff00cf009f5799d4da38df6f883acb67576b.png" },
+          },
+          {
+            title: "If you want it private",
+            content: "This version runs privately with a variety of food tastings, worth it for travelers who want the guide's full attention and flexibility on pacing and dietary preferences.",
+            tourCard: { slug: "taipei-private-night-market-food-tour", title: "Taipei: Private Night Market Food Tour", description: "A private night market food tour in Taipei.", price: "From $176", duration: "3 hours", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/8daab221e31cf4b4164f0555ebea8bc61021f2fd4f1f8f934d28876f7386ed10.jpg" },
+          },
+          {
+            title: "If you want Taipei 101 and Din Tai Fung added",
+            content: "This version combines Taipei 101, a Din Tai Fung dumpling dinner, and Raohe Night Market, worth it for travelers who want the city's most iconic modern landmark and a famous restaurant alongside the market.",
+            tourCard: { slug: "taipei-taipei-101-din-tai-fung-dinner-raohe-night", title: "Taipei: Taipei 101, Din Tai Fung Dinner & Raohe Night Market", description: "A tour combining Taipei 101, a Din Tai Fung dinner, and Raohe Night Market.", price: "From $465", duration: "5 hours", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/615a63ccba5bc.jpeg" },
+          },
+          { title: "Practical Tips", content: "Come hungry; most tours include multiple small tastings across several stalls, enough to count as a full meal. Night markets are genuinely crowded on weekends, so a weeknight visit is noticeably calmer." },
+        ],
+        faqs: [
+          { q: "What is the best night market tour in Taipei?", a: "A Ningxia Night Market food walk suits most visitors; try Raohe for a different market, or add Taipei 101 and Din Tai Fung for a fuller evening." },
+          { q: "Which Taipei night market is more traditional?", a: "Ningxia is considered one of the more traditional markets, known for its long-standing food stalls." },
+          { q: "Are Taipei night markets crowded?", a: "Yes, especially on weekends; weeknight visits are noticeably calmer." },
+        ],
+      };
+
     case "best-sun-moon-lake-tour-taipei":
       return {
         title: "Which Is the Best Sun Moon Lake Tour from Taipei?",
