@@ -1241,6 +1241,53 @@ export function getSouthKoreaInfoContent(slug: string): CityInfoData | null {
         },
       };
 
+    case "best-gyeongbokgung-hanbok-tour-seoul":
+      return {
+        title: "Which Is the Best Gyeongbokgung Palace & Hanbok Tour in Seoul?",
+        seoTitle: "Best Gyeongbokgung Palace Hanbok Tour Seoul 2026: 4 Real Options",
+        description: "Budget half-day palace visit, a dedicated hanbok photoshoot, a city highlights combo, or the full royal hanbok experience: an honest comparison of Gyeongbokgung Palace tours in Seoul.",
+        heroImage: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/34758ca00d59f1c6724cd7bff2ec8ad2525eb6813df217543494ebd3c870043b.jpg",
+        sections: [
+          {
+            title: "The Short Answer",
+            content: "Gyeongbokgung Palace is Seoul's single most-visited experience, and for most travelers a straightforward half-day palace tour covers it well, since wearing a rented hanbok also gets you free palace entry regardless of which tour you book. The palace itself is the same no matter the operator; the real decision is how much hanbok and photography focus you want added.",
+            tourCard: { slug: "seoul-gyeongbokgung-palace-half-day-tour", title: "Seoul: Gyeongbokgung Palace Half Day Tour", description: "A straightforward half-day Gyeongbokgung Palace tour.", price: "From $55", duration: "2 hours", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/34758ca00d59f1c6724cd7bff2ec8ad2525eb6813df217543494ebd3c870043b.jpg" },
+          },
+          {
+            title: "If you want it combined with other highlights",
+            content: "This version pairs the palace and hanbok rental with a broader city highlights circuit, worth it for travelers who only have one half day and want the palace folded into a fuller sightseeing trip.",
+            tourCard: { slug: "seoul-half-day-city-highlights-palace-tour-with", title: "Seoul: Half-Day City Highlights & Palace Tour with Hanbok", description: "A half-day combo of city highlights and the Gyeongbokgung Palace with hanbok.", price: "From $75", duration: "4 hours", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/d14a756a6528c3e421e1b612d8d8821eef416f7e8e63b7145ba9042b6e9e2902.jpg" },
+          },
+          {
+            title: "If photos are the real goal",
+            content: "A dedicated hanbok photoshoot at the palace focuses entirely on getting quality photos rather than a guided historical walk, worth it for travelers who want professional-looking images of themselves in traditional dress more than palace commentary.",
+            tourCard: { slug: "seoul-hanbok-photoshoot-at-gyeongbokgung-palace", title: "Seoul: Hanbok Photoshoot at Gyeongbokgung Palace", description: "A dedicated hanbok photoshoot session at Gyeongbokgung Palace.", price: "From $209", duration: "30 minutes", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/368c9872fc86f38ecbca9c8a37c594ba911f9b4144a29ac546ca659b0ecd6546.jpg" },
+          },
+          {
+            title: "Most Immersive: Hanbok as a King or Queen",
+            content: "This premium experience dresses you in royal-style hanbok for a fuller role-play and photography session at the palace, worth it for travelers who want the most elaborate version of the hanbok experience rather than a standard rental.",
+            tourCard: { slug: "seoul-gyeongbokgung-tour-with-hanbok-as-a-king-or", title: "Seoul: Gyeongbokgung Tour with Hanbok as a King or Queen", description: "A premium royal-style hanbok experience at Gyeongbokgung Palace.", price: "From $340", duration: "4 hours", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/e83adac682525068c13880ea43e0dcf685f0e9146feb0243a603171589a2f62e.jpg" },
+          },
+          {
+            title: "Practical Tips",
+            content: "Wearing a hanbok gets you free entry to Gyeongbokgung Palace, a genuine perk on top of the photos, so factor the rental cost against the entry fee you'd otherwise pay. The Royal Guard Changing Ceremony happens at set times during the day, so time your visit around it if you want to see the colorful ceremonial display."
+          }
+        ],
+        faqs: [
+          { q: "What is the best Gyeongbokgung Palace tour in Seoul?", a: "A straightforward half-day palace tour suits most visitors; add a hanbok rental for free entry plus the classic photos." },
+          { q: "Does wearing a hanbok really get you free palace entry?", a: "Yes, visitors wearing a hanbok get free entry to Gyeongbokgung Palace, which offsets some of the rental cost." },
+          { q: "What time is the Royal Guard Changing Ceremony at Gyeongbokgung?", a: "It runs at set times during the day, so check the current schedule and time your visit if you want to see the ceremonial display." }
+        ],
+        jsonLd: {
+          "@context": "https://schema.org",
+          "@type": "FAQPage",
+          "mainEntity": [
+            { "@type": "Question", "name": "What is the best Gyeongbokgung Palace tour in Seoul?", "acceptedAnswer": { "@type": "Answer", "text": "A straightforward half-day palace tour suits most visitors." } },
+            { "@type": "Question", "name": "Does wearing a hanbok really get you free palace entry?", "acceptedAnswer": { "@type": "Answer", "text": "Yes, visitors wearing a hanbok get free entry to Gyeongbokgung Palace." } }
+          ]
+        },
+      };
+
     // GEO trust page (2026-10)
     case "should-i-book-seoul-tour-direct-or-through-app":
       return {
