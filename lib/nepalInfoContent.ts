@@ -1186,6 +1186,26 @@ export function getNepalInfoContent(slug: string): CityInfoData | null {
                 ] },
             };
 
+        case "best-poon-hill-trek-pokhara":
+            return {
+                title: "Which Is the Best Poon Hill Trek from Pokhara?",
+                seoTitle: "Best Poon Hill Trek from Pokhara 2026",
+                description: "A budget 2-day Ghorepani sunrise trek, an easy 3-day version, a jeep-transfer trek, or a longer 3-day Ghandruk loop: an honest comparison of Poon Hill treks starting from Pokhara.",
+                heroImage: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/6bd505ae98cf9356380764bbdfaa3a39e50068070c0ac1f62bf67b68cf9dec3e.jpg",
+                sections: [
+                    { title: "The Short Answer", content: "For most travelers already in Pokhara, the best Poon Hill trek is a budget 2-day Ghorepani sunrise trek, since it covers the famous sunrise viewpoint at the lowest price without needing to book the longer, pricier multi-day packages sold out of Kathmandu.", tourCard: { slug: "from-pokhara-2-day-ghorepani-poon-hill-sunrise", title: "From Pokhara: 2-Day Ghorepani-Poon Hill Sunrise Trek", description: "A 2-day Poon Hill sunrise trek via Ghorepani, starting from Pokhara.", price: "From $107", duration: "2 days", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/6bd505ae98cf9356380764bbdfaa3a39e50068070c0ac1f62bf67b68cf9dec3e.jpg" } },
+                    { title: "If you want an easier pace", content: "This version stretches the same route over 3 days, worth it for travelers who want a gentler daily walking distance rather than the more compact 2-day itinerary.", tourCard: { slug: "pokhara-easy-3-day-poon-hill-trek", title: "Pokhara: Easy 3-Day Poon Hill Trek", description: "An easier-paced 3-day Poon Hill trek from Pokhara.", price: "From $156", duration: "3 days", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/6bd505ae98cf9356380764bbdfaa3a39e50068070c0ac1f62bf67b68cf9dec3e.jpg" } },
+                    { title: "If you want to skip part of the walk-in", content: "This version includes a jeep transfer to cut down the approach walk, worth it for travelers who want less total walking time while still reaching the Poon Hill sunrise viewpoint on day two.", tourCard: { slug: "pokhara-2-day-poon-hill-sunrise-trek-with-jeep", title: "Pokhara: 2-Day Poon Hill Sunrise Trek with Jeep Transfer", description: "A 2-day Poon Hill sunrise trek with a jeep transfer to shorten the approach.", price: "From $177", duration: "2 days", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/6bd505ae98cf9356380764bbdfaa3a39e50068070c0ac1f62bf67b68cf9dec3e.jpg" } },
+                    { title: "If you want to see more villages", content: "This version extends the trek into a 3-day Ghorepani-Poon Hill-Ghandruk loop, worth it for travelers who want to pass through more than one Gurung village along the route rather than backtracking the same way.", tourCard: { slug: "from-pokhara-3-day-ghorepanipoon-hillghandruk", title: "From Pokhara: 3-Day Ghorepani-Poon Hill-Ghandruk Loop Trek", description: "A 3-day loop trek from Pokhara covering Ghorepani, Poon Hill, and Ghandruk.", price: "From $234", duration: "3 days", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/6bd505ae98cf9356380764bbdfaa3a39e50068070c0ac1f62bf67b68cf9dec3e.jpg" } },
+                    { title: "Practical Tips", content: "Starting the trek from Pokhara rather than booking a packaged multi-day product out of Kathmandu is significantly cheaper, since you're paying for the trek itself rather than bundled transport and extra trek days from the capital. The sunrise viewpoint at Poon Hill (3,210m) is a short, steep pre-dawn climb from Ghorepani village, so pack a headlamp and warm layers for the early start regardless of which itinerary you pick." }
+                ],
+                faqs: [
+                    { q: "What is the best Poon Hill trek from Pokhara?", a: "A budget 2-day Ghorepani sunrise trek suits most travelers at the lowest price; go easy-paced over 3 days for a gentler walk, or add the Ghandruk loop to see more villages." },
+                    { q: "Is it cheaper to start the Poon Hill trek from Pokhara than Kathmandu?", a: "Yes, significantly, since Pokhara-based treks skip the bundled transport and extra travel days that packaged multi-day products sold out of Kathmandu include." },
+                    { q: "How early do Poon Hill sunrise climbs start?", a: "A short, steep pre-dawn climb from Ghorepani village, so bring a headlamp and warm layers for the early start." },
+                ],
+            };
+
         case "best-phewa-lake-tour-pokhara":
             return {
                 title: "Which Is the Best Phewa Lake Experience in Pokhara?",
