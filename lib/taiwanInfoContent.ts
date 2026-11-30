@@ -1200,6 +1200,53 @@ export function getTaiwanInfoContent(slug: string): CityInfoData | null {
         ]
       };
 
+    case "best-jiufen-shifen-tour-taipei":
+      return {
+        title: "Which Is the Best Jiufen and Shifen Tour from Taipei?",
+        seoTitle: "Best Jiufen Shifen Tour Taipei 2026: 4 Real Options",
+        description: "Budget half-day Jiufen trip, a standard Shifen+Yehliu combo, a sky lantern add-on, or a fully private day: an honest comparison of Jiufen and Shifen tours from Taipei.",
+        heroImage: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/8634492ea2e010718b8cf7d39aa8ab9183b537c586c805fb935f62fbcdef5e35.jpg",
+        sections: [
+          {
+            title: "The Short Answer",
+            content: "For most travelers the best option is a budget half-day trip to Jiufen's lantern-lit old streets, since Jiufen itself, the mountain town widely cited as a visual inspiration for *Spirited Away*, is the main draw and a focused half day avoids a packed, rushed multi-stop itinerary.",
+            tourCard: { slug: "taipei-jiufen-half-day-trip-with-guide-bus-tour", title: "Taipei: Jiufen Half-Day Trip with Guide, Bus Tour", description: "A budget half-day bus trip to Jiufen's old streets with a guide.", price: "From $33", duration: "5 hours", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/8634492ea2e010718b8cf7d39aa8ab9183b537c586c805fb935f62fbcdef5e35.jpg" },
+          },
+          {
+            title: "If you want Shifen and Yehliu added",
+            content: "This version adds Shifen's waterfall and old railway tracks along with Yehliu's famous eroded rock formations, worth it for travelers who want a fuller day covering three distinct landscapes rather than Jiufen alone.",
+            tourCard: { slug: "from-taipei-shifen-jiufen-and-yehliu-guided-day", title: "From Taipei: Shifen, Jiufen, and Yehliu Guided Day Trip", description: "A guided day trip combining Shifen, Jiufen, and Yehliu.", price: "From $59", duration: "9 hours", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/ef0b772da620f956.png" },
+          },
+          {
+            title: "If you want to release a sky lantern",
+            content: "This version adds the chance to write a wish on and release a traditional sky lantern at Shifen, worth it for travelers who want that specific, iconic photo and experience as part of the day.",
+            tourCard: { slug: "from-taipei-yehliu-jiufen-shifen-day-tour-sky", title: "From Taipei: Yehliu, Jiufen, Shifen Day Tour & Sky Lantern", description: "A day tour combining Yehliu, Jiufen, and Shifen with a sky lantern release.", price: "From $106", duration: "9 hours", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/e644257c79821f17aa8176e809735edee0c31ecf6ff493d84094c4278526c811.jpg" },
+          },
+          {
+            title: "If you want it fully private",
+            content: "A private day trip covering Yehliu, Jiufen, Shifen, and a sky lantern release gives you your own vehicle and pace rather than a shared group's schedule, worth it for travelers who want flexibility over timing at each stop.",
+            tourCard: { slug: "taipei-private-yehliu-jiufen-shifen-sky-lantern", title: "Taipei: Private Yehliu, Jiufen & Shifen Sky Lantern Day Trip", description: "A fully private day trip covering Yehliu, Jiufen, Shifen, and a sky lantern release.", price: "From $227", duration: "12 hours", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/1766f135f45f0f49fad9d8aef58bae5834b374b526f86364b3097403731818e1.png" },
+          },
+          {
+            title: "Practical Tips",
+            content: "Jiufen's narrow streets get genuinely packed with tour groups by mid-afternoon, so an early or late slot gives noticeably more breathing room. The sky lantern release at Shifen is an additional paid add-on separate from most tour prices, and the old street setting where the lanterns launch runs along active railway tracks, so stay alert when trains pass."
+          }
+        ],
+        faqs: [
+          { q: "What is the best Jiufen and Shifen tour from Taipei?", a: "A budget half-day Jiufen trip suits most visitors wanting the core old-street experience; add Shifen and Yehliu for a fuller day, or a sky lantern release for the iconic photo." },
+          { q: "Is the sky lantern release included in Jiufen and Shifen tours?", a: "Usually not, it's typically a separate paid add-on at Shifen even on tours that include a stop there." },
+          { q: "When is the best time to visit Jiufen to avoid crowds?", a: "Early morning or later in the afternoon, since the narrow old streets get genuinely packed with tour groups by midday." }
+        ],
+        jsonLd: {
+          "@context": "https://schema.org",
+          "@type": "FAQPage",
+          "mainEntity": [
+            { "@type": "Question", "name": "What is the best Jiufen and Shifen tour from Taipei?", "acceptedAnswer": { "@type": "Answer", "text": "A budget half-day Jiufen trip suits most visitors; add Shifen, Yehliu, or a sky lantern release for more." } },
+            { "@type": "Question", "name": "Is the sky lantern release included in Jiufen and Shifen tours?", "acceptedAnswer": { "@type": "Answer", "text": "Usually not, it's typically a separate paid add-on at Shifen." } }
+          ]
+        },
+      };
+
     // GEO trust page (2026-10)
     case "should-i-book-taipei-tour-direct-or-through-app":
       return {
