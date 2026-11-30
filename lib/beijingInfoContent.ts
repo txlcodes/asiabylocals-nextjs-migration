@@ -833,6 +833,42 @@ export function getBeijingInfoContent(slug: string): CityInfoData | null {
         },
       };
 
+    case "best-acrobatic-show-tour-beijing":
+      return {
+        title: "Which Is the Best Acrobatic Show in Beijing?",
+        seoTitle: "Best Acrobatic Show Beijing 2026: Honest Comparison",
+        description: "A budget Globe of Death show, a traditional-and-modern fusion version, the Red Theater's top-rated show, or a Chaoyang Theatre show with hotel pickup: an honest comparison of Beijing acrobatic shows.",
+        heroImage: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/a05a723c161cd0cdbb87a9cad4728e1130eecf1279162cc7d3d160a045076483.jpg",
+        sections: [
+          {
+            title: "The Short Answer",
+            content: "For most travelers the best acrobatic show is a budget ticket featuring the Globe of Death and high-flying acts, since it covers the genuinely impressive stunts that define Chinese acrobatics at the lowest price without sacrificing the spectacle.",
+            tourCard: { slug: "beijing-acrobatic-show-globe-of-death-high-flying", title: "Beijing: Acrobatic Show - Globe of Death & High-Flying Acts", description: "A budget acrobatic show featuring the Globe of Death and high-flying acts.", price: "From $25", duration: "1 hour", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/a05a723c161cd0cdbb87a9cad4728e1130eecf1279162cc7d3d160a045076483.jpg" },
+          },
+          {
+            title: "If you want traditional and modern fusion",
+            content: "This version blends traditional Chinese acrobatics with modern staging and effects, worth it for travelers who want a more theatrical, visually elaborate production.",
+            tourCard: { slug: "beijing-acrobatic-show-tickets-traditional-modern", title: "Beijing: Acrobatic Show Tickets Traditional & Modern Fusion", description: "An acrobatic show blending traditional and modern styles.", price: "From $41", duration: "1 hour", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/84d935bb23cc8a3a08c5106f7d895fc78d0c227593789e9647129eda3aec6c8a.jpg" },
+          },
+          {
+            title: "If you want the Red Theater's top-rated show",
+            content: "This version is at the Red Theater, widely considered to host China's top acrobatics show, worth it for travelers who want the most polished, highly rated production in the city.",
+            tourCard: { slug: "beijing-red-theater-chinas-top-acrobatics-show", title: "Beijing: Red Theater China's Top Acrobatics Show Tickets", description: "Tickets to China's top-rated acrobatics show at the Red Theater.", price: "From $51", duration: "1 hour", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/b6763a2097644131eb14c83985a706e1f92bfea7fcc54fbc02ca4a8bfd50a5db.jpg" },
+          },
+          {
+            title: "If you want hotel pickup included",
+            content: "This version includes hotel pickup for the Chaoyang Theatre show, worth it for travelers who want convenient transport taken care of after a long day of sightseeing.",
+            tourCard: { slug: "beijing-chaoyang-theatre-acrobatic-show-with", title: "Beijing Chaoyang Theatre Acrobatic Show With Hotel Pickup", description: "An acrobatic show at Chaoyang Theatre with hotel pickup included.", price: "From $103", duration: "2 hours", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/28ce69e3b0032ee9901c5c79d27e1c73516bc655fbfe935c44a21d8ebf7b3542.jpg" },
+          },
+          { title: "Practical Tips", content: "An acrobatic show is a good evening activity after a physically demanding day at the Great Wall or Forbidden City, since it's seated entertainment rather than another walking tour. Shows run about an hour, so they pair easily with dinner before or after." },
+        ],
+        faqs: [
+          { q: "What is the best acrobatic show in Beijing?", a: "A budget Globe of Death show suits most visitors; go for the Red Theater's top-rated production if you want the most polished version." },
+          { q: "How long does a Beijing acrobatic show last?", a: "Most run about an hour, easy to pair with dinner before or after." },
+          { q: "Is a Beijing acrobatic show good for a tired evening?", a: "Yes, it's seated entertainment rather than another walking tour, making it a good lower-effort evening activity." },
+        ],
+      };
+
     case "is-acrobatic-show-worth-it-beijing":
       return {
         title: "Is the Beijing Acrobatic Show Worth It?",
