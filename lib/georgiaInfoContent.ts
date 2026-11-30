@@ -117,6 +117,30 @@ export function getGeorgiaInfoContent(slug: string): CityInfoData | null {
                 },
             };
 
+        case "best-food-tour-tbilisi":
+            return {
+                title: "Which Is the Best Food Tour in Tbilisi?",
+                seoTitle: "Best Food Tour Tbilisi 2026: Real Options",
+                description: "A budget street food and street art walk, a Khinkali Kitchens tasting tour, an all-inclusive market version, or a vegan food tour — which Tbilisi food tour to pick, with real prices.",
+                heroImage: "https://images.asiabylocals.com/asiabylocals/tours/tbilisi-street-food-and-street-art-walking-tour/img0/1600.webp",
+                sections: [
+                    { title: "The Short Answer", content: "For most visitors the best pick is the **Street Food and Street Art Walking Tour** — it's an affordable way to sample Georgian street food while also taking in Tbilisi's urban art scene along the way.", tourCard: { slug: "tbilisi-street-food-and-street-art-walking-tour", title: "Tbilisi: Street Food and Street Art Walking Tour", description: "A street food and street art walking tour in Tbilisi.", price: "From $65", duration: "Flexible", image: "https://images.asiabylocals.com/asiabylocals/tours/tbilisi-street-food-and-street-art-walking-tour/img0/1600.webp" } },
+                    { title: "If khinkali is the priority", content: "This version centers on khinkali, Georgia's famous dumplings, across 12 or more tastings, worth it for travelers who want a dedicated deep dive into one iconic dish rather than a broad sampling.", tourCard: { slug: "tbilisi-khinkali-kitchens-food-tour-with-12", title: "Tbilisi: Khinkali Kitchens Food Tour with 12+ Tastings", description: "A khinkali-focused food tour in Tbilisi with 12 or more tastings.", price: "From $76", duration: "Flexible", image: "https://images.asiabylocals.com/asiabylocals/tours/tbilisi-street-food-and-street-art-walking-tour/img0/1600.webp" } },
+                    { title: "If you want it all-inclusive with a market stop", content: "This version bundles in a local market visit with 12 tastings, worth it for travelers who want to see where the food comes from alongside eating it, with everything included in one upfront price.", tourCard: { slug: "tbilisi-food-local-market-tour-12-tastings-all", title: "Tbilisi Food & Local Market Tour 12 Tastings (All-Inclusive)", description: "An all-inclusive Tbilisi food and local market tour with 12 tastings.", price: "From $167", duration: "Flexible", image: "https://images.asiabylocals.com/asiabylocals/tours/tbilisi-street-food-and-street-art-walking-tour/img0/1600.webp" } },
+                    { title: "If you're plant-based", content: "This version is built entirely around Georgia's vegan and plant-based dishes, worth it for travelers who want the full food tour experience without the usual meat-and-cheese-heavy Georgian lineup.", tourCard: { slug: "tbilisi-plant-based-georgia-a-vegan-food-tour", title: "Tbilisi: Plant-Based Georgia – A Vegan Food Tour", description: "A vegan food tour in Tbilisi built around Georgia's plant-based dishes.", price: "From $143", duration: "Flexible", image: "https://images.asiabylocals.com/asiabylocals/tours/tbilisi-street-food-and-street-art-walking-tour/img0/1600.webp" } },
+                    { title: "Practical Tips", content: "Come hungry and pace yourself across the stops, since most food tours involve multiple tastings that add up to a full meal. Georgian cuisine leans heavily on bread, cheese, and meat, so mention any dietary restrictions when booking if you want a plant-based route." }
+                ],
+                faqs: [
+                    { q: "What is the best food tour in Tbilisi?", a: "A street food and street art walking tour suits most visitors, combining affordable tastings with Tbilisi's urban art scene." },
+                    { q: "Is there a vegan food tour option in Tbilisi?", a: "Yes, a dedicated plant-based food tour exists, built around Georgia's vegan dishes." },
+                    { q: "What is khinkali?", a: "Georgia's famous dumplings, and several tours center specifically on tasting different varieties." }
+                ],
+                jsonLd: { "@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
+                    { "@type": "Question", "name": "What is the best food tour in Tbilisi?", "acceptedAnswer": { "@type": "Answer", "text": "A street food and street art walking tour suits most visitors." } },
+                    { "@type": "Question", "name": "Is there a vegan food tour option in Tbilisi?", "acceptedAnswer": { "@type": "Answer", "text": "Yes, a dedicated plant-based food tour exists." } }
+                ] },
+            };
+
         case "best-old-town-walking-tour-tbilisi":
             return {
                 title: "Which Is the Best Old Town Walking Tour in Tbilisi?",

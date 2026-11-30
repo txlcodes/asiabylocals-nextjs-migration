@@ -501,7 +501,7 @@ export const KATHMANDU_INFO_SLUGS = [
 export const TBILISI_INFO_SLUGS = [
   'best-kazbegi-day-tour-tbilisi', 'best-kakheti-wine-tour-tbilisi',
   // Batch 2 (2026-11-16)
-  'best-old-town-walking-tour-tbilisi', 'best-mtskheta-jvari-day-trip-tbilisi',
+  'best-old-town-walking-tour-tbilisi', 'best-food-tour-tbilisi', 'best-mtskheta-jvari-day-trip-tbilisi',
   'best-gori-uplistsikhe-day-trip-tbilisi', 'best-david-gareja-monastery-tour-tbilisi',
   'best-chronicles-of-georgia-tour-tbilisi', 'best-horseback-riding-tour-tbilisi',
   // Batch 3 (2026-11-16)
