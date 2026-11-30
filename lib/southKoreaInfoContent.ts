@@ -1823,6 +1823,42 @@ export function getSouthKoreaInfoContent(slug: string): CityInfoData | null {
         ],
       };
 
+    case "best-food-tour-seoul":
+      return {
+        title: "Which Is the Best Food Tour in Seoul?",
+        seoTitle: "Best Food Tour Seoul 2026",
+        description: "A budget Gwangjang Market street food walk, a dinner tour with a Seoul-born local, a private guided version, or a night palace and market combo: an honest comparison of Seoul food tours.",
+        heroImage: "https://images.asiabylocals.com/asiabylocals/tours/seoul-gwangjang-market-food-tour-2-hours-with/img0/1600.webp",
+        sections: [
+          {
+            title: "The Short Answer",
+            content: "For most travelers the best food tour is a Gwangjang Market tour, since it covers Seoul's oldest and most famous traditional market with real street food variety at an affordable price.",
+            tourCard: { slug: "seoul-gwangjang-market-food-tour-2-hours-with", title: "Seoul: Gwangjang Market Food Tour (2 Hours) with Insider", description: "A 2-hour food tour of Gwangjang Market with an insider guide.", price: "From $91", duration: "2 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/seoul-gwangjang-market-food-tour-2-hours-with/img0/1600.webp" },
+          },
+          {
+            title: "If you want it framed as dinner",
+            content: "This version is led by a Seoul-born local and framed specifically as a dinner food tour, worth it for travelers who want the tastings to add up to a proper evening meal rather than an afternoon snack walk.",
+            tourCard: { slug: "seoul-korean-dinner-food-tour-with-a-seoul-born", title: "Seoul: Korean Dinner Food Tour with a Seoul-Born Local", description: "A Korean dinner food tour in Seoul led by a Seoul-born local.", price: "From $87", duration: "2 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/seoul-korean-dinner-food-tour-with-a-seoul-born/img0/1600.webp" },
+          },
+          {
+            title: "If you want it private",
+            content: "This version is a private food tour with your own local guide, worth it for travelers who want the pace and stops tailored to their own preferences rather than a fixed group itinerary.",
+            tourCard: { slug: "seoul-best-private-food-tour-with-a-local-guide", title: "Seoul: Best Private Food Tour With A Local Guide", description: "A private food tour in Seoul with a local guide.", price: "From $101", duration: "3 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/seoul-best-private-food-tour-with-a-local-guide/img0/1600.webp" },
+          },
+          {
+            title: "If you want a palace added at night",
+            content: "This version combines a night palace visit with a market food tour by vehicle, worth it for travelers who want sightseeing and eating combined into one evening rather than two separate outings.",
+            tourCard: { slug: "seoul-night-palace-market-food-tour-with-vehicle", title: "Seoul: Night Palace & Market Food Tour with Vehicle", description: "A night tour combining a palace visit and a market food tour, with vehicle transport.", price: "From $103", duration: "4 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/seoul-night-palace-market-food-tour-with-vehicle/img0/1600.webp" },
+          },
+          { title: "Practical Tips", content: "Gwangjang Market is Seoul's oldest traditional market, dating back over a century, and is especially known for bindaetteok (mung bean pancakes) and raw beef dishes, so come with an appetite for both cooked and less familiar options. Come hungry and pace yourself; most tours involve 8-12 small tastings over 2-4 hours, which adds up to a full meal by the end." },
+        ],
+        faqs: [
+          { q: "What is the best food tour in Seoul?", a: "A Gwangjang Market tour suits most visitors at an affordable price; go dinner-framed or private depending on your evening plans, or add a night palace visit for a fuller outing." },
+          { q: "What is Gwangjang Market known for?", a: "Seoul's oldest traditional market, over a century old, especially known for bindaetteok (mung bean pancakes) and raw beef dishes." },
+          { q: "How many tastings are included on a Seoul food tour?", a: "Most include 8-12 small tastings across multiple stops, enough to count as a full meal." },
+        ],
+      };
+
     case "best-gamcheon-village-tour-busan":
       return {
         title: "Which Is the Best Gamcheon Culture Village Tour in Busan?",
