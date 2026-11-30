@@ -2662,6 +2662,7 @@ async function buildAllEntries(): Promise<MetadataRoute.Sitemap> {
 
   const kandyInfoPages = [
     'temple-of-the-tooth-guide',
+    'best-pinnawala-elephant-tour-kandy',
     'kandy-to-ella-train-guide',
     'kandy-esala-perahera-guide',
     'best-time-to-visit-kandy',

@@ -1304,6 +1304,42 @@ export function getKandyInfoContent(slug: string): CityInfoData | null {
         ],
       };
 
+    case "best-pinnawala-elephant-tour-kandy":
+      return {
+        title: "Which Is the Best Pinnawala Elephant Orphanage Tour from Kandy?",
+        seoTitle: "Best Pinnawala Elephant Tour Kandy 2026: Honest Comparison",
+        description: "A cheap dedicated watching tour, a culture-and-tea combo, an Ambuluwawa Tower pairing, or a version with the botanical garden: an honest comparison of Pinnawala elephant tours from Kandy.",
+        heroImage: "https://images.asiabylocals.com/asiabylocals/tours/sl-1305594/img0/1600.webp",
+        sections: [
+          {
+            title: "The Short Answer",
+            content: "For most travelers the best Pinnawala tour is a dedicated private guided tour focused on watching the elephants, since it keeps the visit simple and affordable without bundling in extra stops you may not want.",
+            tourCard: { slug: "pinnawala-elephants-watching-private-guided-tour", title: "Pinnawala Elephants Watching Private Guided Tour from Kandy", description: "A private guided tour focused on watching elephants at Pinnawala.", price: "From $21", duration: "4 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/sl-1305594/img0/1600.webp" },
+          },
+          {
+            title: "Cheapest: Combined with Ambuluwawa and Tea",
+            content: "The lowest-priced option bundles Pinnawala with the Ambuluwawa Tower and a tea-culture stop, good for budget-conscious travelers who want more than one sight for the same price.",
+            tourCard: { slug: "kandy-ambuluwawa-pinnawala-culture-tea-mindfulness", title: "Kandy, Ambuluwawa & Pinnawala: Culture, Tea & Mindfulness", description: "A budget day tour combining Pinnawala, Ambuluwawa Tower, and a tea-culture stop.", price: "From $17", duration: "8 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/sl-1475937/img0/1600.webp" },
+          },
+          {
+            title: "If you want Ambuluwawa Tower specifically added",
+            content: "This version pairs the elephants with the dramatic Ambuluwawa spiral tower climb, worth it for travelers who want a bit of adventure alongside the wildlife stop.",
+            tourCard: { slug: "from-kandy-pinnawala-elephants-ambuluwawa-tower", title: "From Kandy: Pinnawala Elephants & Ambuluwawa Tower Day Tour", description: "A day tour combining Pinnawala elephants and the Ambuluwawa Tower.", price: "From $26", duration: "6 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/sl-1228899/img0/1600.webp" },
+          },
+          {
+            title: "If you want the botanical garden added",
+            content: "This version pairs Pinnawala with the Royal Botanical Garden at Peradeniya, worth it for travelers who want a quieter, nature-focused day beyond just the elephants.",
+            tourCard: { slug: "from-kandy-pinnawala-and-botanical-garden-tour-by", title: "From Kandy: Pinnawala and Botanical Garden Tour By Tuk Tuk", description: "A tuk-tuk tour combining Pinnawala elephants and the Royal Botanical Garden.", price: "From $99", duration: "4 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/sl-582886/img0/1600.webp" },
+          },
+          { title: "Practical Tips", content: "Ask your operator about the specific facility's elephant welfare practices before booking, since standards vary across different elephant venues in Sri Lanka. River bathing times are the best window for active elephant viewing." },
+        ],
+        faqs: [
+          { q: "What is the best Pinnawala elephant tour from Kandy?", a: "A dedicated private guided tour suits most visitors; bundle it with Ambuluwawa Tower or the botanical garden for a fuller day." },
+          { q: "Are Pinnawala's elephants well cared for?", a: "Standards vary across different elephant venues in Sri Lanka, so it's worth asking your operator about the specific facility's welfare practices." },
+          { q: "How long does a Pinnawala tour take from Kandy?", a: "Dedicated tours run around 4 hours; combo versions with other stops run 6-8 hours." },
+        ],
+      };
+
     case "is-pinnawala-elephants-tour-worth-it-kandy":
       return {
         title: "Is the Pinnawala Elephants Watching Tour Worth It from Kandy?",
