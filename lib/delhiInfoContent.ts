@@ -1274,6 +1274,53 @@ export function getDelhiInfoContent(slug: string): CityInfoData | null {
         },
       };
 
+    case "best-humayuns-tomb-tour-delhi":
+      return {
+        title: "Which Is the Best Humayun's Tomb Tour in Delhi?",
+        seoTitle: "Best Humayun's Tomb Tour Delhi 2026: 4 Real Options",
+        description: "A budget skip-the-line tour with hotel pickup, a private guided visit, a Safdarjung Tomb combo, or a Qutub Minar pairing: an honest comparison of Humayun's Tomb tours in Delhi.",
+        heroImage: "https://images.asiabylocals.com/asiabylocals/tours/delhi-skip-the-line-humayuns-tomb-tour-with-hotel/img0/1600.webp",
+        sections: [
+          {
+            title: "The Short Answer",
+            content: "For most travelers the best way to see Humayun's Tomb is a skip-the-line tour with hotel pickup, since the Mughal garden-tomb, widely considered the architectural predecessor to the Taj Mahal, is the main draw and skipping the entry queue saves genuine time.",
+            tourCard: { slug: "delhi-skip-the-line-humayuns-tomb-tour-with-hotel", title: "Delhi: Skip-the-Line Humayun's Tomb Tour with Hotel Pick Up", description: "A skip-the-line tour of Humayun's Tomb with hotel pickup.", price: "From $37", duration: "3 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/delhi-skip-the-line-humayuns-tomb-tour-with-hotel/img0/1600.webp" },
+          },
+          {
+            title: "Cheapest: Private Tour with Entry Ticket",
+            content: "A short private guided visit with entry ticket included, worth it for travelers who want a focused, affordable visit without a longer half-day commitment.",
+            tourCard: { slug: "delhi-private-humayuns-tomb-guided-tour-with-entry", title: "Delhi: Private Humayun's Tomb Guided Tour with Entry Ticket", description: "A private guided visit to Humayun's Tomb with entry ticket included.", price: "From $28", duration: "0.4 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/delhi-private-humayuns-tomb-guided-tour-with-entry/img0/1600.webp" },
+          },
+          {
+            title: "If you want another Mughal tomb added",
+            content: "This version pairs Humayun's Tomb with Safdarjung Tomb, a smaller, later Mughal garden-tomb nearby, worth it for travelers who want to compare two generations of Mughal tomb architecture in one visit.",
+            tourCard: { slug: "delhi-half-day-guided-tour-humayuns-tomb", title: "Delhi: Half-Day Guided Tour Humayun's Tomb & Safdarjung Tomb", description: "A half-day tour pairing Humayun's Tomb with Safdarjung Tomb.", price: "From $50", duration: "4 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/delhi-half-day-guided-tour-humayuns-tomb/img0/1600.webp" },
+          },
+          {
+            title: "If you want Qutub Minar added instead",
+            content: "This version pairs Humayun's Tomb with Qutub Minar, Delhi's tallest brick minaret and another UNESCO World Heritage Site, worth it for travelers who want two of Delhi's major UNESCO sites covered together.",
+            tourCard: { slug: "delhi-qutub-minar-and-humayuns-tomb-private", title: "Delhi: Qutub Minar and Humayun's Tomb Private Guided Tour", description: "A private guided tour combining Qutub Minar and Humayun's Tomb.", price: "From $60", duration: "4 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/delhi-qutub-minar-and-humayuns-tomb-private/img0/1600.webp" },
+          },
+          {
+            title: "Practical Tips",
+            content: "Humayun's Tomb's symmetrical gardens and reflecting pools are genuinely at their best in soft morning or late-afternoon light, so avoid a midday visit if photos matter to you. Security checks at the entrance are straightforward but avoid large bags or tripods to move through faster."
+          }
+        ],
+        faqs: [
+          { q: "What is the best Humayun's Tomb tour in Delhi?", a: "A skip-the-line tour with hotel pickup suits most visitors; a private tour with entry ticket works for a shorter, more affordable visit." },
+          { q: "Why is Humayun's Tomb significant?", a: "It's widely considered the architectural predecessor to the Taj Mahal, built decades earlier using a similar garden-tomb layout and red sandstone and marble combination." },
+          { q: "Can Humayun's Tomb be combined with other sites?", a: "Yes, it's commonly paired with the nearby Safdarjung Tomb or with Qutub Minar for a fuller Delhi heritage day." }
+        ],
+        jsonLd: {
+          "@context": "https://schema.org",
+          "@type": "FAQPage",
+          "mainEntity": [
+            { "@type": "Question", "name": "What is the best Humayun's Tomb tour in Delhi?", "acceptedAnswer": { "@type": "Answer", "text": "A skip-the-line tour with hotel pickup suits most visitors." } },
+            { "@type": "Question", "name": "Why is Humayun's Tomb significant?", "acceptedAnswer": { "@type": "Answer", "text": "It's widely considered the architectural predecessor to the Taj Mahal." } }
+          ]
+        },
+      };
+
     case "is-humayuns-tomb-tour-worth-it-delhi":
       return {
         title: "Is the Humayun's Tomb Skip-the-Line Tour Worth It in Delhi?",
