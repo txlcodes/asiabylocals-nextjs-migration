@@ -880,6 +880,42 @@ export function getSigiriyaInfoContent(slug: string): CityInfoData | null {
         },
       };
 
+    case "best-minneriya-safari-tour-sigiriya":
+      return {
+        title: "Which Is the Best Minneriya Safari Tour from Sigiriya?",
+        seoTitle: "Best Minneriya Safari Tour Sigiriya 2026: Honest Comparison",
+        description: "A private elephant safari, a budget eco jeep version, a shared safari with pickup, or a fixed morning/evening slot: an honest comparison of Minneriya National Park safari tours from Sigiriya.",
+        heroImage: "https://images.asiabylocals.com/asiabylocals/tours/sl-1401512/img0/1600.webp",
+        sections: [
+          {
+            title: "The Short Answer",
+            content: "For most travelers the best Minneriya safari is a private elephant-focused eco jeep safari, since it's genuinely private (your own jeep and pace) without paying luxury-tier prices, and Minneriya's famous 'Gathering' means elephant sightings are reliable in season.",
+            tourCard: { slug: "sigiriya-private-elephant-safari-minneriya", title: "Sigiriya: Private Elephant Safari Minneriya & Kaudulla, Eco", description: "A private eco jeep safari focused on elephant sightings in Minneriya or Kaudulla.", price: "From $26", duration: "4 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/sl-1401512/img0/1600.webp" },
+          },
+          {
+            title: "Cheapest: Shared Safari",
+            content: "Splitting the jeep with other travelers brings the price down further, worth it for budget-conscious visitors who don't mind sharing the vehicle for a shorter window in the park.",
+            tourCard: { slug: "sigiriya-minneriya-national-park-shared-safari", title: "Sigiriya: Minneriya National Park Shared Safari", description: "A budget shared safari in Minneriya National Park.", price: "From $37", duration: "4 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/sl-1364054/img0/1600.webp" },
+          },
+          {
+            title: "If you want a fixed morning or evening slot",
+            content: "This version locks in a specific morning or evening departure, worth it if you want to plan around the times elephants are most active rather than a flexible pickup window.",
+            tourCard: { slug: "minneriya-national-park-morning-or-evening-safari", title: "Minneriya National Park: Morning or Evening Safari", description: "A fixed morning or evening safari slot in Minneriya National Park.", price: "From $49", duration: "3 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/sl-514056/img0/1600.webp" },
+          },
+          {
+            title: "If you want it combined with Sigiriya Rock",
+            content: "This version pairs the Minneriya safari with the Sigiriya Lion Rock hike in one booking, worth it for travelers who want to cover both of the area's headline attractions in a single day without arranging transport twice.",
+            tourCard: { slug: "sigiriya-rock-safari-guided-tour", title: "Sigiriya Lion Rock Hike & Minneriya National Park Safari", description: "A combined tour covering the Sigiriya Lion Rock hike and a Minneriya National Park safari.", price: "From $60", duration: "5 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/sl-1433780/img0/1600.webp" },
+          },
+          { title: "Practical Tips", content: "Minneriya's famous elephant 'Gathering' is seasonal, roughly the dry months, so numbers vary by time of year; ask your operator whether Minneriya or the nearby Kaudulla park currently has better sightings. Morning safaris tend to be cooler and quieter than afternoon ones." },
+        ],
+        faqs: [
+          { q: "What is the best Minneriya safari tour from Sigiriya?", a: "A private eco jeep safari suits most visitors; a shared safari is the budget option, and a fixed morning/evening slot suits travelers who want peak elephant activity." },
+          { q: "Is Minneriya or Kaudulla better for elephants?", a: "It depends on the season; ask your operator which park currently has the most reliable sightings." },
+          { q: "Can I combine the Minneriya safari with Sigiriya Rock?", a: "Yes, combined tours cover both the Sigiriya Lion Rock hike and a Minneriya safari in one booking." },
+        ],
+      };
+
     case "is-pidurangala-rock-worth-it-sigiriya":
       return {
         title: "Is Pidurangala Rock Worth It Instead of (or Alongside) Sigiriya?",
