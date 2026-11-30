@@ -940,6 +940,26 @@ export function getChiangMaiInfoContent(slug: string): CityInfoData | null {
                 ],
             };
 
+        case "best-zipline-tour-chiang-mai":
+            return {
+                title: "Which Is the Best Zipline Tour in Chiang Mai?",
+                seoTitle: "Best Zipline Tour Chiang Mai 2026: 4 Real Options",
+                description: "A standard jungle zipline, a Sky Hawk version with optional ATV, a full-day Kingkong Smile adventure, or a jungle coaster combo: an honest comparison of Chiang Mai zipline tours.",
+                heroImage: "https://images.asiabylocals.com/asiabylocals/tours/zipline-experience-in-chiang-mai-by-local-operator/img0/1600.webp",
+                sections: [
+                    { title: "The Short Answer", content: "For most travelers the best zipline tour is a standard jungle canopy experience, since it covers the core zipline circuit through the rainforest at a reasonable price without extra add-ons you may not need.", tourCard: { slug: "zipline-experience-in-chiang-mai-by-local-operator", title: "Zipline Experience in Chiang Mai by Local Operator", description: "A standard zipline experience through the jungle canopy.", price: "From $68", duration: "2 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/zipline-experience-in-chiang-mai-by-local-operator/img0/1600.webp" } },
+                    { title: "If you want an ATV add-on", content: "This version offers an optional ATV ride alongside the zipline, worth it for travelers who want a fuller adventure-sports day rather than just the zipline portion alone.", tourCard: { slug: "sky-hawk-zipline-adventure-with-optional-atv-in-chiang-mai", title: "Sky Hawk Zipline Adventure With Optional ATV in Chiang Mai", description: "A zipline adventure with an optional ATV add-on.", price: "From $62", duration: "3.5 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/sky-hawk-zipline-adventure-with-optional-atv-in-chiang-mai/img0/1600.webp" } },
+                    { title: "If you want a full-day adventure with lunch", content: "This version runs as a full day at Doi Saket with lunch and transfers included, worth it for travelers who want the zipline built into a longer, more complete day trip.", tourCard: { slug: "kingkong-smile-zipline-doi-saket-adventure-tour", title: "Kingkong Smile Zipline Adventure with Lunch & Transfers", description: "A full-day zipline adventure at Doi Saket with lunch and transfers.", price: "From $68", duration: "6 hours", image: "https://res.cloudinary.com/dx2fxyaft/image/upload/v1785081717/asiabylocals/tours/chiang-mai-kingkong-smile-zipline-adventure/hq_tour_img_1.jpg" } },
+                    { title: "If you want a jungle coaster added", content: "This version pairs the zipline with a jungle roller-coaster ride, worth it for travelers who want a different kind of adrenaline activity added to the canopy experience.", tourCard: { slug: "pongyang-jungle-coaster-and-zipline-adventure-in-chiang-mai", title: "Pongyang Jungle Coaster and Zipline Adventure", description: "A tour combining a jungle coaster ride with ziplining.", price: "From $101", duration: "1.5 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/pongyang-jungle-coaster-and-zipline-adventure-in-chiang-mai/img0/1600.webp" } },
+                    { title: "Practical Tips", content: "Wear closed-toe shoes and clothes you don't mind getting dirty, since the harnesses and platforms involve real physical contact. Morning sessions tend to be cooler and less busy than afternoon slots." }
+                ],
+                faqs: [
+                    { q: "What is the best zipline tour in Chiang Mai?", a: "A standard jungle canopy zipline suits most visitors; add ATV, a full-day format, or a jungle coaster depending on how much adventure you want packed into the day." },
+                    { q: "Is ziplining in Chiang Mai safe for beginners?", a: "Yes, operators provide full safety briefings and harness checks; no prior experience is needed." },
+                    { q: "How long does a Chiang Mai zipline tour take?", a: "Standard experiences run 2-3.5 hours; full-day versions with lunch and extra activities run 6 hours or more." }
+                ],
+            };
+
         case "is-sky-hawk-zipline-worth-it-chiang-mai":
             return {
                 title: "Is the Sky Hawk Zipline Adventure Worth It in Chiang Mai?",
