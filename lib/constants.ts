@@ -2393,7 +2393,7 @@ export const NUWARA_ELIYA_INFO_SLUGS = [
 export const BENTOTA_INFO_SLUGS = [
   'madu-river-safari-guide',
   'bentota-guide',
-  'best-water-sports-tour-bentota', 'is-udawalawe-safari-worth-it-bentota',
+  'best-water-sports-tour-bentota', 'best-yala-safari-tour-bentota', 'is-udawalawe-safari-worth-it-bentota',
   'is-yala-safari-worth-it-bentota', 'is-cooking-class-worth-it-bentota',
   'best-madu-river-safari-tour-bentota',
   'is-bawa-garden-richmond-castle-tour-worth-it-bentota',

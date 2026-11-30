@@ -203,6 +203,42 @@ export function getBentotaInfoContent(slug: string): CityInfoData | null {
         },
       };
 
+    case "best-yala-safari-tour-bentota":
+      return {
+        title: "Which Is the Best Yala Safari Tour from Bentota?",
+        seoTitle: "Best Yala Safari Tour Bentota 2026: Real Options",
+        description: "A budget 4x4 jeep tour, a private jeep with entry tickets, or a combo with Mirissa whale watching — which Yala safari tour from Bentota to pick, with real prices.",
+        heroImage: "https://images.asiabylocals.com/asiabylocals/tours/sl-1254113/img0/1600.webp",
+        sections: [
+          {
+            title: "The Short Answer",
+            content: "For most travelers the best pick is the **Bentota/Beruwala/Kalutara Yala safari jeep tour in a 4x4** — it's the most affordable way to reach Yala's leopards, elephants, and varied birdlife in a single day.",
+            tourCard: { slug: "bentotaberuwalakalutara-yala-safari-jeep-tour-in", title: "Bentota/Beruwala/Kalutara: Yala Safari Jeep Tour in a 4x4", description: "A budget 4x4 jeep safari tour to Yala National Park from Bentota.", price: "From $351", duration: "10 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/sl-1254113/img0/1600.webp" },
+          },
+          {
+            title: "If you want a private jeep with tickets included",
+            content: "A private jeep with entry tickets bundled in gives you your own vehicle and pace rather than a shared group's schedule, worth it for travelers who want more flexibility on timing at sightings.",
+            tourCard: { slug: "kalutara-yala-safari-with-private-jeep-entry", title: "Kalutara Yala Safari with Private Jeep & Entry Tickets", description: "A private jeep Yala safari from Bentota with entry tickets included.", price: "From $626", duration: "10 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/sl-1254113/img0/1600.webp" },
+          },
+          {
+            title: "If you want whale watching added",
+            content: "This version pairs the Yala safari with Mirissa whale watching, worth it for travelers who want both of southern Sri Lanka's signature wildlife experiences in a single long day.",
+            tourCard: { slug: "mirissa-whale-watching-yala-safari-from-bentota", title: "Mirissa Whale Watching & Yala Safari From Bentota", description: "A combined Mirissa whale watching and Yala safari tour from Bentota.", price: "From $507", duration: "Full day", image: "https://images.asiabylocals.com/asiabylocals/tours/sl-1254113/img0/1600.webp" },
+          },
+          {
+            title: "If you want more pickup towns to choose from",
+            content: "This version offers pickup across Kalutara, Bentota, Kosgoda, Ahungalla, and Hikkaduwa, worth it for travelers staying anywhere along that stretch of coast rather than in Bentota specifically.",
+            tourCard: { slug: "bentota-hikkaduwa-guided-tour", title: "Kalutara/Bentota/Kosgoda/Ahungalla/Hikkaduwa: Yala Safari", description: "A Yala safari tour with pickup across the southern coast from Kalutara to Hikkaduwa.", price: "From $440", duration: "Full day", image: "https://images.asiabylocals.com/asiabylocals/tours/sl-1254113/img0/1600.webp" },
+          },
+          { title: "Practical Tips", content: "Yala is a genuinely long drive from Bentota, so expect a very early departure and a full day on the road plus in the park. Part of the park closes seasonally for a few weeks around September-October, so confirm with your operator which blocks are open if visiting then." },
+        ],
+        faqs: [
+          { q: "What is the best Yala safari tour from Bentota?", a: "The budget 4x4 jeep tour suits most visitors; go private if you want your own pace at sightings." },
+          { q: "How far is Yala from Bentota?", a: "Far enough that it's a genuinely long day trip, with an early departure and most of the day spent traveling and on safari." },
+          { q: "Can I combine a Yala safari with whale watching from Bentota?", a: "Yes, a combo tour pairs the Yala safari with Mirissa whale watching in one long day." },
+        ],
+      };
+
     case "best-water-sports-tour-bentota":
       return {
         title: "Which Is the Best Water Sport in Bentota?",
