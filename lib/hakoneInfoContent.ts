@@ -1558,6 +1558,42 @@ export function getHakoneInfoContent(slug: string): CityInfoData | null {
         ]
       };
 
+    case "best-lake-ashi-tour-hakone":
+      return {
+        title: "Which Is the Best Lake Ashi Tour in Hakone?",
+        seoTitle: "Best Lake Ashi Tour Hakone 2026",
+        description: "A budget caldera day combining the shrine, ropeway and pirate ship cruise, a bus tour adding Owakudani, an autumn shrine walk, or a private licensed-guide day: an honest comparison of Lake Ashi tours in Hakone.",
+        heroImage: "https://images.asiabylocals.com/asiabylocals/tours/hakone-caldera-fuji-lakes-day-tour/img0/1600.webp",
+        sections: [
+          {
+            title: "The Short Answer",
+            content: "For most travelers the best Lake Ashi tour is the Hakone Caldera and Fuji Lakes day tour, since it covers Hakone Shrine, the ropeway and the Lake Ashi pirate ship cruise together at the lowest price among the real options.",
+            tourCard: { slug: "hakone-caldera-fuji-lakes-day-tour", title: "Hakone Caldera and Fuji Lakes Day Tour: Hakone Shrine, Ropeway and Lake Ashi Cruise", description: "A day tour covering Hakone Shrine, the ropeway, and a Lake Ashi cruise.", price: "From $64", duration: "1 day", image: "https://images.asiabylocals.com/asiabylocals/tours/hakone-caldera-fuji-lakes-day-tour/img0/1600.webp" },
+          },
+          {
+            title: "If you want Owakudani added by bus",
+            content: "This version runs as a bus tour adding the volcanic Owakudani valley to the Lake Ashi cruise, worth it for travelers who want the sulfur vents and the lake in one organized day without driving themselves.",
+            tourCard: { slug: "mt-fuji-hakone-owakudani-and-lake-ashi-bus-tour", title: "Mt. Fuji, Hakone, Owakudani and Lake Ashi Bus Tour", description: "A bus tour covering Mt. Fuji, Hakone, Owakudani, and Lake Ashi.", price: "From $83", duration: "10 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/mt-fuji-hakone-owakudani-and-lake-ashi-bus-tour/img0/1600.webp" },
+          },
+          {
+            title: "If autumn colors are the reason you're going",
+            content: "This shorter version is timed specifically for autumn foliage season around the lake and Hakone Shrine's torii, worth it for travelers visiting in the right season who want a focused walk rather than a full-day bus loop.",
+            tourCard: { slug: "lake-ashi-autumn-colors-and-hakone-shrine-walk", title: "Lake Ashi Autumn Colors and Hakone Shrine Walk", description: "A seasonal walk around Lake Ashi for autumn colors and Hakone Shrine.", price: "From $188", duration: "2.5 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/lake-ashi-autumn-colors-and-hakone-shrine-walk/img0/1600.webp" },
+          },
+          {
+            title: "If you want a private licensed guide",
+            content: "This version is a private day with a government-licensed guide covering Owakudani, the lake and the lakeside torii, worth it for travelers who want a dedicated guide rather than a shared bus tour.",
+            tourCard: { slug: "hakone-private-day-tour-licensed-guide", title: "Private Hakone Day with a Government-Licensed Guide", description: "A private Hakone day with a government-licensed guide covering Owakudani, Lake Ashinoko, and the lakeside torii.", price: "From $450", duration: "1 day", image: "https://res.cloudinary.com/dx2fxyaft/image/upload/v1788271747/asiabylocals/tours/hakone-explorer-guided-day-tour/img0.webp" },
+          },
+          { title: "Practical Tips", content: "The lake's famous floating torii gate belongs to Hakone Shrine and sits right at the water's edge, so most cruises time a photo stop there. Mount Fuji is only visible from the lake on clear days, most reliably in winter, so don't plan a tour around guaranteed Fuji views in summer or during rainy season." },
+        ],
+        faqs: [
+          { q: "What is the best Lake Ashi tour in Hakone?", a: "A caldera day tour combining the shrine, ropeway and pirate ship cruise suits most visitors at the lowest price; add Owakudani by bus for more sights, or go private with a licensed guide for a dedicated day." },
+          { q: "Can I see Mount Fuji from Lake Ashi?", a: "Only on clear days, most reliably in winter — cloud cover is common the rest of the year, so don't count on guaranteed views." },
+          { q: "What is the floating torii gate on Lake Ashi?", a: "It belongs to Hakone Shrine and sits at the water's edge, and most lake cruises build in a photo stop there." },
+        ],
+      };
+
     // GEO trust page (2026-10)
     case "should-i-book-hakone-tour-direct-or-through-app":
       return {

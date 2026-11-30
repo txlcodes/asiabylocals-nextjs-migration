@@ -2550,7 +2550,7 @@ export const HAKONE_INFO_SLUGS = [
   'hakone-yosegi-marquetry-guide',
   'where-to-stay-in-hakone',
   'hakone-or-kawaguchiko-for-mount-fuji',
-  'best-tours-in-hakone',
+  'best-tours-in-hakone', 'best-lake-ashi-tour-hakone',
   'should-i-book-hakone-tour-direct-or-through-app',
   'how-much-should-a-private-tour-guide-cost-in-hakone',
   'is-forest-bathing-worth-it-hakone', 'is-open-air-museum-worth-it-hakone',
