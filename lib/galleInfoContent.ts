@@ -669,6 +669,53 @@ export function getGalleInfoContent(slug: string): CityInfoData | null {
         ],
       };
 
+    case "best-mirissa-whale-watching-tour-galle":
+      return {
+        title: "Which Is the Best Mirissa Whale Watching Tour from Galle?",
+        seoTitle: "Best Mirissa Whale Watching Tour Galle 2026: Real Options",
+        description: "A budget day tour, a morning sighting-focused trip, dolphin watching included, or a multi-day southern Sri Lanka tour — which Mirissa whale watching tour from Galle to pick, with real prices.",
+        heroImage: "https://images.asiabylocals.com/asiabylocals/tours/sl-714407/img0/1600.webp",
+        sections: [
+          {
+            title: "The Short Answer",
+            content: "For most travelers the best pick is the **budget Galle/Hikkaduwa to Mirissa whale watching adventure** — it's the cheapest way to get out on the water for blue whale and dolphin sightings without extra combo stops.",
+            tourCard: { slug: "gallehikkaduwa-to-mirissa-whale-watching", title: "Galle/Hikkaduwa To Mirissa Whale Watching Adventure Day Tour", description: "A budget whale watching day tour from Galle or Hikkaduwa to Mirissa.", price: "From $65", duration: "4 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/sl-714407/img0/1600.webp" },
+          },
+          {
+            title: "If you want dolphin watching included too",
+            content: "This version adds dedicated dolphin watching alongside the whale search, worth it for travelers who want a broader marine wildlife outing rather than whale sightings alone.",
+            tourCard: { slug: "from-galle-mirissa-whale-and-dolphin-watching", title: "From Galle: Mirissa Whale and Dolphin Watching Boat Ride", description: "A whale and dolphin watching boat ride from Galle to Mirissa.", price: "From $236", duration: "6 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/sl-714407/img0/1600.webp" },
+          },
+          {
+            title: "If you want the best sighting odds",
+            content: "A dedicated morning departure maximizes sighting chances during the calmest sea conditions, worth it for travelers prioritizing the whale sighting itself over a flexible schedule.",
+            tourCard: { slug: "from-galle-mirissa-morning-whale-watching-tour", title: "From Galle: Mirissa morning whale watching tour", description: "A morning whale watching tour from Galle to Mirissa, timed for the best sighting odds.", price: "From $254", duration: "6 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/sl-714407/img0/1600.webp" },
+          },
+          {
+            title: "If you want it as part of a longer trip",
+            content: "A 4-day tour linking Sigiriya to Galle with whale watching built in is worth it for travelers combining the southern coast with Sri Lanka's cultural triangle in one itinerary.",
+            tourCard: { slug: "sigiriya-to-galle-4-day-sri-lanka-tour-with", title: "Sigiriya to Galle: 4-Day Sri Lanka Tour with Whale Watching", description: "A 4-day Sri Lanka tour from Sigiriya to Galle with whale watching included.", price: "From $372", duration: "4 days", image: "https://images.asiabylocals.com/asiabylocals/tours/sl-714407/img0/1600.webp" },
+          },
+          {
+            title: "Practical Tips",
+            content: "Whale watching season off Mirissa runs roughly November to April, outside of which most responsible operators stop running due to rough seas. Boats depart early, typically 6 to 6.30am, so plan for a very early start, and take a seasickness tablet an hour before boarding if you're prone to it — the swell on this stretch of coast is real." },
+        ],
+        faqs: [
+          { q: "What is the best Mirissa whale watching tour from Galle?", a: "The budget Galle/Hikkaduwa adventure tour suits most visitors; go for a morning departure if maximizing sighting odds matters most." },
+          { q: "When is whale watching season at Mirissa?", a: "Roughly November to April; outside that window most responsible operators stop running due to rough seas." },
+          { q: "How early do whale watching boats depart from Mirissa?", a: "Typically 6 to 6:30am, to reach deep water in the calmest sea conditions." },
+        ],
+        jsonLd: {
+          "@context": "https://schema.org",
+          "@type": "FAQPage",
+          "mainEntity": [
+            { "@type": "Question", "name": "What is the best Mirissa whale watching tour from Galle?", "acceptedAnswer": { "@type": "Answer", "text": "The budget Galle/Hikkaduwa adventure tour suits most visitors." } },
+            { "@type": "Question", "name": "When is whale watching season at Mirissa?", "acceptedAnswer": { "@type": "Answer", "text": "Roughly November to April." } },
+            { "@type": "Question", "name": "How early do whale watching boats depart from Mirissa?", "acceptedAnswer": { "@type": "Answer", "text": "Typically 6 to 6:30am." } },
+          ],
+        },
+      };
+
     case "best-turtle-hatchery-tour-galle":
       return {
         title: "Which Is the Best Turtle Hatchery Tour near Galle?",
