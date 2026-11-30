@@ -1080,6 +1080,42 @@ export function getPhilippinesInfoContent(slug: string): CityInfoData | null {
         ],
       };
 
+    case "best-food-tour-manila":
+      return {
+        title: "Which Is the Best Food Tour in Manila?",
+        seoTitle: "Best Food Tour Manila 2026",
+        description: "A standard Binondo food tour with 15+ tastings, a general street food tour, a night market version, or a chef-curated Makati tour: an honest comparison of Manila food tours.",
+        heroImage: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/062c92d46fcca7cad55c78f9403b012f21b10fc8ae2d1e33bf4af40a67cc4d58.jpeg",
+        sections: [
+          {
+            title: "The Short Answer",
+            content: "For most travelers the best food tour covers Binondo, the world's oldest Chinatown, with 15 or more tastings, since its centuries of Chinese-Filipino fusion cuisine is a genuinely different food scene from Manila's broader street food.",
+            tourCard: { slug: "manila-manila-meals-food-tour-in-binondo-with-15", title: "Manila: Manila Meals Food Tour in Binondo with 15+ Tastings", description: "A Binondo food tour with 15 or more tastings.", price: "From $57", duration: "4 hours", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/062c92d46fcca7cad55c78f9403b012f21b10fc8ae2d1e33bf4af40a67cc4d58.jpeg" },
+          },
+          {
+            title: "If you want general Manila street food",
+            content: "This version covers Manila's broader street food scene rather than focusing narrowly on Binondo, worth it for travelers who want a wider sampling of general Filipino street food.",
+            tourCard: { slug: "manila-street-food-tour-with-local-guide", title: "Manila Street Food Tour with Local Guide", description: "A general Manila street food tour with a local guide.", price: "From $76", duration: "2 hours", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/8210d7ccf598b60f10cfc07eba55fdddfc7dc8c6b6fadc1dff9ecfd92d47346d.jpg" },
+          },
+          {
+            title: "If you want it at a night market",
+            content: "This version is built around a Manila night market, worth it for travelers who want to see the city's food scene come alive after dark rather than during the day.",
+            tourCard: { slug: "manila-night-market-and-street-food-tour", title: "Manila Night Market and Street Food Tour", description: "A night market and street food tour in Manila.", price: "From $76", duration: "2.5 hours", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/8210d7ccf598b60f10cfc07eba55fdddfc7dc8c6b6fadc1dff9ecfd92d47346d.jpg" },
+          },
+          {
+            title: "If you want a chef-curated version in Makati",
+            content: "This version is a chef-curated food tour of Makati by motorcycle, worth it for travelers who want a more upscale, carefully selected route through the business district's food scene.",
+            tourCard: { slug: "manila-chef-curated-food-tour-of-makati-by", title: "Manila: Chef-Curated Food Tour of Makati by Motorcycle", description: "A chef-curated food tour of Makati by motorcycle.", price: "From $113", duration: "5 hours", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/f662d2a7f11233b2fb18a7584c3d9ed1737efea4bb2a56b0945ef172a4522272.jpg" },
+          },
+          { title: "Practical Tips", content: "Go hungry; these tours typically include multiple stops with generous samples, so a light breakfast beforehand is sensible. Mention dietary restrictions when booking, since fusion dishes in Binondo especially can include ingredients you might not recognize by name." },
+        ],
+        faqs: [
+          { q: "What is the best food tour in Manila?", a: "A Binondo-focused tour with 15+ tastings suits most visitors for its genuinely distinct Chinese-Filipino cuisine; go general street food or night market for broader Filipino flavors." },
+          { q: "Why is Binondo special for food tours?", a: "It's recognized as the world's oldest Chinatown, with centuries of unique Chinese-Filipino fusion cuisine distinct from general Filipino street food." },
+          { q: "How many tastings are included on a Manila food tour?", a: "Most include 10-15 or more small tastings across several stops, enough to count as a full meal." },
+        ],
+      };
+
     case "manila-binondo-chinatown-food-tour-guide":
       return {
         title: "Manila Binondo Chinatown Food Tour Guide 2026",
