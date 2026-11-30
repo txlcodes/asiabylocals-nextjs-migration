@@ -2293,6 +2293,42 @@ export function getOsakaInfoContent(slug: string): CityInfoData | null {
         ],
       };
 
+    case "best-food-tour-osaka":
+      return {
+        title: "Which Is the Best Food Tour in Osaka?",
+        seoTitle: "Best Food Tour Osaka 2026: Honest Comparison",
+        description: "A wagyu and street food version, a dedicated Kuromon Market tour, a 20-dish 4-eatery outing, or a Shinsekai tasting crawl: an honest comparison of Osaka food tours.",
+        heroImage: "https://images.asiabylocals.com/asiabylocals/tours/wagyu-and-street-food-tour-at-dotonbori-kuromon-and-more/img0/1600.webp",
+        sections: [
+          {
+            title: "The Short Answer",
+            content: "For most travelers the best food tour is one covering both Dotonbori and Kuromon Market with wagyu included, since it combines Osaka's two signature food districts in a single outing rather than limiting you to just one.",
+            tourCard: { slug: "wagyu-and-street-food-tour-at-dotonbori-kuromon-and-more", title: "Wagyu and Street Food Tour at Dotonbori, Kuromon, and More", description: "A food tour covering Dotonbori and Kuromon Market with wagyu tastings.", price: "From $57", duration: "2 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/wagyu-and-street-food-tour-at-dotonbori-kuromon-and-more/img0/1600.webp" },
+          },
+          {
+            title: "If you want it focused on Kuromon Market",
+            content: "This version stays dedicated to Kuromon Market, Osaka's famous indoor food market, worth it for travelers who want a deeper, slower visit to one place rather than moving between several districts.",
+            tourCard: { slug: "kuromon-market-street-food-tour-with-pro-local-guide-in-osaka", title: "Kuromon Market Street Food Tour with Pro Local Guide", description: "A dedicated street food tour of Kuromon Market with a professional local guide.", price: "From $65", duration: "2 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/kuromon-market-street-food-tour-with-pro-local-guide-in-osaka/img0/1600.webp" },
+          },
+          {
+            title: "If you want more dishes across more stops",
+            content: "This version covers 20 dishes across 4 local eateries, worth it for travelers who want to eat their way through a genuinely large sampling rather than a quick taste at each stop.",
+            tourCard: { slug: "osaka-food-tour-20-dishes-at-4-local-eateries-by-local-operator", title: "Osaka Food Tour: 20 Dishes at 4 Local Eateries", description: "A food tour covering 20 dishes across 4 local eateries.", price: "From $102", duration: "3 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/osaka-food-tour-20-dishes-at-4-local-eateries-by-local-operator/img0/1600.webp" },
+          },
+          {
+            title: "If you want the Shinsekai neighborhood",
+            content: "This version focuses on Shinsekai, Osaka's retro downtown district, worth it for travelers who want a less touristy food district alongside the usual Dotonbori crowds.",
+            tourCard: { slug: "hungry-osaka-street-food-tour-shinsekai-15-tastings-3-drinks-by-local-operator", title: "Hungry Osaka Street Food Tour Shinsekai: 15 Tastings 3 Drinks", description: "A street food tour of the Shinsekai neighborhood with 15 tastings and 3 drinks.", price: "From $108", duration: "3 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/hungry-osaka-street-food-tour-shinsekai-15-tastings-3-drinks-by-local-operator/img0/1600.webp" },
+          },
+          { title: "Practical Tips", content: "Come hungry and pace yourself; most food tours involve 10-20 small tastings over 2-3 hours, which adds up to a full meal by the end. Evening tours tend to have livelier atmosphere in Dotonbori and Shinsekai than daytime ones." },
+        ],
+        faqs: [
+          { q: "What is the best food tour in Osaka?", a: "A Dotonbori-and-Kuromon combo suits most visitors; go Kuromon-only for depth, or Shinsekai for a less touristy district." },
+          { q: "How many dishes are included in an Osaka food tour?", a: "Most include 10-20 small tastings across multiple stops, enough to count as a full meal." },
+          { q: "Is Kuromon Market or Dotonbori better for a food tour?", a: "Kuromon is better for fresh seafood and market browsing; Dotonbori is better for the iconic street-food atmosphere and neon." },
+        ],
+      };
+
     case "is-sushi-food-replica-workshop-worth-it-osaka":
       return {
         title: "Is the Sushi Food Replica Making Workshop Worth It in Osaka?",
