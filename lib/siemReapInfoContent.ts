@@ -1646,6 +1646,54 @@ export function getSiemReapInfoContent(slug: string): CityInfoData | null {
                 },
             };
 
+        case "best-kampot-kep-day-trip-tour-siem-reap":
+            return {
+                title: "Which Is the Best Kampot and Kep Day Trip from Siem Reap?",
+                seoTitle: "Best Kampot & Kep Day Trip Siem Reap 2026: Real Options",
+                description: "Pepper farms, salt fields, crab markets and Bokor — which Kampot and Kep day trip from Siem Reap to pick, with real prices.",
+                heroImage: IMG.sunriseLake,
+                sections: [
+                    {
+                        title: "The Short Answer",
+                        content: "For most visitors the best pick is the **Kampot and Kep countryside tour covering pepper farms and salt fields** — it hits both towns' signature sights in one trip without the extra cost of a private transfer. Every option below is a live listing you can message about before you pay: WhatsApp +91 84495 38716 or email, and a person answers.",
+                        tourCard: { slug: "kampot-and-kep-countryside-tour-pepper-farm-salt-f", title: "Kampot and Kep: Countryside Tour, Pepper Farm, Salt Fields", description: "A countryside tour of Kampot and Kep covering pepper farms and salt fields.", price: "From $34", duration: "2 hours", image: IMG.sunriseLake },
+                    },
+                    {
+                        title: "If you want a fuller day: 9 top sights",
+                        content: "A longer premium version adds more stops across both towns for travellers who want to see more of the Kampot-Kep coast in a single day rather than just the pepper-farm highlights.",
+                        tourCard: { slug: "kampot-and-kep-full-day-premium-tour-of-9", title: "Kampot and Kep: Full Day Premium Tour of 9 Top Sights", description: "A full-day premium tour covering nine top sights across Kampot and Kep.", price: "From $37", duration: "8 hours", image: IMG.sunriseLake },
+                    },
+                    {
+                        title: "If you want Bokor National Park included",
+                        content: "This version adds the old hill-station ruins and jungle views of Bokor National Park to the standard Kampot and salt fields stops, worth it for travellers who want a change of scenery beyond the lowland countryside.",
+                        tourCard: { slug: "kep-to-bokor-kampot-and-salt-fields-full-day", title: "Kep to Bokor, Kampot and Salt Fields: Full-Day Private Tour", description: "A full-day private tour covering Bokor National Park, Kampot and the salt fields.", price: "From $224", duration: "8 hours", image: IMG.sunriseLake },
+                    },
+                    {
+                        title: "For a lower-intensity half day",
+                        content: "A shorter countryside tour focused on the national parks around Kampot and Kep for travellers who want the scenery without committing a full day.",
+                        tourCard: { slug: "kampot-countryside-and-kep-national-parks-full-day", title: "Kampot Countryside and Kep National Parks: Full-Day Tours", description: "A countryside tour covering the national parks around Kampot and Kep.", price: "From $28", duration: "8 hours", image: IMG.sunriseLake },
+                    },
+                    {
+                        title: "Practical Tips",
+                        content: "Kampot and Kep sit far south of the temple circuit, so this is a long day trip from Siem Reap — confirm total travel time with the operator before booking, and ask whether a Kep crab-market stop is included if that matters to you. On AsiaByLocals, every option above can be questioned on WhatsApp or email before you pay, and we confirm with the operator and refund in full if they can't take your date.",
+                    },
+                ],
+                faqs: [
+                    { q: "What is the best Kampot and Kep day trip from Siem Reap?", a: "The countryside tour covering pepper farms and salt fields suits most visitors, pairing both towns' signature sights in one trip." },
+                    { q: "How far is Kampot from Siem Reap?", a: "It's a long day trip — several hours each way — so confirm total travel time with the operator before booking." },
+                    { q: "Can I add Bokor National Park to a Kampot and Kep day trip?", a: "Yes, some full-day versions include Bokor's old hill-station ruins and jungle views alongside the standard stops." },
+                ],
+                jsonLd: {
+                    '@context': 'https://schema.org',
+                    '@type': 'FAQPage',
+                    mainEntity: [
+                        { '@type': 'Question', name: 'What is the best Kampot and Kep day trip from Siem Reap?', acceptedAnswer: { '@type': 'Answer', text: 'The countryside tour covering pepper farms and salt fields suits most visitors.' } },
+                        { '@type': 'Question', name: 'How far is Kampot from Siem Reap?', acceptedAnswer: { '@type': 'Answer', text: "It's a long day trip, several hours each way." } },
+                        { '@type': 'Question', name: 'Can I add Bokor National Park to a Kampot and Kep day trip?', acceptedAnswer: { '@type': 'Answer', text: "Yes, some full-day versions include Bokor's old hill-station ruins." } },
+                    ],
+                },
+            };
+
         case "best-quad-bike-tour-siem-reap":
             return {
                 title: "Which Is the Best Quad Bike Tour in Siem Reap?",
