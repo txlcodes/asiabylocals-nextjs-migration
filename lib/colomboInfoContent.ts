@@ -1288,6 +1288,42 @@ export function getColomboInfoContent(slug: string): CityInfoData | null {
         ],
       };
 
+    case "best-trincomalee-beach-whale-watching-tour-colombo":
+      return {
+        title: "Which Is the Best Trincomalee Beach and Whale Watching Tour from Colombo?",
+        seoTitle: "Best Trincomalee Beach Whale Watching Tour 2026",
+        description: "A budget whale and dolphin tour, a day trip covering temples and beaches, a 3-day beach and whale watching combo, or a longer 3-day whale-focused tour: an honest comparison of Trincomalee beach and whale watching tours.",
+        heroImage: "https://images.asiabylocals.com/asiabylocals/tours/colombo-3-day-trincomalee-beach-whale-watching/img0/1600.webp",
+        sections: [
+          {
+            title: "The Short Answer",
+            content: "For most travelers the best way to experience Trincomalee is an exclusive whale and dolphin tour, since it covers the area's famous blue whale sightings at the lowest price among the real options.",
+            tourCard: { slug: "exclusive-whale-dolphin-tours-in-sri-lanka", title: "Exclusive Whale & Dolphin Tours in Sri Lanka: Trincomalee", description: "A whale and dolphin watching tour in Trincomalee.", price: "From $85", duration: "Flexible", image: "https://images.asiabylocals.com/asiabylocals/tours/colombo-3-day-trincomalee-beach-whale-watching/img0/1600.webp" },
+          },
+          {
+            title: "If you want temples and beaches too",
+            content: "This version is a day trip covering Trincomalee's temples and beaches alongside the usual sightseeing, worth it for travelers who want cultural stops in addition to the coastline.",
+            tourCard: { slug: "day-trip-from-sigiriya-to-trincomalee-temples", title: "Day Trip from Sigiriya to Trincomalee: Temples, Beaches", description: "A day trip from Sigiriya to Trincomalee covering temples and beaches.", price: "From $203", duration: "Flexible", image: "https://images.asiabylocals.com/asiabylocals/tours/colombo-3-day-trincomalee-beach-whale-watching/img0/1600.webp" },
+          },
+          {
+            title: "If you want a proper multi-day trip",
+            content: "This version is a 3-day beach and whale watching tour from Colombo, worth it for travelers who want real time on Trincomalee's beaches rather than rushing in and out for a single whale watching excursion.",
+            tourCard: { slug: "colombo-3-day-trincomalee-beach-whale-watching", title: "Colombo: 3-Day Trincomalee Beach & Whale Watching Tour", description: "A 3-day beach and whale watching tour to Trincomalee from Colombo.", price: "From $203", duration: "3 days", image: "https://images.asiabylocals.com/asiabylocals/tours/colombo-3-day-trincomalee-beach-whale-watching/img0/1600.webp" },
+          },
+          {
+            title: "If whale watching is the priority",
+            content: "This version is a 3-day tour from Colombo specifically framed around whale watching, worth it for travelers who want multiple chances at a sighting rather than a single outing.",
+            tourCard: { slug: "from-colombo-3-day-trincomalee-tour-with-whale", title: "From Colombo: 3-Day Trincomalee Tour with Whale Watching", description: "A 3-day Trincomalee tour from Colombo focused on whale watching.", price: "From $563", duration: "3 days", image: "https://images.asiabylocals.com/asiabylocals/tours/colombo-3-day-trincomalee-beach-whale-watching/img0/1600.webp" },
+          },
+          { title: "Practical Tips", content: "Trincomalee's waters are known for blue whale sightings, among the largest animals on Earth, with the best season typically running from May to October, so time your trip accordingly if whale watching is your main goal. The town sits on Sri Lanka's east coast, a genuine multi-hour drive from Colombo, so a multi-day trip gets more value out of the journey than a rushed single-day tour." },
+        ],
+        faqs: [
+          { q: "What is the best Trincomalee beach and whale watching tour from Colombo?", a: "An exclusive whale and dolphin tour suits most visitors at the lowest price; add temples and beaches for more sightseeing, or book a 3-day trip for real time on the coast." },
+          { q: "When is the best time for whale watching in Trincomalee?", a: "Typically May to October, when blue whale sightings are most common in the area's waters." },
+          { q: "How far is Trincomalee from Colombo?", a: "A genuine multi-hour drive on Sri Lanka's east coast, which is why a multi-day trip generally gets more value than a single rushed day." },
+        ],
+      };
+
     case "best-food-tour-colombo":
       return {
         title: "Which Is the Best Food Tour in Colombo?",
