@@ -1343,6 +1343,42 @@ export function getTurkeyInfoContent(slug: string): CityInfoData | null {
         ],
       };
 
+    case "best-basilica-cistern-tour-istanbul":
+      return {
+        title: "Which Is the Best Basilica Cistern Tour in Istanbul?",
+        seoTitle: "Best Basilica Cistern Tour Istanbul 2026: Honest Comparison",
+        description: "A budget skip-the-line ticket with audio guide, an archaeologist-led version, a Blue Mosque combo, or an Instagram-focused reels tour: an honest comparison of Basilica Cistern tours.",
+        heroImage: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/dcf68b321ccac985456d2efce5ad90f9daa43d9ee56aee55d69bdf3bbb43258c.jpeg",
+        sections: [
+          {
+            title: "The Short Answer",
+            content: "For most travelers the best Basilica Cistern tour is a skip-the-line entry ticket with an audio guide, since it covers the underground cistern's columns and Medusa head carvings at the lowest price among the real options, without a long entry queue.",
+            tourCard: { slug: "basilica-cistern-skip-the-line-entry-ticket-and", title: "Basilica Cistern Skip-the-Line Entry Ticket and Audio Guide", description: "A skip-the-line ticket to the Basilica Cistern with an audio guide.", price: "From $84", duration: "1 day", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/dcf68b321ccac985456d2efce5ad90f9daa43d9ee56aee55d69bdf3bbb43258c.jpeg" },
+          },
+          {
+            title: "If you want expert context",
+            content: "This version is guided by an archaeologist rather than a general tour guide, worth it for travelers who want real depth on the cistern's Byzantine-era construction and history rather than a quick walkthrough.",
+            tourCard: { slug: "istanbul-basilica-cistern-guided-tour-with", title: "Istanbul: Basilica Cistern Guided Tour with Archaeologist", description: "A guided tour of the Basilica Cistern led by an archaeologist.", price: "From $103", duration: "1 hour", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/dcf68b321ccac985456d2efce5ad90f9daa43d9ee56aee55d69bdf3bbb43258c.jpeg" },
+          },
+          {
+            title: "If you want it with the Blue Mosque",
+            content: "This version pairs the Blue Mosque with a Basilica Cistern ticket, worth it for travelers who want to cover two of Sultanahmet's major sites back to back in one visit.",
+            tourCard: { slug: "istanbul-blue-mosque-guided-tour-basilica-cistern", title: "Istanbul: Blue Mosque Guided Tour & Basilica Cistern Ticket", description: "A guided tour combining the Blue Mosque and a Basilica Cistern ticket.", price: "From $101", duration: "1 day", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/dcf68b321ccac985456d2efce5ad90f9daa43d9ee56aee55d69bdf3bbb43258c.jpeg" },
+          },
+          {
+            title: "If photos are the priority",
+            content: "This version is framed specifically around getting the best Instagram and reels shots inside the cistern, worth it for travelers who want guidance on composition and lighting rather than historical depth.",
+            tourCard: { slug: "istanbul-basilica-cistern-instagram-stories-top", title: "Istanbul: Basilica Cistern Instagram Stories & Top Reels Tour", description: "A photography-focused tour of the Basilica Cistern for Instagram and reels content.", price: "From $155", duration: "1.5 hours", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/dcf68b321ccac985456d2efce5ad90f9daa43d9ee56aee55d69bdf3bbb43258c.jpeg" },
+          },
+          { title: "Practical Tips", content: "Look for the two upside-down and sideways Medusa head column bases near the back of the cistern, among the most photographed details inside; their exact origin remains debated by historians. The walkways can be damp and slightly slippery, so wear shoes with real grip rather than smooth-soled sandals." },
+        ],
+        faqs: [
+          { q: "What is the best Basilica Cistern tour in Istanbul?", a: "A skip-the-line entry ticket with audio guide suits most visitors at the lowest price; an archaeologist-led tour adds real historical depth, and a Blue Mosque combo covers two sites at once." },
+          { q: "What are the Medusa heads in the Basilica Cistern?", a: "Two column bases near the back of the cistern carved with Medusa's head, one upside-down and one sideways, among the site's most photographed details and still debated by historians." },
+          { q: "Is the Basilica Cistern floor slippery?", a: "The walkways can be damp, so shoes with real grip are a better choice than smooth-soled sandals." },
+        ],
+      };
+
     case "best-hagia-sophia-blue-mosque-tour":
       return {
         title: "Which Is the Best Hagia Sophia & Blue Mosque Tour?",
