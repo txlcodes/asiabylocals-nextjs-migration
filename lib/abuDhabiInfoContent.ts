@@ -397,6 +397,42 @@ export function getAbuDhabiInfoContent(slug: string): CityInfoData | null {
         ],
       };
 
+    case "best-desert-safari-tour-abu-dhabi":
+      return {
+        title: "Which Is the Best Desert Safari Tour in Abu Dhabi?",
+        seoTitle: "Best Abu Dhabi Desert Safari Tour 2026",
+        description: "A budget safari with camel farm and Bedouin dinner, a version with BBQ and Tanoura shows, a quad bike and sandboarding combo, or a sunrise camel safari with breakfast: an honest comparison of Abu Dhabi desert safari tours.",
+        heroImage: "https://images.asiabylocals.com/asiabylocals/tours/abu-dhabi-desert-safari-with-camel-farm-and-bedouin-camp-dinner/img0/1600.webp",
+        sections: [
+          {
+            title: "The Short Answer",
+            content: "For most travelers the best desert safari is a tour with a camel farm visit and Bedouin camp dinner, since it covers dune bashing alongside a genuine cultural stop at the lowest price among the real options.",
+            tourCard: { slug: "abu-dhabi-desert-safari-with-camel-farm-and-bedouin-camp-dinner", title: "Abu Dhabi Desert Safari with Camel Farm and Bedouin Camp Dinner", description: "A desert safari including a camel farm visit and Bedouin camp dinner.", price: "From $91", duration: "Flexible", image: "https://images.asiabylocals.com/asiabylocals/tours/abu-dhabi-desert-safari-with-camel-farm-and-bedouin-camp-dinner/img0/1600.webp" },
+          },
+          {
+            title: "If you want entertainment added",
+            content: "This version adds BBQ dinner with Tanoura dance performances, worth it for travelers who want live cultural entertainment alongside the evening meal.",
+            tourCard: { slug: "abu-dhabi-desert-safari-with-bbq-and-tanoura-shows", title: "Abu Dhabi Desert Safari with BBQ and Tanoura Shows", description: "A desert safari with BBQ dinner and Tanoura dance shows.", price: "From $104", duration: "Flexible", image: "https://images.asiabylocals.com/asiabylocals/tours/abu-dhabi-desert-safari-with-bbq-and-tanoura-shows/img0/1600.webp" },
+          },
+          {
+            title: "If you want more adrenaline",
+            content: "This version adds quad biking and sandboarding to the standard dune bashing and camel ride, worth it for travelers who want more active time in the dunes rather than just riding as a passenger.",
+            tourCard: { slug: "abu-dhabi-desert-safari-quad-bike-camels-sandboard", title: "Abu Dhabi: Desert Safari, Quad Bike, Camels & Sandboarding", description: "A desert safari adding quad biking and sandboarding to the standard activities.", price: "From $134", duration: "Flexible", image: "https://images.asiabylocals.com/asiabylocals/tours/abu-dhabi-desert-safari-quad-bike-camels-sandboard/img0/1600.webp" },
+          },
+          {
+            title: "If you want to see sunrise",
+            content: "This version is a sunrise camel safari with breakfast, worth it for travelers who want to avoid the daytime heat and see the dunes in the softer early morning light.",
+            tourCard: { slug: "abu-dhabi-sunrise-camel-desert-safari-with-breakfa", title: "Abu Dhabi: Sunrise Camel Desert Safari with Breakfast", description: "A sunrise camel desert safari with breakfast included.", price: "From $738", duration: "Flexible", image: "https://images.asiabylocals.com/asiabylocals/tours/abu-dhabi-sunrise-camel-desert-safari-with-breakfa/img0/1600.webp" },
+          },
+          { title: "Practical Tips", content: "Abu Dhabi's desert safaris generally run with fewer vehicles and emptier dunes than Dubai's equivalent tours, so this is the better choice if you want a quieter experience over the biggest crowds. If you're prone to motion sickness, mention it when booking, since dune bashing is a genuinely rough, bouncing ride by design." },
+        ],
+        faqs: [
+          { q: "What is the best desert safari tour in Abu Dhabi?", a: "A safari with a camel farm and Bedouin dinner suits most visitors at the lowest price; add BBQ and Tanoura shows for entertainment, or go sunrise for cooler temperatures and softer light." },
+          { q: "Is Abu Dhabi's desert safari different from Dubai's?", a: "Yes, it generally runs with fewer vehicles and emptier dunes, making it the quieter option of the two." },
+          { q: "Is dune bashing a rough ride?", a: "Yes, it's a genuinely bumpy, bouncing ride by design, so mention any motion sickness concerns when booking." },
+        ],
+      };
+
     case "abu-dhabi-desert-safari-guide":
       return {
         title: "Abu Dhabi Desert Safari: Emptier Dunes, and How It Differs from Dubai's",
