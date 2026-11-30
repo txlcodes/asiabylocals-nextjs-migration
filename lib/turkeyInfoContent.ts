@@ -1235,6 +1235,42 @@ export function getTurkeyInfoContent(slug: string): CityInfoData | null {
 
     // Tour-selling pages (2026-11-01) — each section sells one specific
     // real tour, not a generic FAQ. Pattern from lib/agraBestInfoContent.ts.
+    case "best-whirling-dervish-show-istanbul":
+      return {
+        title: "Which Is the Best Whirling Dervish Show in Istanbul?",
+        seoTitle: "Best Whirling Dervish Show Istanbul 2026",
+        description: "A cheap combo with a Bosphorus tour, a standalone Hodjapasha show, a version with live music, or a private show with pickup: an honest comparison of Istanbul's whirling dervish Sema ceremonies.",
+        heroImage: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/8d4efa03c571cffc992620aeb4f362db76a66242e61a347bf5154cb14d714480.jpg",
+        sections: [
+          {
+            title: "The Short Answer",
+            content: "For most travelers the best way to see a whirling dervish Sema ceremony is a standalone show at a dedicated cultural venue like Hodjapasha, since it presents the ritual with proper context and explanation rather than as a brief add-on to another activity.",
+            tourCard: { slug: "istanbul-hodjapasha-whirling-dervishes-show", title: "Istanbul: Hodjapasha Whirling Dervishes Show & Exhibition", description: "A whirling dervish show at the Hodjapasha cultural venue with an exhibition.", price: "From $42", duration: "1 hour", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/8d4efa03c571cffc992620aeb4f362db76a66242e61a347bf5154cb14d714480.jpg" },
+          },
+          {
+            title: "Cheapest: Combined with a Bosphorus Tour",
+            content: "This version bundles a short dervish performance with a Bosphorus boat tour, the lowest-priced way to see both in one evening, though the ceremony portion here is briefer than a dedicated show.",
+            tourCard: { slug: "istanbul-bosphorus-tour-with-whirling-dervish-show", title: "Istanbul: Bosphorus Tour With Whirling Dervish Show", description: "A Bosphorus boat tour combined with a whirling dervish show.", price: "From $11", duration: "2 hours", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/ccc20eec9ff10eea23b499b1bf1feafb813580ee26889b12cca96240a22a60e8.jpeg" },
+          },
+          {
+            title: "If you want live music",
+            content: "This version pairs the ceremony with live musical accompaniment, worth it for travelers who want the full traditional soundscape alongside the visual ritual.",
+            tourCard: { slug: "istanbul-whirling-dervish-ceremony-with-live-music", title: "Istanbul: Whirling Dervish Ceremony with Live Music", description: "A whirling dervish ceremony accompanied by live music.", price: "From $66", duration: "1 hour", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/062d3136414b99fd4d81e9c208d3d4ee63543c5ead028b939f2692b0d26a9164.jpg" },
+          },
+          {
+            title: "If you want a private show with pickup",
+            content: "This version is a private showing with hotel pickup and drop-off, worth it for travelers who want a more exclusive setting without arranging their own transport.",
+            tourCard: { slug: "istanbulprivate-whirling-dervish-show-with-pick", title: "Istanbul: Private Whirling Dervish Show with Pick up & Drop off", description: "A private whirling dervish show with hotel pickup and drop-off.", price: "From $116", duration: "2 hours", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/cc4c26aad62f392c76bf6b13e7e5744222c474f066f48d3ee0a70fe343a8e5c3.jpg" },
+          },
+          { title: "Practical Tips", content: "The Sema ceremony is a genuine Sufi religious ritual representing a spiritual journey toward divine union, not just a performance, so audiences are generally asked to stay quiet and avoid flash photography during it. Shows typically run about an hour, so pair it with dinner or another evening activity rather than planning a full night around it alone." },
+        ],
+        faqs: [
+          { q: "What is the best whirling dervish show in Istanbul?", a: "A standalone show at a dedicated venue like Hodjapasha gives the most context; combine it with a Bosphorus tour for a cheaper, briefer version." },
+          { q: "Is the whirling dervish ceremony religious or just a performance?", a: "It's a genuine Sufi religious ritual, the Sema, representing a spiritual journey toward divine union, though it's presented to visitors in a theater-style setting." },
+          { q: "How long does a whirling dervish show last?", a: "Most run about an hour, so pairing it with dinner or another activity makes for a fuller evening." },
+        ],
+      };
+
     case "best-grand-bazaar-tour-istanbul":
       return {
         title: "Which Is the Best Grand Bazaar Tour in Istanbul?",
