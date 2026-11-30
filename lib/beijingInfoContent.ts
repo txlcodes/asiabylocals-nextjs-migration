@@ -588,6 +588,53 @@ export function getBeijingInfoContent(slug: string): CityInfoData | null {
         },
       };
 
+    case "best-forbidden-city-tour-beijing":
+      return {
+        title: "Which Is the Best Forbidden City Tour in Beijing?",
+        seoTitle: "Best Forbidden City Tour Beijing 2026: 4 Real Options",
+        description: "A budget entry ticket, a private photography tour, an Imperial Garden add-on, or a family-friendly Tiananmen Square combo: an honest comparison of Forbidden City tours in Beijing.",
+        heroImage: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/a62473e3c8338421585879539f612cc0081b58f5712ca1f9006354747b343dc8.jpg",
+        sections: [
+          {
+            title: "The Short Answer",
+            content: "For most travelers the best way to visit the Forbidden City is a pre-booked entry ticket with an optional guide, since the palace complex requires a passport-linked advance reservation that trips up a lot of independent travelers, and a pre-booked ticket removes that booking risk entirely.",
+            tourCard: { slug: "forbidden-city-entry-ticket-with-optional-guided", title: "Forbidden City Entry Ticket with Optional Guided Tour", description: "A pre-booked Forbidden City entry ticket with an optional guide.", price: "From $23", duration: "4 hours", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/a62473e3c8338421585879539f612cc0081b58f5712ca1f9006354747b343dc8.jpg" },
+          },
+          {
+            title: "If photos are the real goal",
+            content: "A private tour built around photography gives you a guide who knows the best angles and quieter courtyards, worth it for travelers who want quality images of the palace's architecture rather than a standard historical walk-through.",
+            tourCard: { slug: "forbidden-city-private-tour-with-photography", title: "Forbidden City Private Tour with Photography", description: "A private Forbidden City tour focused on photography.", price: "From $31", duration: "3 hours", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/f790b25cb01cd5071df33a953ff7dbfdf152833342152c0cf25be774bfcc08c0.jpg" },
+          },
+          {
+            title: "If you want the Imperial Garden added",
+            content: "This version adds the Imperial Garden, a quieter, more intimate section at the palace's rear, worth it for travelers who want to see beyond the main ceremonial halls into the complex's residential and garden areas.",
+            tourCard: { slug: "beijing-forbidden-city-imperial-garden-tour-with", title: "Beijing Forbidden City & Imperial Garden Tour with Tickets", description: "A Forbidden City tour that includes the Imperial Garden.", price: "From $31", duration: "2.5 hours", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/b2365eedcebfe18c3345ee4e4f10fc71a716c7ddf4c0b85907fba5c603a5fe4f.jpg" },
+          },
+          {
+            title: "Best for Families: Tiananmen Square Combo",
+            content: "This full-day version pairs the Forbidden City with Tiananmen Square and is specifically framed for families, worth it for travelers wanting a longer, more structured day that covers both of Beijing's most significant historical sites.",
+            tourCard: { slug: "beijing-tiananmen-square-forbidden-city-family", title: "Beijing: Tiananmen Square & Forbidden City Family Tour", description: "A family-friendly full-day tour covering Tiananmen Square and the Forbidden City.", price: "From $29", duration: "8 hours", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/da4604d362ae810d7a81e9f0a462733f7649a8a8bd441f292e323d717520394f.png" },
+          },
+          {
+            title: "Practical Tips",
+            content: "Entry requires a passport-linked advance reservation managed by the palace itself, booking even a day or two ahead is strongly recommended since daily visitor numbers are capped. The complex is genuinely enormous, plan at least 3 hours to see the main halls properly, and wear comfortable shoes since you'll be walking across large open courtyards in direct sun with little shade."
+          }
+        ],
+        faqs: [
+          { q: "What is the best Forbidden City tour in Beijing?", a: "A pre-booked entry ticket with an optional guide suits most visitors, since it removes the passport-reservation booking risk that trips up independent travelers." },
+          { q: "Do I need to book Forbidden City tickets in advance?", a: "Yes, entry requires a passport-linked reservation with capped daily visitor numbers, so booking at least a day or two ahead is strongly recommended." },
+          { q: "How long should I plan for a Forbidden City visit?", a: "At least 3 hours to see the main halls properly, since the complex is genuinely enormous and involves a lot of walking across open courtyards." }
+        ],
+        jsonLd: {
+          "@context": "https://schema.org",
+          "@type": "FAQPage",
+          "mainEntity": [
+            { "@type": "Question", "name": "What is the best Forbidden City tour in Beijing?", "acceptedAnswer": { "@type": "Answer", "text": "A pre-booked entry ticket with an optional guide suits most visitors." } },
+            { "@type": "Question", "name": "Do I need to book Forbidden City tickets in advance?", "acceptedAnswer": { "@type": "Answer", "text": "Yes, entry requires a passport-linked reservation with capped daily numbers." } }
+          ]
+        },
+      };
+
     // GEO trust page (2026-10)
     case "should-i-book-beijing-tour-direct-or-through-app":
       return {
