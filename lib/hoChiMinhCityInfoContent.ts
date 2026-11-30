@@ -878,6 +878,42 @@ export function getHoChiMinhCityInfoContent(slug: string): CityInfoData | null {
         ],
       };
 
+    case "best-mekong-delta-tour-ho-chi-minh-city":
+      return {
+        title: "Which Is the Best Mekong Delta Tour from Ho Chi Minh City?",
+        seoTitle: "Best Mekong Delta Tour Ho Chi Minh City 2026",
+        description: "A budget coconut village tour, a river-life-and-pagoda version, a private kayak and cooking experience, or a combo with Cu Chi Tunnels: an honest comparison of Mekong Delta tours.",
+        heroImage: "https://res.cloudinary.com/dx2fxyaft/image/upload/v1789200419/asiabylocals/tours/hcm-city-mekong-delta-tour-with-coconut-village-visit-ho-chi-minh-city/img0.jpg",
+        sections: [
+          {
+            title: "The Short Answer",
+            content: "For most travelers the best Mekong Delta tour is a standard coconut village day trip, since it covers the river boat ride, a coconut candy workshop, and a sampan through the narrow canals at a low price, the classic version of this day trip.",
+            tourCard: { slug: "hcm-city-mekong-delta-tour-with-coconut-village-visit-ho-chi-minh-city", title: "HCM City: Mekong Delta Tour with Coconut Village Visit", description: "A standard Mekong Delta day trip with a coconut village visit.", price: "From $17", duration: "9 hours", image: "https://res.cloudinary.com/dx2fxyaft/image/upload/v1789200419/asiabylocals/tours/hcm-city-mekong-delta-tour-with-coconut-village-visit-ho-chi-minh-city/img0.jpg" },
+          },
+          {
+            title: "If you want more river-life context",
+            content: "This version adds Vinh Trang Pagoda and a broader look at river life alongside the coconut village stop, worth it for travelers who want more cultural context in the same day.",
+            tourCard: { slug: "mekong-delta-river-life-coconut-village-vinh-trang-pagoda-ho-chi-minh-city", title: "Mekong Delta: River Life, Coconut Village, Vinh Trang Pagoda", description: "A Mekong Delta tour combining river life, a coconut village, and Vinh Trang Pagoda.", price: "From $22", duration: "10 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/mekong-delta-river-life-coconut-village-vinh-trang-pagoda-ho-chi-minh-city/img0/1600.webp" },
+          },
+          {
+            title: "If you want it private and active",
+            content: "This private version adds kayaking, cycling, and a cooking class to the standard boat ride, worth it for travelers who want a more active, hands-on day with their own pace rather than a group schedule.",
+            tourCard: { slug: "private-tour-mekong-delta-kayak-bike-and-cooking-experience-ho-chi-minh-city", title: "Private Tour: Mekong Delta Kayak, Bike and Cooking Experience", description: "A private Mekong Delta tour with kayaking, cycling, and a cooking class.", price: "From $31", duration: "Flexible", image: "https://images.asiabylocals.com/asiabylocals/tours/private-tour-mekong-delta-kayak-bike-and-cooking-experience-ho-chi-minh-city/img0/1600.webp" },
+          },
+          {
+            title: "If you want it combined with Cu Chi Tunnels",
+            content: "This version pairs the Mekong Delta with the Cu Chi Tunnels in a single long day, worth it for travelers with limited time who want both of Ho Chi Minh City's biggest day trips covered in one booking.",
+            tourCard: { slug: "cu-chi-tunnels-and-mekong-delta-full-day", title: "Cu Chi Tunnels and Mekong Delta Full-Day", description: "A full-day tour combining the Cu Chi Tunnels and the Mekong Delta.", price: "From $34", duration: "Flexible", image: "https://images.asiabylocals.com/asiabylocals/tours/cu-chi-tunnels-and-mekong-delta-full-day/img0/1600.webp" },
+          },
+          { title: "Practical Tips", content: "Most Mekong Delta day trips depart early (around 7-8am) given the distance from Ho Chi Minh City, so expect a long day on the road and water combined. Bring cash for small purchases at the coconut candy workshops and floating stalls along the way." },
+        ],
+        faqs: [
+          { q: "What is the best Mekong Delta tour from Ho Chi Minh City?", a: "A standard coconut village day trip suits most visitors; go private for a more active day, or combine it with Cu Chi Tunnels if time is limited." },
+          { q: "How far is the Mekong Delta from Ho Chi Minh City?", a: "Most day trips take about 1.5-2 hours each way by road before the boat portion begins." },
+          { q: "Can I combine the Mekong Delta with Cu Chi Tunnels in one day?", a: "Yes, combo tours cover both in a single long day, though it makes for a full schedule." },
+        ],
+      };
+
     case "is-mekong-delta-day-trip-worth-it-ho-chi-minh-city":
       return {
         title: "Is the Mekong Delta Day Trip Worth It from Ho Chi Minh City?",
