@@ -260,6 +260,42 @@ export function getHaLongInfoContent(slug: string): CityInfoData | null {
         ],
       };
 
+    case "best-ninh-binh-ha-long-bay-combo-tour":
+      return {
+        title: "Which Is the Best Ninh Binh and Ha Long Bay Combo Tour?",
+        seoTitle: "Best Ninh Binh Ha Long Bay Combo Tour 2026",
+        description: "A budget 2-day Hanoi-Ninh Binh-Ha Long combo, a UNESCO-focused version, an all-inclusive package, or a 5-star cruise with a Ninh Binh drop: an honest comparison of Ninh Binh and Ha Long Bay combo tours.",
+        heroImage: "https://images.asiabylocals.com/asiabylocals/tours/2-days-hanoi-ninh-binh-landscapes-and-ha-long-bay-cruise-by-local-operator/img0/1600.webp",
+        sections: [
+          {
+            title: "The Short Answer",
+            content: "For most travelers the best Ninh Binh and Ha Long Bay combo is a 2-day trip covering Hanoi, Ninh Binh's landscapes, and a Ha Long Bay cruise, since it links both of northern Vietnam's signature landscapes in one efficient package at the lowest price among the real options.",
+            tourCard: { slug: "2-days-hanoi-ninh-binh-landscapes-and-ha-long-bay-cruise-by-local-operator", title: "2-Days Hanoi: Ninh Binh Landscapes and Ha Long Bay Cruise", description: "A 2-day combo tour covering Hanoi, Ninh Binh landscapes, and a Ha Long Bay cruise.", price: "From $143", duration: "2 days", image: "https://images.asiabylocals.com/asiabylocals/tours/2-days-hanoi-ninh-binh-landscapes-and-ha-long-bay-cruise-by-local-operator/img0/1600.webp" },
+          },
+          {
+            title: "If you want UNESCO sites specifically",
+            content: "This version is framed around the UNESCO-listed landscapes of both Ninh Binh and Ha Long Bay, worth it for travelers who want the heritage angle made explicit in the itinerary.",
+            tourCard: { slug: "2-day-ha-long-bay-cruise-and-ninh-binh-unesco-tour", title: "2-Day Ha Long Bay Cruise and Ninh Binh UNESCO Tour", description: "A 2-day tour combining a Ha Long Bay cruise with Ninh Binh's UNESCO-listed landscapes.", price: "From $147", duration: "2 days", image: "https://images.asiabylocals.com/asiabylocals/tours/2-day-ha-long-bay-cruise-and-ninh-binh-unesco-tour/img0/1600.webp" },
+          },
+          {
+            title: "If you want everything handled",
+            content: "This version is marketed as fully all-inclusive, worth it for travelers who want meals, transport, and the cruise all bundled into a single upfront price with no surprises.",
+            tourCard: { slug: "2-day-ninh-binh-and-ha-long-bay-all-inclusive", title: "2-Day Ninh Binh and Ha Long Bay: All-Inclusive", description: "An all-inclusive 2-day combo tour covering Ninh Binh and Ha Long Bay.", price: "From $178", duration: "2 days", image: "https://images.asiabylocals.com/asiabylocals/tours/2-day-ninh-binh-and-ha-long-bay-all-inclusive/img0/1600.webp" },
+          },
+          {
+            title: "If you want a 5-star cruise",
+            content: "This version is a 5-star Ha Long cruise with a Ninh Binh component included, worth it for travelers who want a more premium overnight boat experience alongside the land tour.",
+            tourCard: { slug: "2-day-ninh-binh-and-5-star-ha-long-cruise", title: "2-Day Ninh Binh and 5-Star Ha Long Cruise", description: "A 2-day combo tour with a 5-star Ha Long Bay cruise and Ninh Binh.", price: "From $189", duration: "2 days", image: "https://images.asiabylocals.com/asiabylocals/tours/2-day-ninh-binh-and-5-star-ha-long-cruise/img0/1600.webp" },
+          },
+          { title: "Practical Tips", content: "Ninh Binh is often called \"Ha Long Bay on land\" for its dramatic limestone karst scenery, so pairing both in one trip lets you compare the same geology on water and on land within a short itinerary. Most combos run the land portion first and the boat cruise second, or vice versa, so confirm the order with your operator if you have a preference for which half of the trip comes first." },
+        ],
+        faqs: [
+          { q: "What is the best Ninh Binh and Ha Long Bay combo tour?", a: "A 2-day trip covering Hanoi, Ninh Binh, and a Ha Long Bay cruise suits most travelers at the lowest price; go all-inclusive for simplicity, or book a 5-star cruise for a more premium boat experience." },
+          { q: "Why is Ninh Binh called 'Ha Long Bay on land'?", a: "Because of its dramatic limestone karst scenery, similar geology to Ha Long Bay but set among rice paddies and rivers rather than the sea." },
+          { q: "Does the combo tour visit Ninh Binh or Ha Long Bay first?", a: "It varies by operator, so confirm the itinerary order with your tour if you have a preference for which half comes first." },
+        ],
+      };
+
     case "best-bai-tu-long-bay-tour":
       return {
         title: "Which Is the Best Bai Tu Long Bay Cruise?",
