@@ -1430,6 +1430,42 @@ export function getShanghaiInfoContent(slug: string): CityInfoData | null {
         ],
       };
 
+    case "best-french-concession-tour-shanghai":
+      return {
+        title: "Which Is the Best French Concession Tour in Shanghai?",
+        seoTitle: "Best French Concession Tour Shanghai 2026",
+        description: "A standard walking tour with a local, a jogging and walking version, a Xintiandi and CCP Museum combo, or a bike tour with brunch: an honest comparison of French Concession tours.",
+        heroImage: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/da2c932ed730b1dc3bb0d347bb3eac15f841f21ccfce4f8bce2f472a1cbc3562.jpg",
+        sections: [
+          {
+            title: "The Short Answer",
+            content: "For most travelers the best French Concession tour is a standard walking tour with a real local, since it covers the leafy former concession's tree-lined streets and colonial-era architecture with genuine neighborhood context at an affordable price.",
+            tourCard: { slug: "french-concession-walking-tour-with-real-local", title: "French Concession Walking Tour with Real Local", description: "A walking tour of the French Concession with a local guide.", price: "From $43", duration: "2.5 hours", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/da2c932ed730b1dc3bb0d347bb3eac15f841f21ccfce4f8bce2f472a1cbc3562.jpg" },
+          },
+          {
+            title: "If you want it active",
+            content: "This version combines jogging with walking through the neighborhood, worth it for travelers who want to see the area while getting a light workout in rather than a purely leisurely pace.",
+            tourCard: { slug: "shanghai-french-concession-jogging-and-walking", title: "Shanghai: French Concession Jogging and Walking Tour", description: "A jogging and walking tour through the French Concession.", price: "From $73", duration: "1.5 hours", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/bb6e90af748186eb.jpeg" },
+          },
+          {
+            title: "If you want Xintiandi and the CCP Museum added",
+            content: "This version pairs the French Concession with Xintiandi's restored lanehouses and the Communist Party museum, worth it for travelers who want more historical and political context alongside the architecture.",
+            tourCard: { slug: "shanghai-tower-concession-guided-tour", title: "Shanghai: Xintiandi, CCP Museum and French Concession Tour", description: "A guided tour combining Xintiandi, the CCP Museum, and the French Concession.", price: "From $121", duration: "3 hours", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/bb6e90af748186eb.jpeg" },
+          },
+          {
+            title: "If you want it by bike with brunch",
+            content: "This version covers more ground by bike and includes brunch, worth it for travelers who want a relaxed, food-focused way to explore the former concession's streets.",
+            tourCard: { slug: "shanghai-former-french-concession-bike-tour-with", title: "Shanghai: Former French Concession Bike Tour with Brunch", description: "A bike tour of the former French Concession with brunch included.", price: "From $323", duration: "5 hours", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/a8ccae98f69726bd1dceea0f0e6987ef6a74315d3e331f4811bc6e9802ecaef9.jpg" },
+          },
+          { title: "Practical Tips", content: "The French Concession is one of Shanghai's most walkable, tree-shaded areas, so it's a good choice on a hot day compared to more exposed sightseeing spots. Many of its best cafes and boutiques are tucked into side streets, so a guide who knows the area adds real value beyond the main avenues." },
+        ],
+        faqs: [
+          { q: "What is the best French Concession tour in Shanghai?", a: "A standard walking tour with a local suits most visitors; go active with jogging, or add Xintiandi and the CCP Museum for more context." },
+          { q: "What is the French Concession known for?", a: "Its tree-lined streets, colonial-era architecture, and concentration of cafes, boutiques, and art spaces." },
+          { q: "Is the French Concession walkable?", a: "Yes, it's one of Shanghai's most walkable, shaded neighborhoods, good for a slower-paced day." },
+        ],
+      };
+
     case "best-food-tour-shanghai":
       return {
         title: "Which Is the Best Food Tour in Shanghai?",
