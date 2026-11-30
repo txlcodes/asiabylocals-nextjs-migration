@@ -2267,7 +2267,7 @@ async function buildAllEntries(): Promise<MetadataRoute.Sitemap> {
     'nara-day-trip-from-kyoto-osaka', 'nara-half-day-itinerary',
     'kasuga-taisha-guide', 'naramachi-guide', 'nara-food-guide', 'getting-around-nara', 'mount-yoshino-cherry-blossom-guide',
     'nara-workshops-and-crafts',
-    'should-you-stay-overnight-in-nara', 'best-tours-in-nara', 'should-i-book-nara-tour-direct-or-through-app',
+    'should-you-stay-overnight-in-nara', 'best-tours-in-nara', 'best-nara-deer-park-tour-nara', 'should-i-book-nara-tour-direct-or-through-app',
     'how-much-should-a-private-tour-guide-cost-in-nara',
     'is-tea-ceremony-worth-it-nara',
     'is-koriyama-goldfish-tour-worth-it-nara', 'is-hasedera-temple-tour-worth-it-nara',

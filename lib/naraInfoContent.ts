@@ -781,6 +781,53 @@ export function getNaraInfoContent(slug: string): CityInfoData | null {
         ]
       };
 
+    case "best-nara-deer-park-tour-nara":
+      return {
+        title: "Which Is the Best Nara Deer Park Tour?",
+        seoTitle: "Best Nara Deer Park Tour 2026: 4 Real Options",
+        description: "A standard small-group walk, an early-morning crowd-free version, a lantern-lit night walk, or an e-bike tour reaching off-the-beaten-path stops: an honest comparison of Nara Deer Park tours.",
+        heroImage: "https://res.cloudinary.com/dx2fxyaft/image/upload/v1788031886/asiabylocals/tours/nara-deer-park-todaiji-walking-tour/img0.jpg",
+        sections: [
+          {
+            title: "The Short Answer",
+            content: "For most visitors the best Nara Deer Park experience is a standard small-group walking tour covering the park's famously tame, freely roaming deer alongside Todai-ji's Great Buddha, since both sights sit close together and a guide explains the deer's historic status as sacred messengers of the gods.",
+            tourCard: { slug: "nara-park-walking-tour", title: "Nara Small-Group Walking Tour: Deer Park & Todai-ji's Great Buddha", description: "A small-group walking tour of Deer Park and Todai-ji's Great Buddha.", price: "From $36", duration: "2.5 hours", image: "https://res.cloudinary.com/dx2fxyaft/image/upload/v1788031886/asiabylocals/tours/nara-deer-park-todaiji-walking-tour/img0.jpg" },
+          },
+          {
+            title: "If you want it without the crowds",
+            content: "An early-morning version timed before the main tour groups and crowds arrive, worth it for travelers who want calmer interactions with the deer and a quieter walk through Todai-ji.",
+            tourCard: { slug: "nara-park-morning-tour", title: "Nara Early Morning Deer Park & Todai-ji Walk (Beat the Crowds)", description: "An early-morning Deer Park and Todai-ji walk timed to avoid crowds.", price: "From $56", duration: "4 hours", image: "https://res.cloudinary.com/dx2fxyaft/image/upload/v1788031879/asiabylocals/tours/nara-early-morning-tour/img0.jpg" },
+          },
+          {
+            title: "If you want it lit by lantern",
+            content: "A night walk through the park with lanterns and hidden viewpoints gives a completely different, quieter atmosphere than the daytime version, worth it for travelers who want to see the deer and temple grounds after dark.",
+            tourCard: { slug: "nara-after-dark-sacred-deer-lantern-walk-with-hidden-views-by-local-operator", title: "Nara After Dark: Sacred Deer, Lantern Walk with Hidden Views", description: "A lantern-lit night walk through Deer Park with hidden viewpoints.", price: "From $70", duration: "2 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/nara-after-dark-sacred-deer-lantern-walk-with-hidden-views-by-local-operator/img0/1600.webp" },
+          },
+          {
+            title: "If you want to cover more ground",
+            content: "An e-bike tour reaches Todai-ji, the deer park, and an off-the-beaten-path knife shop that walking tours don't cover, worth it for travelers who want a more active way to see Nara beyond the main park area.",
+            tourCard: { slug: "nara-park-beaten-bike-tour", title: "Nara E-Bike Tour: Todai-ji, Deer Park & Off-the-Beaten-Path Knife Shop", description: "An e-bike tour of Todai-ji, Deer Park, and an off-the-beaten-path knife shop.", price: "From $72", duration: "3 hours", image: "https://res.cloudinary.com/dx2fxyaft/image/upload/v1788083800/asiabylocals/tours/nara-ebike-highlights-tour/img0.jpg" },
+          },
+          {
+            title: "Practical Tips",
+            content: "The deer are genuinely wild but accustomed to people, and biscuits sold by vendors near the park are the only food you should offer them, since other food can make them sick. Bow slightly before offering a biscuit, many of the deer have learned to bow back, which is a genuinely charming, well-known quirk of the park."
+          }
+        ],
+        faqs: [
+          { q: "What is the best Nara Deer Park tour?", a: "A standard small-group walking tour suits most visitors, covering both the deer and Todai-ji's Great Buddha together." },
+          { q: "Can I feed the deer at Nara Park?", a: "Yes, with biscuits sold by vendors near the park specifically for this purpose; other food can make the deer sick." },
+          { q: "What time is best to visit Nara Deer Park?", a: "Early morning, to beat the crowds and have calmer interactions with the deer before tour groups arrive." }
+        ],
+        jsonLd: {
+          "@context": "https://schema.org",
+          "@type": "FAQPage",
+          "mainEntity": [
+            { "@type": "Question", "name": "What is the best Nara Deer Park tour?", "acceptedAnswer": { "@type": "Answer", "text": "A standard small-group walking tour suits most visitors." } },
+            { "@type": "Question", "name": "Can I feed the deer at Nara Park?", "acceptedAnswer": { "@type": "Answer", "text": "Yes, with biscuits sold by vendors near the park specifically for this purpose." } }
+          ]
+        },
+      };
+
     // GEO trust page (2026-10)
     case "should-i-book-nara-tour-direct-or-through-app":
       return {
