@@ -1483,6 +1483,42 @@ export function getQatarInfoContent(slug: string): CityInfoData | null {
         ],
       };
 
+    case "best-city-tour-doha":
+      return {
+        title: "Which Is the Best City Tour in Doha?",
+        seoTitle: "Best City Tour Doha 2026: Honest Comparison",
+        description: "A cheap all-attractions tour with pickup, a culture-focused version, one with refreshments, or a tour with the Museum of Islamic Art: an honest comparison of Doha city tours.",
+        heroImage: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/07b505bfcc4ed0a86b7a421c8c56535f8f50fdc385ca346d3c9268601e319ae9.jpeg",
+        sections: [
+          {
+            title: "The Short Answer",
+            content: "For most travelers the best city tour is a standard guided tour covering all main attractions with pickup and drop-off, since Doha is a young, car-dependent city with sights spread along the Corniche and across the peninsula, and this version covers them efficiently at a low price.",
+            tourCard: { slug: "doha-guided-city-tour-with-all-attractions", title: "Doha: Guided City Tour With All Attractions, Pickup/Drop-Off", description: "A guided city tour covering all main attractions with pickup and drop-off.", price: "From $26", duration: "4 hours", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/07b505bfcc4ed0a86b7a421c8c56535f8f50fdc385ca346d3c9268601e319ae9.jpeg" },
+          },
+          {
+            title: "If you want a culture-focused framing",
+            content: "This version frames the tour specifically around Doha's culture and photography spots, worth it for travelers who want a more curated angle than a generic sightseeing loop.",
+            tourCard: { slug: "frames-of-doha-4-hour-city-tour-for-culture", title: "Frames of Doha: 4-Hour City Tour for Culture & Creators", description: "A culture-focused city tour of Doha for photography and content creation.", price: "From $33", duration: "4 hours", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/0aff46ebc6538776b981f1cd17cc48580516edc141daee3c4fa2d2571c6f8bbd.png" },
+          },
+          {
+            title: "If you want refreshments included",
+            content: "This version adds refreshments to the standard highlights route, worth it for travelers who want a small comfort touch added during the warm midday hours.",
+            tourCard: { slug: "doha-highlights-guided-city-tour-with-refreshments", title: "Doha: Highlights Guided City Tour with Refreshments", description: "A guided highlights city tour of Doha with refreshments included.", price: "From $42", duration: "4 hours", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/9503bd60605f7454a4137c9c92d64eb39490e923330fe927aeee8b0fa44bf902.jpeg" },
+          },
+          {
+            title: "If you want the Museum of Islamic Art included",
+            content: "This version adds a visit to the Museum of Islamic Art, worth it for travelers who want a cultural institution stop built into the city sightseeing rather than visiting separately.",
+            tourCard: { slug: "doha-guided-city-tour-with-museum-of-islamic-art", title: "Doha: Guided City Tour with Museum of Islamic Art Visit", description: "A guided city tour of Doha including a visit to the Museum of Islamic Art.", price: "From $46", duration: "4 hours", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/f6c79b6b925263a2b6cd4880b16c089bd9bc7195fb62e4a55132a3248954f2de.jpeg" },
+          },
+          { title: "Practical Tips", content: "A city tour is a good first-day activity to orient yourself before venturing out independently later in your trip, since Doha's sights are spread out and the city is genuinely car-dependent." },
+        ],
+        faqs: [
+          { q: "What is the best city tour in Doha?", a: "A standard all-attractions tour with pickup suits most visitors; add the Museum of Islamic Art or a culture-focused framing depending on your interests." },
+          { q: "Is a guided city tour necessary in Doha?", a: "It's genuinely useful since Doha's sights are spread out and the city is car-dependent, making a guided tour with a driver more efficient than piecing it together with taxis." },
+          { q: "How long does a Doha city tour take?", a: "Most run about 4 hours, covering the Corniche, Souq Waqif area, and the city's modern landmarks." },
+        ],
+      };
+
     case "is-doha-city-tour-worth-it":
       return {
         title: "Is a Doha City Highlights Tour Worth It?",
