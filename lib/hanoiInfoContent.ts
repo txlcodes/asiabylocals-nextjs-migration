@@ -913,6 +913,42 @@ export function getHanoiInfoContent(slug: string): CityInfoData | null {
         ],
       };
 
+    case "best-ninh-binh-tour-hanoi":
+      return {
+        title: "Which Is the Best Ninh Binh Tour from Hanoi?",
+        seoTitle: "Best Ninh Binh Tour from Hanoi 2026: Honest Comparison",
+        description: "A classic Bai Dinh and Trang An day trip, a bike-and-boat version, a jeep tour to Mua Cave, or a full Hoa Lu-Trang An-Mua Cave day: an honest comparison of Ninh Binh tours from Hanoi.",
+        heroImage: "https://images.asiabylocals.com/asiabylocals/tours/bai-dinh-pagoda-and-trang-an-day-trip/img0/1600.webp",
+        sections: [
+          {
+            title: "The Short Answer",
+            content: "For most travelers the best Ninh Binh tour is the classic Bai Dinh Pagoda and Trang An day trip, since it covers the two headline sights, Vietnam's largest pagoda complex and the dramatic limestone karst scenery often called 'Ha Long Bay on land', at a reasonable price.",
+            tourCard: { slug: "bai-dinh-pagoda-and-trang-an-day-trip", title: "Bai Dinh Pagoda and Trang An Day Trip", description: "A day trip to Bai Dinh Pagoda and the Trang An karst landscape.", price: "From $52", duration: "Full day", image: "https://images.asiabylocals.com/asiabylocals/tours/bai-dinh-pagoda-and-trang-an-day-trip/img0/1600.webp" },
+          },
+          {
+            title: "If you want it more active",
+            content: "This version combines cycling with the boat ride, covering Hang Mua, Tam Coc, and Bich Dong, worth it for travelers who want more physical activity built into the day rather than a purely scenic outing.",
+            tourCard: { slug: "ninh-binh-bike-and-boat-tour-hang-mua-tam-coc-and-bich-dong-hanoi", title: "Ninh Binh Bike and Boat Tour: Hang Mua, Tam Coc and Bich Dong", description: "A bike and boat tour covering Hang Mua, Tam Coc, and Bich Dong.", price: "From $34", duration: "8.5 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/ninh-binh-bike-and-boat-tour-hang-mua-tam-coc-and-bich-dong-hanoi/img0/1600.webp" },
+          },
+          {
+            title: "If you want a jeep tour",
+            content: "This version covers Bich Dong, Trang An, and Mua Cave by jeep, worth it for travelers who want a more adventurous mode of transport between the sites rather than a standard bus.",
+            tourCard: { slug: "ninh-binh-jeep-tour-to-bich-dong-trang-an-mua-cave", title: "Ninh Binh Jeep Tour to Bich Dong, Trang An, Mua Cave", description: "A jeep tour covering Bich Dong, Trang An, and Mua Cave.", price: "From $52", duration: "13 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/ninh-binh-jeep-tour-to-bich-dong-trang-an-mua-cave/img0/1600.webp" },
+          },
+          {
+            title: "If you want the full highlights day",
+            content: "This version covers Hoa Lu, Trang An, Tam Coc, and Mua Cave in a single long day, worth it for travelers who want to see as much of Ninh Binh's scenery as possible in one visit.",
+            tourCard: { slug: "ninh-binh-hoa-lu-trang-an-tam-coc-and-mua-cave-tour", title: "Ninh Binh, Hoa Lu, Trang An/Tam Coc and Mua Cave Tour", description: "A full-day tour covering Hoa Lu, Trang An, Tam Coc, and Mua Cave.", price: "From $60", duration: "12 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/ninh-binh-hoa-lu-trang-an-tam-coc-and-mua-cave-tour/img0/1600.webp" },
+          },
+          { title: "Practical Tips", content: "Trang An's boat ride passes through several low cave tunnels, a relaxed activity suitable for most ages and fitness levels. Mua Cave involves a steep staircase climb to a viewpoint, worth it for the view but not for anyone with mobility concerns." },
+        ],
+        faqs: [
+          { q: "What is the best Ninh Binh tour from Hanoi?", a: "A classic Bai Dinh and Trang An day trip suits most visitors; go bike-and-boat or jeep for more activity, or the full highlights day to see everything." },
+          { q: "Why is Ninh Binh called 'Ha Long Bay on land'?", a: "Because it has similar dramatic limestone karst scenery, but reached by small boat through rice paddies and caves rather than open sea." },
+          { q: "How far is Ninh Binh from Hanoi?", a: "About 2-2.5 hours by road, making it a popular full-day trip from the capital." },
+        ],
+      };
+
     case "is-ninh-binh-day-trip-worth-it-hanoi":
       return {
         title: "Is the Ninh Binh Day Trip Worth It from Hanoi?",
