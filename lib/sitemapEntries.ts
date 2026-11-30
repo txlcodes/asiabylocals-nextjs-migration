@@ -959,7 +959,7 @@ async function buildAllEntries(): Promise<MetadataRoute.Sitemap> {
     'is-junagarh-fort-karni-mata-tour-worth-it-bikaner',
   ], 'india', 'bikaner');
   const bakuInfoPages = mapInfoSlugs([
-    'best-gobustan-tour-baku', 'best-old-city-walking-tour-baku',
+    'best-gobustan-tour-baku', 'best-alpaca-farm-tour-baku', 'best-old-city-walking-tour-baku',
     'best-ateshgah-yanar-dag-tour-baku', 'best-caspian-sea-boat-tour-baku',
     'best-city-tour-baku', 'best-highland-park-tour-baku',
     'is-maidens-tower-tour-worth-it-baku', 'is-shamakhi-day-trip-worth-it-baku',

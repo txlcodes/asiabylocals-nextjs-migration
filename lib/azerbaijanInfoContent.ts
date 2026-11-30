@@ -25,6 +25,30 @@ export function getAzerbaijanInfoContent(slug: string): CityInfoData | null {
                 ] },
             };
 
+        case "best-alpaca-farm-tour-baku":
+            return {
+                title: "Which Is the Best Alpaca Farm Tour from Baku?",
+                seoTitle: "Best Alpaca Farm Tour Baku 2026 | Honest Comparison",
+                description: "Compare real alpaca farm tours from Baku — a dedicated feeding visit, a family capybara-and-alpaca combo, an alpaca-and-wine day, and a quirky alpaca-and-Formula-1 pairing.",
+                heroImage: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/445bc08c11dd1968.png",
+                sections: [
+                    { title: "The Short Answer", content: "Azerbaijan's alpaca farm near Shamakhi is a genuinely unusual stop most visitors never expect, and a dedicated farm visit with feeding is the most straightforward way to experience it, without the detour or expense of pairing it with another activity.", tourCard: { slug: "baku-feeding-guided-tour", title: "Shamakhi, Azerbaijan: 1-Day Alpaca Farm Visit & Feeding", description: "A dedicated day trip to the Shamakhi alpaca farm with feeding included.", price: "From $350", duration: "1 day", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/445bc08c11dd1968.png" } },
+                    { title: "Best for Families: Capybara & Alpaca Farms", content: "This cheaper, shorter half-day version adds a capybara farm to the alpaca visit, worth it for families with young kids who want two low-key animal encounters rather than a full-day commitment.", tourCard: { slug: "from-baku-half-day-family-tour-to-capybara-alpaca", title: "From Baku: Half-Day Family Tour to Capybara & Alpaca Farms", description: "A half-day family tour pairing capybara and alpaca farms from Baku.", price: "From $286", duration: "5 hours", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/8f95b85b1bc6f2f0db7ec08b5956faac506eec69a466c9356648825cfc9e6e31.jpg" } },
+                    { title: "Best for a Relaxed Pairing: Alpaca and Wine", content: "This all-inclusive private day pairs the alpaca farm with wine tasting near Shamakhi, worth it for travelers who want a slower-paced day combining two relaxed, non-heritage activities.", tourCard: { slug: "baku-inclusive-private-tour", title: "All-Inclusive Private Shamakhi Alpaca and Wine Experience", description: "A private day combining the alpaca farm with wine tasting near Shamakhi.", price: "From $389", duration: "7 hours", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/ae5af571157330e699b893b0dba93b33a82f1de569ba642ee90d80f2.jpg" } },
+                    { title: "Most Unusual Pairing: Alpaca and Formula 1 History", content: "This quirky combination pairs the alpaca farm with a Formula 1 history stop, worth it for travelers who want the most unexpected, photogenic combination on Baku's day-trip menu.", tourCard: { slug: "baku-formula-guided-tour", title: "From Baku: Alpaca Tour, Back in Time for Formula 1", description: "A tour combining an alpaca farm visit with a Formula 1 history stop.", price: "From $481", duration: "5 hours", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/c049520d140140ad0efd56cd6603f7608152cbb886971c2135b499c67d83fb9a.jpg" } },
+                    { title: "Practical Tips", content: "Bring a camera regardless of which version you book, the alpacas are the clear highlight on every one of these tours. Most farm visits allow hand-feeding, so check in advance if that's included since it's the main reason most travelers go." }
+                ],
+                faqs: [
+                    { q: "What is the best alpaca farm tour from Baku?", a: "A dedicated feeding visit to the Shamakhi alpaca farm suits most visitors; pair it with capybaras for families, wine for a relaxed day, or Formula 1 history for something unusual." },
+                    { q: "Where is the alpaca farm near Baku?", a: "Near Shamakhi, a drive from Baku, and it's commonly combined with other activities like wine tasting, capybara farms, or a Formula 1 history stop." },
+                    { q: "Can you feed the alpacas on these tours?", a: "Most farm visits include hand-feeding, which is the main draw for most travelers, though it's worth confirming with the specific tour before booking." }
+                ],
+                jsonLd: { "@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
+                    { "@type": "Question", "name": "What is the best alpaca farm tour from Baku?", "acceptedAnswer": { "@type": "Answer", "text": "A dedicated feeding visit to the Shamakhi alpaca farm suits most visitors." } },
+                    { "@type": "Question", "name": "Where is the alpaca farm near Baku?", "acceptedAnswer": { "@type": "Answer", "text": "Near Shamakhi, commonly combined with wine tasting, capybara farms, or Formula 1 history." } }
+                ] },
+            };
+
         case "best-old-city-walking-tour-baku":
             return {
                 title: "Which Is the Best Old City Walking Tour in Baku?",
