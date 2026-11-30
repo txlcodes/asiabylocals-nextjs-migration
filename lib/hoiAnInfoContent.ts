@@ -811,6 +811,42 @@ export function getHoiAnInfoContent(slug: string): CityInfoData | null {
         ],
       };
 
+    case "best-cooking-class-hoi-an":
+      return {
+        title: "Which Is the Best Cooking Class in Hoi An?",
+        seoTitle: "Best Cooking Class Hoi An 2026: Honest Comparison",
+        description: "A Tra Que Village class with massage, a traditional class with a local family, a market-tour-plus-lantern-workshop version, or a vegetarian class with transfer: an honest comparison of Hoi An cooking classes.",
+        heroImage: "https://images.asiabylocals.com/asiabylocals/tours/tra-que-village-cooking-class-with-massage-in-hoi-an/img0/1600.webp",
+        sections: [
+          {
+            title: "The Short Answer",
+            content: "For most travelers the best cooking class is at Tra Que Village, Hoi An's organic vegetable-growing village, since it combines a hands-on class with a massage add-on at a low price, a genuinely relaxing way to spend an afternoon.",
+            tourCard: { slug: "tra-que-village-cooking-class-with-massage-in-hoi-an", title: "Tra Que Village Cooking Class with Massage", description: "A cooking class at Tra Que Village with a massage included.", price: "From $25", duration: "50 minutes", image: "https://images.asiabylocals.com/asiabylocals/tours/tra-que-village-cooking-class-with-massage-in-hoi-an/img0/1600.webp" },
+          },
+          {
+            title: "If you want a genuine family setting",
+            content: "This version is a traditional cooking class and meal with a local family, worth it for travelers who want a more personal, home-style setting rather than a commercial cooking school.",
+            tourCard: { slug: "traditional-cooking-class-and-meal-with-local-family-in-hoi-an", title: "Traditional Cooking Class and Meal with Local Family", description: "A traditional cooking class and meal with a local Hoi An family.", price: "From $31", duration: "3.5 hours", image: "https://res.cloudinary.com/dx2fxyaft/image/upload/v1789201661/asiabylocals/tours/traditional-cooking-class-and-meal-with-local-family-in-hoi-an/img0.jpg" },
+          },
+          {
+            title: "If you want a market tour and lantern workshop added",
+            content: "This version pairs the cooking class with a market tour and a lantern-making workshop, worth it for travelers who want a fuller cultural afternoon built around the cooking.",
+            tourCard: { slug: "market-tour-cooking-class-and-lantern-workshop-in-hoi-an", title: "Market Tour, Cooking Class, and Lantern Workshop", description: "A combined market tour, cooking class, and lantern-making workshop.", price: "From $34", duration: "4 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/market-tour-cooking-class-and-lantern-workshop-in-hoi-an/img0/1600.webp" },
+          },
+          {
+            title: "If you want a vegetarian class with transfer",
+            content: "This version is specifically vegetarian with a local family and includes transfer, worth it for travelers with dietary restrictions who want the logistics handled.",
+            tourCard: { slug: "vegetarian-cooking-class-w-local-family-and-transfer-in-hoi-an", title: "Vegetarian Cooking Class w Local Family and Transfer", description: "A vegetarian cooking class with a local family, including transfer.", price: "From $32", duration: "3 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/vegetarian-cooking-class-w-local-family-and-transfer-in-hoi-an/img0/1600.webp" },
+          },
+          { title: "Practical Tips", content: "Most classes include a market or garden visit to pick ingredients beforehand, a genuinely useful part of understanding Vietnamese cooking rather than just following a recipe. Mention dietary restrictions when booking, since several versions can be adapted to vegetarian or vegan if requested in advance." },
+        ],
+        faqs: [
+          { q: "What is the best cooking class in Hoi An?", a: "A Tra Que Village class suits most visitors for its relaxing format with massage; go for a family-hosted class for a more personal setting, or add a market tour and lantern workshop for a fuller day." },
+          { q: "Are Hoi An cooking classes suitable for vegetarians?", a: "Yes, several versions are specifically vegetarian or can be adapted on request." },
+          { q: "Do Hoi An cooking classes include a market visit?", a: "Most do, giving a useful look at local ingredients before the hands-on cooking portion begins." },
+        ],
+      };
+
     case "best-basket-boat-tour-hoi-an":
       return {
         title: "Which Is the Best Basket Boat Tour in Hoi An?",
