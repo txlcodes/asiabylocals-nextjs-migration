@@ -1320,6 +1320,42 @@ export function getPhilippinesInfoContent(slug: string): CityInfoData | null {
         ],
       };
 
+    case "best-intramuros-walking-tour-manila":
+      return {
+        title: "Which Is the Best Intramuros Walking Tour in Manila?",
+        seoTitle: "Best Intramuros Walking Tour Manila 2026",
+        description: "A standard heritage walking tour, a bamboo bike version, a WW2 night walking tour, or a half-day combo with Chinatown: an honest comparison of Intramuros walking tours.",
+        heroImage: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/1490d2f837b6f5c75e163d7d1620c70c3314abc89b90bc3ac2ac0916e9a31b97.jpg",
+        sections: [
+          {
+            title: "The Short Answer",
+            content: "For most travelers the best Intramuros tour is a standard guided walking tour, since it explains the history behind the walled Spanish colonial old city's churches, forts, and museums that you'd otherwise just be photographing without context.",
+            tourCard: { slug: "viva-old-manila-intramuros-walking-tour", title: "Viva Old Manila! Intramuros Walking Tour", description: "A standard guided walking tour of Intramuros.", price: "From $33", duration: "3 hours", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/1490d2f837b6f5c75e163d7d1620c70c3314abc89b90bc3ac2ac0916e9a31b97.jpg" },
+          },
+          {
+            title: "If you want a bamboo bike at sunset",
+            content: "This version rides bamboo bikes through Intramuros at sunset, worth it for travelers who want a more relaxed, scenic way to cover the old city's streets rather than walking in the heat.",
+            tourCard: { slug: "manila-guided-sunset-bamboo-bike-tour-in", title: "Manila: Guided Sunset Bamboo Bike Tour in Intramuros", description: "A guided bamboo bike tour through Intramuros at sunset.", price: "From $48", duration: "3 hours", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/263450c4a78549ca1d45b51191a7ac5d06dc88f372b7e4b2ac0494a8d40b4bda.png" },
+          },
+          {
+            title: "If you want the WW2 history at night",
+            content: "This version focuses on Intramuros's WW2 siege history after dark, worth it for travelers who want a more atmospheric, history-focused angle than the standard daytime walk.",
+            tourCard: { slug: "manila-intramuros-under-siege-a-ww2-night-walking", title: "Manila: Intramuros Under Siege, a WW2 Night Walking Tour", description: "A WW2-focused night walking tour of Intramuros.", price: "From $54", duration: "4 hours", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/f00eb44cc01b1d190ffc13f8e811e005841174ebdcf4e773285af457934902f6.jpg" },
+          },
+          {
+            title: "If you want Chinatown added",
+            content: "This half-day version pairs Intramuros with Binondo Chinatown and Old Manila, worth it for travelers who want a broader historic-district day rather than just the walled city.",
+            tourCard: { slug: "manila-intramuros-chinatown-and-old-manila-half", title: "Manila: Intramuros, Chinatown, and Old Manila Half-Day Tour", description: "A half-day tour combining Intramuros, Chinatown, and Old Manila.", price: "From $82", duration: "3 hours", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/6d198e3b3ff1d30173f9045a5eeb04d0a9cecd33857caf96b88e85f0c05bda08.png" },
+          },
+          { title: "Practical Tips", content: "Go in the morning before the heat builds, or opt for a night or sunset version; most of this tour is on foot outdoors with limited shade along the old walls." },
+        ],
+        faqs: [
+          { q: "What is the best Intramuros walking tour in Manila?", a: "A standard guided walking tour suits most visitors; go bamboo bike or night-themed for a different pace and atmosphere, or add Chinatown for a fuller day." },
+          { q: "What is Intramuros?", a: "Manila's walled Spanish colonial old city, home to historic churches, forts, and museums." },
+          { q: "Is Intramuros walkable in the heat?", a: "It has limited shade, so morning or evening tours are more comfortable than midday ones." },
+        ],
+      };
+
     case "is-intramuros-walking-tour-worth-it-manila":
       return {
         title: "Is the Intramuros Walking Tour Worth It in Manila?",

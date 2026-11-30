@@ -1524,7 +1524,7 @@ async function buildAllEntries(): Promise<MetadataRoute.Sitemap> {
     'is-tagaytay-taal-day-trip-worth-it-manila', 'is-makati-rooftop-bar-hopping-worth-it-manila',
     'is-manila-ocean-park-worth-it-manila', 'is-bataan-wwii-memorial-tour-worth-it-manila',
     'is-pampanga-ube-farm-tour-worth-it-manila', 'is-zambales-island-hopping-worth-it-manila',
-    'best-tours-in-manila',
+    'best-tours-in-manila', 'best-intramuros-walking-tour-manila',
     'is-fort-santiago-tour-worth-it-manila', 'is-dessert-museum-worth-it-manila',
     'is-manila-bay-night-cruise-worth-it-manila', 'is-tondo-walking-tour-worth-it-manila',
     'is-lakbay-museo-worth-it-manila', 'is-smokey-mountain-community-tour-worth-it-manila',
