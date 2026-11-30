@@ -668,6 +668,28 @@ export function getChiangMaiInfoContent(slug: string): CityInfoData | null {
                 ] },
             };
 
+        case "best-sticky-waterfall-tour-chiang-mai":
+            return {
+                title: "Which Is the Best Sticky Waterfall Tour in Chiang Mai?",
+                seoTitle: "Best Sticky Waterfall Tour Chiang Mai 2026: 4 Real Options",
+                description: "A cheap half-day truck tour with a market stop, a full-day version with Dantewada, or a combo with elephants and a temple: an honest comparison of Chiang Mai's Sticky Waterfall (Bua Tong) tours.",
+                heroImage: "https://images.asiabylocals.com/asiabylocals/tours/sticky-waterfall-by-local-truck-with-market-stop-in-chiang-mai/img0/1600.webp",
+                sections: [
+                    { title: "The Short Answer", content: "For most travelers the best Sticky Waterfall tour is a half-day truck trip with a local market stop, since it covers the main attraction, a limestone waterfall you can actually climb barefoot thanks to its unusually grippy mineral surface, at a low price without an overloaded itinerary.", tourCard: { slug: "sticky-waterfall-by-local-truck-with-market-stop-in-chiang-mai", title: "Sticky Waterfall by Local Truck with Market Stop in Chiang Mai", description: "A half-day truck tour to the Sticky Waterfall with a local market stop.", price: "From $23", duration: "4 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/sticky-waterfall-by-local-truck-with-market-stop-in-chiang-mai/img0/1600.webp" } },
+                    { title: "If you want a fuller day with Dantewada", content: "This full-day version pairs the waterfall with transport to Dantewada's ornate temple complex, worth it for travelers who want to extend the trip into a longer sightseeing day.", tourCard: { slug: "full-day-sticky-waterfall-and-dantewada-transport-in-chiang-mai", title: "Full Day Sticky Waterfall and Dantewada Transport in Chiang Mai", description: "A full-day tour combining the Sticky Waterfall with Dantewada temple transport.", price: "From $34", duration: "7.5 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/full-day-sticky-waterfall-and-dantewada-transport-in-chiang-mai/img0/1600.webp" } },
+                    { title: "If you want elephants and a temple added", content: "This version combines the waterfall with an elephant visit, a local market, and a temple stop, worth it for travelers who want to turn the day into a broader sampler of Chiang Mai's countryside activities.", tourCard: { slug: "elephants-sticky-waterfalls-market-and-temple-in-chiang-mai", title: "Elephants, Sticky Waterfalls, Market and Temple in Chiang Mai", description: "A tour combining elephants, the Sticky Waterfall, a market, and a temple.", price: "From $72", duration: "8.5 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/elephants-sticky-waterfalls-market-and-temple-in-chiang-mai/img0/1600.webp" } },
+                    { title: "Practical Tips", content: "The waterfall's limestone surface is genuinely sticky thanks to calcium deposits, so walking and even climbing it barefoot is safe and part of the experience; bring a swimsuit and a towel. Mornings tend to be quieter before day-trip crowds build up." }
+                ],
+                faqs: [
+                    { q: "What is the best Sticky Waterfall tour in Chiang Mai?", a: "A half-day truck tour with a market stop suits most visitors; go full-day for Dantewada, or add elephants and a temple for a broader day." },
+                    { q: "Why is it called the Sticky Waterfall?", a: "Its limestone surface has a high mineral content that makes it unusually grippy, so visitors can walk and climb on the rocks barefoot without slipping." },
+                    { q: "Do I need shoes at the Sticky Waterfall?", a: "No, the grippy limestone surface is safe to walk on barefoot, which is part of what makes it distinctive." }
+                ],
+                jsonLd: { "@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
+                    { "@type": "Question", "name": "Why is it called the Sticky Waterfall?", "acceptedAnswer": { "@type": "Answer", "text": "Its limestone surface has a high mineral content that makes it unusually grippy, safe to climb barefoot." } }
+                ] },
+            };
+
         case "best-elephant-sanctuary-chiang-mai":
             return {
                 title: "Which Is the Best Elephant Sanctuary in Chiang Mai?",
