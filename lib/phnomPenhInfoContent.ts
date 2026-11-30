@@ -1242,6 +1242,45 @@ export function getPhnomPenhInfoContent(slug: string): CityInfoData | null {
                 ] },
             };
 
+        case "best-mekong-sunset-cruise-phnom-penh":
+            return {
+                title: "Which Is the Best Mekong Sunset Cruise in Phnom Penh?",
+                seoTitle: "Best Mekong Sunset Cruise Phnom Penh 2026",
+                description: "A budget cruise with live music, a version with a city night tour, a Silk Islands and Golden Temple combo, or a street art and sunset tour: an honest comparison of Mekong sunset cruises in Phnom Penh.",
+                heroImage: "https://images.asiabylocals.com/asiabylocals/tours/mekong-sunset-dinner-cruise-with-live-music/img0/1600.webp",
+                sections: [
+                    {
+                        title: "The Short Answer",
+                        content: "For most travelers the best Mekong sunset cruise is a dinner cruise with live music, since it covers the classic sunset-on-the-river experience with dinner and entertainment at a very low price.",
+                        tourCard: { slug: "mekong-sunset-dinner-cruise-with-live-music", title: "Mekong Sunset Dinner Cruise with Live Music", description: "A sunset dinner cruise on the Mekong with live music.", price: "From $13", duration: "2 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/mekong-sunset-dinner-cruise-with-live-music/img0/1600.webp" }
+                    },
+                    {
+                        title: "If you want a city night tour added",
+                        content: "This version pairs the sunset cruise with a city-by-night tour, worth it for travelers who want to see Phnom Penh lit up after the cruise rather than ending the evening on the water.",
+                        tourCard: { slug: "mekong-sunset-cruise-and-city-by-night-tour", title: "Mekong Sunset Cruise and City by Night Tour", description: "A Mekong sunset cruise combined with a city night tour.", price: "From $42", duration: "3 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/mekong-sunset-cruise-and-city-by-night-tour/img0/1600.webp" }
+                    },
+                    {
+                        title: "If you want the Silk Islands and a Golden Temple",
+                        content: "This version pairs the river with the Silk Islands and a golden temple visit, worth it for travelers who want more cultural and rural stops alongside the river scenery.",
+                        tourCard: { slug: "silk-islands-mekong-river-life-and-golden-temple", title: "Silk Islands, Mekong River Life and Golden Temple", description: "A tour combining the Silk Islands, Mekong river life, and a golden temple.", price: "From $58", duration: "4 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/silk-islands-mekong-river-life-and-golden-temple/img0/1600.webp" }
+                    },
+                    {
+                        title: "If you want street art added",
+                        content: "This version pairs the sunset cruise with a look at Phnom Penh's street art scene, worth it for travelers who want a more contemporary, urban-culture angle alongside the river.",
+                        tourCard: { slug: "phnom-penh-in-colour-street-art-and-sunset-mekong", title: "Phnom Penh in Colour: Street Art and Sunset Mekong Cruise", description: "A tour combining Phnom Penh's street art with a sunset Mekong cruise.", price: "From $72", duration: "4 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/phnom-penh-in-colour-street-art-and-sunset-mekong-cruise/img0/1600.webp" }
+                    },
+                    {
+                        title: "Practical Tips",
+                        content: "Book a sunset-timed departure specifically, since the river's golden-hour light is the main draw; check the current sunset time for your travel dates when booking."
+                    }
+                ],
+                faqs: [
+                    { q: "What is the best Mekong sunset cruise in Phnom Penh?", a: "A dinner cruise with live music suits most visitors; add a city night tour, Silk Islands, or street art depending on what interests you." },
+                    { q: "How long does a Mekong sunset cruise take?", a: "Most run 2-4 hours, including the cruise itself and any paired activities." },
+                    { q: "Should I book a specific sunset time?", a: "Yes, since the golden-hour light is the main draw; check the current sunset time for your travel dates." }
+                ],
+            };
+
         case "best-royal-palace-tour-phnom-penh":
             return {
                 title: "Which Is the Best Royal Palace Tour in Phnom Penh?",
