@@ -2090,6 +2090,7 @@ async function buildAllEntries(): Promise<MetadataRoute.Sitemap> {
     'is-atv-kayak-sunset-khao-thong-hill-worth-it-krabi',
     'is-fishing-full-day-worth-it-krabi', 'is-khlong-nam-sai-sunrise-kayaking-worth-it-krabi',
     'is-quiet-krabi-mangroves-jungle-waterfall-worth-it-krabi',
+    'best-4-islands-tour-krabi',
   ].map(slug => ({
     url: `${BASE_URL}/thailand/krabi/${slug}`,
     lastModified: new Date(),

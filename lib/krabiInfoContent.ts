@@ -1270,6 +1270,30 @@ export function getKrabiInfoContent(slug: string): CityInfoData | null {
                 ],
             };
 
+        case "best-4-islands-tour-krabi":
+            return {
+                title: "Which Is the Best 4 Islands Tour from Krabi?",
+                seoTitle: "Best 4 Islands Tour from Krabi 2026: 4 Real Options",
+                description: "Longtail boat or speedboat, sunset or standard, budget or multilingual guide: an honest comparison of Krabi's 4 Islands tour options and which to actually book.",
+                heroImage: "https://images.asiabylocals.com/asiabylocals/tours/4-islands-day-trip-by-longtail-boat-or-speedboat/img0/1600.webp",
+                sections: [
+                    { title: "The Short Answer", content: "For most travelers the best 4 Islands tour from Krabi is the standard longtail-or-speedboat day trip, covering Phra Nang Cave Beach, Chicken Island, Tup Island, and Poda Island with snorkeling and lunch included. It's the cheapest, most widely run version, and the islands themselves are the same ones every operator visits — the differences between tours are really about boat type, timing, and extras.", tourCard: { slug: "4-islands-day-trip-by-longtail-boat-or-speedboat", title: "4 Islands Day Trip by Longtail Boat or Speedboat", description: "The standard 4 Islands day trip from Krabi with snorkeling and lunch.", price: "From $29", duration: "6.5 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/4-islands-day-trip-by-longtail-boat-or-speedboat/img0/1600.webp" } },
+                    { title: "If you want a faster boat and shorter day", content: "A premium speedboat trims real time off the crossings between islands, useful if you'd rather spend the saved hours on the beach than in transit, or want to fit the tour into a shorter day.", tourCard: { slug: "4-islands-one-day-premium-speedboat-tour-lunch", title: "4 Islands One-Day Premium Speedboat Tour with Lunch", description: "A faster speedboat version of the 4 Islands tour with lunch included.", price: "From $35", duration: "5.5 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/4-islands-one-day-premium-speedboat-tour-lunch/img0/1600.webp" } },
+                    { title: "If you want sunset and bioluminescent plankton", content: "This version runs later, adding a sunset stop and a chance to see glowing plankton in the water after dark, a genuinely different experience from the standard daytime trip, at the cost of a much longer day.", tourCard: { slug: "4-islands-sunset-plankton-by-longtail-boat-tour", title: "4 Islands Sunset + Plankton by Longtail Boat Tour", description: "A 4 Islands tour extended into the evening for sunset and bioluminescent plankton.", price: "From $39", duration: "10 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/4-islands-sunset-plankton-by-longtail-boat-tour/img0/1600.webp" } },
+                    { title: "If you need a Spanish- or French-speaking guide", content: "Same islands and same format, but with a guide who speaks Spanish or French rather than only English, worth it if language is genuinely your deciding factor over price or boat type.", tourCard: { slug: "4-islands-with-a-spanish-or-french-speaking-guide", title: "4 Islands with a Spanish- or French-Speaking Guide", description: "The 4 Islands tour with a Spanish- or French-speaking guide.", price: "From $33", duration: "8 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/4-islands-with-a-spanish-or-french-speaking-guide/img0/1600.webp" } },
+                    { title: "Practical Tips", content: "Longtail boats are cheaper and more atmospheric but slower and bumpier in rough seas; speedboats cost a little more but cut crossing times significantly. Either way, book a morning departure in high season, since afternoon slots get crowded at Poda and Tup Island as other operators' boats arrive." }
+                ],
+                faqs: [
+                    { q: "What islands does the 4 Islands tour from Krabi actually visit?", a: "Phra Nang Cave Beach, Chicken Island, Tup Island, and Poda Island, in some order depending on the operator and tide. All versions of the tour cover the same four stops." },
+                    { q: "Longtail boat or speedboat for the 4 Islands tour?", a: "Longtail is cheaper and more traditional but slower and rougher in choppy water. Speedboat costs a bit more but saves real time on the crossings, useful if you want more beach time or a shorter day." },
+                    { q: "Is the sunset and plankton version worth the extra hours?", a: "Yes, if seeing bioluminescent plankton after dark genuinely interests you, but it roughly doubles the length of the day compared to the standard daytime trip." },
+                ],
+                jsonLd: { "@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
+                    { "@type": "Question", "name": "What islands does the 4 Islands tour from Krabi visit?", "acceptedAnswer": { "@type": "Answer", "text": "Phra Nang Cave Beach, Chicken Island, Tup Island, and Poda Island." } },
+                    { "@type": "Question", "name": "Longtail boat or speedboat for the 4 Islands tour?", "acceptedAnswer": { "@type": "Answer", "text": "Longtail is cheaper and traditional; speedboat is faster and better in rough seas." } }
+                ] },
+            };
+
         default:
             return null;
     }
