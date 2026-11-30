@@ -302,7 +302,7 @@ export const PHUKET_INFO_SLUGS = [
 // its page exists in lib/malaysiaInfoContent.ts — isInfoSlug() gates the
 // route, so a page missing from here 404s however good the content is.
 export const KUALA_LUMPUR_INFO_SLUGS = [
-  'best-time-to-visit-kuala-lumpur', 'things-to-do-in-kuala-lumpur',
+  'best-food-tour-kuala-lumpur', 'best-time-to-visit-kuala-lumpur', 'things-to-do-in-kuala-lumpur',
   'kuala-lumpur-travel-guide-2026', 'petronas-towers-tickets-guide',
   'kl-1-day-itinerary', 'kl-3-day-itinerary', 'batu-caves-guide',
   'kl-public-transport-guide', 'kl-halal-food-guide',

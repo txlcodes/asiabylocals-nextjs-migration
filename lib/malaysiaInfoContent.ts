@@ -3767,6 +3767,30 @@ export function getMalaysiaInfoContent(slug: string): CityInfoData | null {
                 ] },
             };
 
+        case "best-food-tour-kuala-lumpur":
+            return {
+                title: "Which Is the Best Food Tour in Kuala Lumpur?",
+                seoTitle: "Best Food Tour Kuala Lumpur 2026: Real Options",
+                description: "A budget evening street food tour, a Michelin-rated Chinatown version, a sambal streets deep dive, or a half-day walking tour — which KL food tour to pick, with real prices.",
+                heroImage: "https://images.asiabylocals.com/asiabylocals/tours/my-1240411/img0/1600.webp",
+                sections: [
+                    { title: "The Short Answer", content: "For most visitors the best pick is the **Kuala Lumpur Evening Street Food Tour** — it's the most affordable way to sample KL's night food scene without being tied to a specific neighborhood theme.", tourCard: { slug: "kuala-lumpur-evening-street-food-tour", title: "Kuala Lumpur: Evening Street Food Tour", description: "A budget evening street food tour in Kuala Lumpur.", price: "From $52", duration: "Flexible", image: "https://images.asiabylocals.com/asiabylocals/tours/my-1240411/img0/1600.webp" } },
+                    { title: "If you want Michelin-rated Chinatown dishes", content: "This version pairs Chinatown's food and heritage with Michelin-rated dishes, worth it for travelers who want some assurance of quality behind the stops rather than a purely word-of-mouth route.", tourCard: { slug: "kuala-lumpur-chinatown-food-and-heritage-tour", title: "Kuala Lumpur: Chinatown Food and Heritage Tour with Michelin-Rated Dishes", description: "A Chinatown food and heritage tour in Kuala Lumpur with Michelin-rated dishes.", price: "From $84", duration: "Flexible", image: "https://images.asiabylocals.com/asiabylocals/tours/my-1240411/img0/1600.webp" } },
+                    { title: "If you want the deepest tasting experience", content: "This version covers 15 or more tastings along KL's famous sambal streets, worth it for travelers who want to eat their way through a genuinely large sampling of Malaysian cuisine.", tourCard: { slug: "kuala-lumpur-sambal-streets-food-tour-with-15", title: "Kuala Lumpur: Sambal Streets Food Tour with 15+ Tastings", description: "A deep-dive food tour in Kuala Lumpur covering 15 or more sambal street tastings.", price: "From $90", duration: "Flexible", image: "https://images.asiabylocals.com/asiabylocals/tours/my-1240411/img0/1600.webp" } },
+                    { title: "If you'd rather walk at your own pace", content: "A half-day walking tour covers the local food scene on foot rather than a quick evening crawl, worth it for travelers who want a slower, fuller exploration of KL's food streets.", tourCard: { slug: "kuala-lumpur-half-day-local-food-walking-tour", title: "Kuala Lumpur: Half Day Local Food Walking Tour", description: "A half-day local food walking tour in Kuala Lumpur.", price: "From $102", duration: "Half day", image: "https://images.asiabylocals.com/asiabylocals/tours/my-1240411/img0/1600.webp" } },
+                    { title: "Practical Tips", content: "Come hungry and pace yourself across the stops, since most tours involve multiple tastings that add up to a full meal. Evening and night tours tend to have a livelier street atmosphere than daytime ones, since many of KL's best food stalls only open after dark." }
+                ],
+                faqs: [
+                    { q: "What is the best food tour in Kuala Lumpur?", a: "A budget evening street food tour suits most visitors; go for a Chinatown or sambal streets version if you want a specific neighborhood theme." },
+                    { q: "Should I do a KL food tour during the day or at night?", a: "Evening tours tend to have a livelier street atmosphere, since many of KL's best food stalls only open after dark." },
+                    { q: "Can I find a Michelin-rated food tour in Kuala Lumpur?", a: "Yes, a Chinatown tour exists specifically built around Michelin-rated dishes." }
+                ],
+                jsonLd: { "@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
+                    { "@type": "Question", "name": "What is the best food tour in Kuala Lumpur?", "acceptedAnswer": { "@type": "Answer", "text": "A budget evening street food tour suits most visitors." } },
+                    { "@type": "Question", "name": "Should I do a KL food tour during the day or at night?", "acceptedAnswer": { "@type": "Answer", "text": "Evening tours tend to have a livelier street atmosphere." } }
+                ] },
+            };
+
         case "best-street-food-tour-penang":
             return {
                 title: "Which Is the Best Street Food Tour in Penang?",
