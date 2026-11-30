@@ -2787,6 +2787,45 @@ export function getTokyoInfoContent(slug: string): CityInfoData | null {
         ],
       };
 
+    case "best-akihabara-tour-tokyo":
+      return {
+        title: "Which Is the Best Akihabara Tour in Tokyo?",
+        seoTitle: "Best Akihabara Tour Tokyo 2026: 4 Real Options",
+        description: "A budget maid cafe experience, a guided anime and retro games walk, a fully custom private otaku tour, or an arcade and gachapon walk: an honest comparison of Akihabara experiences in Tokyo.",
+        heroImage: "https://images.asiabylocals.com/asiabylocals/tours/tokyo-akihabara-maid-cafe-maidreamin-at-original-location-by-local-operator/img0/1600.webp",
+        sections: [
+          {
+            title: "The Short Answer",
+            content: "For most visitors the best Akihabara experience is a maid cafe visit at the original Maidreamin location, since it covers the district's most iconic and talked-about experience at an affordable entry price.",
+            tourCard: { slug: "tokyo-akihabara-maid-cafe-maidreamin-at-original-location-by-local-operator", title: "Tokyo Akihabara: Maid Cafe Maidreamin at Original Location", description: "A maid cafe experience at the original Maidreamin location in Akihabara.", price: "From $30", duration: "1 hour", image: "https://images.asiabylocals.com/asiabylocals/tours/tokyo-akihabara-maid-cafe-maidreamin-at-original-location-by-local-operator/img0/1600.webp" },
+          },
+          {
+            title: "If you want a guided overview",
+            content: "A guide walks you through Akihabara's manga floors and retro games arcades before ending at a maid cafe, worth it for travelers who want context on what's actually worth browsing in a district that can otherwise feel overwhelming.",
+            tourCard: { slug: "tokyo-akihabara-anime-manga-maid-cafe-tour", title: "Akihabara with an Anime Guide: Manga Floors, Retro Games and a Maid Cafe", description: "A guided tour of Akihabara covering manga floors, retro games, and a maid cafe.", price: "From $52", duration: "3 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/tokyo-akihabara-anime-manga-maid-cafe-tour/img0/1600.webp" },
+          },
+          {
+            title: "If you want it fully custom",
+            content: "A private tour built entirely around your specific anime and otaku interests, worth it for travelers who already know exactly which stores or genres they want to focus on rather than following a fixed route.",
+            tourCard: { slug: "fully-custom-akihabara-anime-and-otaku-private-tour", title: "Fully Custom Akihabara Anime and Otaku Private Tour", description: "A fully custom private tour of Akihabara built around your anime and otaku interests.", price: "From $84", duration: "2 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/fully-custom-akihabara-anime-and-otaku-private-tour/img0/1600.webp" },
+          },
+          {
+            title: "If arcades are the main draw",
+            content: "A dedicated walk through Akihabara's arcades and gachapon machines, worth it for travelers who want to spend their time actually playing rather than shopping or sitting in a cafe.",
+            tourCard: { slug: "akihabara-anime-manga-games-walk-arcades-gachapon", title: "Akihabara Anime, Manga, Games Walk (Arcades, Gachapon)", description: "A walking tour of Akihabara focused on arcades and gachapon machines.", price: "From $112", duration: "15 minutes", image: "https://images.asiabylocals.com/asiabylocals/tours/akihabara-anime-manga-games-walk-arcades-gachapon/img0/1600.webp" },
+          },
+          {
+            title: "Practical Tips",
+            content: "Maid cafes typically charge a seating fee on top of drinks and food, and photography inside is often restricted or charged separately, so check the specific cafe's rules before ordering. Akihabara's multi-floor electronics and anime stores reward browsing upward, the ground floor is rarely where the best finds are."
+          }
+        ],
+        faqs: [
+          { q: "What is the best Akihabara tour in Tokyo?", a: "A maid cafe visit at the original Maidreamin location suits most visitors as an affordable entry point; a guided walk adds context on the district's manga and arcade scene." },
+          { q: "Do maid cafes in Akihabara allow photography?", a: "Often restricted or charged separately, so check the specific cafe's rules before ordering or taking photos." },
+          { q: "What else is Akihabara known for besides maid cafes?", a: "Multi-floor electronics and anime stores, retro game arcades, and gachapon capsule toy machines throughout the district." }
+        ],
+      };
+
     case "is-cat-cafe-tour-worth-it-tokyo":
       return {
         title: "Is the Gotokuji Cat Temple & Cat Cafe Tour Worth It in Tokyo?",

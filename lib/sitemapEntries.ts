@@ -2121,7 +2121,7 @@ async function buildAllEntries(): Promise<MetadataRoute.Sitemap> {
     'kamakura-day-trip-from-tokyo',
     'nikko-day-trip-from-tokyo',
     'best-tours-in-tokyo', 'should-i-book-tokyo-tour-direct-or-through-app', 'how-much-should-a-private-tour-guide-cost-in-tokyo',
-    'best-asakusa-sensoji-tour', 'best-kimono-rental-tokyo', 'best-samurai-experience-tokyo', 'best-shibuya-tour-tokyo', 'best-shinjuku-tour-tokyo',
+    'best-asakusa-sensoji-tour', 'best-kimono-rental-tokyo', 'best-samurai-experience-tokyo', 'best-shibuya-tour-tokyo', 'best-shinjuku-tour-tokyo', 'best-akihabara-tour-tokyo',
     'is-cat-cafe-tour-worth-it-tokyo',
     'is-daikoku-jdm-tour-worth-it-tokyo', 'is-geisha-show-worth-it-tokyo',
     'is-ghost-stories-night-walk-worth-it-tokyo',
