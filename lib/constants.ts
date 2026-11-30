@@ -1326,7 +1326,7 @@ export const SHANGHAI_INFO_SLUGS = [
   'best-time-to-visit-shanghai', 'things-to-do-in-shanghai', 'shanghai-travel-guide-2026',
   'shanghai-1-day-itinerary', 'shanghai-3-day-itinerary', 'the-bund-shanghai',
   'shanghai-tower-tickets', 'yu-garden-shanghai', 'zhujiajiao-water-town',
-  'shanghai-french-concession-guide', 'shanghai-food-guide', 'shanghai-disneyland-guide', 'best-disneyland-tour-shanghai',
+  'shanghai-french-concession-guide', 'shanghai-food-guide', 'shanghai-disneyland-guide', 'best-disneyland-tour-shanghai', 'best-tea-ceremony-shanghai',
   'suzhou-day-trip-from-shanghai', 'shanghai-metro-guide', 'shanghai-vs-beijing-which-to-visit',
   'is-huangpu-river-cruise-worth-it-shanghai', 'is-zhouzhuang-water-town-worth-it-shanghai',
   'is-tea-ceremony-worth-it-shanghai', 'is-dumpling-cooking-class-worth-it-shanghai',

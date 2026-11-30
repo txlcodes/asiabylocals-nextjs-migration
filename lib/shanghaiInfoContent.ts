@@ -334,6 +334,42 @@ export function getShanghaiInfoContent(slug: string): CityInfoData | null {
         ],
       };
 
+    case "best-tea-ceremony-shanghai":
+      return {
+        title: "Which Is the Best Tea Ceremony Experience in Shanghai?",
+        seoTitle: "Best Tea Ceremony Shanghai 2026",
+        description: "A budget combined city and tea ceremony tour, a standard workshop with tasting, a Song Dynasty Dian Cha version, or a Ming and Qing Dynasty ceremony: an honest comparison of Shanghai tea ceremony experiences.",
+        heroImage: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/df7227f43cb3fe61b6a11d8495f9006beb4d04a43869bf54336221dca110bcf0.jpg",
+        sections: [
+          {
+            title: "The Short Answer",
+            content: "For most travelers the best tea ceremony experience is a combined city tour with the ceremony included, since it pairs the cultural activity with general sightseeing at a reasonable price for a full day out.",
+            tourCard: { slug: "shanghai-and-tea-ceremony-experience", title: "Shanghai and Tea Ceremony Experience", description: "A combined Shanghai city tour with a tea ceremony experience.", price: "From $37", duration: "8 hours", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/df7227f43cb3fe61b6a11d8495f9006beb4d04a43869bf54336221dca110bcf0.jpg" },
+          },
+          {
+            title: "If you want a standard workshop with tasting",
+            content: "This version is a dedicated Chinese tea ceremony workshop with tasting, worth it for travelers who want to focus specifically on the ceremony itself rather than a broader city tour.",
+            tourCard: { slug: "shanghai-chinese-tea-ceremony-workshop-with", title: "Shanghai: Chinese Tea Ceremony Workshop with Tasting", description: "A dedicated Chinese tea ceremony workshop with tasting.", price: "From $112", duration: "1.5 hours", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/4dea80efd84a1f1ef20d8ce62a1d8abe6f2c5280065b1af8a5698cb3989ccdf2.jpg" },
+          },
+          {
+            title: "If you want a historical Song Dynasty style",
+            content: "This version recreates the Song Dynasty's Dian Cha tea-whisking tradition, worth it for travelers who want a more historically specific style than a generic modern ceremony.",
+            tourCard: { slug: "shanghai-song-dynasty-dian-cha-tea-ceremony", title: "Shanghai: Song Dynasty Dian Cha Tea Ceremony Workshop", description: "A tea ceremony workshop recreating the Song Dynasty's Dian Cha tradition.", price: "From $112", duration: "1.5 hours", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/d6134e422284baa2d6db0ec0351aa0dacc5ce2b1b2caf403f6427b89a72e6253.jpg" },
+          },
+          {
+            title: "If you want Ming and Qing Dynasty style",
+            content: "This version is styled after the Ming and Qing Dynasty tea traditions, worth it for travelers who want to experience a different historical period's ceremony style than the Song Dynasty version.",
+            tourCard: { slug: "shanghai-chinese-tea-ceremony-ming-qing-dynasty", title: "Shanghai: Chinese Tea Ceremony (Ming & Qing Dynasty)", description: "A tea ceremony styled after the Ming and Qing Dynasty traditions.", price: "From $128", duration: "2 hours", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/67956faa9ed5b75879a020fa2ec734f39016f206d1f6df3a88f2f70da451b2bc.jpeg" },
+          },
+          { title: "Practical Tips", content: "No prior knowledge of Chinese tea culture is needed; instructors explain the history and technique as they go. If you want a souvenir, ask whether the specific tea used is available for purchase afterward." },
+        ],
+        faqs: [
+          { q: "What is the best tea ceremony experience in Shanghai?", a: "A combined city tour with tea ceremony suits most visitors; go for a dedicated workshop if you want to focus specifically on the ceremony itself." },
+          { q: "What is the difference between Song Dynasty and Ming/Qing Dynasty tea ceremonies?", a: "Song Dynasty's Dian Cha involves whisking powdered tea, while Ming and Qing Dynasty styles are closer to modern steeped-leaf tea preparation." },
+          { q: "Do I need prior knowledge of tea culture to join a ceremony?", a: "No, instructors explain the history and technique as they go, suitable for complete beginners." },
+        ],
+      };
+
     case "best-disneyland-tour-shanghai":
       return {
         title: "Which Is the Best Shanghai Disneyland Tour?",
