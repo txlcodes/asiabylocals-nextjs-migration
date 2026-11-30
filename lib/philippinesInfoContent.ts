@@ -2586,6 +2586,42 @@ export function getPhilippinesInfoContent(slug: string): CityInfoData | null {
         ],
       };
 
+    case "best-bantayan-island-tour-cebu":
+      return {
+        title: "Which Is the Best Bantayan Island Tour from Cebu?",
+        seoTitle: "Best Bantayan Island Tour Cebu 2026",
+        description: "A budget land tour with swimming, a Virgin Island and Hilantagaan boat trip, a half-day 3-stop island-hopping tour, or a full day trip from Cebu: an honest comparison of Bantayan Island tours.",
+        heroImage: "https://images.asiabylocals.com/asiabylocals/tours/bantayan-island-land-tour-with-swimming-at-ogtong/img0/1600.webp",
+        sections: [
+          {
+            title: "The Short Answer",
+            content: "For most travelers the best Bantayan Island tour is a land tour with swimming at Ogtong Cave, since it covers the island's beaches and a scenic cave swim at the lowest price among the real options.",
+            tourCard: { slug: "bantayan-island-land-tour-with-swimming-at-ogtong", title: "Bantayan Island: Land Tour with Swimming at Ogtong Cave", description: "A Bantayan Island land tour including swimming at Ogtong Cave.", price: "From $54", duration: "4 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/bantayan-island-land-tour-with-swimming-at-ogtong/img0/1600.webp" },
+          },
+          {
+            title: "If you want to reach other islands",
+            content: "This version is a boat trip to the nearby Hilantagaan and Virgin Island, worth it for travelers who want to see beyond Bantayan itself to the smaller surrounding islands.",
+            tourCard: { slug: "from-bantayan-island-hilantagaan-virgin-island", title: "From Bantayan Island: Hilantagaan & Virgin Island Boat Trip", description: "A boat trip from Bantayan Island to Hilantagaan and Virgin Island.", price: "From $143", duration: "7 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/from-bantayan-island-hilantagaan-virgin-island/img0/1600.webp" },
+          },
+          {
+            title: "If you want a focused half day",
+            content: "This version is a half-day 3-stop island-hopping tour, worth it for travelers who want a shorter, more efficient outing rather than a full day away.",
+            tourCard: { slug: "bantayan-island-half-day-3-stop-island-hopping", title: "Bantayan Island: Half-Day 3-Stop Island-Hopping Tour", description: "A half-day island-hopping tour with 3 stops around Bantayan Island.", price: "From $150", duration: "5 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/bantayan-island-half-day-3-stop-island-hopping/img0/1600.webp" },
+          },
+          {
+            title: "If you're coming straight from Cebu",
+            content: "This version is a full day trip from Cebu covering both Bantayan Island and Virgin Island, worth it for travelers based in Cebu City who want the whole trip, including transport, handled in one booking.",
+            tourCard: { slug: "from-cebu-bantayan-island-and-virgin-island-day", title: "From Cebu: Bantayan Island and Virgin Island Day Tour", description: "A full day trip from Cebu covering Bantayan Island and Virgin Island.", price: "From $291", duration: "1 day", image: "https://images.asiabylocals.com/asiabylocals/tours/from-cebu-bantayan-island-and-virgin-island-day/img0/1600.webp" },
+          },
+          { title: "Practical Tips", content: "Bantayan Island sits off Cebu's northern tip, so a day trip from Cebu City involves a genuine multi-hour drive plus a ferry crossing, making it a long day unless you stay overnight on the island. Its white-sand beaches are considered among the best in the Visayas region, closer to Boracay's quality than typical day-trip beaches near Cebu City." },
+        ],
+        faqs: [
+          { q: "What is the best Bantayan Island tour from Cebu?", a: "A land tour with swimming at Ogtong Cave suits most visitors at the lowest price; add Hilantagaan and Virgin Island for more islands, or book a full day trip from Cebu if you're not staying overnight." },
+          { q: "How far is Bantayan Island from Cebu City?", a: "It's off Cebu's northern tip, requiring a multi-hour drive plus a ferry crossing, making it a long day trip unless you stay overnight." },
+          { q: "Are Bantayan Island's beaches worth the trip?", a: "Yes, they're considered among the best in the Visayas region, closer in quality to Boracay than typical beaches near Cebu City." },
+        ],
+      };
+
     case "best-chocolate-hills-tour-cebu":
       return {
         title: "Which Is the Best Chocolate Hills Tour in Bohol?",
