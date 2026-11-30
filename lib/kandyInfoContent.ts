@@ -1304,6 +1304,54 @@ export function getKandyInfoContent(slug: string): CityInfoData | null {
         ],
       };
 
+    case "best-ella-train-tour-kandy":
+      return {
+        title: "Which Is the Best Kandy to Ella Train Tour?",
+        seoTitle: "Best Kandy to Ella Train Tour 2026: Real Options",
+        description: "A budget luggage-free version, a tea plantation combo, or a private car and guide to Nanu Oya before the train — which Kandy to Ella train tour to pick, with real prices.",
+        heroImage: "https://images.asiabylocals.com/asiabylocals/tours/sl-866801/img0/1600.webp",
+        sections: [
+          {
+            title: "The Short Answer",
+            content: "For most travelers the best pick is the **luggage-free train and tea experience** — your bags are transferred separately so you can enjoy the famously scenic ride without hauling everything on board.",
+            tourCard: { slug: "kandy-to-ella-luggage-free-train-tea-experience", title: "Kandy to Ella: Luggage-Free Train & Tea Experience", description: "A luggage-free Kandy to Ella train journey with a tea experience.", price: "From $48", duration: "9 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/sl-866801/img0/1600.webp" },
+          },
+          {
+            title: "Cheapest: tea plantation ride with tickets included",
+            content: "A lower-priced version that bundles in the Nanu Oya to Ella train ticket, good for travelers who just want the scenic stretch of the journey covered at a fair price.",
+            tourCard: { slug: "tea-plantation-nanu-oya-to-ella-train-ride", title: "Tea Plantation Nanu Oya To Ella Train Ride Tickets Included", description: "A Nanu Oya to Ella train ride through tea plantations, with tickets included.", price: "From $57", duration: "4 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/sl-866801/img0/1600.webp" },
+          },
+          {
+            title: "If you want tea plucking and waterfalls added",
+            content: "This version adds a tea-plucking experience and waterfall stops to the drive before joining the train, worth it for travelers who want more than just the ride itself.",
+            tourCard: { slug: "kandy-to-nanuoyatea-plucking-waterfalls-train", title: "Kandy to Nanuoya~Tea Plucking, Waterfalls train ride to ella", description: "A Kandy to Ella journey adding tea plucking and waterfall stops before the train.", price: "From $68", duration: "5 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/sl-866801/img0/1600.webp" },
+          },
+          {
+            title: "If you want a private car and guide",
+            content: "A private car with a guide gets you to Nanu Oya station in comfort before joining the train, worth it for travelers who want more flexibility and company on the road portion of the trip.",
+            tourCard: { slug: "kandy-nanu-oya-ella-train-ride-with-private-car", title: "Kandy : Nanu Oya - Ella Train Ride With Private Car & Guide", description: "A Kandy to Ella train journey with a private car and guide to Nanu Oya.", price: "From $68", duration: "7 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/sl-866801/img0/1600.webp" },
+          },
+          {
+            title: "Practical Tips",
+            content: "The full Kandy to Ella journey takes 6 to 7 hours, but the genuinely scenic half is the Nanu Oya to Ella stretch, about 4 hours — many tours drive you to Nanu Oya by car and join the train there, skipping the less interesting early section. Reserved seats open 30 days ahead and sell out within hours in season, so book early or plan for unreserved second or third class if booking last-minute. Sit on the right-hand side traveling south from Kandy for the best views.",
+          },
+        ],
+        faqs: [
+          { q: "What is the best Kandy to Ella train tour?", a: "The luggage-free train and tea experience suits most visitors, handling bags separately so you can enjoy the ride." },
+          { q: "How long does the Kandy to Ella train take?", a: "The full journey is 6 to 7 hours, though the scenic highlight is the Nanu Oya to Ella stretch, about 4 hours." },
+          { q: "Which side of the train should I sit on?", a: "The right-hand side traveling south from Kandy gives the best views." },
+        ],
+        jsonLd: {
+          "@context": "https://schema.org",
+          "@type": "FAQPage",
+          "mainEntity": [
+            { "@type": "Question", "name": "What is the best Kandy to Ella train tour?", "acceptedAnswer": { "@type": "Answer", "text": "The luggage-free train and tea experience suits most visitors." } },
+            { "@type": "Question", "name": "How long does the Kandy to Ella train take?", "acceptedAnswer": { "@type": "Answer", "text": "The full journey is 6 to 7 hours." } },
+            { "@type": "Question", "name": "Which side of the train should I sit on?", "acceptedAnswer": { "@type": "Answer", "text": "The right-hand side traveling south from Kandy." } },
+          ],
+        },
+      };
+
     case "best-pinnawala-elephant-tour-kandy":
       return {
         title: "Which Is the Best Pinnawala Elephant Orphanage Tour from Kandy?",
