@@ -785,6 +785,107 @@ const PAGES: Record<string, CityInfoData> = {
     }
   },
 
+  "best-taj-mahal-tour-from-bangalore": {
+    "title": "Which Is the Best Taj Mahal Tour from Bangalore?",
+    "seoTitle": "Best Taj Mahal Tour from Bangalore 2026: Real Options",
+    "description": "Same-day by flight, 2-day with a hotel stay, or bundled with Jaipur — which Taj Mahal tour from Bangalore to pick, with real prices.",
+    "heroImage": "https://images.asiabylocals.com/asiabylocals/tours/same-day-taj-mahal-tour-by-flight-from-bangalore/img0/1600.webp",
+    "sections": [
+      {
+        "title": "The Short Answer",
+        "icon": "plane",
+        "content": "Bangalore is a long way from Agra, so most real options fly in and out the same day. For most visitors the best pick is the **same-day tour by flight** — it's the cheapest way to see the Taj Mahal from Bangalore without an overnight stay. Every tour below is a real listing you can message about before you pay: WhatsApp +91 84495 38716 or email, and a person answers.",
+        "tourCard": {
+          "slug": "same-day-taj-mahal-tour-by-flight-from-bangalore",
+          "title": "Same Day Taj Mahal Tour By Flight From Bangalore",
+          "description": "A same-day Taj Mahal tour from Bangalore by flight.",
+          "price": "From $148",
+          "duration": "1 day",
+          "image": "https://images.asiabylocals.com/asiabylocals/tours/same-day-taj-mahal-tour-by-flight-from-bangalore/img0/1600.webp"
+        }
+      },
+      {
+        "title": "If you want the Agra Fort included too",
+        "icon": "landmark",
+        "content": "A lower-priced version that adds Agra Fort alongside the Taj Mahal, giving a fuller same-day itinerary without much added cost.",
+        "tourCard": {
+          "slug": "taj-mahal-agra-fort-tour-from-bangalore-by-flight",
+          "title": "Taj Mahal and Agra Fort Tour from Bangalore by Flight",
+          "description": "A Taj Mahal and Agra Fort tour from Bangalore by flight.",
+          "price": "From $95",
+          "duration": "1 day",
+          "image": "https://images.asiabylocals.com/asiabylocals/tours/taj-mahal-agra-fort-tour-from-bangalore-by-flight/img0/1600.webp"
+        }
+      },
+      {
+        "title": "If you want to stay overnight",
+        "icon": "moon",
+        "content": "A 2-day version with an overnight stay in Agra gives a calmer trip and more flexibility than cramming the Taj and Agra Fort into one long day.",
+        "tourCard": {
+          "slug": "2-day-taj-mahal-agra-tour-from-bangalore-by-flight",
+          "title": "2-Day Taj Mahal & Agra City Tour from Bangalore (by Flight)",
+          "description": "A 2-day Taj Mahal and Agra city tour from Bangalore by flight.",
+          "price": "From $700",
+          "duration": "2 days",
+          "image": "https://images.asiabylocals.com/asiabylocals/tours/2-day-taj-mahal-agra-tour-from-bangalore-by-flight/img0/1600.webp"
+        }
+      },
+      {
+        "title": "If you want Jaipur bundled in too",
+        "icon": "sun",
+        "content": "This longer 3-day version pairs the Taj Mahal sunrise with Jaipur's Pink City sights, worth it for travellers who want more of the Golden Triangle covered in a single trip from Bangalore.",
+        "tourCard": {
+          "slug": "3-day-taj-mahal-jaipur-tour-from-bangalore-by-flight",
+          "title": "3-Day Taj Mahal Sunrise & Pink City Jaipur Tour from Bangalore with Flights",
+          "description": "A 3-day Taj Mahal sunrise and Jaipur Pink City tour from Bangalore with flights.",
+          "price": "From $950",
+          "duration": "3 days",
+          "image": "https://images.asiabylocals.com/asiabylocals/tours/3-day-taj-mahal-jaipur-tour-from-bangalore-by-flight/img0/1600.webp"
+        }
+      },
+      {
+        "title": "Practical Tips",
+        "icon": "info",
+        "content": "- Flights to Agra are limited, so check connection times carefully if flying same-day.\n- The Taj Mahal is closed on Fridays, so plan your date accordingly.\n- An overnight stay gives real flexibility if your return flight times don't line up well with a single long day."
+      }
+    ],
+    "faqs": [
+      {
+        "q": "What is the best Taj Mahal tour from Bangalore?",
+        "a": "A same-day tour by flight suits most visitors wanting the lowest cost; a 2-day version is calmer if your schedule allows."
+      },
+      {
+        "q": "Can I visit the Taj Mahal from Bangalore in a single day?",
+        "a": "Yes, several tours fly in and out the same day, though it means a long day of travel."
+      },
+      {
+        "q": "Can I combine the Taj Mahal with Jaipur from Bangalore?",
+        "a": "Yes, a 3-day version pairs the Taj Mahal sunrise with Jaipur's Pink City sights."
+      }
+    ],
+    "jsonLd": {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What is the best Taj Mahal tour from Bangalore?",
+          "acceptedAnswer": { "@type": "Answer", "text": "A same-day tour by flight suits most visitors wanting the lowest cost." }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I visit the Taj Mahal from Bangalore in a single day?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Yes, several tours fly in and out the same day." }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I combine the Taj Mahal with Jaipur from Bangalore?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Yes, a 3-day version pairs the Taj Mahal sunrise with Jaipur." }
+        }
+      ]
+    }
+  },
+
   "best-overnight-taj-mahal-tour-from-delhi": {
     "title": "Is an Overnight Taj Mahal Trip from Delhi Better Than a Day Trip?",
     "seoTitle": "Best Overnight Taj Mahal Tour from Delhi 2026",
