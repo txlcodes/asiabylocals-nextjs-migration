@@ -3148,6 +3148,7 @@ async function buildAllEntries(): Promise<MetadataRoute.Sitemap> {
     'is-romantic-evening-cruise-worth-it-uluwatu', 'is-surf-skills-coaching-worth-it-uluwatu',
     'is-silver-brass-jewelry-class-worth-it-uluwatu', 'is-turtle-island-beaches-tour-worth-it-uluwatu',
     'is-monumental-grace-art-worth-it-uluwatu',
+    'best-surf-lesson-uluwatu',
 ].map(slug => ({
     url: `${BASE_URL}/indonesia/uluwatu/${slug}`,
     lastModified: new Date(),

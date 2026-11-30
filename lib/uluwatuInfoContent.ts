@@ -926,6 +926,42 @@ export function getUluwatuInfoContent(slug: string): CityInfoData | null {
         },
       };
 
+    case "best-surf-lesson-uluwatu":
+      return {
+        title: "Which Is the Best Surf Lesson in Uluwatu?",
+        seoTitle: "Best Surf Lesson Uluwatu 2026 | Honest Comparison",
+        description: "Compare real Uluwatu surf lessons — from a $40 beginner session at Uluwatu Beach to a semi-private lesson with photos and video, plus a combo lesson paired with a Kecak sunset show.",
+        heroImage: IMG,
+        sections: [
+          {
+            title: "The Short Answer",
+            content: "Uluwatu is one of Bali's most famous surf breaks, and beginner lessons here run roughly $40-57 depending on group size and whether photos or video are included. Most lessons are 2 hours on a soft-top board covering paddling, popping up, and catching whitewash waves at a sheltered beginner-friendly beach, not the reef break the area is known for among experienced surfers.",
+            tourCard: { slug: "beginner-advanced-surf-lesson-with-instructor-in-uluwatu", title: "Beginner-Advanced Surf Lesson with Instructor in Uluwatu", description: "A standard surf lesson with an instructor, suited to beginner through advanced levels.", price: "From $53", duration: "2 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/beginner-advanced-surf-lesson-with-instructor-in-uluwatu/img0/1600.webp" },
+          },
+          {
+            title: "Cheapest: 2-Hour Surf Experience",
+            content: "The lowest-priced option is a straightforward 2-hour surf experience at Uluwatu Beach, good for a first try without paying extra for photos or a semi-private setup.",
+            tourCard: { slug: "surfers-paradise-2-hour-surf-experience-in-uluwatu-uluwatu", title: "Surfers Paradise: 2-Hour Surf Experience in Uluwatu", description: "A budget-friendly 2-hour surf session at Uluwatu Beach.", price: "From $40", duration: "2 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/surfers-paradise-2-hour-surf-experience-in-uluwatu-uluwatu/img0/1600.webp" },
+          },
+          {
+            title: "If You Want Photos and Video of Your Session",
+            content: "This semi-private lesson includes a photographer capturing your session, worth it if you want proof of standing up on a wave at one of Bali's most famous surf spots, not just the memory.",
+            tourCard: { slug: "semi-private-surf-lesson-with-surf-photos-and-videos-in-uluwatu", title: "Semi Private Surf Lesson with Surf Photos and Videos", description: "A semi-private lesson that includes photos and video of your session.", price: "From $57", duration: "2 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/semi-private-surf-lesson-with-surf-photos-and-videos-in-uluwatu/img0/1600.webp" },
+          },
+          {
+            title: "If You Want a Full Day: Surfing Plus Tanah Lot and Kecak Dance",
+            content: "This combo pairs a surf lesson with a visit to the Tanah Lot sea temple and the sunset Kecak fire dance, worth it for travelers who want to turn the lesson into a full day rather than booking three things separately.",
+            tourCard: { slug: "surfing-class-tanah-lot-and-kecak-dance-sunset-tour", title: "Surfing Class, Tanah Lot and Kecak Dance Sunset Tour", description: "A full day combining a surf lesson with Tanah Lot temple and the sunset Kecak dance.", price: "From $75", duration: "10 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/surfing-class-tanah-lot-and-kecak-dance-sunset-tour/img0/1600.webp" },
+          },
+          { title: "Practical Tips", content: "Morning sessions generally have calmer, more consistent waves for beginners than afternoon ones at Uluwatu's beach breaks. Board and rash guard are included in all of these; Uluwatu's famous reef break is for experienced surfers only, so beginner lessons are run at a separate, sheltered beach nearby." },
+        ],
+        faqs: [
+          { q: "How much does a surf lesson in Uluwatu cost?", a: "Beginner lessons run roughly $40-57 for 2 hours depending on group size and whether photos or video are included." },
+          { q: "Is Uluwatu good for beginner surfers?", a: "Beginner lessons are run at a sheltered beach break near Uluwatu, separate from the famous reef break that's for experienced surfers only." },
+          { q: "Can I combine a surf lesson with other Uluwatu sights?", a: "Yes, combo tours pair a surf lesson with Tanah Lot temple and the sunset Kecak fire dance for a full day." },
+        ],
+      };
+
     case "best-kecak-dance-tour-uluwatu":
       return {
         title: "Which Is the Best Kecak Fire Dance Tour in Uluwatu?",
