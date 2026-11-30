@@ -1622,30 +1622,6 @@ export function getThailandInfoContent(slug: string): CityInfoData | null {
                 },
             };
 
-        case "best-chinatown-food-tour-bangkok":
-            return {
-                title: "Which Is the Best Chinatown Food Tour in Bangkok?",
-                seoTitle: "Best Chinatown Food Tour Bangkok 2026: Real Options",
-                description: "A budget tuk-tuk night tour, a Michelin-rated street food tour, a bike tour through hidden lanes, or a 10+ tastings deep dive — which Bangkok Chinatown food tour to pick, with real prices.",
-                heroImage: "https://images.asiabylocals.com/asiabylocals/tours/bangkok-chinatown-michelin-street-food-tour-10-tastings-by-local-operator/img0/1600.webp",
-                sections: [
-                    { title: "The Short Answer", content: "For most visitors the best pick is the **Bangkok tuk-tuk night tour covering Chinatown street food and a temple trail** — it's an affordable way to see Yaowarat Road lit up at night while sampling its famous street food.", tourCard: { slug: "bangkok-tuk-tuk-chinatown-street-food-temple-night-tour", title: "Bangkok Tuk-Tuk Night Tour: Chinatown Street Food & Temple Trail", description: "A tuk-tuk night tour covering Chinatown street food and a temple trail.", price: "From $20", duration: "4 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/bangkok-chinatown-michelin-street-food-tour-10-tastings-by-local-operator/img0/1600.webp" } },
-                    { title: "If you want it Michelin-rated with more tastings", content: "This version is built around stalls recognized by the Michelin Guide, with 10 or more tastings, worth it for travelers who want a curated, critically-reviewed food crawl.", tourCard: { slug: "bangkok-chinatown-michelin-street-food-tour-10-tastings-by-local-operator", title: "Bangkok Chinatown Michelin Street Food Tour (10+ Tastings) by Local Operator", description: "A Michelin-rated Chinatown street food tour with 10 or more tastings.", price: "From $45", duration: "3 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/bangkok-chinatown-michelin-street-food-tour-10-tastings-by-local-operator/img0/1600.webp" } },
-                    { title: "If you want it by bike", content: "This version swaps walking for cycling through Chinatown's local life and hidden lanes, worth it for travelers who want to cover more ground while still stopping for food along the way.", tourCard: { slug: "bangkok-chinatown-bike-tour-local-life-food-and-hidden-lanes-by-local-operator", title: "Bangkok Chinatown Bike Tour: Local Life, Food and Hidden Lanes by Local Operator", description: "A Chinatown bike tour covering local life, food, and hidden lanes.", price: "From $47", duration: "3 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/bangkok-chinatown-michelin-street-food-tour-10-tastings-by-local-operator/img0/1600.webp" } },
-                    { title: "If you want an authentic Thai-Chinatown walking tour", content: "This version focuses specifically on authentic Thai-Chinatown tastings with a dedicated guide, worth it for travelers who want depth over breadth in their food crawl.", tourCard: { slug: "bangkok-authentic-tasting-thai-chinatown-walking-food-tour", title: "Bangkok Authentic Tasting Thai-Chinatown Walking Food Tour", description: "An authentic Thai-Chinatown walking food tour in Bangkok.", price: "From $55", duration: "3 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/bangkok-chinatown-michelin-street-food-tour-10-tastings-by-local-operator/img0/1600.webp" } },
-                    { title: "Practical Tips", content: "Chinatown's Yaowarat Road is busiest and most atmospheric in the evening, when the neon signs light up and most stalls are in full swing, so evening tours generally beat daytime ones here. Come hungry — most tours involve multiple tastings across several stops that add up to a full meal." }
-                ],
-                faqs: [
-                    { q: "What is the best Chinatown food tour in Bangkok?", a: "A tuk-tuk night tour covering street food and a temple trail suits most visitors, with convenient transport and an evening atmosphere." },
-                    { q: "Is Bangkok's Chinatown better visited by day or night?", a: "Night, generally — Yaowarat Road is busiest and most atmospheric after dark, when most street food stalls are in full swing." },
-                    { q: "How many tastings are typically included in a Chinatown food tour?", a: "Most tours include 5 to 10+ tastings across multiple stalls, enough to count as a full meal." }
-                ],
-                jsonLd: { "@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
-                    { "@type": "Question", "name": "What is the best Chinatown food tour in Bangkok?", "acceptedAnswer": { "@type": "Answer", "text": "A tuk-tuk night tour covering street food and a temple trail suits most visitors." } },
-                    { "@type": "Question", "name": "Is Bangkok's Chinatown better visited by day or night?", "acceptedAnswer": { "@type": "Answer", "text": "Night, generally, when most street food stalls are in full swing." } }
-                ] },
-            };
-
         case "best-chao-phraya-dinner-cruise-bangkok":
             return {
                 title: "Which Is the Best Chao Phraya Dinner Cruise in Bangkok?",

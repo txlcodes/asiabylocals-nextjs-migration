@@ -1873,7 +1873,7 @@ async function buildAllEntries(): Promise<MetadataRoute.Sitemap> {
     'best-tours-in-bangkok', 'should-i-book-bangkok-tour-direct-or-through-app',
     'private-tour-vs-group-tour-thailand', 'how-much-should-a-private-tour-guide-cost-in-bangkok',
     'best-grand-palace-tour-bangkok', 'best-ayutthaya-day-trip-from-bangkok', 'best-bangkok-chinatown-food-tour',
-    'best-chao-phraya-dinner-cruise-bangkok', 'best-chinatown-food-tour-bangkok', 'best-floating-market-tour-bangkok', 'is-calypso-cabaret-show-worth-it-bangkok',
+    'best-chao-phraya-dinner-cruise-bangkok', 'best-floating-market-tour-bangkok', 'is-calypso-cabaret-show-worth-it-bangkok',
     'is-grand-palace-wat-pho-tour-worth-it-bangkok', 'is-ayutthaya-day-trip-worth-it-bangkok',
     'is-death-railway-river-kwai-tour-worth-it-bangkok', 'is-chao-phraya-dinner-cruise-worth-it-bangkok',
     'is-baiyoke-sky-observation-deck-worth-it-bangkok',
