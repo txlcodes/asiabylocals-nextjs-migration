@@ -2766,6 +2766,42 @@ export function getPhilippinesInfoContent(slug: string): CityInfoData | null {
         ],
       };
 
+    case "best-siargao-island-hopping-tour":
+      return {
+        title: "Which Is the Best Siargao Island Hopping Tour?",
+        seoTitle: "Best Siargao Island Hopping Tour 2026",
+        description: "A budget tri-island hopping tour, a drone and mermaid tail version, a Sugba Lagoon and Magpupungko combo, or a Sohoton Cove tour with a jellyfish sanctuary: an honest comparison of Siargao island hopping tours.",
+        heroImage: "https://images.asiabylocals.com/asiabylocals/tours/siargao-tri-island-hopping-shared-tour/img0/1600.webp",
+        sections: [
+          {
+            title: "The Short Answer",
+            content: "For most travelers the best Siargao island hopping tour is the tri-island shared tour, since it covers Naked, Daku, and Guyam Islands at the lowest price among the real options.",
+            tourCard: { slug: "siargao-tri-island-hopping-shared-tour", title: "Siargao Tri Island Hopping (Shared Tour)", description: "A shared tri-island hopping tour covering Naked, Daku, and Guyam Islands.", price: "From $41", duration: "Flexible", image: "https://images.asiabylocals.com/asiabylocals/tours/siargao-tri-island-hopping-shared-tour/img0/1600.webp" },
+          },
+          {
+            title: "If you want drone photos",
+            content: "This version adds drone footage and a mermaid tail photo prop to the same tri-island route, worth it for travelers who want polished social media content from the trip.",
+            tourCard: { slug: "the-best-siargao-tri-island-with-drone-mermaid", title: "The Best Siargao Tri-Island with Drone & Mermaid Tail", description: "A tri-island hopping tour with drone footage and a mermaid tail photo prop.", price: "From $40", duration: "Flexible", image: "https://images.asiabylocals.com/asiabylocals/tours/the-best-siargao-tri-island-with-drone-mermaid/img0/1600.webp" },
+          },
+          {
+            title: "If you want Sugba Lagoon added",
+            content: "This version covers Sugba Lagoon, Magpupungko Rock Pools, and a river tour instead of the tri-island route, worth it for travelers who want Siargao's famous lagoon and tide-pool swimming spots.",
+            tourCard: { slug: "siargao-sugba-lagoon-magpupungko-rock-pools-river", title: "Siargao: Sugba Lagoon, Magpupungko Rock Pools & River Tour", description: "A tour covering Sugba Lagoon, Magpupungko Rock Pools, and a river.", price: "From $54", duration: "Flexible", image: "https://images.asiabylocals.com/asiabylocals/tours/siargao-sugba-lagoon-magpupungko-rock-pools-river/img0/1600.webp" },
+          },
+          {
+            title: "If you want caves and wildlife",
+            content: "This version is a Sohoton Island Hopping Tour that includes a jellyfish sanctuary, worth it for travelers who want cave exploration and a genuine wildlife encounter alongside the island hopping.",
+            tourCard: { slug: "siargaosohoton-island-hopping-tour-with-jellyfish", title: "Siargao: Sohoton Island Hopping Tour with Jellyfish Sanctuary", description: "A Sohoton island hopping tour including a jellyfish sanctuary.", price: "From $119", duration: "Flexible", image: "https://images.asiabylocals.com/asiabylocals/tours/siargaosohoton-island-hopping-tour-with-jellyfish/img0/1600.webp" },
+          },
+          { title: "Practical Tips", content: "Siargao is primarily known as a surfing destination, so if waves matter more to you than lagoons and islands, book a dedicated surf package separately rather than expecting it folded into an island hopping tour. The tri-island route (Naked, Daku, Guyam) stays close to the mainland and is a shorter day than the Sugba Lagoon or Sohoton Cove routes, which involve longer boat rides." },
+        ],
+        faqs: [
+          { q: "What is the best Siargao island hopping tour?", a: "A tri-island shared tour covering Naked, Daku, and Guyam suits most visitors at the lowest price; go for Sugba Lagoon for the famous lagoon swim, or Sohoton Cove for caves and a jellyfish sanctuary." },
+          { q: "Is Siargao just for surfing?", a: "No, though it's primarily known as a surfing destination; island hopping to lagoons, rock pools, and nearby islets is a major separate activity for non-surfers too." },
+          { q: "Which Siargao island hopping route is shortest?", a: "The tri-island route to Naked, Daku, and Guyam stays close to the mainland, making it a shorter day than the Sugba Lagoon or Sohoton Cove routes." },
+        ],
+      };
+
     case "best-coron-island-hopping-tour":
       return {
         title: "Which Is the Best Coron Island Hopping Tour?",

@@ -1549,7 +1549,7 @@ async function buildAllEntries(): Promise<MetadataRoute.Sitemap> {
   }));
 
   const cebuInfoPages = [
-    'best-time-to-visit-cebu', 'best-oslob-whale-shark-tour-cebu', 'best-kawasan-falls-canyoneering-tour-cebu', 'best-moalboal-sardine-run-tour-cebu', 'best-chocolate-hills-tour-cebu', 'best-island-hopping-tour-cebu', 'best-mactan-island-hopping-tour-cebu', 'best-bantayan-island-tour-cebu', 'best-temple-of-leah-sirao-garden-tour-cebu', 'best-firefly-watching-tour-bohol', 'best-coron-island-hopping-tour', 'best-puerto-princesa-underground-river-tour', 'best-el-nido-island-hopping-tour', 'things-to-do-in-cebu', 'cebu-travel-guide-2026',
+    'best-time-to-visit-cebu', 'best-oslob-whale-shark-tour-cebu', 'best-kawasan-falls-canyoneering-tour-cebu', 'best-moalboal-sardine-run-tour-cebu', 'best-chocolate-hills-tour-cebu', 'best-island-hopping-tour-cebu', 'best-mactan-island-hopping-tour-cebu', 'best-bantayan-island-tour-cebu', 'best-temple-of-leah-sirao-garden-tour-cebu', 'best-firefly-watching-tour-bohol', 'best-coron-island-hopping-tour', 'best-puerto-princesa-underground-river-tour', 'best-el-nido-island-hopping-tour', 'best-siargao-island-hopping-tour', 'things-to-do-in-cebu', 'cebu-travel-guide-2026',
     'cebu-1-day-itinerary', 'cebu-island-hopping-guide', 'oslob-whale-sharks-guide',
     'moalboal-sardine-run-guide', 'kawasan-falls-canyoneering', 'cebu-food-guide',
     'cebu-3-day-itinerary', 'cebu-to-bohol-travel', 'magellan-cross-basilica-guide',
