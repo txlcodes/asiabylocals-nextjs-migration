@@ -1272,6 +1272,42 @@ export function getTaiwanInfoContent(slug: string): CityInfoData | null {
         ],
       };
 
+    case "best-yangmingshan-beitou-tour-taipei":
+      return {
+        title: "Which Is the Best Yangmingshan and Beitou Hot Springs Tour from Taipei?",
+        seoTitle: "Best Yangmingshan Beitou Tour Taipei 2026",
+        description: "A budget geothermal wonders day tour, a hot springs and national park combo, a private version, or a half-day hike: an honest comparison of Yangmingshan and Beitou tours from Taipei.",
+        heroImage: "https://images.asiabylocals.com/asiabylocals/tours/yangmingshan-beitou-geothermal-wonders-day-tour/img0/1600.webp",
+        sections: [
+          {
+            title: "The Short Answer",
+            content: "For most travelers the best Yangmingshan and Beitou tour covers both the national park and the geothermal wonders in one day trip, since this combo captures the volcanic scenery and hot springs culture at the lowest price among the real options.",
+            tourCard: { slug: "yangmingshan-beitou-geothermal-wonders-day-tour", title: "Yangmingshan & Beitou Geothermal Wonders Day Tour", description: "A day tour combining Yangmingshan National Park and Beitou's geothermal wonders.", price: "From $85", duration: "8 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/yangmingshan-beitou-geothermal-wonders-day-tour/img0/1600.webp" },
+          },
+          {
+            title: "If you want to soak in the hot springs",
+            content: "This version specifically frames Beitou's hot springs alongside Yangmingshan Park, worth it for travelers who want real time to soak rather than just view the geothermal valley from above.",
+            tourCard: { slug: "from-taipei-beitou-hot-springs-yangmingshan-park", title: "From Taipei: Beitou Hot Springs & Yangmingshan Park Day Tour", description: "A day tour covering Beitou hot springs and Yangmingshan Park.", price: "From $106", duration: "9 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/from-taipei-beitou-hot-springs-yangmingshan-park/img0/1600.webp" },
+          },
+          {
+            title: "If you want it private",
+            content: "This version runs privately rather than as a shared group tour, worth it for travelers who want their own pace through the national park and hot spring stops.",
+            tourCard: { slug: "from-taipei-beitou-yangmingshan-private-day-tour", title: "From Taipei: Beitou & Yangmingshan Private Day Tour", description: "A private day tour covering Beitou and Yangmingshan.", price: "From $273", duration: "8 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/from-taipei-beitou-yangmingshan-private-day-tour/img0/1600.webp" },
+          },
+          {
+            title: "If you want a dedicated hike",
+            content: "This version focuses on genuine hiking within Yangmingshan National Park rather than a sightseeing drive, worth it for travelers who want real time on the trails among the park's volcanic peaks.",
+            tourCard: { slug: "taipei-yangmingshan-national-park-hiking-day-tour", title: "Taipei: Yangmingshan National Park Hiking Day Tour", description: "A hiking day tour through Yangmingshan National Park.", price: "From $581", duration: "9 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/taipei-yangmingshan-national-park-hiking-day-tour/img0/1600.webp" },
+          },
+          { title: "Practical Tips", content: "Yangmingshan is actually a dormant volcanic area, and its sulfur vents and fumaroles are what feed Beitou's hot springs below, so the two sights are geologically connected rather than just geographically close. Beitou's public hot spring facilities require swimwear, while some private hotel pools are more relaxed about dress, so check which style your tour uses before packing." },
+        ],
+        faqs: [
+          { q: "What is the best Yangmingshan and Beitou tour from Taipei?", a: "A combined geothermal wonders day tour suits most visitors at the lowest price; go private for your own pace, or a hiking version if trails matter more than the hot springs." },
+          { q: "Are Yangmingshan and Beitou connected?", a: "Yes, geologically; Yangmingshan's volcanic sulfur vents feed the geothermal water that supplies Beitou's hot springs below." },
+          { q: "Do I need a swimsuit for Beitou hot springs?", a: "Public facilities generally require swimwear, while some private hotel pools are more relaxed, so check which style your specific tour uses." },
+        ],
+      };
+
     case "best-jiufen-shifen-tour-taipei":
       return {
         title: "Which Is the Best Jiufen and Shifen Tour from Taipei?",

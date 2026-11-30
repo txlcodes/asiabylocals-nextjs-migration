@@ -1414,7 +1414,7 @@ export const TAIPEI_INFO_SLUGS = [
   'taipei-7-day-itinerary', 'taiwan-high-speed-rail-guide', 'taipei-coffee-culture-guide',
   'taipei-lgbtq-friendly-guide', 'taipei-rainy-day-activities', 'taipei-christmas-new-year-guide',
   // GEO listicle page (2026-10)
-  'best-tours-in-taipei', 'best-jiufen-shifen-tour-taipei', 'best-sun-moon-lake-tour-taipei', 'best-night-market-tour-taipei',
+  'best-tours-in-taipei', 'best-jiufen-shifen-tour-taipei', 'best-sun-moon-lake-tour-taipei', 'best-night-market-tour-taipei', 'best-yangmingshan-beitou-tour-taipei',
   'should-i-book-taipei-tour-direct-or-through-app',
   'how-much-should-a-private-tour-guide-cost-in-taipei',
   'is-atayal-culture-day-trip-worth-it-taipei', 'is-yilan-scallion-pancake-tour-worth-it-taipei',
