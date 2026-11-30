@@ -2255,6 +2255,7 @@ export const NAGOYA_INFO_SLUGS = [
 ,
   'ghibli-park-guide',
   'nagoya-castle-keep-closure',
+  'best-nagoya-castle-tour-nagoya',
   'atsuta-shrine-guide',
   'toyota-museums-guide',
   'nakasendo-magome-tsumago-guide',

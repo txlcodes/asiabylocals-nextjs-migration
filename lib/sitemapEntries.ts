@@ -2289,7 +2289,7 @@ async function buildAllEntries(): Promise<MetadataRoute.Sitemap> {
   const nagoyaInfoPages = [
     'best-time-to-visit-nagoya', 'nagoya-castle-guide', 'getting-around-nagoya',
     'nagoya-food-guide', 'nagoya-day-trips', 'nagoya-2-day-itinerary',
-    'ghibli-park-guide', 'nagoya-castle-keep-closure', 'atsuta-shrine-guide', 'toyota-museums-guide', 'nakasendo-magome-tsumago-guide',
+    'ghibli-park-guide', 'nagoya-castle-keep-closure', 'best-nagoya-castle-tour-nagoya', 'atsuta-shrine-guide', 'toyota-museums-guide', 'nakasendo-magome-tsumago-guide',
     'is-nagoya-worth-visiting',
     'where-to-stay-in-nagoya',
     'takayama-shirakawago-day-trip-from-nagoya',

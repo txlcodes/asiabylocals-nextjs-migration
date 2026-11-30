@@ -408,6 +408,42 @@ export function getNagoyaInfoContent(slug: string): CityInfoData | null {
         heroImage: TOUR_CARD_TOYOTA.image,
       };
 
+    case "best-nagoya-castle-tour-nagoya":
+      return {
+        title: "Which Is the Best Nagoya Castle Tour?",
+        seoTitle: "Best Nagoya Castle Tour 2026: Honest Comparison",
+        description: "A standard castle and samurai heritage walk, a budget local-flavor version, a kimono-rental combo, or a Tokugawa Garden pairing: an honest comparison of Nagoya Castle tours.",
+        heroImage: TOUR_CARD_CASTLE.image,
+        sections: [
+          {
+            title: "The Short Answer",
+            content: "For most travelers the best Nagoya Castle tour is a standard castle and samurai heritage walking tour, since it covers the grounds, the reconstructed Honmaru Palace, and the surviving original turrets with a guide who can explain the history, including that the main keep itself has been closed to visitors since 2018.",
+            tourCard: TOUR_CARD_CASTLE,
+          },
+          {
+            title: "Cheapest: with Local Flavor and Samurai Tales",
+            content: "A shorter, lower-priced version that pairs the castle grounds with local food stops and samurai history, good for travelers who want the essentials without the longer private format.",
+            tourCard: { slug: "2-5-hour-nagoya-tour-castle-and-local-flavor-samurai-tales-by-local-operator", title: "2.5-Hour Nagoya Tour: Castle and Local Flavor Samurai Tales", description: "A budget castle tour combining samurai history with local food stops.", price: "From $67", duration: "2.5 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/2-5-hour-nagoya-tour-castle-and-local-flavor-samurai-tales-by-local-operator/img0/1600.webp" },
+          },
+          {
+            title: "If you want it with kimono rental",
+            content: "This version includes dressing in a kimono in Sakae before being guided through the castle grounds, worth it for travelers who want the photos and the novelty of exploring in traditional dress.",
+            tourCard: { slug: "nagoya-kimono-rental-and-castle-city-tour", title: "Kimono in Nagoya: Dressed in Sakae, Guided Through the Castle", description: "A kimono rental experience combined with a guided castle tour.", price: "From $87", duration: "4.5 hours", image: "https://res.cloudinary.com/dx2fxyaft/image/upload/v1788734470/asiabylocals/tours/nagoya-kimono-rental-and-castle-city-tour/img0.jpg" },
+          },
+          {
+            title: "If you want Tokugawa Garden added",
+            content: "This version pairs the castle with Tokugawa Garden, a traditional Japanese garden tied to the same Owari-Tokugawa family that built the castle, worth it for travelers who want a quieter, greener contrast to the castle grounds.",
+            tourCard: { slug: "tokugawa-garden-and-castle-samurai-heritage-tour", title: "Tokugawa Garden and Castle Samurai Heritage Tour", description: "A tour combining Tokugawa Garden with Nagoya Castle and samurai heritage.", price: "From $91", duration: "1.5 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/tokugawa-garden-and-castle-samurai-heritage-tour/img0/1600.webp" },
+          },
+          { title: "Practical Tips", content: "The main keep has been closed to visitors since May 2018 and is being rebuilt in wood, with completion targeted around 2032, so don't plan around climbing the tower itself. The Honmaru Palace beside it, reconstructed with traditional methods and opened in 2018, is open now and arguably the better building to see." },
+        ],
+        faqs: [
+          { q: "What is the best Nagoya Castle tour?", a: "A standard castle and samurai heritage walking tour suits most visitors; add kimono rental or Tokugawa Garden depending on what interests you." },
+          { q: "Can I go inside Nagoya Castle's main keep?", a: "No, the main keep has been closed to visitors since May 2018 for seismic reasons and is being rebuilt in wood, targeted for completion around 2032." },
+          { q: "What can I still see at Nagoya Castle?", a: "The grounds, gardens, moats, surviving original turrets and gates, and the reconstructed Honmaru Palace are all open." },
+        ],
+      };
+
     case "nagoya-castle-keep-closure":
       return {
         title: "Nagoya Castle: The Keep Is Closed — Here Is What You Can Still See",
