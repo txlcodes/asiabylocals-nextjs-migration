@@ -2694,6 +2694,42 @@ export function getPhilippinesInfoContent(slug: string): CityInfoData | null {
         ],
       };
 
+    case "best-coron-island-hopping-tour":
+      return {
+        title: "Which Is the Best Coron Island Hopping Tour?",
+        seoTitle: "Best Coron Island Hopping Tour 2026",
+        description: "A budget beaches and islands boat tour with lunch, a reefs and wrecks snorkeling tour, a dugong and turtle watching trip, or a 3-day expedition to El Nido: an honest comparison of Coron island hopping tours.",
+        heroImage: "https://images.asiabylocals.com/asiabylocals/tours/from-coron-town-beaches-and-islands-boat-tour/img0/1600.webp",
+        sections: [
+          {
+            title: "The Short Answer",
+            content: "For most travelers the best Coron island hopping tour is a beaches and islands boat tour with lunch, since it covers the area's famous lagoons and limestone cliffs at the lowest price among the real options.",
+            tourCard: { slug: "from-coron-town-beaches-and-islands-boat-tour", title: "From Coron Town: Beaches and Islands Boat Tour with Lunch", description: "A boat tour from Coron Town covering beaches and islands, with lunch included.", price: "From $55", duration: "Flexible", image: "https://images.asiabylocals.com/asiabylocals/tours/from-coron-town-beaches-and-islands-boat-tour/img0/1600.webp" },
+          },
+          {
+            title: "If wrecks and reefs are the draw",
+            content: "This version focuses on Coron's famous WWII shipwrecks and coral reefs with snorkeling equipment included, worth it for travelers who came specifically for the wreck diving and snorkeling history.",
+            tourCard: { slug: "coron-reefs-and-wrecks-tour-with-snorkeling", title: "Coron: Reefs and Wrecks Tour with Snorkeling Equipment", description: "A tour of Coron's reefs and WWII shipwrecks with snorkeling equipment included.", price: "From $54", duration: "Flexible", image: "https://images.asiabylocals.com/asiabylocals/tours/coron-reefs-and-wrecks-tour-with-snorkeling/img0/1600.webp" },
+          },
+          {
+            title: "If you want wildlife encounters",
+            content: "This version is a dugong watching trip with sea turtle and coral garden stops, worth it for travelers who want a genuine wildlife encounter alongside the usual lagoon sightseeing.",
+            tourCard: { slug: "coron-dugong-watching-with-sea-turtle-and-coral", title: "Coron: Dugong Watching with Sea Turtle and Coral Garden Tour", description: "A dugong watching tour in Coron with sea turtle and coral garden stops.", price: "From $185", duration: "Flexible", image: "https://images.asiabylocals.com/asiabylocals/tours/coron-dugong-watching-with-sea-turtle-and-coral/img0/1600.webp" },
+          },
+          {
+            title: "If you want to continue to El Nido",
+            content: "This version is a multi-day island hopping expedition connecting Coron to El Nido, worth it for travelers who want to cover both of Palawan's famous island destinations in one overland and boat journey.",
+            tourCard: { slug: "from-coron-3-day-island-hopping-expedition-to-el", title: "From Coron: 3-Day Island Hopping Expedition to El Nido", description: "A 3-day island hopping expedition from Coron to El Nido.", price: "From $408", duration: "3 days", image: "https://images.asiabylocals.com/asiabylocals/tours/from-coron-3-day-island-hopping-expedition-to-el/img0/1600.webp" },
+          },
+          { title: "Practical Tips", content: "Coron's lagoons, including the famous Kayangan Lake, often require a separate environmental fee paid locally on top of the tour price, so budget cash for entrance fees at each stop. The area's WWII Japanese shipwrecks make it one of the world's best wreck-diving destinations, so bring or rent proper snorkel gear even on a non-diving tour to appreciate the underwater history." },
+        ],
+        faqs: [
+          { q: "What is the best Coron island hopping tour?", a: "A beaches and islands boat tour with lunch suits most visitors at the lowest price; go for wrecks and reefs if diving history interests you, or book the multi-day expedition to continue on to El Nido." },
+          { q: "Are there extra fees for Coron's lagoons?", a: "Yes, often a separate environmental fee paid locally at each stop, on top of the tour price, so budget cash for entrance fees." },
+          { q: "Is Coron good for diving?", a: "Yes, its WWII Japanese shipwrecks make it one of the world's best wreck-diving destinations." },
+        ],
+      };
+
     case "best-chocolate-hills-tour-cebu":
       return {
         title: "Which Is the Best Chocolate Hills Tour in Bohol?",
