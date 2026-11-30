@@ -624,6 +624,30 @@ export function getChiangMaiInfoContent(slug: string): CityInfoData | null {
                 },
             };
 
+        case "best-food-tour-chiang-mai":
+            return {
+                title: "Which Is the Best Food Tour in Chiang Mai?",
+                seoTitle: "Best Food Tour Chiang Mai 2026: Real Options",
+                description: "A budget night tuk-tuk tour, a walking market tour, a Lanna food trail with temples, or a street food tasting tour with a local guide — which Chiang Mai food tour to pick, with real prices.",
+                heroImage: "https://images.asiabylocals.com/asiabylocals/tours/sl-847720/img0/1600.webp",
+                sections: [
+                    { title: "The Short Answer", content: "For most visitors the best pick is the **night tuk-tuk tour covering street food and markets** — it's an affordable way to sample Chiang Mai's night market food scene with convenient tuk-tuk transport between stops.", tourCard: { slug: "night-tuk-tuk-tour-street-food-and-markets-in-chiang-mai", title: "Night Tuk Tuk Tour Street Food and Markets in Chiang Mai", description: "A night tuk-tuk tour covering street food and markets in Chiang Mai.", price: "From $27", duration: "Flexible", image: "https://images.asiabylocals.com/asiabylocals/tours/sl-847720/img0/1600.webp" } },
+                    { title: "If you want a walking market tour instead", content: "This version covers local food and markets on foot rather than by tuk-tuk, worth it for travelers who want a slower pace and more browsing time at each stall.", tourCard: { slug: "local-food-and-markets-guided-walking-tour-in-chiang-mai", title: "Local Food and Markets Guided Walking Tour in Chiang Mai", description: "A guided walking tour of local food and markets in Chiang Mai.", price: "From $31", duration: "Flexible", image: "https://images.asiabylocals.com/asiabylocals/tours/sl-847720/img0/1600.webp" } },
+                    { title: "If you want temples included", content: "This version pairs a Lanna food trail with golden-lit temples after dark, worth it for travelers who want culture and cuisine combined in one evening rather than a pure food crawl.", tourCard: { slug: "wat-lok-moli-food-tour", title: "Chiang Mai After Dark: Golden-lit Temples & Lanna Food Trail", description: "An evening tour combining golden-lit temples with a Lanna food trail.", price: "From $45", duration: "Flexible", image: "https://images.asiabylocals.com/asiabylocals/tours/sl-847720/img0/1600.webp" } },
+                    { title: "If you want a dedicated street food tasting tour", content: "This version focuses purely on street food tastings with a local guide, worth it for travelers who want the food itself as the main event without markets or temples competing for time.", tourCard: { slug: "chiang-mai-street-food-tasting-tour-with-local", title: "Chiang Mai Street Food Tasting Tour with Local Guide", description: "A dedicated street food tasting tour in Chiang Mai with a local guide.", price: "From $77", duration: "Flexible", image: "https://images.asiabylocals.com/asiabylocals/tours/sl-847720/img0/1600.webp" } },
+                    { title: "Practical Tips", content: "Come hungry and pace yourself, since most food tours involve multiple tastings across several stops that add up to a full meal. Evening and night tours tend to have the liveliest market atmosphere, since many of Chiang Mai's best street food stalls only open after dark." }
+                ],
+                faqs: [
+                    { q: "What is the best food tour in Chiang Mai?", a: "A night tuk-tuk tour covering street food and markets suits most visitors, with convenient transport between stops." },
+                    { q: "Should I do a Chiang Mai food tour during the day or at night?", a: "Evening tours tend to have the liveliest market atmosphere, since many of the best street food stalls open after dark." },
+                    { q: "Can I combine a food tour with temple sightseeing in Chiang Mai?", a: "Yes, some tours pair a food trail with golden-lit temples in the evening." }
+                ],
+                jsonLd: { "@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
+                    { "@type": "Question", "name": "What is the best food tour in Chiang Mai?", "acceptedAnswer": { "@type": "Answer", "text": "A night tuk-tuk tour covering street food and markets suits most visitors." } },
+                    { "@type": "Question", "name": "Should I do a Chiang Mai food tour during the day or at night?", "acceptedAnswer": { "@type": "Answer", "text": "Evening tours tend to have the liveliest market atmosphere." } }
+                ] },
+            };
+
         case "best-doi-inthanon-tour-chiang-mai":
             return {
                 title: "Which Is the Best Doi Inthanon Day Tour from Chiang Mai?",
