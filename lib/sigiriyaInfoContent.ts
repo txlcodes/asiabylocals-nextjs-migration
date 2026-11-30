@@ -916,6 +916,42 @@ export function getSigiriyaInfoContent(slug: string): CityInfoData | null {
         ],
       };
 
+    case "best-dambulla-cave-temple-tour-sigiriya":
+      return {
+        title: "Which Is the Best Dambulla Cave Temple Tour from Sigiriya?",
+        seoTitle: "Best Dambulla Cave Temple Tour Sigiriya 2026",
+        description: "A budget private combo with Sigiriya, a tuk-tuk version adding village life, a Polonnaruwa triple combo, or a Kandy-transfer stop: an honest comparison of Dambulla Cave Temple tours from Sigiriya.",
+        heroImage: "https://images.asiabylocals.com/asiabylocals/tours/from-kandy-sigiriya-dambulla-cave-temple-private/img0/1600.webp",
+        sections: [
+          {
+            title: "The Short Answer",
+            content: "For most travelers the best Dambulla Cave Temple tour pairs it privately with Sigiriya Rock, since both sites sit a short drive apart and are impractical to visit on separate days without wasting a car and driver twice.",
+            tourCard: { slug: "from-kandy-sigiriya-dambulla-cave-temple-private", title: "From Kandy: Sigiriya, Dambulla Cave Temple Private Day Tour", description: "A private day tour from Kandy covering Sigiriya and the Dambulla Cave Temple.", price: "From $45", duration: "8 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/from-kandy-sigiriya-dambulla-cave-temple-private/img0/1600.webp" },
+          },
+          {
+            title: "If you want village life added",
+            content: "This version runs by tuk-tuk and adds a village life stop alongside the cave temple, worth it for travelers who want a slower, more local-feeling day than a standard car tour.",
+            tourCard: { slug: "sigiriya-dambulla-tuk-tuk-tour-village-life-cave", title: "Sigiriya & Dambulla Tuk Tuk Tour: Village Life & Cave Temple", description: "A tuk-tuk tour covering Sigiriya, the Dambulla Cave Temple, and local village life.", price: "From $59", duration: "5 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/sigiriya-dambulla-tuk-tuk-tour-village-life-cave/img0/1600.webp" },
+          },
+          {
+            title: "If you want Polonnaruwa added",
+            content: "This version covers the Dambulla Cave Temple, Sigiriya, and the ancient city of Polonnaruwa in a single day, worth it for travelers who want to cover three major UNESCO-listed sites at once rather than splitting the Cultural Triangle across multiple days.",
+            tourCard: { slug: "dambulla-sigiriya-polonnaruwa-and-cave-temple-day", title: "Dambulla: Sigiriya, Polonnaruwa, and Cave Temple Day Trip", description: "A day trip covering Dambulla Cave Temple, Sigiriya, and Polonnaruwa.", price: "From $68", duration: "8 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/dambulla-sigiriya-polonnaruwa-and-cave-temple-day/img0/1600.webp" },
+          },
+          {
+            title: "If you're transferring to or from Kandy",
+            content: "This version builds the cave temple stop into a transfer between Sigiriya and Kandy, worth it for travelers who are already moving between the two towns and don't want a separate dedicated day trip.",
+            tourCard: { slug: "sigiriya-kandy-transfer-with-dambulla-cave-temple", title: "Sigiriya: Kandy Transfer with Dambulla Cave Temple Stop", description: "A transfer between Sigiriya and Kandy with a stop at the Dambulla Cave Temple.", price: "From $77", duration: "6 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/sigiriya-kandy-transfer-with-dambulla-cave-temple/img0/1600.webp" },
+          },
+          { title: "Practical Tips", content: "The Dambulla Cave Temple complex sits atop a rock outcrop and requires a short climb to reach the five cave shrines, so wear comfortable shoes you can slip off easily, since footwear isn't allowed inside. The caves hold some of Sri Lanka's best-preserved Buddhist murals and statues, many over a thousand years old, so budget real time inside rather than treating it as a quick photo stop on the way to Sigiriya." },
+        ],
+        faqs: [
+          { q: "What is the best Dambulla Cave Temple tour from Sigiriya?", a: "A private combo with Sigiriya Rock suits most visitors, since both sites sit close together; add Polonnaruwa for a fuller Cultural Triangle day, or a tuk-tuk version for a more local pace." },
+          { q: "How old are the Dambulla cave paintings?", a: "Some murals and statues inside the five cave shrines date back over a thousand years, among the best-preserved Buddhist cave art in Sri Lanka." },
+          { q: "Can Dambulla be combined with Polonnaruwa and Sigiriya in one day?", a: "Yes, several tours cover all three UNESCO-listed Cultural Triangle sites in a single long day." },
+        ],
+      };
+
     case "is-pidurangala-rock-worth-it-sigiriya":
       return {
         title: "Is Pidurangala Rock Worth It Instead of (or Alongside) Sigiriya?",
