@@ -988,6 +988,51 @@ export function getSigiriyaInfoContent(slug: string): CityInfoData | null {
         ],
       };
 
+    case "best-pidurangala-rock-tour-sigiriya":
+      return {
+        title: "Which Is the Best Pidurangala Rock Tour from Sigiriya?",
+        seoTitle: "Best Pidurangala Rock Tour Sigiriya 2026: Real Options",
+        description: "A budget sunrise hike, a hidden-views version, a Minneriya safari combo, or a photo-focused tour — which Pidurangala Rock tour from Sigiriya to pick, with real prices.",
+        heroImage: "https://images.asiabylocals.com/asiabylocals/tours/sl-1153776/img0/1600.webp",
+        sections: [
+          {
+            title: "The Short Answer",
+            content: "For most travelers the best pick is the **sunrise or sunset hike with pickup** — it's an affordable way to catch the best viewpoint of Sigiriya Rock itself at the most atmospheric time of day.",
+            tourCard: { slug: "sigiriya-pidurangala-rock-sunrise-sunset-hike", title: "Sigiriya: Pidurangala Rock Sunrise / Sunset Hike with Pickup", description: "A sunrise or sunset hike up Pidurangala Rock with pickup included.", price: "From $34", duration: "3 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/sl-1153776/img0/1600.webp" },
+          },
+          {
+            title: "If you want hidden views beyond the main spot",
+            content: "This version adds lesser-known viewpoints around the rock to the standard sunrise hike, worth it for travelers who want more than just the postcard shot.",
+            tourCard: { slug: "sigiriya-pidurangala-rock-sunrise-hike-and-hidden", title: "Sigiriya: Pidurangala Rock Sunrise Hike and Hidden Views", description: "A Pidurangala Rock sunrise hike including hidden viewpoints.", price: "From $38", duration: "3 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/sl-1153776/img0/1600.webp" },
+          },
+          {
+            title: "If you want the Minneriya safari added",
+            content: "This version pairs the Pidurangala climb with a Minneriya National Park safari, worth it for travelers who want wildlife viewing alongside the rock climb in the same day.",
+            tourCard: { slug: "pidurangala-rock-climb-minneriya-national-park", title: "Pidurangala Rock Climb & Minneriya National Park Safari", description: "A Pidurangala Rock climb combined with a Minneriya National Park safari.", price: "From $134", duration: "Full day", image: "https://images.asiabylocals.com/asiabylocals/tours/sl-1153776/img0/1600.webp" },
+          },
+          {
+            title: "If photography is the priority",
+            content: "A dedicated photo tour times the climb for the best light and composition, worth it for travelers who want a guide focused specifically on getting the shot rather than a general sightseeing pace.",
+            tourCard: { slug: "sigiriya-pidurangala-rock-sunrise-or-sunset-photo", title: "Sigiriya: Pidurangala Rock Sunrise or Sunset Photo Tour", description: "A Pidurangala Rock photo tour timed for sunrise or sunset.", price: "From $254", duration: "3 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/sl-1153776/img0/1600.webp" },
+          },
+          { title: "Practical Tips", content: "Pidurangala faces Sigiriya directly, making it the best spot to photograph Sigiriya Rock itself — and it's cheaper and less crowded than Sigiriya, though the final stretch involves some rock-scrambling without handrails. Wear proper footwear and bring a flashlight for a sunrise departure, since the climb starts before dawn." },
+        ],
+        faqs: [
+          { q: "What is the best Pidurangala Rock tour from Sigiriya?", a: "A sunrise or sunset hike with pickup suits most visitors, catching the best views at the most atmospheric time of day." },
+          { q: "Is Pidurangala harder to climb than Sigiriya?", a: "The final stretch involves some rock-scrambling without the handrails Sigiriya has, so it's a slightly more adventurous climb." },
+          { q: "Can I combine Pidurangala with wildlife viewing?", a: "Yes, several tours pair the climb with a Minneriya National Park safari in the same day." },
+        ],
+        jsonLd: {
+          "@context": "https://schema.org",
+          "@type": "FAQPage",
+          "mainEntity": [
+            { "@type": "Question", "name": "What is the best Pidurangala Rock tour from Sigiriya?", "acceptedAnswer": { "@type": "Answer", "text": "A sunrise or sunset hike with pickup suits most visitors." } },
+            { "@type": "Question", "name": "Is Pidurangala harder to climb than Sigiriya?", "acceptedAnswer": { "@type": "Answer", "text": "Yes, slightly, with some rock-scrambling and no handrails." } },
+            { "@type": "Question", "name": "Can I combine Pidurangala with wildlife viewing?", "acceptedAnswer": { "@type": "Answer", "text": "Yes, with a Minneriya National Park safari." } },
+          ],
+        },
+      };
+
     case "best-dambulla-cave-temple-tour-sigiriya":
       return {
         title: "Which Is the Best Dambulla Cave Temple Tour from Sigiriya?",
