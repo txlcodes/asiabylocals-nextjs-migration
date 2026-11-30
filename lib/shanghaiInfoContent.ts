@@ -1430,6 +1430,42 @@ export function getShanghaiInfoContent(slug: string): CityInfoData | null {
         ],
       };
 
+    case "best-food-tour-shanghai":
+      return {
+        title: "Which Is the Best Food Tour in Shanghai?",
+        seoTitle: "Best Food Tour Shanghai 2026: Honest Comparison",
+        description: "A cheap after-dark tour with 9 tastings, a bigger small-group version with 14+ tasters, an evening walking tour, or a mini-group version: an honest comparison of Shanghai food tours.",
+        heroImage: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/65795f975f7fdea72e506314fc4d45a27596152171e35ce571181be45b6d315f.jpg",
+        sections: [
+          {
+            title: "The Short Answer",
+            content: "For most travelers the best food tour is the after-dark tour with 9 tastings, since it covers a solid sampling of Shanghai's street food and local dishes at an affordable price in a focused evening outing.",
+            tourCard: { slug: "shanghai-after-dark-food-tour-with-9-tastings", title: "Shanghai After Dark Food Tour with 9 Tastings", description: "An evening food tour with 9 tastings of local Shanghai dishes.", price: "From $52", duration: "3.5 hours", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/65795f975f7fdea72e506314fc4d45a27596152171e35ce571181be45b6d315f.jpg" },
+          },
+          {
+            title: "If you want more tastings and drinks",
+            content: "This version is a small-group tour with 14 or more tastings plus drinks, worth it for travelers who want a genuinely large sampling rather than a quick taste at each stop.",
+            tourCard: { slug: "shanghai-small-group-food-tour-with-14-tasters", title: "Shanghai Small-Group Food Tour with 14+ Tasters & Drinks", description: "A small-group food tour with 14 or more tastings and drinks included.", price: "From $87", duration: "3 hours", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/26321ab0075677898dc5b2502b28928f0d40eb8fe012c2a220d98face8da686d.jpg" },
+          },
+          {
+            title: "If you want it in the evening with more walking",
+            content: "This version is a dedicated evening walking food tour, worth it for travelers who want to cover more ground on foot while sampling dishes along the way.",
+            tourCard: { slug: "shanghai-tower-evening-evening-tour", title: "Shanghai: Evening Walking Food Tour", description: "An evening walking food tour through Shanghai.", price: "From $90", duration: "3.5 hours", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/915944a10a44e8f3fb8aedf4fa4d55578cbff41950a2f9693e66a05ace8efadd.jpg" },
+          },
+          {
+            title: "If you want a smaller, more intimate group",
+            content: "This mini-group version keeps numbers down, worth it for travelers who want more personal interaction with the guide and a less crowded tasting pace.",
+            tourCard: { slug: "eat-like-a-local-shanghai-mini-group-food-tour", title: "Eat Like a Local Shanghai Mini-Group Food Tour", description: "A mini-group food tour through Shanghai's local eateries.", price: "From $97", duration: "3 hours", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/fe7e1dcccf3d8a8ac9f4fc220c2f50e2be4bf957cf139c05755546bc6f426256.jpg" },
+          },
+          { title: "Practical Tips", content: "Go hungry and skip a big meal beforehand; the whole point is tasting your way through multiple stalls rather than one sit-down meal. Mention any dietary restrictions in advance since many of the dishes involve street food you can't easily customize on the spot." },
+        ],
+        faqs: [
+          { q: "What is the best food tour in Shanghai?", a: "An after-dark tour with 9 tastings suits most visitors; go small-group for more tastings, or mini-group for a more personal pace." },
+          { q: "How many dishes are included on a Shanghai food tour?", a: "Most include 9-14 or more small tastings across several stops, enough to count as a full meal." },
+          { q: "Should I eat before a Shanghai food tour?", a: "No, come hungry; the tastings add up to a full meal across multiple stops." },
+        ],
+      };
+
     case "is-yuyuan-old-street-food-walk-worth-it-shanghai":
       return {
         title: "Is the Yuyuan Old Street Food Walking Tour Worth It in Shanghai?",
