@@ -2406,6 +2406,42 @@ export function getPhilippinesInfoContent(slug: string): CityInfoData | null {
         ] },
       };
 
+    case "best-island-hopping-tour-cebu":
+      return {
+        title: "Which Is the Best Island Hopping Tour near Cebu?",
+        seoTitle: "Best Island Hopping Tour Cebu 2026: 4 Real Options",
+        description: "A standard Panglao combo with Balicasag and Virgin Island, a budget version with snorkeling, a dolphin-and-turtle version, or a Cebu-side Gilutungan and Nalusuan tour: an honest comparison of island hopping tours near Cebu.",
+        heroImage: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/b00510497c9eca7b79e6bfcca89c81c6547b2e4c26f56918a8021a81492a46c1.png",
+        sections: [
+          {
+            title: "The Short Answer",
+            content: "For most travelers the best island hopping tour covers Balicasag and Virgin Island from Panglao, since these are the region's two most popular snorkeling stops, both reachable in a single day with good reef visibility.",
+            tourCard: { slug: "bohol-panglao-island-hopping-in-balicasag-and", title: "Bohol: Panglao Island Hopping in Balicasag and Virgin Island", description: "An island hopping tour covering Balicasag and Virgin Island from Panglao.", price: "From $33", duration: "5 hours", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/b00510497c9eca7b79e6bfcca89c81c6547b2e4c26f56918a8021a81492a46c1.png" },
+          },
+          {
+            title: "If you want it with dedicated snorkeling",
+            content: "This version puts more emphasis on the snorkeling portion itself, worth it for travelers who want to spend more time in the water rather than quick stops at each island.",
+            tourCard: { slug: "panglao-island-hopping-tour-snorkeling-by", title: "Panglao: Island Hopping Tour & Snorkeling by Southwest Tours", description: "An island hopping and snorkeling tour from Panglao.", price: "From $47", duration: "4 hours", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/4ccfd610dc6775aad8761e7308a972ed284c504d34f18c18448fe4616c3e6120.jpg" },
+          },
+          {
+            title: "If you want dolphin watching and turtles added",
+            content: "This version adds dolphin watching and a sea turtle swim to the island hopping, worth it for travelers who want more wildlife sightings beyond the reef snorkeling alone.",
+            tourCard: { slug: "bohol-dolphin-watching-sea-turtle-swim-island", title: "Bohol Dolphin Watching & Sea Turtle Swim Island Hopping Tour", description: "An island hopping tour combining dolphin watching and a sea turtle swim.", price: "From $64", duration: "6 hours", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/464d76e6026315dfcebe19ae51f79d2c9bd397774613721cb15334f252ba883b.jpg" },
+          },
+          {
+            title: "If you want it on the Cebu side",
+            content: "This version stays on Cebu Island itself, covering Gilutungan and Nalusuan islands with lunch, worth it for travelers based in Cebu City who don't want to cross over to Bohol or Panglao.",
+            tourCard: { slug: "cebu-gilutungan-and-nalusuan-island-hopping-tour", title: "Cebu: Gilutungan and Nalusuan Island Hopping Tour with Lunch", description: "An island hopping tour of Gilutungan and Nalusuan islands with lunch, staying on the Cebu side.", price: "From $108", duration: "6 hours", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/77fe161ee72364a0a9b8fac8b37ac4a609ad8bba6913c43ecdd87d962762b0b1.jpeg" },
+          },
+          { title: "Practical Tips", content: "Morning departures give calmer seas and better visibility for snorkeling before afternoon winds pick up. Bring reef-safe sunscreen, since several of these stops are protected marine sanctuaries with entrance fees that support conservation." },
+        ],
+        faqs: [
+          { q: "What is the best island hopping tour near Cebu?", a: "A Panglao-based tour covering Balicasag and Virgin Island suits most visitors; add dolphin watching for more wildlife, or stay on the Cebu side if you don't want to cross to Bohol." },
+          { q: "Is island hopping near Cebu good for snorkeling?", a: "Yes, Balicasag and Virgin Island are known for good reef visibility and are popular dedicated snorkeling stops." },
+          { q: "Do I need to cross to Bohol for island hopping?", a: "Not necessarily; Cebu-side tours to Gilutungan and Nalusuan islands stay on Cebu Island itself." },
+        ],
+      };
+
     case "best-chocolate-hills-tour-cebu":
       return {
         title: "Which Is the Best Chocolate Hills Tour in Bohol?",
