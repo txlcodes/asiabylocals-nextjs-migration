@@ -541,6 +541,42 @@ export function getBeijingInfoContent(slug: string): CityInfoData | null {
         ]
       };
 
+    case "best-summer-palace-tour-beijing":
+      return {
+        title: "Which Is the Best Summer Palace Tour in Beijing?",
+        seoTitle: "Best Summer Palace Tour Beijing 2026: Honest Comparison",
+        description: "A budget entry ticket with optional boat ride, a ticket with an English guide, a combo with Mutianyu Great Wall, or a flexible tour-or-ticket option: an honest comparison of Summer Palace tours.",
+        heroImage: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/45a92b5c728bab7ec48e172bd08fdfcaf54eb7afd18f80107fcad410988a0a3b.png",
+        sections: [
+          {
+            title: "The Short Answer",
+            content: "For most travelers the best way to see the Summer Palace is a basic entry ticket with the optional boat ride, since the imperial garden and Kunming Lake are easy to explore independently, and the boat ride adds a genuinely scenic way to cross the lake at a very low price.",
+            tourCard: { slug: "summer-palace-entry-ticket-optional-guide-costume", title: "Summer Palace Entry Ticket (Optional Guide, Costume & Boat)", description: "A Summer Palace entry ticket with optional guide, costume rental, and boat ride.", price: "From $6", duration: "2.5 hours", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/45a92b5c728bab7ec48e172bd08fdfcaf54eb7afd18f80107fcad410988a0a3b.png" },
+          },
+          {
+            title: "If you want an English-speaking guide",
+            content: "This version includes a dedicated English guide, worth it for travelers who want the history of the Qing dynasty's summer retreat explained rather than just wandering with an audio device.",
+            tourCard: { slug: "beijing-summer-palace-ticket-with-english-guide", title: "Beijing: Summer Palace Ticket with English Guide", description: "A Summer Palace ticket with an English-speaking guide.", price: "From $15", duration: "2.5 hours", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/1700dd08184522777f6433f1cc508c077fbc1a0859c67bfd312ea9c24e381898.jpg" },
+          },
+          {
+            title: "If you want it combined with the Great Wall",
+            content: "This version pairs the Summer Palace with Mutianyu Great Wall and a private driver, worth it for travelers who want to cover two of Beijing's biggest sights in a single long day.",
+            tourCard: { slug: "beijing-mutianyu-great-wall-summer-palace-with", title: "Beijing: Mutianyu Great Wall & Summer Palace with Driver", description: "A tour combining Mutianyu Great Wall and the Summer Palace with a driver.", price: "From $22", duration: "10 hours", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/5380cb4e06a39dbbfb697f19e5f7e1e649fb9c2d73f8121751d6875333ff4030.jpg" },
+          },
+          {
+            title: "If you want flexibility between tour or ticket",
+            content: "This version lets you choose between a guided tour or just the entry ticket, worth it for travelers who aren't sure in advance how much structure they want for their visit.",
+            tourCard: { slug: "beijing-summer-palace-tour-or-entry-ticket-option", title: "Beijing: Summer Palace Tour or Entry Ticket Option", description: "A flexible Summer Palace option, choosing between a guided tour or just the entry ticket.", price: "From $38", duration: "1 day", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/4a8a749af412790a3b9cdec8436024d50d567778d19fa948320831e6a91dcfe4.jpg" },
+          },
+          { title: "Practical Tips", content: "The Summer Palace is enormous, so wear comfortable shoes and plan at least 2-3 hours to see the main sights around Kunming Lake and Longevity Hill. The boat ride across the lake is a genuinely pleasant way to see the marble boat and surrounding pavilions without the full walk." },
+        ],
+        faqs: [
+          { q: "What is the best Summer Palace tour in Beijing?", a: "A basic entry ticket with the optional boat ride suits most visitors; add an English guide or combine it with the Great Wall for a fuller day." },
+          { q: "How long does a Summer Palace visit take?", a: "At least 2-3 hours to see the main sights; the grounds are large enough that a full day is possible if you explore thoroughly." },
+          { q: "Can I combine the Summer Palace with the Great Wall in one day?", a: "Yes, combo tours pair it with the Mutianyu section, though it makes for a long day given the distances between sites." },
+        ],
+      };
+
     case "best-great-wall-tour-beijing":
       return {
         title: "Which Section of the Great Wall Is Best to Visit from Beijing?",
