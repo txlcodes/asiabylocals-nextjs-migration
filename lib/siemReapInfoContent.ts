@@ -1694,6 +1694,54 @@ export function getSiemReapInfoContent(slug: string): CityInfoData | null {
                 },
             };
 
+        case "best-battambang-bamboo-train-tour-siem-reap":
+            return {
+                title: "Which Is the Best Battambang Bamboo Train Tour from Siem Reap?",
+                seoTitle: "Best Battambang Bamboo Train Tour Siem Reap 2026",
+                description: "Bamboo train, bat cave, killing cave or a full-day small-group version — which Battambang day trip from Siem Reap to pick, with real prices.",
+                heroImage: IMG.sunriseLake,
+                sections: [
+                    {
+                        title: "The Short Answer",
+                        content: "For most visitors the best pick is the **tuk-tuk tour combining the bamboo train with a visit supporting a local school** — it's the cheapest way to get the full Battambang experience and puts money directly toward a community project. Every option below is a live listing you can message about before you pay: WhatsApp +91 84495 38716 or email, and a person answers.",
+                        tourCard: { slug: "battambang-tuk-tuk-tour-bamboo-train-and-support-a", title: "Battambang Tuk-Tuk Tour: Bamboo Train and Support AKD School", description: "A budget tuk-tuk tour of the bamboo train that supports a local school.", price: "From $13", duration: "6 hours", image: IMG.sunriseLake },
+                    },
+                    {
+                        title: "Best Value: Bamboo Train, Bat Cave and Killing Cave",
+                        content: "This adds both the bat cave and killing cave to the bamboo train ride for only a few dollars more, the best value combination for a single day in Battambang.",
+                        tourCard: { slug: "battambang-bamboo-train-bat-cave-and-killing-cave-", title: "Battambang: Bamboo Train, Bat Cave and Killing Cave Tour", description: "A tour combining the bamboo train, bat cave and killing cave.", price: "From $16", duration: "6 hours", image: IMG.sunriseLake },
+                    },
+                    {
+                        title: "If you want rural life and a rice noodle village",
+                        content: "This version swaps in a rice noodle village visit alongside the bamboo train and bat cave, a better pick for travellers more interested in local daily life than cave sightseeing.",
+                        tourCard: { slug: "battambang-bamboo-train-rice-noodle-village-and-ba", title: "Battambang: Bamboo Train, Rice Noodle Village and Bat Cave", description: "A tour pairing the bamboo train with a rice noodle village and bat cave.", price: "From $17", duration: "7 hours", image: IMG.sunriseLake },
+                    },
+                    {
+                        title: "If you want a full-day small group tour",
+                        content: "A longer, small-group full-day tour from Siem Reap for travellers who want a complete Battambang day with a fixed small-group format rather than piecing together individual stops.",
+                        tourCard: { slug: "battambang-full-day-small-group-tour-from-siem-rea", title: "Battambang Full Day Small Group Tour from Siem Reap", description: "A full-day small-group tour of Battambang from Siem Reap.", price: "From $169", duration: "14 hours", image: IMG.sunriseLake },
+                    },
+                    {
+                        title: "Practical Tips",
+                        content: "Battambang is a long day trip from Siem Reap given the distance, so it suits travellers with flexible time rather than a tight Angkor-only itinerary. Several operators also offer a scenic boat journey instead of a road transfer, worth asking about if you'd rather travel by river. On AsiaByLocals, every option above can be questioned on WhatsApp or email before you pay, and we confirm with the operator and refund in full if they can't take your date.",
+                    },
+                ],
+                faqs: [
+                    { q: "What is the best Battambang bamboo train tour from Siem Reap?", a: "The budget tuk-tuk tour supporting a local school suits most visitors, or the bat-cave-and-killing-cave combo for a few dollars more." },
+                    { q: "How long is the Battambang day trip from Siem Reap?", a: "It's a long day given the distance, typically 6 to 14 hours depending on the tour, so flexible travelers get the most out of it." },
+                    { q: "Can I travel to Battambang by boat instead of road?", a: "Yes, a scenic boat journey from Siem Reap to Battambang is available as an alternative to the road transfer." },
+                ],
+                jsonLd: {
+                    '@context': 'https://schema.org',
+                    '@type': 'FAQPage',
+                    mainEntity: [
+                        { '@type': 'Question', name: 'What is the best Battambang bamboo train tour from Siem Reap?', acceptedAnswer: { '@type': 'Answer', text: 'The budget tuk-tuk tour supporting a local school suits most visitors.' } },
+                        { '@type': 'Question', name: 'How long is the Battambang day trip from Siem Reap?', acceptedAnswer: { '@type': 'Answer', text: 'A long day, typically 6 to 14 hours depending on the tour.' } },
+                        { '@type': 'Question', name: 'Can I travel to Battambang by boat instead of road?', acceptedAnswer: { '@type': 'Answer', text: 'Yes, a scenic boat journey is available as an alternative.' } },
+                    ],
+                },
+            };
+
         case "best-quad-bike-tour-siem-reap":
             return {
                 title: "Which Is the Best Quad Bike Tour in Siem Reap?",
