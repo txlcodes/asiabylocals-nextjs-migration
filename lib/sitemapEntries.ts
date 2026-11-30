@@ -3197,7 +3197,7 @@ async function buildAllEntries(): Promise<MetadataRoute.Sitemap> {
     'is-sacred-peaks-eternal-blooms-worth-it-nusa-penida', 'is-lembongan-mangrove-buggy-worth-it-nusa-penida',
     'is-ceningan-bridge-tour-worth-it-nusa-penida', 'is-turtle-conservation-quiet-snorkel-worth-it-nusa-penida',
     'is-manta-point-private-snorkeling-worth-it-nusa-penida',
-    'best-nusa-penida-day-tour', 'best-manta-ray-snorkeling-tour-nusa-penida',
+    'best-nusa-penida-day-tour', 'best-manta-ray-snorkeling-tour-nusa-penida', 'best-nusa-lembongan-tour-nusa-penida',
 ].map(slug => ({
     url: `${BASE_URL}/indonesia/nusa-penida/${slug}`,
     lastModified: new Date(),

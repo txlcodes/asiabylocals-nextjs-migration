@@ -975,6 +975,42 @@ export function getNusaPenidaInfoContent(slug: string): CityInfoData | null {
         ],
       };
 
+    case "best-nusa-lembongan-tour-nusa-penida":
+      return {
+        title: "Which Is the Best Nusa Lembongan Day Tour?",
+        seoTitle: "Best Nusa Lembongan Day Tour 2026",
+        description: "A budget general day tour, a manta snorkeling and mangrove trip, a scooter island adventure to Nusa Ceningan, or a full sailing cruise with BBQ lunch: an honest comparison of Nusa Lembongan day tours.",
+        heroImage: "https://images.asiabylocals.com/asiabylocals/tours/nusa-lembongan-day-tour/img0/1600.webp",
+        sections: [
+          {
+            title: "The Short Answer",
+            content: "For most travelers the best Nusa Lembongan day tour is a general day tour, since it covers the island's beaches and viewpoints at the lowest price among the real options.",
+            tourCard: { slug: "nusa-lembongan-day-tour", title: "Nusa Lembongan Day Tour", description: "A general day tour of Nusa Lembongan.", price: "From $19", duration: "Full day", image: "https://images.asiabylocals.com/asiabylocals/tours/nusa-lembongan-day-tour/img0/1600.webp" },
+          },
+          {
+            title: "If you want manta snorkeling added",
+            content: "This version combines a manta snorkeling trip with a mangrove and island tour, worth it for travelers who want a wildlife encounter alongside the island sightseeing.",
+            tourCard: { slug: "nusa-lembongan-manta-snorkeling-trip-mangrove-and-island-tour-nusa-penida", title: "Nusa Lembongan Manta Snorkeling Trip, Mangrove and Island Tour", description: "A tour combining manta snorkeling, mangroves, and Nusa Lembongan island sightseeing.", price: "From $46", duration: "3 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/nusa-lembongan-manta-snorkeling-trip-mangrove-and-island-tour-nusa-penida/img0/1600.webp" },
+          },
+          {
+            title: "If you want to cover more ground",
+            content: "This version is a scooter adventure covering both Nusa Lembongan and the neighboring island of Nusa Ceningan, worth it for travelers who want an active, flexible way to explore two islands in one day.",
+            tourCard: { slug: "nusa-lembongan-and-ceningan-ultimate-scooter-island-adventure-nusa-penida", title: "Nusa Lembongan and Ceningan: Ultimate Scooter Island Adventure", description: "A scooter adventure covering Nusa Lembongan and Nusa Ceningan.", price: "From $76", duration: "4 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/nusa-lembongan-and-ceningan-ultimate-scooter-island-adventure-nusa-penida/img0/1600.webp" },
+          },
+          {
+            title: "If you want a full sailing day",
+            content: "This version is a full sailing cruise with snorkeling and a BBQ lunch, worth it for travelers who want a more relaxed boat-based day rather than island-hopping on land.",
+            tourCard: { slug: "nusa-lembongan-cruise-with-snorkeling-and-bbq-lunch", title: "Nusa Lembongan Cruise with Snorkeling and BBQ Lunch", description: "A sailing cruise to Nusa Lembongan with snorkeling and a BBQ lunch.", price: "From $157", duration: "8 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/nusa-lembongan-cruise-with-snorkeling-and-bbq-lunch/img0/1600.webp" },
+          },
+          { title: "Practical Tips", content: "Nusa Lembongan and the neighboring Nusa Ceningan are connected by the Yellow Bridge, a narrow suspension bridge that lets you cross between the two islands on foot, bike, or scooter without a boat. The island is noticeably quieter and less developed than Nusa Penida itself, so it suits travelers who want a slower, beach-focused day over heavy sightseeing." },
+        ],
+        faqs: [
+          { q: "What is the best Nusa Lembongan day tour?", a: "A general day tour suits most visitors at the lowest price; add manta snorkeling for wildlife, a scooter adventure to cover more ground, or a sailing cruise for a relaxed boat day." },
+          { q: "How do you get between Nusa Lembongan and Nusa Ceningan?", a: "By the Yellow Bridge, a narrow suspension bridge connecting the two islands, crossable on foot, bike, or scooter." },
+          { q: "Is Nusa Lembongan quieter than Nusa Penida?", a: "Yes, it's noticeably less developed and more beach-focused, suiting travelers who want a slower day over heavy sightseeing." },
+        ],
+      };
+
     case "is-coral-reef-restoration-worth-it-nusa-penida":
       return {
         title: "Is Coral Reef Restoration with Marine Scientists Worth It in Nusa Penida?",
