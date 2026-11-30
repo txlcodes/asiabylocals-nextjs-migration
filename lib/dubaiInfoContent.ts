@@ -1183,6 +1183,42 @@ export function getDubaiInfoContent(slug: string): CityInfoData | null {
         ],
       };
 
+    case "best-atlantis-tour-dubai":
+      return {
+        title: "Which Is the Best Way to Experience Atlantis The Palm in Dubai?",
+        seoTitle: "Best Atlantis Dubai Tour 2026: Honest Comparison",
+        description: "The Aquaventure waterpark day pass, the Lost Chambers aquarium, a jet ski view tour, or a speedboat sightseeing trip: an honest comparison of ways to experience Atlantis The Palm.",
+        heroImage: "https://res.cloudinary.com/dx2fxyaft/image/upload/v1788878262/asiabylocals/tours/atlantis-aquaventure-waterpark-day-pass-dubai/img1.jpg",
+        sections: [
+          {
+            title: "The Short Answer",
+            content: "For most travelers the best way to experience Atlantis is the Aquaventure Waterpark day pass, since it's one of the region's largest water parks, with record-breaking slides and a private beach, a genuine full-day activity rather than just a photo stop outside the resort.",
+            tourCard: { slug: "atlantis-aquaventure-waterpark-day-pass-dubai", title: "Atlantis Aquaventure Waterpark Day Pass, Dubai", description: "A day pass to the Atlantis Aquaventure water park.", price: "From $147", duration: "Flexible", image: "https://res.cloudinary.com/dx2fxyaft/image/upload/v1788878262/asiabylocals/tours/atlantis-aquaventure-waterpark-day-pass-dubai/img1.jpg" },
+          },
+          {
+            title: "Cheapest: The Lost Chambers Aquarium",
+            content: "The aquarium day pass is the lowest-priced way inside the resort, worth it for travelers who want an indoor, lower-key alternative to the slides, with thousands of marine animals in Atlantis's themed aquarium.",
+            tourCard: { slug: "atlantis-lost-world-aquarium-day-pass-dubai", title: "Atlantis Lost World Aquarium Day Pass, Dubai", description: "A day pass to Atlantis's Lost Chambers aquarium.", price: "From $69", duration: "Flexible", image: "https://res.cloudinary.com/dx2fxyaft/image/upload/v1788892270/asiabylocals/tours/atlantis-lost-world-aquarium-day-pass-dubai/img1.jpg" },
+          },
+          {
+            title: "If you just want the view from the water",
+            content: "A speedboat sightseeing tour passes Atlantis, the Palm, and Burj Al Arab from the sea, worth it for travelers who want the iconic view and photos without paying for resort entry.",
+            tourCard: { slug: "dubai-marina-15-hour-atlantis-sightseeing-speedboa", title: "Dubai Marina: 1.5-Hour Atlantis Sightseeing Speedboat Tour", description: "A speedboat sightseeing tour passing Atlantis and the Palm.", price: "From $52", duration: "1.5 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/uae-57583/img0/1600.webp" },
+          },
+          {
+            title: "If you want it as a quick jet ski ride",
+            content: "This version is a short, affordable jet ski ride to Burj Al Arab and Atlantis with photos and video included, worth it for travelers who want a quick adrenaline activity alongside the view.",
+            tourCard: { slug: "dubai-jetski-to-burj-arab-atlantis-with-photos-and", title: "Dubai: Jetski to Burj Arab-Atlantis with Photos and Videos", description: "A jet ski ride to Burj Al Arab and Atlantis with photos and videos.", price: "From $39", duration: "30 minutes", image: "https://images.asiabylocals.com/asiabylocals/tours/uae-978469/img0/1600.webp" },
+          },
+          { title: "Practical Tips", content: "If you're doing the waterpark, budget the whole day there to get full value given the price. If you just want photos of the resort's iconic architecture, a speedboat or jet ski tour is far cheaper than entry." },
+        ],
+        faqs: [
+          { q: "What is the best way to experience Atlantis in Dubai?", a: "The Aquaventure waterpark pass suits most visitors for a full day of activity; the aquarium is a cheaper indoor alternative, and a speedboat or jet ski tour gets you the view without resort entry." },
+          { q: "Can I see Atlantis without paying for the waterpark or aquarium?", a: "Yes, speedboat and jet ski tours pass by Atlantis and the Palm from the water, giving the iconic view and photos at a much lower price." },
+          { q: "Is Atlantis Aquaventure good for families?", a: "Yes, it's one of the region's largest water parks with a range of slides and a private beach, suited to a wide range of ages." },
+        ],
+      };
+
     case "is-atlantis-aquaventure-worth-it-dubai":
       return {
         title: "Is Atlantis Aquaventure Worth It in Dubai?",
