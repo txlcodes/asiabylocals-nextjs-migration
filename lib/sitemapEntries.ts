@@ -2604,7 +2604,7 @@ async function buildAllEntries(): Promise<MetadataRoute.Sitemap> {
 
   const mirissaInfoPages = [
     'mirissa-guide',
-    'best-turtle-snorkeling-tour-mirissa', 'is-scuba-diving-worth-it-mirissa',
+    'best-turtle-snorkeling-tour-mirissa', 'best-whale-watching-tour-mirissa', 'is-scuba-diving-worth-it-mirissa',
     'is-mangrove-kayaking-worth-it-mirissa', 'is-sinharaja-rainforest-trek-worth-it-mirissa',
     'is-sri-lankan-cooking-class-worth-it-mirissa', 'is-deep-sea-fishing-worth-it-mirissa',
     'is-snake-conservation-farm-tour-worth-it-mirissa', 'is-crocodile-watching-worth-it-mirissa',

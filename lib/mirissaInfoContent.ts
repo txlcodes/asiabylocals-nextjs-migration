@@ -306,6 +306,42 @@ export function getMirissaInfoContent(slug: string): CityInfoData | null {
         ],
       };
 
+    case "best-whale-watching-tour-mirissa":
+      return {
+        title: "Which Is the Best Whale Watching Tour in Mirissa?",
+        seoTitle: "Best Whale Watching Tour Mirissa 2026: Honest Comparison",
+        description: "A cheap cruise with breakfast, a whale-and-dolphin version, a luxury super grade cruiser, or a combo with turtle snorkeling: an honest comparison of Mirissa whale watching tours.",
+        heroImage: "https://images.asiabylocals.com/asiabylocals/tours/sl-1484220/img0/1600.webp",
+        sections: [
+          {
+            title: "The Short Answer",
+            content: "For most travelers the best whale watching tour is the standard cruise with breakfast and hotel pickup, since it covers the full morning outing, Mirissa is genuinely one of the world's best places to spot blue whales, at a low price without extra add-ons.",
+            tourCard: { slug: "mirissa-whale-watching-cruise-with-breakfast", title: "Mirissa: Whale Watching Cruise with Breakfast & Hotel Pickup", description: "A standard whale watching cruise with breakfast and hotel pickup.", price: "From $26", duration: "4 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/sl-1484220/img0/1600.webp" },
+          },
+          {
+            title: "If you want dolphins included too",
+            content: "This version adds dolphin watching alongside the whale search, worth it for travelers who want a broader marine wildlife outing rather than focusing on whales alone.",
+            tourCard: { slug: "mirissa-whale-dolphin-watching-boat-trip-breakfast", title: "Mirissa Whale and Dolphin Watching Boat Trip with Breakfast", description: "A combined whale and dolphin watching boat trip with breakfast.", price: "From $32", duration: "4 hours", image: "https://res.cloudinary.com/dx2fxyaft/image/upload/v1788369139/asiabylocals/tours/mirissa-whale-dolphin-watching-cruise-with-geeth-s-crew/img0.jpg" },
+          },
+          {
+            title: "If you want a luxury boat",
+            content: "This version runs on a luxury super grade cruiser, worth it for travelers who want more comfort for the potentially long hours at sea that whale watching involves.",
+            tourCard: { slug: "mirissa-whale-dolphin-watching-luxury-super-grade", title: "Mirissa Whale & Dolphin Watching Luxury Super Grade Cruiser", description: "A luxury super grade cruiser for whale and dolphin watching.", price: "From $107", duration: "3 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/sl-1059404/img0/1600.webp" },
+          },
+          {
+            title: "If you want snorkeling with turtles added",
+            content: "This version combines the whale search with a turtle snorkeling stop, worth it for travelers who want to extend the morning into a fuller marine wildlife day.",
+            tourCard: { slug: "mirissa-whale-watching-snorkeling-with-turtles", title: "Mirissa Whale Watching & Snorkeling with Turtles Combo Tour", description: "A combo tour with whale watching and turtle snorkeling.", price: "From $112", duration: "5 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/sl-1241945/img0/1600.webp" },
+          },
+          { title: "Practical Tips", content: "Take seasickness precautions in advance if you're prone to it; the open ocean swells can be significant even on calm days. The whale watching season runs roughly November to April, so check that your travel dates fall within it before booking." },
+        ],
+        faqs: [
+          { q: "What is the best whale watching tour in Mirissa?", a: "A standard cruise with breakfast suits most visitors; add dolphins, luxury comfort, or turtle snorkeling depending on your priorities." },
+          { q: "When is the best time for whale watching in Mirissa?", a: "Roughly November to April; outside that window sightings are far less reliable." },
+          { q: "Can I see dolphins on a Mirissa whale watching tour?", a: "Yes, several versions combine whale and dolphin watching in the same trip." },
+        ],
+      };
+
     case "is-whale-watching-tour-worth-it-mirissa":
       return {
         title: "Is the Mirissa Whale Watching Boat Tour Worth It?",
