@@ -1646,6 +1646,45 @@ export function getSiemReapInfoContent(slug: string): CityInfoData | null {
                 },
             };
 
+        case "best-quad-bike-tour-siem-reap":
+            return {
+                title: "Which Is the Best Quad Bike Tour in Siem Reap?",
+                seoTitle: "Best Quad Bike Tour Siem Reap 2026",
+                description: "A standard countryside quad bike tour, a sunset version with water, a guided tour with snack, or a Khmer village combo with ATV: an honest comparison of Siem Reap quad bike tours.",
+                heroImage: "https://images.asiabylocals.com/asiabylocals/tours/siem-reap-quad-bike-countryside-tour-siem-reap/img0/1600.webp",
+                sections: [
+                    {
+                        title: "The Short Answer",
+                        content: "For most travelers the best quad bike tour is a standard countryside tour, since it covers rural villages and rice fields away from the temple circuit at a reasonable price.",
+                        tourCard: { slug: "siem-reap-quad-bike-countryside-tour", title: "Siem Reap Quad Bike Countryside Tour", description: "A standard countryside quad bike tour in Siem Reap.", price: "From $43", duration: "Flexible", image: "https://images.asiabylocals.com/asiabylocals/tours/siem-reap-quad-bike-countryside-tour-siem-reap/img0/1600.webp" }
+                    },
+                    {
+                        title: "If you want it at sunset",
+                        content: "This version is timed for sunset with water included, worth it for travelers who want better light and a refreshment built into the ride.",
+                        tourCard: { slug: "sunset-quad-bike-tour-with-guide-and-water", title: "Sunset Quad Bike Tour with Guide and Water", description: "A sunset quad bike tour with a guide and water.", price: "From $52", duration: "2 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/sunset-quad-bike-tour-with-guide-and-water/img0/1600.webp" }
+                    },
+                    {
+                        title: "If you want a snack included",
+                        content: "This guided version adds a snack to the sunset ride, worth it for travelers who want a bit more included for a similar price.",
+                        tourCard: { slug: "guided-quad-bike-tour-with-sunset-and-snack-in", title: "Guided Quad Bike Tour with Sunset and Snack", description: "A guided sunset quad bike tour with a snack included.", price: "From $64", duration: "3 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/guided-quad-bike-tour-with-sunset-and-snack-in-siem-reap/img0/1600.webp" }
+                    },
+                    {
+                        title: "If you want a Khmer village visit with ATV",
+                        content: "This version combines a quad bike and ATV ride with a stop at a Khmer village, worth it for travelers who want more local culture built into the ride.",
+                        tourCard: { slug: "countryside-khmer-village-tour-by-quad-bike-and-at", title: "Countryside Khmer Village Tour by Quad Bike and ATV", description: "A countryside tour combining quad bike and ATV riding with a Khmer village visit.", price: "From $72", duration: "1 hour", image: "https://images.asiabylocals.com/asiabylocals/tours/countryside-khmer-village-tour-by-quad-bike-and-atv/img0/1600.webp" }
+                    },
+                    {
+                        title: "Practical Tips",
+                        content: "Expect dusty, bumpy rural roads, so wear clothes you don't mind getting dirty. Sunset rides are the most popular timing for photos, so book ahead during peak season."
+                    }
+                ],
+                faqs: [
+                    { q: "What is the best quad bike tour in Siem Reap?", a: "A standard countryside tour suits most visitors; go sunset for better light, or add a village visit for more local culture." },
+                    { q: "Do I need experience to ride a quad bike in Siem Reap?", a: "No, guides provide basic instruction before setting off and no prior experience is needed." },
+                    { q: "Will I get dusty on a Siem Reap quad bike tour?", a: "Yes, the rural roads are dusty and bumpy, so wear clothes you don't mind getting dirty." }
+                ],
+            };
+
         case "best-cooking-class-siem-reap":
             return {
                 title: "Which Is the Best Cooking Class in Siem Reap?",
