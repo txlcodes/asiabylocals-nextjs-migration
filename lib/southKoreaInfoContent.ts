@@ -1859,6 +1859,42 @@ export function getSouthKoreaInfoContent(slug: string): CityInfoData | null {
         ],
       };
 
+    case "best-han-river-tour-seoul":
+      return {
+        title: "Which Is the Best Han River Experience in Seoul?",
+        seoTitle: "Best Han River Tour Seoul 2026",
+        description: "A budget riverside picnic with food delivery, a highlights bike tour, a sunset picnic with a night walk, or a night cruise past the 63 Building: an honest comparison of Han River experiences in Seoul.",
+        heroImage: "https://images.asiabylocals.com/asiabylocals/tours/seoul-han-river-picnic-with-premium-gear-and-food/img0/1600.webp",
+        sections: [
+          {
+            title: "The Short Answer",
+            content: "For most travelers the best Han River experience is a riverside picnic with premium gear and food delivery, since it covers the classic Seoul pastime of relaxing by the river at an affordable price without arranging your own supplies.",
+            tourCard: { slug: "seoul-han-river-picnic-with-premium-gear-and-food", title: "Seoul: Han River Picnic with Premium Gear and Food Delivery", description: "A Han River picnic with premium gear and food delivery included.", price: "From $65", duration: "3 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/seoul-han-river-picnic-with-premium-gear-and-food/img0/1600.webp" },
+          },
+          {
+            title: "If you want to see more of the riverside",
+            content: "This version is a highlights bike tour along the Han River, worth it for travelers who want to cover more ground and see multiple riverside parks rather than staying in one picnic spot.",
+            tourCard: { slug: "seoul-highlights-bike-tour-along-the-han-river", title: "Seoul: Highlights Bike Tour along the Han River", description: "A bike tour covering the highlights along Seoul's Han River.", price: "From $73", duration: "3 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/seoul-highlights-bike-tour-along-the-han-river/img0/1600.webp" },
+          },
+          {
+            title: "If you want it at sunset with a walk",
+            content: "This version times the picnic for sunset and adds a night walk afterward, worth it for travelers who want the golden-hour light over the river followed by Seoul's evening atmosphere on foot.",
+            tourCard: { slug: "seoul-han-river-sunset-picnic-with-food-and-night", title: "Seoul: Han River Sunset Picnic with Food and Night Walk", description: "A sunset Han River picnic with food and a night walk included.", price: "From $91", duration: "2.5 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/seoul-han-river-sunset-picnic-with-food-and-night/img0/1600.webp" },
+          },
+          {
+            title: "If you want to see the city from the water",
+            content: "This version is a night cruise along the Han River passing the 63 Building, worth it for travelers who want the skyline view from the water combined with a Gwangjang Market stop.",
+            tourCard: { slug: "seoul-han-river-night-cruise-63-building", title: "Seoul Han River Night Cruise: 63 Building & Gwangjang Market", description: "A night cruise along the Han River passing the 63 Building, with a Gwangjang Market stop.", price: "From $77", duration: "5 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/seoul-han-river-night-cruise-63-building/img0/1600.webp" },
+          },
+          { title: "Practical Tips", content: "Riverside picnicking is a genuine local pastime in Seoul, not just a tourist activity, so expect company from locals doing the same thing on a nice evening, especially on weekends in warmer months. Convenience stores along the riverside parks sell cheap instant ramyeon and other snacks if you want to supplement whatever your tour provides." },
+        ],
+        faqs: [
+          { q: "What is the best Han River experience in Seoul?", a: "A riverside picnic with premium gear and food delivery suits most visitors at an affordable price; a bike tour covers more ground, and a night cruise gives the best skyline views." },
+          { q: "Is Han River picnicking a tourist activity or a local one?", a: "It's a genuine local pastime, so expect plenty of company from Seoul residents doing the same thing, especially on weekend evenings in warmer months." },
+          { q: "What is the 63 Building near the Han River?", a: "A skyscraper visible from night cruises along the river, one of Seoul's recognizable skyline landmarks." },
+        ],
+      };
+
     case "best-gamcheon-village-tour-busan":
       return {
         title: "Which Is the Best Gamcheon Culture Village Tour in Busan?",
