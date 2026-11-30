@@ -690,6 +690,26 @@ export function getChiangMaiInfoContent(slug: string): CityInfoData | null {
                 ] },
             };
 
+        case "best-chiang-rai-day-trip-chiang-mai":
+            return {
+                title: "Which Is the Best Chiang Rai Day Trip from Chiang Mai?",
+                seoTitle: "Best Chiang Rai Day Trip from Chiang Mai 2026",
+                description: "A budget White, Blue and Red Temple tour with a Karen tribe stop, a highlights-in-one-day version, a Long Neck Village combo, or a full Golden Triangle day: an honest comparison of Chiang Rai day trips from Chiang Mai.",
+                heroImage: "https://images.asiabylocals.com/asiabylocals/tours/wat-rong-khun-white-temple-spiritual-tour/img0/1600.webp",
+                sections: [
+                    { title: "The Short Answer", content: "For most travelers the best Chiang Rai day trip covers the White, Blue and Red Temples with a Karen tribe stop, since this combo hits Chiang Rai's three most photographed temples at the lowest price among the real options.", tourCard: { slug: "wat-rong-khun-white-temple-spiritual-tour", title: "Chiang Mai: Chiang Rai White, Blue & Red Temple & Karen Tribe", description: "A day trip from Chiang Mai covering Chiang Rai's White, Blue, and Red Temples with a Karen tribe stop.", price: "From $40", duration: "12 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/wat-rong-khun-white-temple-spiritual-tour/img0/1600.webp" } },
+                    { title: "If you want a broader overview", content: "This version is framed as a general highlights day rather than a temple-only circuit, worth it for travelers who want a wider taste of Chiang Rai beyond just the three main temples.", tourCard: { slug: "chiang-rai-highlights-in-one-day", title: "Chiang Rai Highlights in One Day", description: "A one-day tour covering Chiang Rai's general highlights from Chiang Mai.", price: "From $58", duration: "Full day", image: "https://images.asiabylocals.com/asiabylocals/tours/chiang-rai-highlights-in-one-day/img0/1600.webp" } },
+                    { title: "If you want the Long Neck Village added", content: "This version pairs the temples with a visit to a Long Neck Village, worth it for travelers who want a hill tribe cultural stop alongside the temple sightseeing.", tourCard: { slug: "chiang-rai-temples-and-long-neck-village-tour", title: "Chiang Rai Temples and Long Neck Village Tour", description: "A day trip combining Chiang Rai's temples with a Long Neck Village visit.", price: "From $67", duration: "13 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/chiang-rai-temples-and-long-neck-village-tour/img0/1600.webp" } },
+                    { title: "If you want the Golden Triangle too", content: "This version adds the Golden Triangle, where Thailand, Laos, and Myanmar meet, to the temple sightseeing, worth it for travelers who want to cover Chiang Rai's border-region landmark in the same long day.", tourCard: { slug: "chiang-rai-temples-and-golden-triangle-tour", title: "Chiang Rai Temples and Golden Triangle Tour", description: "A day trip combining Chiang Rai's temples with the Golden Triangle.", price: "From $97", duration: "Full day", image: "https://images.asiabylocals.com/asiabylocals/tours/chiang-rai-temples-and-golden-triangle-tour/img0/1600.webp" } },
+                    { title: "Practical Tips", content: "Chiang Rai is roughly 3 hours from Chiang Mai each way, so every version of this trip runs as a genuine full day on the road rather than a short half-day outing. Wat Rong Khun, the White Temple, is still an active, unfinished art project by its creator, so expect ongoing construction and new details on repeat visits." }
+                ],
+                faqs: [
+                    { q: "What is the best Chiang Rai day trip from Chiang Mai?", a: "A White, Blue and Red Temple tour with a Karen tribe stop suits most visitors at the lowest price; add a Long Neck Village or the Golden Triangle for more cultural and historical depth." },
+                    { q: "How far is Chiang Rai from Chiang Mai?", a: "Roughly 3 hours each way by road, making every Chiang Rai day trip a genuine full day." },
+                    { q: "Is the White Temple in Chiang Rai finished?", a: "No, it's still an active, unfinished art project by its creator, so the details continue to change over time." }
+                ],
+            };
+
         case "best-elephant-sanctuary-chiang-mai":
             return {
                 title: "Which Is the Best Elephant Sanctuary in Chiang Mai?",

@@ -1911,7 +1911,7 @@ async function buildAllEntries(): Promise<MetadataRoute.Sitemap> {
     'chiang-mai-elephant-sanctuary-guide',
     'best-tours-in-chiang-mai', 'should-i-book-chiang-mai-tour-direct-or-through-app',
     'how-much-should-a-private-tour-guide-cost-in-chiang-mai',
-    'best-doi-inthanon-tour-chiang-mai', 'best-doi-suthep-tour-chiang-mai', 'best-sticky-waterfall-tour-chiang-mai', 'best-zipline-tour-chiang-mai', 'best-elephant-sanctuary-chiang-mai', 'is-white-water-rafting-worth-it-chiang-mai',
+    'best-doi-inthanon-tour-chiang-mai', 'best-doi-suthep-tour-chiang-mai', 'best-sticky-waterfall-tour-chiang-mai', 'best-chiang-rai-day-trip-chiang-mai', 'best-zipline-tour-chiang-mai', 'best-elephant-sanctuary-chiang-mai', 'is-white-water-rafting-worth-it-chiang-mai',
     'is-muay-thai-training-worth-it-chiang-mai', 'is-night-tuk-tuk-food-tour-worth-it-chiang-mai',
     'is-doi-suthep-temple-tour-worth-it-chiang-mai', 'is-doi-inthanon-national-park-worth-it-chiang-mai',
     'is-elephant-jungle-sanctuary-worth-it-chiang-mai', 'is-atv-rafting-waterfall-combo-worth-it-chiang-mai',
