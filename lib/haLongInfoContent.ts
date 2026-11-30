@@ -260,6 +260,42 @@ export function getHaLongInfoContent(slug: string): CityInfoData | null {
         ],
       };
 
+    case "best-bai-tu-long-bay-tour":
+      return {
+        title: "Which Is the Best Bai Tu Long Bay Cruise?",
+        seoTitle: "Best Bai Tu Long Bay Cruise 2026: Honest Comparison",
+        description: "A budget day cruise with kayaking and lunch, a flexible 1-or-2-day combo with Ha Long, a peaceful 2-day luxury cruise, or a 5-star overnight: an honest comparison of Bai Tu Long Bay cruises.",
+        heroImage: "https://images.asiabylocals.com/asiabylocals/tours/ha-long-and-bai-tu-long-bay-cruise-with-kayaking-and-buffet-lunch-by-local-operator/img0/1600.webp",
+        sections: [
+          {
+            title: "The Short Answer",
+            content: "For most travelers the best Bai Tu Long Bay cruise is a day trip combining it with Ha Long Bay, kayaking, and a buffet lunch, since it covers the quieter bay's scenery alongside the more famous one at the lowest price among the real options.",
+            tourCard: { slug: "ha-long-and-bai-tu-long-bay-cruise-with-kayaking-and-buffet-lunch-by-local-operator", title: "Ha Long and Bai Tu Long Bay Cruise with Kayaking and Buffet Lunch", description: "A day cruise combining Ha Long and Bai Tu Long Bay with kayaking and lunch.", price: "From $55", duration: "5 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/ha-long-and-bai-tu-long-bay-cruise-with-kayaking-and-buffet-lunch-by-local-operator/img0/1600.webp" },
+          },
+          {
+            title: "If you want flexible length",
+            content: "This version lets you choose a 1-or-2-day cruise covering both Ha Long and Bai Tu Long Bay, worth it for travelers who want to decide the trip length without committing upfront.",
+            tourCard: { slug: "ha-long-and-bai-tu-long-bay-1-or-2-day-cruise", title: "Ha Long and Bai Tu Long Bay 1 or 2-Day Cruise", description: "A flexible 1-or-2-day cruise covering Ha Long and Bai Tu Long Bay.", price: "From $70", duration: "1-2 days", image: "https://images.asiabylocals.com/asiabylocals/tours/ha-long-and-bai-tu-long-bay-1-or-2-day-cruise/img0/1600.webp" },
+          },
+          {
+            title: "If you want it peaceful and overnight",
+            content: "This version is a 2-day-1-night cruise marketed specifically on Bai Tu Long's calmer, less-crowded waters compared to the main Ha Long Bay, worth it for travelers who want a genuinely quieter overnight experience.",
+            tourCard: { slug: "2-day-1-night-peaceful-in-bai-tu-long-bay-with-luxury-cruise-in-ha-long", title: "2-Day 1-Night Peaceful in Bai Tu Long Bay with Luxury Cruise", description: "A peaceful 2-day-1-night luxury cruise focused on Bai Tu Long Bay.", price: "From $216", duration: "2 days", image: "https://images.asiabylocals.com/asiabylocals/tours/2-day-1-night-peaceful-in-bai-tu-long-bay-with-luxury-cruise-in-ha-long/img0/1600.webp" },
+          },
+          {
+            title: "If you want a 5-star overnight",
+            content: "This version runs as a 2-day 5-star cruise covering both Halong and Bai Tu Long Bay, worth it for travelers who want a more premium onboard experience across both bays.",
+            tourCard: { slug: "2-day-halong-and-bai-tu-long-bay-5-star-cruise", title: "2-Day Halong and Bai Tu Long Bay 5-Star Cruise", description: "A 2-day 5-star cruise covering Halong and Bai Tu Long Bay.", price: "From $228", duration: "2 days", image: "https://images.asiabylocals.com/asiabylocals/tours/2-day-halong-and-bai-tu-long-bay-5-star-cruise/img0/1600.webp" },
+          },
+          { title: "Practical Tips", content: "Bai Tu Long Bay sits adjacent to Ha Long Bay but sees far fewer tour boats, so it's the better choice if crowding at the main bay's famous viewpoints bothers you. Most cruises here combine both bays rather than visiting Bai Tu Long exclusively, since the longer multi-day itineraries naturally cover ground in both directions." },
+        ],
+        faqs: [
+          { q: "What is the best Bai Tu Long Bay cruise?", a: "A day cruise combining it with Ha Long Bay, kayaking, and lunch suits most visitors at the lowest price; go for a peaceful overnight cruise if you specifically want Bai Tu Long's quieter waters." },
+          { q: "Is Bai Tu Long Bay less crowded than Ha Long Bay?", a: "Yes, it sees far fewer tour boats than the main Ha Long Bay, making it the better choice for travelers who want to avoid crowds at famous viewpoints." },
+          { q: "Can I visit Bai Tu Long Bay without Ha Long Bay?", a: "Most cruises combine both bays rather than visiting Bai Tu Long exclusively, especially on longer multi-day itineraries." },
+        ],
+      };
+
     case "lan-ha-bay-and-cat-ba-guide":
       return {
         title: "Lan Ha Bay and Cat Ba: The Quieter Ha Long, the Cruises That Go There, Kayaking, and How to Reach the Island",
