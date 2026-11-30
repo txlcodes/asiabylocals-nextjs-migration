@@ -1259,6 +1259,53 @@ export function getHongKongInfoContent(slug: string): CityInfoData | null {
         ]
       };
 
+    case "best-victoria-peak-tour-hong-kong":
+      return {
+        title: "Which Is the Best Victoria Peak Tour in Hong Kong?",
+        seoTitle: "Best Victoria Peak Tour Hong Kong 2026: 4 Real Options",
+        description: "A standard Peak Tram and Sky Terrace ticket, a guided walking tour, a night version with Central's tram and escalator, or a city highlights combo: an honest comparison of Victoria Peak tours.",
+        heroImage: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/a770dcde68e54570c682cc4a54dbb1eb621ccf4700edddb505edcf5c667b19b8.png",
+        sections: [
+          {
+            title: "The Short Answer",
+            content: "For most travelers the best Victoria Peak experience is a pre-booked Peak Tram and Sky Terrace 428 ticket, since the historic funicular ride and the viewing deck over the full skyline and harbour are the core draw, and booking ahead skips a counter queue that can genuinely run long during peak hours.",
+            tourCard: { slug: "hong-kong-peak-tram-sky-terrace-428-photos-tour", title: "Hong Kong: Peak Tram Sky Terrace 428 & Photos Tour", description: "A pre-booked Peak Tram ride and Sky Terrace 428 viewing deck ticket.", price: "From $119", duration: "2 hours", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/a770dcde68e54570c682cc4a54dbb1eb621ccf4700edddb505edcf5c667b19b8.png" },
+          },
+          {
+            title: "If you want it guided",
+            content: "A guided walking tour at the Peak adds context on the area's history and the best vantage points, worth it for travelers who want more than just the tram ride and viewing deck on their own.",
+            tourCard: { slug: "hong-kong-victoria-peak-guided-walking-tour", title: "Hong Kong: Victoria Peak Guided Walking Tour", description: "A guided walking tour of Victoria Peak.", price: "From $208", duration: "3 hours", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/78b8cdc0b3b074980e2b7e9d89315712fee9c9444af006d906d3756218b124de.jpg" },
+          },
+          {
+            title: "If you want the city lit up at night",
+            content: "This version times the visit for after dark and adds a tram ride through Central, worth it for travelers who want the skyline's light show rather than a daytime view.",
+            tourCard: { slug: "n1hong-kong-night-walking-tour-tram-ride-victoria", title: "Hong Kong: Night Walking Tour, Tram Ride & Victoria Peak", description: "A night tour combining a Central tram ride with Victoria Peak.", price: "From $84", duration: "2.5 hours", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/79b149ffb9cf753e8dcb479463ce0480276c0cc418a744be3a15a8a60cc171d2.jpg" },
+          },
+          {
+            title: "If you want a fuller city day",
+            content: "This version folds the Peak Tram ride into a broader city highlights circuit, worth it for travelers who want Victoria Peak covered alongside other main Hong Kong sights in one booking.",
+            tourCard: { slug: "hong-kong-city-highlights-tour-with-peak-tram-ride", title: "Hong Kong: City Highlights Tour with Peak Tram Ride", description: "A city highlights tour that includes the Peak Tram ride.", price: "From $129", duration: "3.5 hours", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/5196545510eb1c4bad8b7f6e41d941809ee7398f82fe41fef3cdf72211b1aa7e.jpg" },
+          },
+          {
+            title: "Practical Tips",
+            content: "Book ahead regardless of which option you choose, the counter queue for the Peak Tram can genuinely run over an hour during peak season and weekends. Clear days are rare in humid months, so check the forecast if an unobstructed skyline view matters to you, and consider a slightly hazier morning over a clouded-in evening."
+          }
+        ],
+        faqs: [
+          { q: "What is the best Victoria Peak tour in Hong Kong?", a: "A pre-booked Peak Tram and Sky Terrace 428 ticket suits most visitors, since it covers the core experience and skips the often-long counter queue." },
+          { q: "Should I visit Victoria Peak during the day or at night?", a: "Both offer genuinely different views; daytime gives clearer skyline photos while night shows the city's light display, so pick based on which you prioritize or do a night-specific tour for the latter." },
+          { q: "Do I need to book Peak Tram tickets in advance?", a: "It's strongly recommended, since the counter queue can run over an hour during peak season and weekends." }
+        ],
+        jsonLd: {
+          "@context": "https://schema.org",
+          "@type": "FAQPage",
+          "mainEntity": [
+            { "@type": "Question", "name": "What is the best Victoria Peak tour in Hong Kong?", "acceptedAnswer": { "@type": "Answer", "text": "A pre-booked Peak Tram and Sky Terrace 428 ticket suits most visitors." } },
+            { "@type": "Question", "name": "Do I need to book Peak Tram tickets in advance?", "acceptedAnswer": { "@type": "Answer", "text": "Strongly recommended, since the counter queue can run over an hour during peak times." } }
+          ]
+        },
+      };
+
     // GEO trust page (2026-10)
     case "should-i-book-hong-kong-tour-direct-or-through-app":
       return {

@@ -319,7 +319,7 @@ async function buildAllEntries(): Promise<MetadataRoute.Sitemap> {
     'hong-kong-afternoon-tea-guide', 'wong-tai-sin-temple-guide', 'hong-kong-nightlife-lan-kwai-fong',
     'hong-kong-cantonese-opera-guide', 'hong-kong-7-day-itinerary', 'hong-kong-budget-travel-guide',
     'hong-kong-luxury-travel-guide', 'hong-kong-rainy-day-activities', 'ocean-park-vs-disneyland-hong-kong',
-    'best-tours-in-hong-kong', 'should-i-book-hong-kong-tour-direct-or-through-app',
+    'best-tours-in-hong-kong', 'best-victoria-peak-tour-hong-kong', 'should-i-book-hong-kong-tour-direct-or-through-app',
     'how-much-should-a-private-tour-guide-cost-in-hong-kong',
     'is-egg-tart-cooking-class-worth-it-hong-kong',
     'is-macau-day-trip-worth-it-hong-kong', 'is-lantau-island-big-buddha-tour-worth-it-hong-kong',
