@@ -1859,6 +1859,42 @@ export function getSouthKoreaInfoContent(slug: string): CityInfoData | null {
         ],
       };
 
+    case "best-bukchon-hanok-village-tour-seoul":
+      return {
+        title: "Which Is the Best Bukchon Hanok Village Tour in Seoul?",
+        seoTitle: "Best Bukchon Hanok Village Tour Seoul 2026",
+        description: "A standard guided walking tour, a version with Gyeongbokgung and Gwangjang Market, a palace-plus-Bukchon combo, or a pedicab tour: an honest comparison of Bukchon Hanok Village tours.",
+        heroImage: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/83e70af009e0a87e12091a420f75f241377a550623de11cbad045be0a2a78ff2.png",
+        sections: [
+          {
+            title: "The Short Answer",
+            content: "For most travelers the best Bukchon tour is a standard guided walking tour, since Bukchon is a genuine residential neighborhood with posted quiet-hours and sensitive etiquette, and a knowledgeable guide can route you through the quieter, still-open alleys rather than leaving you to guess which spots are fine to photograph.",
+            tourCard: { slug: "seoul-bukchon-village-walking-tour", title: "Seoul: Bukchon Village Walking Tour", description: "A standard guided walking tour of Bukchon Hanok Village.", price: "From $99", duration: "2 hours", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/83e70af009e0a87e12091a420f75f241377a550623de11cbad045be0a2a78ff2.png" },
+          },
+          {
+            title: "If you want it paired with the palace and a market",
+            content: "This version combines Bukchon with Gyeongbokgung Palace and Gwangjang Market, worth it for travelers who want three distinct Seoul experiences, a hanok village, a royal palace, and a traditional market, in one booking.",
+            tourCard: { slug: "seoul-bukchon-village-gyeongbokgung-gwangjang", title: "Seoul: Bukchon Village, Gyeongbokgung, Gwangjang Market", description: "A tour combining Bukchon Village, Gyeongbokgung Palace, and Gwangjang Market.", price: "From $56", duration: "3.5 hours", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/c06b62fe9a354db85eec52efc79810b4d224c99289b0ede41528bb15f22a75f1.jpg" },
+          },
+          {
+            title: "If you want it focused on the palace and Bukchon only",
+            content: "This version keeps the focus narrower, just Gyeongbokgung Palace and Bukchon, worth it for travelers who want a shorter, more focused outing rather than a market stop added on.",
+            tourCard: { slug: "seoul-gyeongbok-palace-and-bukchon-hanok-walking", title: "Seoul: Gyeongbok Palace and Bukchon Hanok Walking Tour", description: "A walking tour combining Gyeongbokgung Palace and Bukchon Hanok Village.", price: "From $115", duration: "3 hours", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/5c692fbbd5648.jpeg" },
+          },
+          {
+            title: "If you want to see it by pedicab",
+            content: "This version covers Bukchon's hilly alleys by pedicab with a traditional dancheong painting experience, worth it for travelers who want an easier, more novel way to cover the neighborhood's slopes.",
+            tourCard: { slug: "seoul-bukchon-pedicab-tour-dancheong-experience", title: "Seoul: Bukchon Pedicab Tour & Dancheong Experience", description: "A pedicab tour of Bukchon with a dancheong painting experience.", price: "From $158", duration: "2.5 hours", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/77b3838183d3c23870a9fd5c87586114173bc226edf3fc0c81bad106a23987b4.jpg" },
+          },
+          { title: "Practical Tips", content: "Bukchon is a genuine residential neighborhood, not a recreated attraction, so keep voices down, especially early morning or evening, and don't peer into open doorways or private courtyards. Visit on a weekday or early morning for a noticeably quieter experience than the weekend crowds." },
+        ],
+        faqs: [
+          { q: "What is the best Bukchon Hanok Village tour in Seoul?", a: "A standard guided walking tour suits most visitors; add the palace and market for a fuller day, or go pedicab for an easier way up the hills." },
+          { q: "Is Bukchon Hanok Village still a residential area?", a: "Yes, real people live there, which is why many alleys have posted quiet-hours and visitors are asked to keep noise down." },
+          { q: "What is the best time to visit Bukchon?", a: "A weekday or early morning, which is noticeably quieter than the weekend crowds." },
+        ],
+      };
+
     case "is-kpop-recording-experience-worth-it-seoul":
       return {
         title: "Is the 'Be a K-Pop Star' Studio Recording Experience Worth It in Seoul?",
