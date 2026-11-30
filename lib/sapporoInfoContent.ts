@@ -1198,6 +1198,53 @@ export function getSapporoInfoContent(slug: string): CityInfoData | null {
         ],
       };
 
+    case "best-otaru-day-trip-sapporo":
+      return {
+        title: "Which Is the Best Otaru Day Trip from Sapporo?",
+        seoTitle: "Best Otaru Day Trip Sapporo 2026: 4 Real Options",
+        description: "A budget combo with the Hill of the Buddha, a distillery and coastal drive, a licensed guided day, or a fully private trip: an honest comparison of Otaru day trips from Sapporo.",
+        heroImage: "https://images.asiabylocals.com/asiabylocals/tours/hill-of-the-buddha-and-otaru-mount-tengu-day-trip/img0/1600.webp",
+        sections: [
+          {
+            title: "The Short Answer",
+            content: "For most travelers the best Otaru day trip pairs the historic canal town with the Hill of the Buddha and Mount Tengu, since Otaru's glass-lined canal and warehouse district are the main draw and a combo stop makes efficient use of the day beyond just the canal walk.",
+            tourCard: { slug: "hill-of-the-buddha-and-otaru-mount-tengu-day-trip", title: "Hill of the Buddha and Otaru, Mount Tengu Day Trip", description: "A day trip combining the Hill of the Buddha with Otaru's canal and Mount Tengu.", price: "From $74", duration: "9 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/hill-of-the-buddha-and-otaru-mount-tengu-day-trip/img0/1600.webp" },
+          },
+          {
+            title: "If you want a whisky distillery added",
+            content: "This version pairs Otaru with the Yoichi whisky distillery and the dramatic Cape Kamui coastline, worth it for travelers who want a scenic coastal drive and a distillery visit alongside the canal town.",
+            tourCard: { slug: "otaru-yoichi-distillery-and-cape-kamui-shakotan-day-trip-sapporo", title: "Otaru, Yoichi Distillery and Cape Kamui (Shakotan) Day Trip", description: "A day trip combining Otaru with the Yoichi whisky distillery and Cape Kamui.", price: "From $68", duration: "10 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/otaru-yoichi-distillery-and-cape-kamui-shakotan-day-trip-sapporo/img0/1600.webp" },
+          },
+          {
+            title: "If you want a dedicated licensed guide",
+            content: "A focused day trip to Otaru alone with a licensed guide, worth it for travelers who want the canal town properly explained without other stops competing for time.",
+            tourCard: { slug: "otaru-day-trip-from-sapporo-in-1-day-with-licensed-guide-by-local-operator", title: "Otaru Day Trip from Sapporo in 1 Day with Licensed Guide", description: "A focused day trip to Otaru with a licensed guide.", price: "From $450", duration: "7 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/otaru-day-trip-from-sapporo-in-1-day-with-licensed-guide-by-local-operator/img0/1600.webp" },
+          },
+          {
+            title: "If you want it fully private",
+            content: "A private day trip gives you your own vehicle and pace rather than a shared group's schedule, worth it for travelers who want full flexibility over timing in Otaru.",
+            tourCard: { slug: "private-day-trip-to-otaru", title: "Private Day Trip to Otaru", description: "A fully private day trip to Otaru from Sapporo.", price: "From $510", duration: "6 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/private-day-trip-to-otaru/img0/1600.webp" },
+          },
+          {
+            title: "Practical Tips",
+            content: "Otaru's canal is especially atmospheric in the evening when the gas lamps along the waterway are lit, so a late-afternoon arrival timed into dusk gives the best photos. The famous Kitaichi Glass shops and music box museum in the old warehouse district are worth building in browsing time for, beyond just the canal walk itself."
+          }
+        ],
+        faqs: [
+          { q: "What is the best Otaru day trip from Sapporo?", a: "A combo with the Hill of the Buddha and Mount Tengu suits most visitors, pairing the canal town with other scenic stops in one day." },
+          { q: "What time is best to see Otaru's canal?", a: "Evening, when the gas lamps along the canal are lit, giving the most atmospheric photos." },
+          { q: "How far is Otaru from Sapporo?", a: "Close enough for a comfortable day trip, with most tours running 6 to 10 hours depending on how many additional stops are included." }
+        ],
+        jsonLd: {
+          "@context": "https://schema.org",
+          "@type": "FAQPage",
+          "mainEntity": [
+            { "@type": "Question", "name": "What is the best Otaru day trip from Sapporo?", "acceptedAnswer": { "@type": "Answer", "text": "A combo with the Hill of the Buddha and Mount Tengu suits most visitors." } },
+            { "@type": "Question", "name": "What time is best to see Otaru's canal?", "acceptedAnswer": { "@type": "Answer", "text": "Evening, when the gas lamps along the canal are lit." } }
+          ]
+        },
+      };
+
     case 'is-ice-fishing-worth-it-sapporo':
       return {
         title: "Is the Ice Fishing Tour Worth It near Sapporo?",

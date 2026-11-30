@@ -2213,7 +2213,7 @@ export const SAPPORO_INFO_SLUGS = [
   'sapporo-beer-chocolate-factories',
   'lake-toya-shikotsu-guide',
   'where-to-stay-in-sapporo',
-  'sapporo-with-kids', 'best-tours-in-sapporo', 'should-i-book-sapporo-tour-direct-or-through-app',
+  'sapporo-with-kids', 'best-tours-in-sapporo', 'best-otaru-day-trip-sapporo', 'should-i-book-sapporo-tour-direct-or-through-app',
   'how-much-should-a-private-tour-guide-cost-in-sapporo',
   'is-ramen-making-class-worth-it-sapporo',
   'is-ice-fishing-worth-it-sapporo', 'is-mount-moiwa-hike-worth-it-sapporo',
