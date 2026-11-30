@@ -1440,6 +1440,42 @@ export function getPhilippinesInfoContent(slug: string): CityInfoData | null {
         ],
       };
 
+    case "best-tagaytay-taal-volcano-tour-manila":
+      return {
+        title: "Which Is the Best Tagaytay and Taal Volcano Tour from Manila?",
+        seoTitle: "Best Tagaytay Taal Volcano Tour Manila 2026",
+        description: "A budget half-day countryside tour, a culture-and-nature full-day version, a snack-and-art-museum combo, or a Taal Volcano and hidden waterfalls tour: an honest comparison of Tagaytay and Taal Volcano tours from Manila.",
+        heroImage: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/6569a4c08c15996668cc2d80ef08d5530941f0599de690579630ceee96759e25.jpg",
+        sections: [
+          {
+            title: "The Short Answer",
+            content: "For most travelers the best Tagaytay tour is a half-day countryside trip, since Tagaytay's ridge sits close enough to Manila for an easy escape with sweeping views of Taal Volcano, an active volcano inside its own lake, without a multi-day commitment.",
+            tourCard: { slug: "from-manila-tagaytay-countryside-wonders-a-half", title: "From Manila: Tagaytay Countryside Wonders: A Half-Day Tour", description: "A half-day countryside tour of Tagaytay with Taal Volcano views.", price: "From $130", duration: "5 hours", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/6569a4c08c15996668cc2d80ef08d5530941f0599de690579630ceee96759e25.jpg" },
+          },
+          {
+            title: "If you want a fuller cultural day",
+            content: "This full-day version frames the trip around both culture and nature, worth it for travelers who want more context and stops beyond just the volcano viewpoint.",
+            tourCard: { slug: "manila-tagaytay-explore-culture-nature-in-one-day", title: "Manila-Tagaytay: Explore Culture & Nature in One Day", description: "A full-day Tagaytay tour combining culture and nature.", price: "From $130", duration: "8 hours", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/c9dfe189f9834b0757c849914f07c69e7656d0d0d622418dae3401e4d4397995.png" },
+          },
+          {
+            title: "If you want a snack stop and art museum",
+            content: "This version adds a local snack stop and an art museum visit, worth it for travelers who want a bit of food and culture built into the half-day escape.",
+            tourCard: { slug: "manila-tagaytay-half-day-tour-with-local-snack", title: "Manila: Tagaytay Half-Day Tour with Local Snack & Art Museum", description: "A half-day Tagaytay tour with a local snack stop and art museum visit.", price: "From $216", duration: "5 hours", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/4c0666e1810b4a5fc8e42cb2f06c00e91aa4e6b91bc769373d97785b014f6efc.jpg" },
+          },
+          {
+            title: "If you want hidden waterfalls added",
+            content: "This version pairs Taal Volcano views with a visit to hidden waterfalls, worth it for travelers who want more natural scenery beyond the volcano viewpoint itself.",
+            tourCard: { slug: "from-manila-taal-volcano-hidden-waterfalls-tour", title: "From Manila: Taal Volcano & Hidden Waterfalls Tour", description: "A tour combining Taal Volcano views with hidden waterfalls.", price: "From $205", duration: "8 hours", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/6cee4ac5755870a77720ff99ea392533a90dc182ca5bd41e8f9fe2c6a4aa8759.jpg" },
+          },
+          { title: "Practical Tips", content: "Check current volcanic activity advisories before booking; Taal is an active volcano and access to certain viewpoints or boat crossings can change based on the alert level. Bring a light jacket, since Tagaytay's ridge elevation makes it noticeably cooler than Manila." },
+        ],
+        faqs: [
+          { q: "What is the best Tagaytay and Taal Volcano tour from Manila?", a: "A half-day countryside tour suits most visitors; go full-day for more culture, or add hidden waterfalls for more scenery." },
+          { q: "Is Taal Volcano safe to visit?", a: "Access depends on current volcanic activity levels, so check advisories before booking, especially if a boat crossing to the crater lake is part of the plan." },
+          { q: "Why is Tagaytay cooler than Manila?", a: "It sits on a ridge at higher elevation, giving it noticeably cooler air than the capital." },
+        ],
+      };
+
     case "is-tagaytay-taal-day-trip-worth-it-manila":
       return {
         title: "Is the Tagaytay and Taal Volcano Day Trip Worth It from Manila?",
