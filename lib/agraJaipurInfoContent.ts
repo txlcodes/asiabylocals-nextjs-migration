@@ -1296,6 +1296,53 @@ export function getAgraJaipurInfoContent(slug: string): CityInfoData | null {
         },
       };
 
+    case "best-ranthambore-tiger-safari-tour-jaipur":
+      return {
+        title: "Which Is the Best Ranthambore Tiger Safari Tour from Jaipur?",
+        seoTitle: "Best Ranthambore Tiger Safari Tour from Jaipur 2026",
+        description: "A budget jeep or canter safari, a one-day trip, a private day tour, or a 2-day overnight: an honest comparison of Ranthambore tiger safari tours from Jaipur.",
+        heroImage: "https://images.asiabylocals.com/asiabylocals/tours/from-jaipur-ranthambore-tiger-safari-one-day-trip/img0/1600.webp",
+        sections: [
+          {
+            title: "The Short Answer",
+            content: "Ranthambore is roughly a 3 to 4 hour drive from Jaipur, closer than from Delhi or Agra, which makes a single-day trip genuinely manageable rather than exhausting. For most travelers the best option is a one-day trip from Jaipur that includes transport and a safari, since the shorter drive from Jaipur makes a single tiger safari attempt practical without needing to stay overnight.",
+            tourCard: { slug: "from-jaipur-ranthambore-tiger-safari-one-day-trip", title: "From Jaipur: Ranthambore Tiger Safari One Day Trip", description: "A single-day tiger safari trip from Jaipur with transport included.", price: "From $58", duration: "12 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/from-jaipur-ranthambore-tiger-safari-one-day-trip/img0/1600.webp" },
+          },
+          {
+            title: "Cheapest: Safari Only, No Transport",
+            content: "If you're already at or near Ranthambore, booking just the jeep or canter safari itself without arranging transport from Jaipur is the lowest-cost way in, worth it for travelers who have their own way to reach the park gate.",
+            tourCard: { slug: "ranthambore-national-park-jeep-or-canter-safari", title: "Ranthambore National Park: Jeep or Canter Safari", description: "The safari itself without transport from Jaipur.", price: "From $26", duration: "3 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/ranthambore-national-park-jeep-or-canter-safari/img0/1600.webp" },
+          },
+          {
+            title: "If you want it private",
+            content: "A private day tour gives you your own vehicle and schedule rather than a shared canter, worth it for travelers who want more comfort and flexibility on the drive and inside the park.",
+            tourCard: { slug: "from-jaipur-private-ranthambore-tiger-safari-day", title: "From Jaipur: Private Ranthambore Tiger Safari Day Tour", description: "A private day tour to Ranthambore with its own vehicle.", price: "From $94", duration: "1 days", image: "https://images.asiabylocals.com/asiabylocals/tours/from-jaipur-private-ranthambore-tiger-safari-day/img0/1600.webp" },
+          },
+          {
+            title: "Best for Better Odds: 2-Day Overnight Safari",
+            content: "Staying overnight near the park for a 2-day trip gives you two separate safari drives rather than one, worth it for travelers who want genuinely better odds of a tiger sighting rather than relying on a single attempt.",
+            tourCard: { slug: "from-jaipur-2-days-1-night-ranthambore-tiger-safar", title: "From Jaipur: 2 Days 1 Night Ranthambore Tiger Safari Tour", description: "A 2-day, 1-night Ranthambore trip from Jaipur with two safari drives.", price: "From $147", duration: "2 days", image: "https://images.asiabylocals.com/asiabylocals/tours/from-jaipur-2-days-1-night-ranthambore-tiger-safar/img0/1600.webp" },
+          },
+          {
+            title: "Practical Tips",
+            content: "Jeep safaris carry fewer passengers and reach deeper zones than the larger canter vehicles, giving you a better view if a tiger is spotted; canters are cheaper and more widely available. The park is closed entirely during the monsoon, roughly July through September, so avoid planning a Ranthambore trip in that window."
+          }
+        ],
+        faqs: [
+          { q: "What is the best Ranthambore tiger safari tour from Jaipur?", a: "A one-day trip with transport suits most visitors, since Ranthambore is only a 3 to 4 hour drive from Jaipur, closer than from Delhi or Agra." },
+          { q: "Jeep or canter safari at Ranthambore?", a: "A jeep carries fewer passengers and reaches deeper zones, giving a better view if a tiger is spotted; a canter is cheaper and more widely available but carries more people." },
+          { q: "Should I do a 2-day Ranthambore safari instead of one day?", a: "Yes, if better odds of a sighting matter to you, since two separate safari drives over 2 days improve your chances compared to a single attempt." }
+        ],
+        jsonLd: {
+          "@context": "https://schema.org",
+          "@type": "FAQPage",
+          "mainEntity": [
+            { "@type": "Question", "name": "What is the best Ranthambore tiger safari tour from Jaipur?", "acceptedAnswer": { "@type": "Answer", "text": "A one-day trip with transport suits most visitors, since Ranthambore is only a 3 to 4 hour drive from Jaipur." } },
+            { "@type": "Question", "name": "Jeep or canter safari at Ranthambore?", "acceptedAnswer": { "@type": "Answer", "text": "A jeep reaches deeper zones with fewer passengers; a canter is cheaper but carries more people." } },
+          ],
+        },
+      };
+
     case "best-hawa-mahal-tour-jaipur":
       return {
         title: "Which Is the Best Hawa Mahal Tour in Jaipur?",
