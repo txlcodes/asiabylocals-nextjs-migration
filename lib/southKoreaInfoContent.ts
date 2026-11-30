@@ -1823,6 +1823,42 @@ export function getSouthKoreaInfoContent(slug: string): CityInfoData | null {
         ],
       };
 
+    case "best-gamcheon-village-tour-busan":
+      return {
+        title: "Which Is the Best Gamcheon Culture Village Tour in Busan?",
+        seoTitle: "Best Gamcheon Culture Village Tour Busan 2026",
+        description: "A budget coastal combo with the Sky Capsule, a Yonggungsa Temple and cruise version, a beach train and Oryukdo Skywalk day, or a night tour with Gwangalli Beach: an honest comparison of Gamcheon Culture Village tours.",
+        heroImage: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/bd3dab2e37e064f0ebeef9b3bbb9ad0bf893ff1b16eefdf4fae1e358afde878f.jpg",
+        sections: [
+          {
+            title: "The Short Answer",
+            content: "For most travelers the best Gamcheon Village tour pairs it with Busan's coastline and the Sky Capsule ride, since this combo covers the village's cascading pastel houses alongside the city's other signature photo stop at an affordable price.",
+            tourCard: { slug: "busan-coastal-experience-with-gamcheon-village", title: "Busan Coastal Experience with Gamcheon Village & Sky Capsule", description: "A coastal experience combining Gamcheon Culture Village and the Sky Capsule.", price: "From $74", duration: "11 hours", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/bd3dab2e37e064f0ebeef9b3bbb9ad0bf893ff1b16eefdf4fae1e358afde878f.jpg" },
+          },
+          {
+            title: "If you want the coastal temple added",
+            content: "This version pairs Gamcheon with Haedong Yonggungsa, the coastal temple built directly on the rocks above the sea, plus a cruise, worth it for travelers who want nature and culture combined with the village rather than just more city sights.",
+            tourCard: { slug: "busan-coastal-tour-yonggungsa-cruise-gamcheon", title: "Busan Coastal Tour: Yonggungsa, Cruise & Gamcheon", description: "A coastal tour combining Haedong Yonggungsa temple, a cruise, and Gamcheon Village.", price: "From $84", duration: "9 hours", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/bd3dab2e37e064f0ebeef9b3bbb9ad0bf893ff1b16eefdf4fae1e358afde878f.jpg" },
+          },
+          {
+            title: "If you want the beach train and skywalk",
+            content: "This version combines the scenic beach train ride with Gamcheon Village and the Oryukdo Skywalk, worth it for travelers who want a broader taste of Busan's coastal attractions in one day.",
+            tourCard: { slug: "beach-train-gamcheon-village-and-oryukdo-skywalk", title: "Beach Train, Gamcheon Village and Oryukdo Skywalk from Busan", description: "A day tour combining the beach train, Gamcheon Village, and the Oryukdo Skywalk.", price: "From $89", duration: "10 hours", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/bd3dab2e37e064f0ebeef9b3bbb9ad0bf893ff1b16eefdf4fae1e358afde878f.jpg" },
+          },
+          {
+            title: "If you want to see it lit up at night",
+            content: "This version visits Gamcheon in the evening and pairs it with Gwangalli Beach, worth it for travelers who want the village's lights and Busan's nightlife rather than a daytime walk through the alleys.",
+            tourCard: { slug: "busan-night-tour-with-gamcheon-village-gwangalli", title: "Busan: Night Tour with Gamcheon Village & Gwangalli Beach", description: "A night tour combining Gamcheon Culture Village and Gwangalli Beach.", price: "From $620", duration: "4 hours", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/bd3dab2e37e064f0ebeef9b3bbb9ad0bf893ff1b16eefdf4fae1e358afde878f.jpg" },
+          },
+          { title: "Practical Tips", content: "Gamcheon is often called Korea's \"Machu Picchu\" for its cascading pastel houses built into the hillside, and the alleys are steep, so comfortable shoes matter more than they do for most city sightseeing. The village is still a genuinely lived-in neighborhood, not a recreated attraction, so keep noise down and avoid peering directly into residents' homes for photos." },
+        ],
+        faqs: [
+          { q: "What is the best Gamcheon Culture Village tour in Busan?", a: "A coastal combo with the Sky Capsule suits most visitors at an affordable price; add Yonggungsa Temple for culture and nature, or go at night for the village's lights." },
+          { q: "Why is Gamcheon Village called Korea's Machu Picchu?", a: "Because of its cascading pastel-colored houses built into a steep hillside, visually resembling terraced ruins from a distance." },
+          { q: "Is Gamcheon Village still a residential area?", a: "Yes, it's a genuinely lived-in neighborhood, so visitors are asked to keep noise down and avoid photographing directly into residents' homes." },
+        ],
+      };
+
     case "best-kpop-experience-tour-seoul":
       return {
         title: "Which Is the Best K-Pop Experience in Seoul?",

@@ -1604,7 +1604,7 @@ export const BUSAN_INFO_SLUGS = [
   'jagalchi-fish-market-guide', 'busan-food-guide', 'seoul-to-busan-ktx-guide',
   'busan-nightlife-guide',
   // GEO listicle page (2026-10)
-  'best-tours-in-busan',
+  'best-tours-in-busan', 'best-gamcheon-village-tour-busan',
   'should-i-book-busan-tour-direct-or-through-app',
   'how-much-should-a-private-tour-guide-cost-in-busan',
   'is-gamcheon-village-tour-worth-it-busan', 'is-haedong-yonggungsa-temple-tour-worth-it-busan',

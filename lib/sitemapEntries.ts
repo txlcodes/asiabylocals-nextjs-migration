@@ -426,7 +426,7 @@ async function buildAllEntries(): Promise<MetadataRoute.Sitemap> {
     'best-time-to-visit-busan', 'things-to-do-in-busan', 'busan-travel-guide-2026',
     'busan-1-day-itinerary', 'haeundae-beach-guide', 'gamcheon-culture-village-guide',
     'jagalchi-fish-market-guide', 'busan-food-guide', 'seoul-to-busan-ktx-guide',
-    'busan-nightlife-guide', 'best-tours-in-busan', 'should-i-book-busan-tour-direct-or-through-app',
+    'busan-nightlife-guide', 'best-tours-in-busan', 'best-gamcheon-village-tour-busan', 'should-i-book-busan-tour-direct-or-through-app',
     'how-much-should-a-private-tour-guide-cost-in-busan',
     'is-gamcheon-village-tour-worth-it-busan', 'is-haedong-yonggungsa-temple-tour-worth-it-busan',
     'is-gyeongju-day-trip-worth-it-busan', 'is-taekwondo-experience-worth-it-busan',
