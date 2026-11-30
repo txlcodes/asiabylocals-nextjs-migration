@@ -2548,6 +2548,45 @@ export function getKyotoInfoContent(slug: string): CityInfoData | null {
         ],
       };
 
+    case "best-tea-ceremony-tour-kyoto":
+      return {
+        title: "Which Is the Best Tea Ceremony Experience in Kyoto?",
+        seoTitle: "Best Tea Ceremony Tour Kyoto 2026: 4 Real Options",
+        description: "A budget traditional ceremony, a sweets-making combo, a kimono and city car tour version, or a ceremony with a maiko: an honest comparison of tea ceremony experiences in Kyoto.",
+        heroImage: "https://images.asiabylocals.com/asiabylocals/tours/traditional-tea-ceremony-experience-in-kyoto-by-local-operator/img0/1600.webp",
+        sections: [
+          {
+            title: "The Short Answer",
+            content: "For most visitors the best tea ceremony experience is a standard traditional ceremony, since it covers the ritual's core etiquette and matcha preparation at the lowest price among the real options.",
+            tourCard: { slug: "traditional-tea-ceremony-experience-in-kyoto-by-local-operator", title: "Traditional Tea Ceremony Experience in Kyoto", description: "A standard traditional tea ceremony experience in Kyoto.", price: "From $11", duration: "30 minutes", image: "https://images.asiabylocals.com/asiabylocals/tours/traditional-tea-ceremony-experience-in-kyoto-by-local-operator/img0/1600.webp" },
+          },
+          {
+            title: "If you want to make sweets too",
+            content: "This version pairs the ceremony with hands-on Japanese sweets making, worth it for travelers who want an activity alongside the ritual rather than just observing and drinking.",
+            tourCard: { slug: "japanese-traditional-sweets-making-and-tea-ceremony-in-kyoto", title: "Japanese Traditional Sweets Making and Tea Ceremony", description: "A tea ceremony paired with hands-on Japanese sweets making.", price: "From $24", duration: "95 minutes", image: "https://images.asiabylocals.com/asiabylocals/tours/japanese-traditional-sweets-making-and-tea-ceremony-in-kyoto/img0/1600.webp" },
+          },
+          {
+            title: "If you want kimono and sightseeing added",
+            content: "This version wraps the ceremony into a kimono rental and city car tour with photos, worth it for travelers who want the tea ceremony folded into a broader cultural day rather than a standalone activity.",
+            tourCard: { slug: "kyoto-kimono-tea-ceremony-and-city-car-tour-with-photos-by-local-operator", title: "Kyoto Kimono, Tea Ceremony and City Car Tour with Photos", description: "A kimono rental, tea ceremony, and city car tour with photos.", price: "From $30", duration: "1 hour", image: "https://images.asiabylocals.com/asiabylocals/tours/kyoto-kimono-tea-ceremony-and-city-car-tour-with-photos-by-local-operator/img0/1600.webp" },
+          },
+          {
+            title: "If you want a maiko present",
+            content: "This version is performed with a maiko, an apprentice geisha, worth it for travelers who want the ceremony paired with Kyoto's traditional entertainer culture rather than a standalone tea master.",
+            tourCard: { slug: "tea-ceremony-with-maiko-in-kyoto", title: "Tea Ceremony with Maiko in Kyoto", description: "A tea ceremony performed with a maiko in Kyoto.", price: "From $41", duration: "45 minutes", image: "https://images.asiabylocals.com/asiabylocals/tours/tea-ceremony-with-maiko-in-kyoto/img0/1600.webp" },
+          },
+          {
+            title: "Practical Tips",
+            content: "The ceremony follows a specific sequence of bows, turns, and sips, so don't worry about getting it perfect; the host usually walks first-timers through each step as it happens. Sitting in the traditional kneeling seiza position can get uncomfortable for longer ceremonies, and most venues allow a seated chair alternative if you ask in advance."
+          }
+        ],
+        faqs: [
+          { q: "What is the best tea ceremony experience in Kyoto?", a: "A standard traditional ceremony suits most visitors at the lowest price; add sweets making for a hands-on activity, or a maiko for a more theatrical, cultural experience." },
+          { q: "Do I need to know tea ceremony etiquette beforehand?", a: "No, the host walks first-timers through each step, including bows, turns, and sips, as the ceremony happens." },
+          { q: "Can I sit on a chair instead of kneeling during the ceremony?", a: "Most venues offer a chair alternative to the traditional seiza kneeling position if you ask in advance." },
+        ],
+      };
+
     // GEO trust page (2026-10)
     case "should-i-book-kyoto-tour-direct-or-through-app":
       return {

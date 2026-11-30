@@ -2160,7 +2160,7 @@ async function buildAllEntries(): Promise<MetadataRoute.Sitemap> {
     'kyoto-zen-meditation-guide',
     'nijo-castle-guide',
     'kyoto-sake-guide',
-    'best-tours-in-kyoto', 'best-fushimi-inari-tour-kyoto', 'best-arashiyama-bamboo-grove-tour-kyoto', 'best-gion-tour-kyoto', 'should-i-book-kyoto-tour-direct-or-through-app', 'how-much-should-a-private-tour-guide-cost-in-kyoto',
+    'best-tours-in-kyoto', 'best-fushimi-inari-tour-kyoto', 'best-arashiyama-bamboo-grove-tour-kyoto', 'best-gion-tour-kyoto', 'best-tea-ceremony-tour-kyoto', 'should-i-book-kyoto-tour-direct-or-through-app', 'how-much-should-a-private-tour-guide-cost-in-kyoto',
     'is-amanohashidate-ine-tour-worth-it-kyoto', 'is-sound-bath-worth-it-kyoto',
     'is-ninja-weapon-workshop-worth-it-kyoto',
     'is-sushi-making-workshop-worth-it-kyoto', 'is-nintendo-museum-worth-it-kyoto',
