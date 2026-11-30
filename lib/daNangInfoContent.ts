@@ -618,6 +618,42 @@ export function getDaNangInfoContent(slug: string): CityInfoData | null {
         ],
       };
 
+    case "best-marble-mountains-tour-da-nang":
+      return {
+        title: "Which Is the Best Marble Mountains Tour in Da Nang?",
+        seoTitle: "Best Marble Mountains Tour Da Nang 2026",
+        description: "A standard Marble Mountain, Am Phu Cave and Monkey Mountain combo, a Lady Buddha version, a half-day option, or a Linh Ung Pagoda morning tour with lunch: an honest comparison of Marble Mountains tours.",
+        heroImage: "https://res.cloudinary.com/dx2fxyaft/image/upload/v1789201385/asiabylocals/tours/marble-mountain-am-phu-cave-monkey-mountain-in-da-nang/img0.jpg",
+        sections: [
+          {
+            title: "The Short Answer",
+            content: "For most travelers the best Marble Mountains tour combines the marble peaks with Am Phu Cave and Monkey Mountain, since this version covers the area's three main sights, the cave temples, the mountain peaks, and the nearby wildlife mountain, in one affordable outing.",
+            tourCard: { slug: "marble-mountain-am-phu-cave-monkey-mountain-in-da-nang", title: "Marble Mountain, Am Phu Cave, Monkey Mountain in Da Nang", description: "A tour combining Marble Mountain, Am Phu Cave, and Monkey Mountain.", price: "From $26", duration: "5 hours", image: "https://res.cloudinary.com/dx2fxyaft/image/upload/v1789201385/asiabylocals/tours/marble-mountain-am-phu-cave-monkey-mountain-in-da-nang/img0.jpg" },
+          },
+          {
+            title: "If you want the Lady Buddha statue added",
+            content: "This version adds the giant Lady Buddha statue at Son Tra alongside the Marble Mountains and Am Phu Cave, worth it for travelers who want one of Da Nang's most recognizable landmarks included.",
+            tourCard: { slug: "lady-buddha-marble-mountains-and-am-phu-cave-in-da-nang", title: "Lady Buddha, Marble Mountains and Am Phu Cave", description: "A tour combining the Lady Buddha statue with the Marble Mountains and Am Phu Cave.", price: "From $30", duration: "11.5 hours", image: "https://res.cloudinary.com/dx2fxyaft/image/upload/v1789201398/asiabylocals/tours/lady-buddha-marble-mountains-and-am-phu-cave-in-da-nang/img0.jpg" },
+          },
+          {
+            title: "If you want a shorter half-day version",
+            content: "This version trims the day to just Marble Mountain and Monkey Mountain, worth it for travelers who want the essentials covered in a half day rather than a longer multi-stop itinerary.",
+            tourCard: { slug: "marble-mountain-and-monkey-mountain-halfday-tour", title: "Marble Mountain and Monkey Mountain Halfday Tour", description: "A half-day tour covering Marble Mountain and Monkey Mountain.", price: "From $35", duration: "4.5 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/marble-mountain-and-monkey-mountain-halfday-tour/img0/1600.webp" },
+          },
+          {
+            title: "If you want Linh Ung Pagoda with lunch",
+            content: "This version pairs the Marble Mountains with Linh Ung Pagoda in the morning and includes lunch, worth it for travelers who want a quieter morning schedule with a meal built in.",
+            tourCard: { slug: "linh-ung-pagoda-marble-mountains-morning-tour", title: "Linh Ung Pagoda & Marble Mountains Morning Tour with Lunch", description: "A morning tour combining Linh Ung Pagoda and the Marble Mountains with lunch.", price: "From $45", duration: "4 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/danang-linh-ung-marble-mountains-morning/img0/1600.webp" },
+          },
+          { title: "Practical Tips", content: "Wear comfortable shoes, the Marble Mountains involve real stairs and uneven cave paths. Go in the morning to beat both the heat and the midday tour-bus crowds at the main viewpoints." },
+        ],
+        faqs: [
+          { q: "What is the best Marble Mountains tour in Da Nang?", a: "A combo with Am Phu Cave and Monkey Mountain suits most visitors; add Lady Buddha for a landmark stop, or go half-day for a shorter trip." },
+          { q: "How much walking is involved at the Marble Mountains?", a: "A fair amount; expect real stairs and uneven cave paths, so comfortable shoes matter." },
+          { q: "What is Am Phu Cave?", a: "A cave within the Marble Mountains complex themed around Buddhist concepts of heaven and hell, a notable stop alongside the mountain viewpoints." },
+        ],
+      };
+
     case "is-son-tra-wildlife-tour-worth-it-da-nang":
       return {
         title: "Is the Son Tra Wildlife Experience Worth It in Da Nang?",

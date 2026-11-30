@@ -3406,6 +3406,7 @@ export const NUSA_PENIDA_INFO_SLUGS = [
 export const DA_NANG_INFO_SLUGS = [
   'ba-na-hills-golden-bridge-guide',
   'best-ba-na-hills-golden-bridge-tour-da-nang',
+  'best-marble-mountains-tour-da-nang',
   'marble-mountains-guide',
   'getting-around-da-nang',
   'best-time-to-visit-da-nang',
