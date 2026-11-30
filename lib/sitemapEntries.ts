@@ -1355,7 +1355,7 @@ async function buildAllEntries(): Promise<MetadataRoute.Sitemap> {
 
   const pokharaInfoPages = mapInfoSlugs([
     'best-paragliding-tour-pokhara', 'best-sarangkot-sunrise-tour-pokhara',
-    'best-annapurna-day-hike-pokhara', 'best-poon-hill-trek-pokhara', 'best-phewa-lake-tour-pokhara',
+    'best-annapurna-day-hike-pokhara', 'best-poon-hill-trek-pokhara', 'best-mustang-tour-pokhara', 'best-phewa-lake-tour-pokhara',
     'best-zipline-tour-pokhara', 'pokhara-travel-guide-2026',
     'best-time-to-visit-pokhara', 'pokhara-1-day-itinerary',
     'pokhara-vs-kathmandu-guide',

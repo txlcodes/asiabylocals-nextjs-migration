@@ -1206,6 +1206,26 @@ export function getNepalInfoContent(slug: string): CityInfoData | null {
                 ],
             };
 
+        case "best-mustang-tour-pokhara":
+            return {
+                title: "Which Is the Best Mustang Tour from Pokhara?",
+                seoTitle: "Best Mustang Tour from Pokhara 2026",
+                description: "A budget 2-day Lower Mustang village tour, a private jeep version, a motorbike adventure, or a group tour to Jomsom and Muktinath: an honest comparison of Mustang tours starting from Pokhara.",
+                heroImage: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/23622b8b3e6372f535d330cbc6f5c09b4e90b98cdcd172faf7d051612b9d189a.jpg",
+                sections: [
+                    { title: "The Short Answer", content: "For most travelers based in Pokhara, the best Mustang tour is a 2-day trip to Kagbeni and Marfa village in Lower Mustang, since it covers the region's distinctive high-altitude desert scenery at a far lower price than the longer, pricier multi-day packages sold out of Kathmandu.", tourCard: { slug: "pokhara-to-lower-mustang-2-day-kagbeni-marfa", title: "Pokhara to Lower Mustang: 2-Day Kagbeni & Marfa Village Tour", description: "A 2-day tour to Kagbeni and Marfa village in Lower Mustang from Pokhara.", price: "From $309", duration: "2 days", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/23622b8b3e6372f535d330cbc6f5c09b4e90b98cdcd172faf7d051612b9d189a.jpg" } },
+                    { title: "If you want it private", content: "This version runs as a private jeep tour rather than a shared group, worth it for travelers who want their own pace and vehicle through Lower Mustang's rugged terrain.", tourCard: { slug: "from-pokhara-2-day-private-lower-mustang-jeep-tour", title: "From Pokhara: 2-Day Private Lower Mustang Jeep Tour", description: "A private 2-day jeep tour of Lower Mustang from Pokhara.", price: "From $398", duration: "2 days", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/23622b8b3e6372f535d330cbc6f5c09b4e90b98cdcd172faf7d051612b9d189a.jpg" } },
+                    { title: "If you want to ride a motorbike", content: "This version covers Lower Mustang over 3 days by motorbike, worth it for travelers who want a genuinely different, more active way to cross the region's desert terrain than riding in a jeep.", tourCard: { slug: "pokhara-3-day-lower-mustang-motorbike-adventure", title: "Pokhara: 3-Day Lower Mustang Motorbike Adventure Tour", description: "A 3-day motorbike adventure tour of Lower Mustang from Pokhara.", price: "From $605", duration: "3 days", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/23622b8b3e6372f535d330cbc6f5c09b4e90b98cdcd172faf7d051612b9d189a.jpg" } },
+                    { title: "If you want Jomsom and Muktinath added", content: "This version extends the trip to a 2-day group tour reaching Jomsom and the sacred Muktinath temple, worth it for travelers who want a pilgrimage site and the region's main gateway town included.", tourCard: { slug: "from-pokhara-2-day-mustang-group-tour-to-jomsom", title: "From Pokhara: 2-Day Mustang Group Tour to Jomsom & Muktinath", description: "A 2-day Mustang group tour from Pokhara to Jomsom and Muktinath.", price: "From $689", duration: "2 days", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/23622b8b3e6372f535d330cbc6f5c09b4e90b98cdcd172faf7d051612b9d189a.jpg" } },
+                    { title: "Practical Tips", content: "Lower Mustang doesn't require the special restricted-area permit that Upper Mustang does, which is why it's the far more affordable and accessible entry point into the region from Pokhara. The landscape is a genuine high-altitude desert behind the Himalayan rain shadow, so pack for strong sun, dust, and cold nights rather than the wetter conditions typical of lower-elevation Nepal." }
+                ],
+                faqs: [
+                    { q: "What is the best Mustang tour from Pokhara?", a: "A 2-day trip to Kagbeni and Marfa village suits most travelers at a far lower price than Kathmandu-packaged options; go private for your own pace, or motorbike for a more active trip." },
+                    { q: "Do I need a special permit for Lower Mustang?", a: "No, only Upper Mustang requires the restricted-area permit, which is why Lower Mustang tours from Pokhara are significantly cheaper and more accessible." },
+                    { q: "What is Mustang's landscape like?", a: "A high-altitude desert behind the Himalayan rain shadow, with strong sun, dust, and cold nights, quite different from Nepal's wetter lowland regions." },
+                ],
+            };
+
         case "best-phewa-lake-tour-pokhara":
             return {
                 title: "Which Is the Best Phewa Lake Experience in Pokhara?",
