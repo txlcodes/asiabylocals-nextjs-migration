@@ -654,6 +654,42 @@ export function getDaNangInfoContent(slug: string): CityInfoData | null {
         ],
       };
 
+    case "best-hai-van-pass-tour-da-nang":
+      return {
+        title: "Which Is the Best Hai Van Pass Tour from Da Nang?",
+        seoTitle: "Best Hai Van Pass Tour Da Nang 2026",
+        description: "A cheap private transfer, a scenic train ticket, a Hue Imperial City combo, or an Easy Rider motorbike tour: an honest comparison of Hai Van Pass tours from Da Nang.",
+        heroImage: "https://images.asiabylocals.com/asiabylocals/tours/hue-hoi-an-and-da-nang-via-hai-van-pass/img0/1600.webp",
+        sections: [
+          {
+            title: "The Short Answer",
+            content: "For most travelers the best way to cross Hai Van Pass is a private transfer between Hue, Hoi An, and Da Nang, since it covers the famously scenic coastal mountain road as practical transport between cities rather than a separate activity.",
+            tourCard: { slug: "hue-hoi-an-and-da-nang-via-hai-van-pass", title: "Hue ↔ Hoi An and Da Nang via Hai Van Pass", description: "A private transfer between Hue, Hoi An, and Da Nang via Hai Van Pass.", price: "From $18", duration: "Flexible", image: "https://images.asiabylocals.com/asiabylocals/tours/hue-hoi-an-and-da-nang-via-hai-van-pass/img0/1600.webp" },
+          },
+          {
+            title: "If you want the scenic train instead",
+            content: "This version is a heritage train ticket over Hai Van Pass, worth it for travelers who want the views from a classic rail journey rather than a road transfer.",
+            tourCard: { slug: "da-nang-or-hue-hai-van-pass-scenic-train-ticket-by-local-operator", title: "Da Nang or Hue: Hai Van Pass Scenic Train Ticket", description: "A scenic train ticket over Hai Van Pass between Da Nang and Hue.", price: "From $31", duration: "3.5 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/da-nang-or-hue-hai-van-pass-scenic-train-ticket-by-local-operator/img0/1600.webp" },
+          },
+          {
+            title: "If you want the Hue Imperial City included",
+            content: "This version pairs the pass crossing with a tour of Hue's Imperial City, worth it for travelers who want the historic former capital included alongside the scenic drive.",
+            tourCard: { slug: "hue-imperial-city-tour-via-hai-van-pass", title: "Hue Imperial City Tour via Hai Van Pass", description: "A tour of Hue's Imperial City combined with the Hai Van Pass crossing.", price: "From $46", duration: "8 hours", image: "https://res.cloudinary.com/dx2fxyaft/image/upload/v1789201369/asiabylocals/tours/hue-imperial-city-tour-via-hai-van-pass/img0.jpg" },
+          },
+          {
+            title: "If you want it by motorbike",
+            content: "This Easy Rider motorbike tour crosses the pass between Hue, Hoi An, and Da Nang, worth it for travelers who want the open-air, stop-anywhere experience rather than riding in a car or train.",
+            tourCard: { slug: "easy-rider-motorbike-tour-via-hai-van-pass-hoi-an-da-nang-hue-by-local-operator", title: "Easy Rider Motorbike Tour via Hai Van Pass: Hoi An/Da Nang/Hue", description: "An Easy Rider motorbike tour crossing Hai Van Pass.", price: "From $72", duration: "8 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/easy-rider-motorbike-tour-via-hai-van-pass-hoi-an-da-nang-hue-by-local-operator/img0/1600.webp" },
+          },
+          { title: "Practical Tips", content: "Hai Van Pass is genuinely scenic, with viewpoints over the coastline on clear days, so plan the crossing for daylight hours regardless of which option you choose. If you're also visiting Hue, treating the pass as a scenic leg of that transfer rather than a standalone day trip makes the most efficient use of the drive." },
+        ],
+        faqs: [
+          { q: "What is the best Hai Van Pass tour from Da Nang?", a: "A private transfer between cities suits most travelers; go by train for the classic rail views, or by motorbike for an open-air Easy Rider experience." },
+          { q: "Is Hai Van Pass worth crossing for the scenery alone?", a: "Yes, it's genuinely scenic with coastal viewpoints, though most travelers combine it with transport between Hue, Hoi An, and Da Nang rather than visiting it as a standalone trip." },
+          { q: "Can I cross Hai Van Pass by train?", a: "Yes, a heritage train route runs over the pass between Da Nang and Hue." },
+        ],
+      };
+
     case "is-son-tra-wildlife-tour-worth-it-da-nang":
       return {
         title: "Is the Son Tra Wildlife Experience Worth It in Da Nang?",
