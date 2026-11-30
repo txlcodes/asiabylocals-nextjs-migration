@@ -988,6 +988,51 @@ export function getSigiriyaInfoContent(slug: string): CityInfoData | null {
         ],
       };
 
+    case "best-kaudulla-safari-tour-sigiriya":
+      return {
+        title: "Which Is the Best Kaudulla National Park Safari from Sigiriya?",
+        seoTitle: "Best Kaudulla Safari Tour Sigiriya 2026: Real Options",
+        description: "A budget jeep safari, a half-day private version, a flexible Minneriya-or-Kaudulla option, or a village tour combo — which Kaudulla safari from Sigiriya to pick, with real prices.",
+        heroImage: "https://images.asiabylocals.com/asiabylocals/tours/sl-860098/img0/1600.webp",
+        sections: [
+          {
+            title: "The Short Answer",
+            content: "For most travelers the best pick is the **budget Kaudulla National Park elephant jeep safari** — it's an affordable way to see the same large-herd elephant sightings as Minneriya's famous 'Gathering' with noticeably fewer jeeps.",
+            tourCard: { slug: "sigiriya-rock-kaudulla-guided-tour", title: "From Sigiriya: Kaudulla National Park Elephant Jeep Safari", description: "A budget elephant jeep safari to Kaudulla National Park from Sigiriya.", price: "From $27", duration: "5 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/sl-860098/img0/1600.webp" },
+          },
+          {
+            title: "If you want it private and half-day",
+            content: "A private half-day jeep safari gives your own pace and vehicle rather than a shared group's, worth it for travelers who want more flexibility over timing at sightings.",
+            tourCard: { slug: "kaudulla-national-park-half-day-private-jeep", title: "Kaudulla National Park Half-Day Private Jeep Safari", description: "A private half-day jeep safari to Kaudulla National Park.", price: "From $37", duration: "3 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/sl-860098/img0/1600.webp" },
+          },
+          {
+            title: "If you want flexibility between parks",
+            content: "This version lets your guide choose between Minneriya or Kaudulla based on where the elephant herds currently are, worth it for travelers who want the best sighting odds over a fixed park choice.",
+            tourCard: { slug: "sigiriya-kaudulla-or-minneriya-national-park", title: "Sigiriya: Kaudulla or Minneriya National Park Safari", description: "A flexible safari that chooses between Kaudulla and Minneriya National Parks.", price: "From $119", duration: "4 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/sl-860098/img0/1600.webp" },
+          },
+          {
+            title: "If you want a village tour added",
+            content: "This version pairs the Kaudulla safari with a local village tour, worth it for travelers who want a cultural stop alongside the wildlife viewing.",
+            tourCard: { slug: "sigiriya-kaudulla-national-park-safari-village", title: "Sigiriya: Kaudulla National Park Safari & Village Tour", description: "A Kaudulla National Park safari combined with a village tour.", price: "From $123", duration: "8 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/sl-860098/img0/1600.webp" },
+          },
+          { title: "Practical Tips", content: "Elephant herds rotate between Minneriya and Kaudulla depending on water levels and season, so ask your operator which park currently has the elephants before booking a fixed-park tour. Kaudulla tends to have fewer jeeps than Minneriya, making for a calmer, less crowded safari experience." },
+        ],
+        faqs: [
+          { q: "What is the best Kaudulla safari tour from Sigiriya?", a: "The budget elephant jeep safari suits most visitors; go private for more flexibility at sightings." },
+          { q: "Is Kaudulla better than Minneriya?", a: "Both offer similar elephant sightings; Kaudulla tends to have fewer jeeps, and which is better depends on where the herds currently are." },
+          { q: "Can I choose between Kaudulla and Minneriya on the day?", a: "Yes, some tours let the guide pick whichever park currently has the elephants." },
+        ],
+        jsonLd: {
+          "@context": "https://schema.org",
+          "@type": "FAQPage",
+          "mainEntity": [
+            { "@type": "Question", "name": "What is the best Kaudulla safari tour from Sigiriya?", "acceptedAnswer": { "@type": "Answer", "text": "The budget elephant jeep safari suits most visitors." } },
+            { "@type": "Question", "name": "Is Kaudulla better than Minneriya?", "acceptedAnswer": { "@type": "Answer", "text": "Both are similar; Kaudulla tends to have fewer jeeps." } },
+            { "@type": "Question", "name": "Can I choose between Kaudulla and Minneriya on the day?", "acceptedAnswer": { "@type": "Answer", "text": "Yes, some tours let the guide pick based on where the herds are." } },
+          ],
+        },
+      };
+
     case "best-pidurangala-rock-tour-sigiriya":
       return {
         title: "Which Is the Best Pidurangala Rock Tour from Sigiriya?",
