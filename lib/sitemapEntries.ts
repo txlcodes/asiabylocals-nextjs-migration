@@ -2220,7 +2220,7 @@ async function buildAllEntries(): Promise<MetadataRoute.Sitemap> {
 
   // Hiroshima info pages
   const hiroshimaInfoPages = [
-    'best-time-to-visit-hiroshima', 'hiroshima-2-day-itinerary', 'getting-around-hiroshima',
+    'best-time-to-visit-hiroshima', 'best-miyajima-tour-hiroshima', 'hiroshima-2-day-itinerary', 'getting-around-hiroshima',
     'peace-memorial-park-guide', 'miyajima-island-guide', 'hiroshima-food-guide',
     'hiroshima-day-trips',
     'shimanami-kaido-cycling-guide', 'onomichi-guide', 'hiroshima-castle-guide', 'shukkeien-garden-guide', 'kure-yamato-museum-guide',

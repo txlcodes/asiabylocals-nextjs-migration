@@ -1242,6 +1242,53 @@ export function getHiroshimaInfoContent(slug: string): CityInfoData | null {
         ],
       };
 
+        case "best-miyajima-tour-hiroshima":
+            return {
+        title: "Which Is the Best Miyajima Tour from Hiroshima?",
+        seoTitle: "Best Miyajima Tour Hiroshima 2026: 4 Real Options",
+        description: "A budget walking tour, a half-day small-group island tour, a 2-UNESCO-sites combo with the Peace Park, or a private rickshaw ride: an honest comparison of Miyajima tours from Hiroshima.",
+        heroImage: "https://res.cloudinary.com/dx2fxyaft/image/upload/v1787830522/asiabylocals/tours/hiroshima-miyajima-sacred-island-walk-floating-torii-shrines-hidden-corners/img0.jpg",
+        sections: [
+          {
+            title: "The Short Answer",
+            content: "For most travelers the best Miyajima experience is a budget walking tour covering the island's famous floating torii gate, Itsukushima Shrine, and hidden corners, since the island itself and its iconic gate are the main draw and a short guided walk covers it well without a long commitment.",
+            tourCard: { slug: "miyajima-walking-tour", title: "Miyajima Sacred Island Walk: Floating Torii, Shrines & Hidden Corners", description: "A budget walking tour of Miyajima's floating torii gate and shrines.", price: "From $38", duration: "2 hours", image: "https://res.cloudinary.com/dx2fxyaft/image/upload/v1787830522/asiabylocals/tours/hiroshima-miyajima-sacred-island-walk-floating-torii-shrines-hidden-corners/img0.jpg" },
+          },
+          {
+            title: "If you want more time on the island",
+            content: "A half-day small-group tour extends beyond the core shrine area, worth it for travelers who want to explore more of the island, including its hiking trails or deer-filled streets, at a relaxed pace.",
+            tourCard: { slug: "miyajima-half-day-tour", title: "Miyajima Half-Day Small-Group Island Tour from Hiroshima", description: "A half-day small-group tour of Miyajima Island.", price: "From $78", duration: "4 hours", image: "https://res.cloudinary.com/dx2fxyaft/image/upload/v1787830551/asiabylocals/tours/hiroshima-miyajima-half-day-small-group-island-tour-from-hiroshima/img0.jpg" },
+          },
+          {
+            title: "If you want both UNESCO sites in one day",
+            content: "This version pairs Miyajima with Hiroshima's Peace Memorial Park, combining the two UNESCO World Heritage Sites into a single efficient day, worth it for travelers who want to cover both of the region's defining sights without a second trip.",
+            tourCard: { slug: "hiroshima-and-miyajima-2-unesco-sites-1-day-small-group-tour-by-local-operator", title: "Hiroshima and Miyajima: 2 UNESCO Sites 1-Day Small Group Tour", description: "A 1-day tour combining Hiroshima's Peace Memorial Park and Miyajima.", price: "From $111", duration: "6.5 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/hiroshima-and-miyajima-2-unesco-sites-1-day-small-group-tour-by-local-operator/img0/1600.webp" },
+          },
+          {
+            title: "If you want to ride rather than walk",
+            content: "A private rickshaw ride to Itsukushima Shrine gives a more relaxed, scenic way to cover the island, worth it for travelers who want something more memorable and comfortable than walking, with a driver who can point things out along the way.",
+            tourCard: { slug: "miyajima-private-tour", title: "Miyajima by Rickshaw: Private Ride to Itsukushima Shrine", description: "A private rickshaw ride to Itsukushima Shrine on Miyajima.", price: "From $115", duration: "45 minutes to 3 hours", image: "https://res.cloudinary.com/dx2fxyaft/image/upload/v1787830541/asiabylocals/tours/hiroshima-miyajima-by-rickshaw-private-ride-to-itsukushima-shrine/img0.jpg" },
+          },
+          {
+            title: "Practical Tips",
+            content: "Check tide times before visiting, the floating torii gate is only genuinely surrounded by water at high tide; at low tide you can walk right up to its base, a completely different but equally worthwhile experience. The island's deer are generally gentler than Nara's but still wild, so don't feed them human food."
+          }
+        ],
+        faqs: [
+          { q: "What is the best Miyajima tour from Hiroshima?", a: "A budget walking tour suits most visitors, covering the floating torii gate and Itsukushima Shrine without a long time commitment." },
+          { q: "When is the best time to see the floating torii gate?", a: "Check tide times, since the gate appears to float at high tide, while at low tide you can walk up to its base, both genuinely worthwhile but different experiences." },
+          { q: "Can Miyajima and Hiroshima's Peace Park be visited in one day?", a: "Yes, several tours combine both UNESCO sites into a single efficient day trip." }
+        ],
+        jsonLd: {
+          "@context": "https://schema.org",
+          "@type": "FAQPage",
+          "mainEntity": [
+            { "@type": "Question", "name": "What is the best Miyajima tour from Hiroshima?", "acceptedAnswer": { "@type": "Answer", "text": "A budget walking tour suits most visitors." } },
+            { "@type": "Question", "name": "When is the best time to see the floating torii gate?", "acceptedAnswer": { "@type": "Answer", "text": "Check tide times, since the gate floats at high tide and can be approached on foot at low tide." } }
+          ]
+        },
+      };
+
     default:
             return null;
     }

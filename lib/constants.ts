@@ -2574,7 +2574,7 @@ export const MOUNT_FUJI_INFO_SLUGS = [
 
 // Re-add a slug here ONLY once its page exists in lib/hiroshimaInfoContent.ts.
 export const HIROSHIMA_INFO_SLUGS = [
-  'best-time-to-visit-hiroshima', 'hiroshima-2-day-itinerary', 'getting-around-hiroshima',
+  'best-time-to-visit-hiroshima', 'best-miyajima-tour-hiroshima', 'hiroshima-2-day-itinerary', 'getting-around-hiroshima',
   'peace-memorial-park-guide', 'miyajima-island-guide', 'hiroshima-food-guide',
   'hiroshima-day-trips'
 ,
