@@ -1981,7 +1981,7 @@ export const PHNOM_PENH_INFO_SLUGS = [
     'phnom-penh-with-kids',
     'phnom-penh-to-sihanoukville-and-the-islands',
     'phnom-penh-airport-guide',
-    'best-tours-in-phnom-penh', 'best-royal-palace-tour-phnom-penh', 'best-mekong-sunset-cruise-phnom-penh',
+    'best-tours-in-phnom-penh', 'best-royal-palace-tour-phnom-penh', 'best-mekong-sunset-cruise-phnom-penh', 'best-cooking-class-phnom-penh',
     'should-i-book-phnom-penh-tour-direct-or-through-app',
     'how-much-should-a-private-tour-guide-cost-in-phnom-penh',
     'is-mekong-sunset-cruise-worth-it-phnom-penh', 'is-khmer-cooking-class-worth-it-phnom-penh',

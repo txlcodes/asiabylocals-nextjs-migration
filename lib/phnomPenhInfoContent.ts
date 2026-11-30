@@ -1242,6 +1242,45 @@ export function getPhnomPenhInfoContent(slug: string): CityInfoData | null {
                 ] },
             };
 
+        case "best-cooking-class-phnom-penh":
+            return {
+                title: "Which Is the Best Cooking Class in Phnom Penh?",
+                seoTitle: "Best Cooking Class Phnom Penh 2026",
+                description: "A countryside hands-on Khmer class, a half-day afternoon version, a market tour with lunch, or a full-day class: an honest comparison of Phnom Penh cooking classes.",
+                heroImage: "https://images.asiabylocals.com/asiabylocals/tours/phnom-penh-s-hands-on-khmer-cooking-class-in-the-countryside-phnom-penh/img0/1600.webp",
+                sections: [
+                    {
+                        title: "The Short Answer",
+                        content: "For most travelers the best cooking class is a hands-on Khmer class in the countryside, since it pairs the cooking lesson with a rural setting away from the city, giving genuine context on where ingredients come from.",
+                        tourCard: { slug: "phnom-penhs-hands-on-khmer-cooking-class-in-the", title: "Phnom Penh's Hands-On Khmer Cooking Class in the Countryside", description: "A hands-on Khmer cooking class in the countryside near Phnom Penh.", price: "From $46", duration: "Flexible", image: "https://images.asiabylocals.com/asiabylocals/tours/phnom-penh-s-hands-on-khmer-cooking-class-in-the-countryside-phnom-penh/img0/1600.webp" }
+                    },
+                    {
+                        title: "If you want a shorter half-day version",
+                        content: "This afternoon version covers the same hands-on class in a shorter half-day format, worth it for travelers who want to fit the class around other sightseeing.",
+                        tourCard: { slug: "hands-on-khmer-cooking-classhalf-day-afternoon", title: "Hands-On Khmer Cooking Class (Half-Day Afternoon)", description: "A half-day afternoon hands-on Khmer cooking class.", price: "From $46", duration: "Flexible", image: "https://images.asiabylocals.com/asiabylocals/tours/hands-on-khmer-cooking-class-half-day-afternoon/img0/1600.webp" }
+                    },
+                    {
+                        title: "If you want a market tour and lunch",
+                        content: "This version adds a market tour before the cooking class, with lunch included, worth it for travelers who want to shop for ingredients before learning to cook with them.",
+                        tourCard: { slug: "market-tour-and-khmer-cooking-class-with-lunch", title: "Market Tour and Khmer Cooking Class with Lunch", description: "A market tour combined with a Khmer cooking class and lunch.", price: "From $55", duration: "Flexible", image: "https://images.asiabylocals.com/asiabylocals/tours/market-tour-and-khmer-cooking-class-with-lunch/img0/1600.webp" }
+                    },
+                    {
+                        title: "If you want a full-day experience",
+                        content: "This full-day version gives more time for multiple dishes and a fuller experience, worth it for travelers who want to go beyond a quick half-day lesson.",
+                        tourCard: { slug: "hands-on-khmer-cooking-class-full-day", title: "Hands-On Khmer Cooking Class (Full-Day)", description: "A full-day hands-on Khmer cooking class.", price: "From $78", duration: "Flexible", image: "https://images.asiabylocals.com/asiabylocals/tours/hands-on-khmer-cooking-class-full-day/img0/1600.webp" }
+                    },
+                    {
+                        title: "Practical Tips",
+                        content: "No prior cooking experience is needed; instructors guide you through each dish step by step. You typically eat what you make, so come hungry."
+                    }
+                ],
+                faqs: [
+                    { q: "What is the best cooking class in Phnom Penh?", a: "A countryside hands-on Khmer class suits most visitors; add a market tour or go full-day for a fuller experience." },
+                    { q: "Do I eat what I cook in a Phnom Penh cooking class?", a: "Yes, most classes end with eating the dishes you made." },
+                    { q: "Is prior cooking experience needed?", a: "No, instructors guide beginners through each step of the process." }
+                ],
+            };
+
         case "best-mekong-sunset-cruise-phnom-penh":
             return {
                 title: "Which Is the Best Mekong Sunset Cruise in Phnom Penh?",
