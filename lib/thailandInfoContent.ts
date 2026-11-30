@@ -630,6 +630,53 @@ export function getThailandInfoContent(slug: string): CityInfoData | null {
                 }
             };
 
+        case "best-racha-island-tour-phuket":
+            return {
+                title: "Which Is the Best Racha Island Tour from Phuket?",
+                seoTitle: "Best Racha Island Tour from Phuket 2026: 4 Real Options",
+                description: "Budget speedboat with Coral Island, a full-day combo, a yacht snorkeling trip, or a dolphin-spotting catamaran: an honest comparison of Racha Island tours from Phuket.",
+                heroImage: "https://images.asiabylocals.com/asiabylocals/tours/racha-and-coral-island-speedboat-tour-with-lunch/img0/1600.webp",
+                sections: [
+                    {
+                        title: "The Short Answer",
+                        content: "For most travelers the best Racha Island tour is a standard speedboat day trip combined with Coral Island, since nearly every operator pairs the two and this version covers both at a reasonable price with lunch included. Racha Island's water is noticeably clearer than most of Phuket's own beaches, making it one of the better snorkeling day trips from the island.",
+                        tourCard: { slug: "racha-and-coral-island-speedboat-tour-with-lunch", title: "Racha and Coral Island Speedboat Tour with Lunch", description: "A standard speedboat day trip to Racha and Coral Islands with lunch included.", price: "From $55", duration: "7 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/racha-and-coral-island-speedboat-tour-with-lunch/img0/1600.webp" }
+                    },
+                    {
+                        title: "If you want a fuller day",
+                        content: "This version extends the standard combo into a longer full-day format, worth it for travelers who want more time at each island rather than a rushed half-day schedule.",
+                        tourCard: { slug: "coral-and-racha-islands-speedboat-day-trip-with-lunch", title: "Coral and Racha Islands Speedboat Day Trip with Lunch", description: "A full-day speedboat trip to Coral and Racha Islands with lunch.", price: "From $68", duration: "8 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/coral-and-racha-islands-speedboat-day-trip-with-lunch/img0/1600.webp" }
+                    },
+                    {
+                        title: "If you want to go by yacht",
+                        content: "This version visits both of the Racha Islands from a yacht rather than a speedboat, worth it for travelers who want more comfort and a smoother ride for the longer crossing.",
+                        tourCard: { slug: "2-racha-islands-snorkeling-from-yacht-full-day", title: "2 Racha Islands, Snorkeling from Yacht, Full-Day", description: "A full-day yacht trip snorkeling at both Racha Islands.", price: "From $114", duration: "10 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/2-racha-islands-snorkeling-from-yacht-full-day/img0/1600.webp" }
+                    },
+                    {
+                        title: "If you want dolphin spotting added",
+                        content: "This version adds a dolphin-spotting leg via catamaran alongside Maiton Island, worth it for travelers who want a chance at wildlife sightings beyond the usual reef snorkeling.",
+                        tourCard: { slug: "racha-islands-and-maiton-dolphin-spotting-by-catamaran", title: "Racha Islands and Maiton Dolphin Spotting by Catamaran", description: "A catamaran tour combining Racha Islands with dolphin spotting near Maiton Island.", price: "From $124", duration: "10 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/racha-islands-and-maiton-dolphin-spotting-by-catamaran/img0/1600.webp" }
+                    },
+                    {
+                        title: "Practical Tips",
+                        content: "Racha Island is further out than Coral Island, so sea conditions matter more here, especially outside the November-April dry season. Bring reef-safe sunscreen, since Racha's clear water is also shallow reef in several spots."
+                    }
+                ],
+                faqs: [
+                    { q: "What is the best Racha Island tour from Phuket?", a: "A standard speedboat trip combined with Coral Island suits most visitors; go yacht for comfort, or add dolphin spotting for more wildlife." },
+                    { q: "Is Racha Island better than Phuket's own beaches for snorkeling?", a: "Yes, Racha's water is noticeably clearer than most of Phuket's own beaches, making it a popular snorkeling day trip." },
+                    { q: "Is Racha Island far from Phuket?", a: "It's further out than Coral Island, so the crossing takes longer and is more affected by rough seas outside the dry season." }
+                ],
+                jsonLd: {
+                    "@context": "https://schema.org",
+                    "@type": "FAQPage",
+                    "mainEntity": [
+                        { "@type": "Question", "name": "What is the best Racha Island tour from Phuket?", "acceptedAnswer": { "@type": "Answer", "text": "A standard speedboat trip combined with Coral Island suits most visitors; go yacht for comfort, or add dolphin spotting for more wildlife." } },
+                        { "@type": "Question", "name": "Is Racha Island better than Phuket's own beaches for snorkeling?", "acceptedAnswer": { "@type": "Answer", "text": "Yes, Racha's water is noticeably clearer than most of Phuket's own beaches." } }
+                    ]
+                }
+            };
+
         // ============ BANGKOK ============
 
         case "best-time-to-visit-bangkok":

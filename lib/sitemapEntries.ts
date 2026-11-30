@@ -1641,7 +1641,7 @@ async function buildAllEntries(): Promise<MetadataRoute.Sitemap> {
     'best-time-to-visit-phuket', 'phuket-beaches-guide', 'phuket-3-day-itinerary',
     'maya-bay-phuket', 'phuket-elephant-sanctuary-guide', 'phuket-food-guide',
     'phuket-diving-snorkeling-guide',
-    'best-tours-in-phuket', 'best-james-bond-island-tour-phuket', 'best-phi-phi-tour-phuket', 'should-i-book-phuket-tour-direct-or-through-app',
+    'best-tours-in-phuket', 'best-james-bond-island-tour-phuket', 'best-phi-phi-tour-phuket', 'best-racha-island-tour-phuket', 'should-i-book-phuket-tour-direct-or-through-app',
     'how-much-should-a-private-tour-guide-cost-in-phuket',
     'is-fantasea-show-worth-it-phuket', 'best-racha-islands-tour-phuket',
     'is-james-bond-island-tour-worth-it-phuket', 'is-phi-phi-shark-point-diving-worth-it-phuket',
