@@ -2462,6 +2462,53 @@ export function getKyotoInfoContent(slug: string): CityInfoData | null {
         },
       };
 
+    case "best-arashiyama-bamboo-grove-tour-kyoto":
+      return {
+        title: "Which Is the Best Arashiyama Bamboo Grove Tour in Kyoto?",
+        seoTitle: "Best Arashiyama Bamboo Grove Tour Kyoto 2026: 4 Real Options",
+        description: "A budget UNESCO walking tour, a private monkey park combo, a genuine hiking version, or a bamboo+temple+monkeys+sake combo: an honest comparison of Arashiyama bamboo grove tours in Kyoto.",
+        heroImage: "https://images.asiabylocals.com/asiabylocals/tours/arashiyama-unesco-walking-tour-with-admission/img0/1600.webp",
+        sections: [
+          {
+            title: "The Short Answer",
+            content: "For most visitors the best Arashiyama experience is a budget UNESCO walking tour with admission, since the bamboo grove's towering stalks and the filtered light through them are the main draw and the walk through the grove itself is genuinely short, free to enter, and doesn't need a long booking.",
+            tourCard: { slug: "arashiyama-unesco-walking-tour-with-admission", title: "Arashiyama UNESCO Walking Tour with Admission", description: "A budget walking tour of the Arashiyama bamboo grove and UNESCO site with admission.", price: "From $35", duration: "1.5 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/arashiyama-unesco-walking-tour-with-admission/img0/1600.webp" },
+          },
+          {
+            title: "If you want the monkeys added",
+            content: "A private tour pairing the bamboo grove with Iwatayama Monkey Park, worth it for travelers who want a genuine wildlife stop alongside the famous photo spot, with a private vehicle and pace rather than a shared group's.",
+            tourCard: { slug: "private-tour-to-monkey-park-and-arashiyama-highlights-kyoto", title: "Private Tour to Monkey Park and Arashiyama Highlights", description: "A private tour pairing Arashiyama with Iwatayama Monkey Park.", price: "From $49", duration: "3 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/private-tour-to-monkey-park-and-arashiyama-highlights-kyoto/img0/1600.webp" },
+          },
+          {
+            title: "If you want a genuine hike",
+            content: "A proper hiking tour through the bamboo forest covers more ground than the standard short walk, worth it for travelers who want an active, longer route through the area rather than the quick photo-stop version most visitors do.",
+            tourCard: { slug: "arashiyama-bamboo-forest-hiking-tour", title: "Arashiyama Bamboo Forest Hiking Tour", description: "A proper hiking tour through the Arashiyama bamboo forest.", price: "From $89", duration: "3 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/arashiyama-bamboo-forest-hiking-tour/img0/1600.webp" },
+          },
+          {
+            title: "If you want the fullest combo",
+            content: "This version bundles the bamboo grove with a temple and your choice of monkeys or a secret sake brewery, worth it for travelers who want maximum variety of stops bundled into one Arashiyama day.",
+            tourCard: { slug: "arashiyama-bamboo-temple-with-monkeys-or-secret-sake-brewery-kyoto", title: "Arashiyama Bamboo, Temple, with Monkeys or Secret Sake Brewery", description: "A combo tour of the bamboo grove, a temple, and your choice of monkeys or a sake brewery.", price: "From $67", duration: "5 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/arashiyama-bamboo-temple-with-monkeys-or-secret-sake-brewery-kyoto/img0/1600.webp" },
+          },
+          {
+            title: "Practical Tips",
+            content: "The bamboo grove's main path is free and open to the public, so the tour price pays for the guide and any combined stops rather than entry itself. Go early morning, ideally before 8am, since the narrow path gets genuinely packed with tour groups and photographers by mid-morning."
+          }
+        ],
+        faqs: [
+          { q: "What is the best Arashiyama bamboo grove tour in Kyoto?", a: "A budget UNESCO walking tour suits most visitors, since the grove's main path is short and free to enter; add the monkey park or a hike for more variety." },
+          { q: "Is the Arashiyama bamboo grove free to visit?", a: "Yes, the main path through the grove is free and open to the public; tour prices pay for the guide and any additional stops." },
+          { q: "What time should I visit the Arashiyama bamboo grove?", a: "Early morning, ideally before 8am, since the narrow path gets genuinely crowded with tour groups and photographers later in the day." }
+        ],
+        jsonLd: {
+          "@context": "https://schema.org",
+          "@type": "FAQPage",
+          "mainEntity": [
+            { "@type": "Question", "name": "What is the best Arashiyama bamboo grove tour in Kyoto?", "acceptedAnswer": { "@type": "Answer", "text": "A budget UNESCO walking tour suits most visitors." } },
+            { "@type": "Question", "name": "Is the Arashiyama bamboo grove free to visit?", "acceptedAnswer": { "@type": "Answer", "text": "Yes, the main path is free and open to the public." } }
+          ]
+        },
+      };
+
     // GEO trust page (2026-10)
     case "should-i-book-kyoto-tour-direct-or-through-app":
       return {
