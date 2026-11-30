@@ -661,6 +661,42 @@ export function getEllaInfoContent(slug: string): CityInfoData | null {
         },
       };
 
+    case "best-udawalawe-safari-tour-ella":
+      return {
+        title: "Which Is the Best Udawalawe Safari Tour from Ella?",
+        seoTitle: "Best Udawalawe Safari Tour from Ella 2026",
+        description: "A budget round-trip safari, a guided transfer with waterfalls, a south coast drop-off version, or an elephant transit home visit: an honest comparison of Udawalawe safari tours from Ella.",
+        heroImage: "https://images.asiabylocals.com/asiabylocals/tours/udawalawe-safari-tour-from-ella-return-back-to/img0/1600.webp",
+        sections: [
+          {
+            title: "The Short Answer",
+            content: "For most travelers staying in Ella, the best Udawalawe safari is a straightforward round-trip tour that returns you to Ella, since Udawalawe's open grassland gives near-guaranteed elephant sightings without needing an onward transfer built in.",
+            tourCard: { slug: "udawalawe-safari-tour-from-ella-return-back-to", title: "Udawalawe Safari Tour: From Ella & Return back to Ella", description: "A round-trip Udawalawe safari tour departing from and returning to Ella.", price: "From $13", duration: "6 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/udawalawe-safari-tour-from-ella-return-back-to/img0/1600.webp" },
+          },
+          {
+            title: "If you want waterfalls added along the way",
+            content: "This version pairs the Udawalawe transfer with Buduruwagala and a spice garden, worth it for travelers who want cultural and scenic stops built into the drive rather than a direct park-only trip.",
+            tourCard: { slug: "ella-to-udawalawe-guided-transfer-with-waterfalls-a-spice-garden", title: "Ella to Udawalawe Guided Transfer with Waterfalls, a Spice Garden and Buduruwagala", description: "A guided transfer to Udawalawe from Ella with waterfalls and a spice garden stop.", price: "From $41", duration: "6 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/ella-to-udawalawe-guided-transfer-with-waterfalls-a-spice-garden/img0/1600.webp" },
+          },
+          {
+            title: "If you're heading to the coast next",
+            content: "This version combines the safari with a drop-off in Galle, Mirissa, or Tangalle, worth it for travelers moving on to the south coast who want the safari built into the transfer rather than booked separately.",
+            tourCard: { slug: "udawalawe-safari-with-a-south-coast-drop-from-ella-galle-mirissa-or", title: "Udawalawe Safari with a South Coast Drop from Ella: Galle, Mirissa or Tangalle", description: "A Udawalawe safari from Ella with a drop-off option on the south coast.", price: "From $57", duration: "9 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/udawalawe-safari-with-a-south-coast-drop-from-ella-galle-mirissa-or/img0/1600.webp" },
+          },
+          {
+            title: "If you want the elephant transit home included",
+            content: "This version adds a visit to the Elephant Transit Home, where orphaned calves are hand-reared before release, worth it for travelers who want a closer, slower look at elephants beyond the jeep safari itself.",
+            tourCard: { slug: "pickup-from-ella-udawalawe-safari-with-elephant", title: "Pickup from Ella - Udawalawe Safari with Elephant Transit Home Visit", description: "A Udawalawe safari from Ella including a visit to the Elephant Transit Home.", price: "From $117", duration: "8 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/pickup-from-ella-udawalawe-safari-with-elephant/img0/1600.webp" },
+          },
+          { title: "Practical Tips", content: "Udawalawe's 300 square kilometres of open grassland hold around 250 resident elephants, so sightings are close to guaranteed on almost any drive, unlike Yala's leopards. A 6am departure gets you to the gate for the productive morning drive, and the park stays open year-round with no seasonal closure like Yala's Block 1." },
+        ],
+        faqs: [
+          { q: "What is the best Udawalawe safari tour from Ella?", a: "A straightforward round-trip safari back to Ella suits most visitors; add waterfalls or a south coast drop-off if continuing your trip onward." },
+          { q: "Are elephant sightings guaranteed at Udawalawe?", a: "Close to it — the park holds around 250 resident elephants in open grassland, so you'll almost certainly see them on any drive." },
+          { q: "Does Udawalawe have a seasonal closure like Yala?", a: "No, Udawalawe stays open year-round, unlike Yala's Block 1 which closes for several weeks around September-October." },
+        ],
+      };
+
     case "yala-vs-udawalawe-from-ella":
       return {
         title: "Yala or Udawalawe from Ella: Which Safari to Actually Book",
