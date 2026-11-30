@@ -2400,6 +2400,42 @@ export function getUbudInfoContent(slug: string): CityInfoData | null {
         ],
       };
 
+    case "best-blue-lagoon-snorkeling-tour-ubud":
+      return {
+        title: "Which Is the Best Blue Lagoon Snorkeling Tour near Ubud?",
+        seoTitle: "Best Blue Lagoon Snorkeling Tour Ubud 2026",
+        description: "A cheap Tanjung Jepun combo, a budget version with waterfall and lunch, a full-day option with a waterfall and temple, or the standard snorkeling trip with lunch and transport: an honest comparison of Blue Lagoon snorkeling tours near Ubud.",
+        heroImage: "https://images.asiabylocals.com/asiabylocals/tours/blue-lagoon-and-tanjung-jepun-snorkeling-tour-in-ubud/img0/1600.webp",
+        sections: [
+          {
+            title: "The Short Answer",
+            content: "For most travelers the best Blue Lagoon tour pairs it with Tanjung Jepun, a second clear-water spot nearby, since this version covers two snorkeling sites in one affordable trip to the island's east coast.",
+            tourCard: { slug: "blue-lagoon-and-tanjung-jepun-snorkeling-tour-in-ubud", title: "Blue Lagoon and Tanjung Jepun Snorkeling Tour", description: "A snorkeling tour covering both the Blue Lagoon and Tanjung Jepun.", price: "From $20", duration: "2 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/blue-lagoon-and-tanjung-jepun-snorkeling-tour-in-ubud/img0/1600.webp" },
+          },
+          {
+            title: "If you want a waterfall added with lunch",
+            content: "This version adds a waterfall stop alongside the snorkeling, with lunch included, worth it for travelers who want a mix of water activities in one trip to the east coast.",
+            tourCard: { slug: "blue-lagoon-snorkeling-and-waterfall-tour-with-lunch-in-ubud", title: "Blue Lagoon Snorkeling and Waterfall Tour with Lunch", description: "A snorkeling trip combining the Blue Lagoon and a waterfall, with lunch included.", price: "From $26", duration: "2 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/blue-lagoon-snorkeling-and-waterfall-tour-with-lunch-in-ubud/img0/1600.webp" },
+          },
+          {
+            title: "If you want the standard version with transport included",
+            content: "This version is the straightforward snorkeling trip with lunch and transport handled, worth it for travelers who want a dependable, well-organized day without extra add-on stops.",
+            tourCard: { slug: "blue-lagoon-snorkeling-with-lunch-and-transport-in-ubud", title: "Blue Lagoon Snorkeling with Lunch and Transport", description: "A snorkeling trip to the Blue Lagoon with lunch and transport included.", price: "From $113", duration: "6 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/blue-lagoon-snorkeling-with-lunch-and-transport-in-ubud/img0/1600.webp" },
+          },
+          {
+            title: "If you want the full day with a temple and waterfall",
+            content: "This version combines the Blue Lagoon with an optional waterfall and temple stop over a longer day, worth it for travelers who want to make the long drive east count for as many stops as possible.",
+            tourCard: { slug: "blue-lagoon-snorkeling-with-option-waterfall-and-temple-in-ubud", title: "Blue Lagoon Snorkeling with Option Waterfall and Temple", description: "A full-day Blue Lagoon snorkeling trip with an optional waterfall and temple stop.", price: "From $91", duration: "6 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/blue-lagoon-snorkeling-with-option-waterfall-and-temple-in-ubud/img0/1600.webp" },
+          },
+          { title: "Practical Tips", content: "This is a genuinely long drive from Ubud to the island's east coast, so factor in real travel time on both ends of the day regardless of which version you book." },
+        ],
+        faqs: [
+          { q: "What is the best Blue Lagoon snorkeling tour near Ubud?", a: "A Tanjung Jepun combo suits most visitors for two spots in one trip; the standard version with transport works well for a dependable, well-organized day." },
+          { q: "How far is the Blue Lagoon from Ubud?", a: "It's a long drive to the island's east coast near Amed, so expect significant travel time on both ends." },
+          { q: "Is the Blue Lagoon's water genuinely clear?", a: "Yes, it's a sheltered cove known for genuinely clear water, distinct from Bali's more common beach and river activities." },
+        ],
+      };
+
     case "is-blue-lagoon-snorkeling-worth-it-ubud":
       return {
         title: "Is Blue Lagoon Snorkeling Worth It near Ubud?",
