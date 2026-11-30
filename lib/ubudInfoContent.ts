@@ -1803,6 +1803,53 @@ export function getUbudInfoContent(slug: string): CityInfoData | null {
         },
       };
 
+    case "best-bali-swing-tour-ubud":
+      return {
+        title: "Which Is the Best Bali Swing Tour in Ubud?",
+        seoTitle: "Best Bali Swing Tour Ubud 2026: 4 Real Options",
+        description: "Budget combo with Tegalalang and coffee tasting, a dedicated swing park, the flying dress add-on, or a full-day waterfalls-and-rice-terrace version: an honest comparison of Bali Swing tours in Ubud.",
+        heroImage: "https://images.asiabylocals.com/asiabylocals/tours/real-bali-swing-experience-ubud/img0/1600.webp",
+        sections: [
+          {
+            title: "The Short Answer",
+            content: "For most travelers the best Bali Swing option is a budget combo covering the swing alongside the Tegalalang rice terraces and a coffee plantation stop, since there are dozens of separate swing parks around Ubud offering essentially the same jungle-swing photo experience, and bundling it with a short tasting and the terraces makes efficient use of the time.",
+            tourCard: { slug: "bali-pulina-tour-with-swing-and-tegalalang-rice-terrace", title: "Bali Pulina Tour with Swing and Tegalalang Rice Terrace", description: "A budget combo covering a swing, coffee tasting, and the Tegalalang rice terraces.", price: "From $12", duration: "1 hour", image: "https://images.asiabylocals.com/asiabylocals/tours/bali-pulina-tour-with-swing-and-tegalalang-rice-terrace/img0/1600.webp" },
+          },
+          {
+            title: "If you want a dedicated swing session",
+            content: "This version is built entirely around the swing itself rather than treating it as one stop among several, worth it for travelers who specifically want more time and more swing variations (jungle swing, love swing, bed swing) rather than a quick photo and move on.",
+            tourCard: { slug: "real-bali-swing-experience-ubud", title: "Real Bali Swing Experience (Ubud)", description: "A dedicated Bali Swing session with multiple swing variations.", price: "From $42", duration: "4 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/real-bali-swing-experience-ubud/img0/1600.webp" },
+          },
+          {
+            title: "If you want the flying dress photos",
+            content: "This version adds a flowing 'flying dress' for the swing photos alongside a coffee tasting, worth it for travelers who specifically want the dramatic flying-dress shot that's become one of Bali's most recognizable photo styles.",
+            tourCard: { slug: "swing-and-flying-dress-with-coffee-tasting-and-transfer-in-ubud", title: "Swing and Flying Dress with Coffee Tasting and Transfer in Ubud", description: "A swing experience with a flying dress for photos, plus coffee tasting.", price: "From $48", duration: "3 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/swing-and-flying-dress-with-coffee-tasting-and-transfer-in-ubud/img0/1600.webp" },
+          },
+          {
+            title: "If you want a full day around it",
+            content: "This version extends into a full day pairing the swing with waterfalls and the Tegalalang rice terraces, worth it for travelers who want the swing as part of a complete sightseeing day rather than a short standalone activity.",
+            tourCard: { slug: "bali-swing-waterfalls-and-tegalalang-rice-terrace-tour-ubud", title: "Bali Swing, Waterfalls and Tegalalang Rice Terrace Tour (Ubud)", description: "A full-day tour combining the swing with waterfalls and the Tegalalang rice terraces.", price: "From $56", duration: "10 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/bali-swing-waterfalls-and-tegalalang-rice-terrace-tour-ubud/img0/1600.webp" },
+          },
+          {
+            title: "Practical Tips",
+            content: "Most swing parks charge the swing and photo-package fees separately from the tour's transport and guide cost, so budget for these as extra cash expenses on-site. Wear closed shoes and clothes you can move in, since several swing variations involve climbing into a harness over open jungle valleys."
+          }
+        ],
+        faqs: [
+          { q: "What is the best Bali Swing tour in Ubud?", a: "A budget combo with Tegalalang and coffee tasting suits most visitors, since the swing experience itself is similar across the many competing swing parks around Ubud." },
+          { q: "Is the swing fee included in the tour price?", a: "Usually not, most parks charge swing and photo-package fees separately in cash on-site, on top of the transport and guide cost." },
+          { q: "Is the Bali Swing safe?", a: "Yes, reputable parks use proper harnesses and safety checks, though it's still worth confirming equipment looks well-maintained before getting in." }
+        ],
+        jsonLd: {
+          "@context": "https://schema.org",
+          "@type": "FAQPage",
+          "mainEntity": [
+            { "@type": "Question", "name": "What is the best Bali Swing tour in Ubud?", "acceptedAnswer": { "@type": "Answer", "text": "A budget combo with Tegalalang and coffee tasting suits most visitors." } },
+            { "@type": "Question", "name": "Is the swing fee included in the tour price?", "acceptedAnswer": { "@type": "Answer", "text": "Usually not, most parks charge swing fees separately in cash on-site." } }
+          ]
+        },
+      };
+
     case "best-mount-batur-sunrise-tour":
       return {
         title: "Which Is the Best Mount Batur Sunrise Tour?",
