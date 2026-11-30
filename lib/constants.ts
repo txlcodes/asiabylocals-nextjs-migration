@@ -3171,7 +3171,7 @@ export const SAPA_INFO_SLUGS = [
   'best-tours-in-sapa',
   'should-i-book-sapa-tour-direct-or-through-app',
   'how-much-should-a-private-tour-guide-cost-in-sapa',
-  'best-motorbike-tour-sapa',
+  'best-motorbike-tour-sapa', 'best-village-trek-sapa',
   'is-ha-giang-loop-worth-it-sapa', 'is-paragliding-worth-it-sapa',
   'is-trail-running-tour-worth-it-sapa',
   'is-fansipan-summit-trek-worth-it-sapa', 'is-lao-chai-ta-van-trek-worth-it-sapa',

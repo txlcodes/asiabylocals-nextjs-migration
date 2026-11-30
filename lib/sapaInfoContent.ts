@@ -727,6 +727,44 @@ export function getSapaInfoContent(slug: string): CityInfoData | null {
         ],
       };
 
+    case "best-village-trek-sapa":
+      return {
+        title: "Which Is the Best Village Trek in Sapa?",
+        description: "Compare real Sapa village treks — a budget easy walk, a mountain-views full day, a private route to quieter villages, and the operator's own flagship route.",
+        heroImage: "https://images.asiabylocals.com/asiabylocals/tours/easy-trek-in-sapa-mountain-y-linh-ho-lao-chai-ta-van-by-local-operator/img0/1600.webp",
+        sections: [
+          {
+            title: "The Short Answer",
+            content: "For most travelers the best village trek in Sapa is the classic Y Linh Ho, Lao Chai, Ta Van route, the standard circuit nearly every operator runs through rice terraces and Hmong and Dao villages. Since the villages and terraces along this valley are the same regardless of which company you book, the real difference between tours is pace, group size, and exactly which villages get added.",
+            tourCard: { slug: "easy-trek-in-sapa-mountain-y-linh-ho-lao-chai-ta-van-by-local-operator", title: "Easy Trek in Sapa Mountain: Y Linh Ho - Lao Chai - Ta Van", description: "The classic Sapa village trek through Y Linh Ho, Lao Chai, and Ta Van.", price: "From $21", duration: "7 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/easy-trek-in-sapa-mountain-y-linh-ho-lao-chai-ta-van-by-local-operator/img0/1600.webp" },
+          },
+          {
+            title: "Best for Views: Muong Hoa Mountain Views and Villages",
+            content: "This route runs longer and puts extra emphasis on the Muong Hoa valley's mountain viewpoints alongside the village stops, worth it for travelers who want more scenery and are happy with a longer day on foot.",
+            tourCard: { slug: "muong-hoa-mountain-views-and-villages-trek-with-lunch-in-sapa", title: "Muong Hoa Mountain Views and Villages Trek with Lunch", description: "A longer Sapa trek focused on Muong Hoa valley viewpoints and villages.", price: "From $26", duration: "9 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/muong-hoa-mountain-views-and-villages-trek-with-lunch-in-sapa/img0/1600.webp" },
+          },
+          {
+            title: "If you want quieter villages, privately",
+            content: "Starting from Ta Van rather than Sapa town and heading to Giang Ta Chai and Su Pan reaches villages that see noticeably less foot traffic than the main Y Linh Ho route, worth it for travelers who've already done the classic circuit or want a calmer, private walk.",
+            tourCard: { slug: "from-ta-van-private-trekking-tour-to-giang-ta-chai-and-su-pan-in-sapa", title: "From Ta Van: Private Trekking Tour to Giang Ta Chai and Su Pan", description: "A private trek to the quieter villages of Giang Ta Chai and Su Pan.", price: "From $39", duration: "5.5 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/from-ta-van-private-trekking-tour-to-giang-ta-chai-and-su-pan-in-sapa/img0/1600.webp" },
+          },
+          {
+            title: "If you want the operator's own flagship route",
+            content: "Some local operators run their own named 'most beautiful' route distinct from the standard circuit, worth comparing against the classic trek if you want a specific company's take on the best path through the valley.",
+            tourCard: { slug: "explore-sapa-s-most-beautiful-trekking-route-by-local-operator", title: "Explore Sapa's Most Beautiful Trekking Route", description: "A local operator's own flagship trekking route through the Sapa valley.", price: "From $38", duration: "Full day", image: "https://images.asiabylocals.com/asiabylocals/tours/explore-sapa-s-most-beautiful-trekking-route-by-local-operator/img0/1600.webp" },
+          },
+          {
+            title: "Practical Tips",
+            content: "Wear proper trekking shoes rather than sneakers, the terraced paths get genuinely muddy and slippery after rain regardless of which route you book. Local guides from the villages themselves, often women from the Hmong or Dao communities, lead most of these treks and are worth tipping directly if you can.",
+          },
+        ],
+        faqs: [
+          { q: "What is the best village trek in Sapa?", a: "The classic Y Linh Ho, Lao Chai, Ta Van circuit suits most travelers, since it's the standard route through rice terraces and ethnic villages that nearly every operator runs." },
+          { q: "Which Sapa trek has fewer crowds?", a: "Routes starting from Ta Van toward Giang Ta Chai and Su Pan see noticeably less foot traffic than the main Y Linh Ho circuit." },
+          { q: "Do I need a guide for a Sapa village trek?", a: "Yes, nearly all treks are led by local guides, often women from the Hmong or Dao communities whose knowledge of the terrain and villages is part of the experience." },
+        ],
+      };
+
     case "is-ha-giang-loop-worth-it-sapa":
       return {
         title: "Is the Ha Giang Loop Worth It from Sapa?",
