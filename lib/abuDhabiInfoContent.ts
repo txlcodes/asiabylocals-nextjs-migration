@@ -325,6 +325,42 @@ export function getAbuDhabiInfoContent(slug: string): CityInfoData | null {
         ],
       };
 
+    case "best-louvre-abu-dhabi-tour":
+      return {
+        title: "Which Is the Best Louvre Abu Dhabi Tour?",
+        seoTitle: "Best Louvre Abu Dhabi Tour 2026: Honest Comparison",
+        description: "A budget express guided tour, a general admission ticket, a kayak tour around the museum's exterior, or a combo day with the Grand Mosque: an honest comparison of Louvre Abu Dhabi tours.",
+        heroImage: "https://images.asiabylocals.com/asiabylocals/tours/louvre-abu-dhabi-express-guided-tour/img0/1600.webp",
+        sections: [
+          {
+            title: "The Short Answer",
+            content: "For most visitors the best Louvre Abu Dhabi tour is an express guided tour, since it covers the museum's highlights with a guide explaining the collection at the lowest price among the real options.",
+            tourCard: { slug: "louvre-abu-dhabi-express-guided-tour", title: "Louvre Abu Dhabi Express Guided Tour", description: "An express guided tour of Louvre Abu Dhabi.", price: "From $18", duration: "Flexible", image: "https://images.asiabylocals.com/asiabylocals/tours/louvre-abu-dhabi-express-guided-tour/img0/1600.webp" },
+          },
+          {
+            title: "If you want to explore at your own pace",
+            content: "This version is just a general admission ticket with no fixed guide schedule, worth it for travelers who'd rather read the exhibit descriptions themselves and move at their own speed.",
+            tourCard: { slug: "louvre-abu-dhabi-general-admission-ticket", title: "Louvre Abu Dhabi General Admission Ticket", description: "A general admission ticket to Louvre Abu Dhabi.", price: "From $25", duration: "Flexible", image: "https://images.asiabylocals.com/asiabylocals/tours/louvre-abu-dhabi-general-admission-ticket/img0/1600.webp" },
+          },
+          {
+            title: "If you want to see it from the water",
+            content: "This version is a guided kayak tour around the museum's iconic dome and waterfront exterior, worth it for travelers who want a unique outside view of the architecture rather than the interior collection.",
+            tourCard: { slug: "abu-dhabi-guided-kayak-tour-around-louvre", title: "Abu Dhabi: Guided Kayak Tour around Louvre", description: "A guided kayak tour around the exterior of Louvre Abu Dhabi.", price: "From $45", duration: "1 hour", image: "https://images.asiabylocals.com/asiabylocals/tours/abu-dhabi-guided-kayak-tour-around-louvre/img0/1600.webp" },
+          },
+          {
+            title: "If you want the Grand Mosque added",
+            content: "This version pairs a full day at the Grand Mosque with the Louvre Museum, worth it for travelers who want to cover Abu Dhabi's two biggest cultural landmarks in one booking.",
+            tourCard: { slug: "abu-dhabi-tour-full-day-grand-mosuqe-louvre-museum", title: "Abu Dhabi Tour Full Day: Grand Mosque, Louvre Museum & More", description: "A full-day tour combining the Grand Mosque and Louvre Abu Dhabi.", price: "From $92", duration: "6 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/abu-dhabi-tour-full-day-grand-mosuqe-louvre-museum/img0/1600.webp" },
+          },
+          { title: "Practical Tips", content: "The building itself, a vast perforated dome floating over the water, is as much a reason to visit as the art inside, so budget time to walk the waterfront promenade around it. The collection rotates pieces on loan from French museums, so what's on display can change between visits." },
+        ],
+        faqs: [
+          { q: "What is the best Louvre Abu Dhabi tour?", a: "An express guided tour suits most visitors at the lowest price; go general admission to explore at your own pace, or add the Grand Mosque for a fuller cultural day." },
+          { q: "Is the Louvre Abu Dhabi collection the same as the one in Paris?", a: "No, it's a separate collection with pieces on loan from French museums that rotate over time, alongside its own permanent acquisitions." },
+          { q: "Is the Louvre Abu Dhabi building itself worth seeing?", a: "Yes, its perforated dome floating over the water is one of Abu Dhabi's most striking pieces of architecture, worth time on the waterfront promenade around it." },
+        ],
+      };
+
     case "abu-dhabi-desert-safari-guide":
       return {
         title: "Abu Dhabi Desert Safari: Emptier Dunes, and How It Differs from Dubai's",
