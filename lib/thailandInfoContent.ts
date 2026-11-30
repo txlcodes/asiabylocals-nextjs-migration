@@ -1747,6 +1747,45 @@ export function getThailandInfoContent(slug: string): CityInfoData | null {
                 ] },
             };
 
+        case "best-floating-market-tour-bangkok":
+            return {
+                title: "Which Is the Best Floating Market Tour from Bangkok?",
+                seoTitle: "Best Floating Market Tour Bangkok 2026: 4 Real Options",
+                description: "A cheap combo with the train market, a version adding Maeklong railway market, a Dragon Temple combo, or a pairing with Ayutthaya: an honest comparison of Bangkok floating market tours.",
+                heroImage: "https://res.cloudinary.com/dx2fxyaft/image/upload/v1780313187/tours/bangkok/n7mdposdt5jad00oamvj.jpg",
+                sections: [
+                    {
+                        title: "The Short Answer",
+                        content: "For most travelers the best floating market tour pairs Damnoen Saduak with the Maeklong railway market, since it covers two of Thailand's most genuinely unusual markets, boats selling food on canals and stalls that retract seconds before a train passes, in a single affordable day.",
+                        tourCard: { slug: "floating-market-and-train-market-experience", title: "Bangkok: Floating Market and Train Market Experience", description: "A combined tour of a floating market and a railway market.", price: "From $19", duration: "8.5 hours", image: "https://res.cloudinary.com/dx2fxyaft/image/upload/v1780313187/tours/bangkok/n7mdposdt5jad00oamvj.jpg" },
+                    },
+                    {
+                        title: "If you want a Dragon Temple added",
+                        content: "This version pairs the railway and floating markets with the ornate Dragon Temple, worth it for travelers who want a cultural stop alongside the two markets rather than ending the day after the second market.",
+                        tourCard: { slug: "railway-floating-market-and-dragon-temple-day-tour", title: "Railway, Floating Market and Dragon Temple Day Tour", description: "A day tour combining the railway market, floating market, and Dragon Temple.", price: "From $35", duration: "8 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/railway-floating-market-and-dragon-temple-day-tour/img0/1600.webp" },
+                    },
+                    {
+                        title: "If you want it paired with Ayutthaya",
+                        content: "This version combines the floating market with Ayutthaya's ancient temple ruins, worth it for travelers who want both of these popular Bangkok day-trip themes covered in one long day.",
+                        tourCard: { slug: "floating-market-and-ayutthaya-guided-day-tour", title: "Floating Market and Ayutthaya Guided Day Tour", description: "A guided day tour combining the floating market with Ayutthaya's temple ruins.", price: "From $78", duration: "12 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/floating-market-and-ayutthaya-guided-day-tour/img0/1600.webp" },
+                    },
+                    {
+                        title: "If you want a private English-guided version",
+                        content: "This version runs privately with an English-speaking guide, worth it for travelers who want a more personal pace and clearer explanations rather than a shared group schedule.",
+                        tourCard: { slug: "private-floating-market-and-train-market-english-guide-bangkok", title: "Private Floating Market and Train Market, English Guide", description: "A private floating and train market tour with an English-speaking guide.", price: "From $284", duration: "8.5 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/private-floating-market-and-train-market-english-guide-bangkok/img0/1600.webp" },
+                    },
+                    {
+                        title: "Practical Tips",
+                        content: "Check the Maeklong train schedule with your guide; the market's signature moment is watching stalls retract seconds before a train passes, so timing matters. Go early for the floating market too, since it's at its liveliest and least crowded first thing in the morning."
+                    }
+                ],
+                faqs: [
+                    { q: "What is the best floating market tour from Bangkok?", a: "A combo with the train market suits most visitors; add a Dragon Temple stop or pair it with Ayutthaya for a fuller day." },
+                    { q: "Why is Damnoen Saduak Thailand's best-known floating market?", a: "It's the most established and accessible one near Bangkok, with vendors selling food and goods directly from boats on narrow canals." },
+                    { q: "What is the Maeklong railway market?", a: "A market built right up to active train tracks, where stalls are cleared seconds before each train passes and reset immediately after." }
+                ],
+            };
+
         case "is-damnoen-saduak-floating-market-worth-it-bangkok":
             return {
                 title: "Is the Damnoen Saduak Floating Market and Maeklong Railway Market Worth It?",
