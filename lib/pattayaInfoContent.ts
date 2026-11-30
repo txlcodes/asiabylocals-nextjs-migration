@@ -756,6 +756,45 @@ export function getPattayaInfoContent(slug: string): CityInfoData | null {
                 ],
             };
 
+        case "best-sanctuary-of-truth-tour-pattaya":
+            return {
+                title: "Which Is the Best Sanctuary of Truth Tour in Pattaya?",
+                seoTitle: "Best Sanctuary of Truth Tour Pattaya 2026",
+                description: "A budget entrance ticket, a version with Hidden Beach added, a private day tour with a beach café, or a highlights tour combining Pattaya's top sights: an honest comparison of Sanctuary of Truth tours.",
+                heroImage: "https://images.asiabylocals.com/asiabylocals/tours/sanctuary-of-truth-naklua-pattaya-spiritual-tour/img0/1600.webp",
+                sections: [
+                    {
+                        title: "The Short Answer",
+                        content: "For most visitors the best way to see the Sanctuary of Truth is a standard entrance ticket, since it covers the all-wood temple's intricate carvings at the lowest price among the real options without extra sightseeing bundled in.",
+                        tourCard: { slug: "sanctuary-of-truth-naklua-pattaya-spiritual-tour", title: "Pattaya: Sanctuary of Truth Wooden Temple Entrance Ticket", description: "A standard entrance ticket to the Sanctuary of Truth wooden temple.", price: "From $17", duration: "1.5-2 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/sanctuary-of-truth-naklua-pattaya-spiritual-tour/img0/1600.webp" },
+                    },
+                    {
+                        title: "If you want a beach added",
+                        content: "This version pairs the Sanctuary with a visit to a hidden beach as a day trip from Bangkok, worth it for travelers who want both the temple and a quieter beach stop in the same outing.",
+                        tourCard: { slug: "pattaya-day-trip-from-bkk-hidden-beach-and-sanctuary-of-truth-by-local-operator", title: "Pattaya Day Trip from BKK: Hidden Beach and Sanctuary of Truth", description: "A day trip from Bangkok combining a hidden beach and the Sanctuary of Truth.", price: "From $155", duration: "10 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/pattaya-day-trip-from-bkk-hidden-beach-and-sanctuary-of-truth-by-local-operator/img0/1600.webp" },
+                    },
+                    {
+                        title: "If you want it private with a café stop",
+                        content: "This version is a private day tour combining the Sanctuary with a beach café, worth it for travelers who want their own vehicle and pace through the day's stops.",
+                        tourCard: { slug: "private-pattaya-day-tour-sanctuary-of-truth-and-beach-caf-by-local-operator", title: "Private Pattaya Day Tour: Sanctuary of Truth and Beach Café", description: "A private day tour combining the Sanctuary of Truth and a beach café.", price: "From $296", duration: "10 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/private-pattaya-day-tour-sanctuary-of-truth-and-beach-caf-by-local-operator/img0/1600.webp" },
+                    },
+                    {
+                        title: "If you want Pattaya's full highlights",
+                        content: "This version wraps the Sanctuary into a private tour covering Pattaya's broader highlights, worth it for travelers who want the temple as one stop within a fuller day of sightseeing.",
+                        tourCard: { slug: "private-pattaya-highlights-and-sanctuary-of-truth", title: "Private Pattaya Highlights and Sanctuary of Truth", description: "A private tour combining Pattaya's highlights with the Sanctuary of Truth.", price: "From $490", duration: "9 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/private-pattaya-highlights-and-sanctuary-of-truth/img0/1600.webp" },
+                    },
+                    {
+                        title: "Practical Tips",
+                        content: "The Sanctuary of Truth is built entirely from wood with no metal nails or bolts, and ongoing restoration work means parts of the structure may be scaffolded on any given visit, so don't expect every section photographed online to look identical in person. Modest dress is required for entry, so bring a cover-up if you're planning to head to the beach afterward in swimwear."
+                    }
+                ],
+                faqs: [
+                    { q: "What is the best Sanctuary of Truth tour in Pattaya?", a: "A standard entrance ticket suits most visitors at the lowest price; add a beach stop or go private for a fuller day combined with Pattaya's other sights." },
+                    { q: "Is the Sanctuary of Truth still under construction?", a: "Yes, ongoing restoration and carving work continues, so some sections may be scaffolded depending on when you visit." },
+                    { q: "What is the dress code for the Sanctuary of Truth?", a: "Modest dress is required for entry, so bring a cover-up if you plan to head to the beach afterward." },
+                ],
+            };
+
         case "is-coral-island-tour-worth-it-pattaya":
             return {
                 title: "Is the Coral Island Tour Worth It from Pattaya?",
