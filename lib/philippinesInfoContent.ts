@@ -2406,6 +2406,49 @@ export function getPhilippinesInfoContent(slug: string): CityInfoData | null {
         ] },
       };
 
+    case "best-chocolate-hills-tour-cebu":
+      return {
+        title: "Which Is the Best Chocolate Hills Tour in Bohol?",
+        seoTitle: "Best Chocolate Hills Tour Bohol 2026: 4 Real Options",
+        description: "A budget backpacker special, a standard guided combo with tarsiers, a Loboc River cruise version, or a premium river experience: an honest comparison of Chocolate Hills tours in Bohol.",
+        heroImage: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/5fdd421b7f2adabc96a5becdc391f3c5c7757229606cac1b9c5b899482c2a4e8.jpeg",
+        sections: [
+          {
+            title: "The Short Answer",
+            content: "For most travelers the best Chocolate Hills tour is a standard guided combo covering both the hills and the tiny, endangered tarsier primates, since the two sights are almost always paired together and a guide adds genuine context on the hills' geology and the tarsier conservation effort.",
+            tourCard: { slug: "bohol-guided-chocolate-hills-tarsiers-tour", title: "Bohol: Guided Chocolate Hills & Tarsiers Tour", description: "A standard guided tour of Bohol's Chocolate Hills and tarsier sanctuary.", price: "From $51", duration: "7 hours", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/5fdd421b7f2adabc96a5becdc391f3c5c7757229606cac1b9c5b899482c2a4e8.jpeg" },
+          },
+          {
+            title: "Cheapest: Backpacker Special",
+            content: "A budget version covering the same core sights at a lower price, worth it for travelers who want the hills and tarsiers without extra add-ons driving the cost up.",
+            tourCard: { slug: "bohol-budget-chocolate-hills-tarsiers-backpacker", title: "Bohol: Budget Chocolate Hills & Tarsiers - Backpacker Special", description: "A budget-friendly Chocolate Hills and tarsiers tour in Bohol.", price: "From $46", duration: "8.5 hours", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/12ad39483f8fedc196b34117a709a9c6efd0879ba7ed71aed3544947deebfafb.jpeg" },
+          },
+          {
+            title: "If you want a river cruise added",
+            content: "This version adds a Loboc River cruise with lunch served on board, worth it for travelers who want a relaxed boat ride and meal built into the countryside day rather than just the hills and tarsiers.",
+            tourCard: { slug: "bohol-countryside-tour-with-loboc-river-cruise", title: "Bohol Countryside Tour with Loboc River Cruise & Lunch", description: "A countryside tour combining the Chocolate Hills with a Loboc River cruise and lunch.", price: "From $62", duration: "8 hours", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/173227fee797ffe6650452f25d9f5e834d41fb1159a4c1eba19ed14f36712780.png" },
+          },
+          {
+            title: "Most Comprehensive: Premium River Experience",
+            content: "This version pairs the hills and tarsiers with a more premium river experience, worth it for travelers who want a fuller, more comfortable countryside day without piecing together separate bookings.",
+            tourCard: { slug: "bohol-premium-chocolate-hills-tarsiers-river", title: "Bohol: Premium Chocolate Hills, Tarsiers & River Experience", description: "A premium Bohol tour combining the Chocolate Hills, tarsiers, and a river experience.", price: "From $63", duration: "7 hours", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/d8bcbd0fd21bb19199d0a6b897eebccabc542c457f77594333e3a96a1372859b.jpeg" },
+          },
+          {
+            title: "Practical Tips",
+            content: "The Chocolate Hills get their famous brown color during the dry season, roughly December to May, when the grass covering them dries out; they're green the rest of the year, so time your visit based on which look you actually want. Tarsiers are nocturnal and genuinely stressed by flash photography, so keep flash off and voices low at the sanctuary."
+          }
+        ],
+        faqs: [
+          { q: "What is the best Chocolate Hills tour in Bohol?", a: "A standard guided tour combining the hills with tarsiers suits most visitors, since the two sights are almost always paired together." },
+          { q: "When do the Chocolate Hills actually turn brown?", a: "During the dry season, roughly December to May, when the grass covering the hills dries out; they're green for the rest of the year." },
+          { q: "Can I photograph the tarsiers with flash?", a: "No, flash photography genuinely stresses these nocturnal animals, so keep flash off and voices low at the sanctuary." }
+        ],
+        jsonLd: { "@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
+          { "@type": "Question", "name": "What is the best Chocolate Hills tour in Bohol?", "acceptedAnswer": { "@type": "Answer", "text": "A standard guided tour combining the hills with tarsiers suits most visitors." } },
+          { "@type": "Question", "name": "When do the Chocolate Hills actually turn brown?", "acceptedAnswer": { "@type": "Answer", "text": "During the dry season, roughly December to May." } }
+        ] },
+      };
+
     case "best-tours-in-cebu":
       return {
         title: "Best Tours in Cebu — 2026, Honestly Compared",

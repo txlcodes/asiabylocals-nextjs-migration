@@ -1815,7 +1815,7 @@ export const MADABA_INFO_SLUGS = [
 ];
 
 export const CEBU_INFO_SLUGS = [
-  'best-time-to-visit-cebu', 'best-oslob-whale-shark-tour-cebu', 'best-kawasan-falls-canyoneering-tour-cebu', 'best-moalboal-sardine-run-tour-cebu', 'things-to-do-in-cebu', 'cebu-travel-guide-2026',
+  'best-time-to-visit-cebu', 'best-oslob-whale-shark-tour-cebu', 'best-kawasan-falls-canyoneering-tour-cebu', 'best-moalboal-sardine-run-tour-cebu', 'best-chocolate-hills-tour-cebu', 'things-to-do-in-cebu', 'cebu-travel-guide-2026',
   'cebu-1-day-itinerary', 'cebu-island-hopping-guide', 'oslob-whale-sharks-guide',
   'moalboal-sardine-run-guide', 'kawasan-falls-canyoneering', 'cebu-food-guide',
   'cebu-3-day-itinerary', 'cebu-to-bohol-travel', 'magellan-cross-basilica-guide',
