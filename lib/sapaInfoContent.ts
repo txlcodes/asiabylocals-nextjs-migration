@@ -900,6 +900,42 @@ export function getSapaInfoContent(slug: string): CityInfoData | null {
         ],
       };
 
+    case "best-homestay-trek-sapa":
+      return {
+        title: "Which Is the Best Homestay Trek in Sapa?",
+        seoTitle: "Best Homestay Trek Sapa 2026",
+        description: "A budget 2-day Hmong homestay, a cozy named-homestay version, an authentic village stay, or a homestay paired with a cooking class: an honest comparison of Sapa's overnight homestay treks.",
+        heroImage: "https://images.asiabylocals.com/asiabylocals/tours/2-day-hmong-homestay-and-local-culture-experience-in-sapa/img0/1600.webp",
+        sections: [
+          {
+            title: "The Short Answer",
+            content: "For most travelers the best homestay trek is a 2-day Hmong homestay and local culture experience, since it covers a genuine overnight stay with a village family at the lowest price among the real options, without sacrificing the trekking or cultural side of the trip.",
+            tourCard: { slug: "2-day-hmong-homestay-and-local-culture-experience-in-sapa", title: "2-Day Hmong Homestay and Local Culture Experience", description: "A 2-day trek with an overnight Hmong homestay and local culture experience.", price: "From $47", duration: "2 days", image: "https://images.asiabylocals.com/asiabylocals/tours/2-day-hmong-homestay-and-local-culture-experience-in-sapa/img0/1600.webp" },
+          },
+          {
+            title: "If you want a specific named homestay",
+            content: "This version stays at a specific family-run homestay rather than a generic village stay, worth it for travelers who'd rather book a known, reviewed house than leave the overnight arrangement open-ended.",
+            tourCard: { slug: "2-day-trekking-with-local-guide-and-cozy-lala-homestay-in-sapa", title: "2-Day Trekking with Local Guide and Cozy LaLa Homestay", description: "A 2-day trek with a local guide and an overnight stay at the LaLa homestay.", price: "From $52", duration: "2 days", image: "https://images.asiabylocals.com/asiabylocals/tours/2-day-trekking-with-local-guide-and-cozy-lala-homestay-in-sapa/img0/1600.webp" },
+          },
+          {
+            title: "If you want it framed as fully authentic",
+            content: "This version markets itself specifically on the authenticity of the family stay, worth it for travelers who want the overnight experience to feel as genuinely local as possible rather than a set-up tourist homestay.",
+            tourCard: { slug: "2-days-trekking-and-1-night-at-authentic-local-homestay-in-sapa", title: "2 Days Trekking and 1 Night at Authentic Local Homestay", description: "A 2-day trek with 1 night at an authentic local homestay.", price: "From $57", duration: "2 days", image: "https://images.asiabylocals.com/asiabylocals/tours/2-days-trekking-and-1-night-at-authentic-local-homestay-in-sapa/img0/1600.webp" },
+          },
+          {
+            title: "If you want a cooking class added",
+            content: "This version pairs the homestay night with a cooking class taught by the host family, worth it for travelers who want to learn a local dish rather than just eat whatever the household prepares.",
+            tourCard: { slug: "2-day-sapa-homestay-and-cooking-class-with-locals", title: "2-Day Sapa Homestay and Cooking Class with Locals", description: "A 2-day homestay trek including a cooking class with the host family.", price: "From $78", duration: "2 days", image: "https://images.asiabylocals.com/asiabylocals/tours/2-day-sapa-homestay-and-cooking-class-with-locals/img0/1600.webp" },
+          },
+          { title: "Practical Tips", content: "A homestay night usually means sleeping on a mattress on the floor of a stilt house shared with the host family, not a private room with a bed, so set expectations accordingly. Bring cash in small bills, since most host families don't take cards and appreciate a tip or a purchase of their handwoven textiles directly." },
+        ],
+        faqs: [
+          { q: "What is the best homestay trek in Sapa?", a: "A 2-day Hmong homestay experience suits most travelers at the lowest price; book a specific named homestay if you want a reviewed, known house, or add a cooking class for more hands-on cultural contact." },
+          { q: "What is a Sapa homestay actually like?", a: "Usually a shared sleeping area on the floor of a stilt house with the host family, not a private hotel-style room, so it's a genuinely immersive rather than luxury experience." },
+          { q: "Should I bring cash for a homestay trek?", a: "Yes, most host families don't take cards, and small bills are useful for tips or buying handwoven textiles directly from the family." },
+        ],
+      };
+
     case "is-fansipan-summit-trek-worth-it-sapa":
       return {
         title: "Is the Fansipan Summit Trek Worth It?",
