@@ -1850,6 +1850,53 @@ export function getUbudInfoContent(slug: string): CityInfoData | null {
         },
       };
 
+    case "best-monkey-forest-tour-ubud":
+      return {
+        title: "Which Is the Best Monkey Forest Tour in Ubud?",
+        seoTitle: "Best Monkey Forest Tour Ubud 2026: 4 Real Options",
+        description: "Budget entry ticket, a Campuhan Ridge walk combo, a Tirta Empul holy spring pairing, or a waterfalls+rice-terrace day: an honest comparison of Sacred Monkey Forest tours in Ubud.",
+        heroImage: "https://images.asiabylocals.com/asiabylocals/tours/sacred-monkey-forest-sanctuary-ticket-and-guided-tour-in-ubud/img0/1600.webp",
+        sections: [
+          {
+            title: "The Short Answer",
+            content: "For most travelers the best way to visit the Sacred Monkey Forest Sanctuary is a straightforward entry ticket with a guided walk, since the forest itself, with its resident long-tailed macaques and ancient temple ruins, is central Ubud and doesn't require a half-day commitment on its own.",
+            tourCard: { slug: "sacred-monkey-forest-sanctuary-ticket-and-guided-tour-in-ubud", title: "Sacred Monkey Forest Sanctuary Ticket and Guided Tour in Ubud", description: "A straightforward entry ticket and guided walk through the Sacred Monkey Forest.", price: "From $22", duration: "1 hour", image: "https://images.asiabylocals.com/asiabylocals/tours/sacred-monkey-forest-sanctuary-ticket-and-guided-tour-in-ubud/img0/1600.webp" },
+          },
+          {
+            title: "If you want a scenic walk added",
+            content: "This version pairs the forest with a walk along Campuhan Ridge, Ubud's well-known green valley walking trail, worth it for travelers who want a genuine nature walk alongside the forest visit rather than just the forest alone.",
+            tourCard: { slug: "walking-tour-with-campuhan-ridge-and-monkey-forest-in-ubud", title: "Walking Tour with Campuhan Ridge and Monkey Forest in Ubud", description: "The Monkey Forest paired with a walk along Campuhan Ridge.", price: "From $59", duration: "4.5 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/walking-tour-with-campuhan-ridge-and-monkey-forest-in-ubud/img0/1600.webp" },
+          },
+          {
+            title: "If you want the holy spring added",
+            content: "This private version pairs the Monkey Forest with Tirta Empul, Bali's famous holy spring water temple, and a waterfall, worth it for travelers who want a spiritual and cultural dimension to the day rather than just wildlife and scenery.",
+            tourCard: { slug: "private-monkey-forest-tirta-empul-and-waterfall-tour-in-ubud", title: "Private Monkey Forest, Tirta Empul and Waterfall Tour in Ubud", description: "The Monkey Forest paired with the Tirta Empul holy spring and a waterfall.", price: "From $60", duration: "8 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/private-monkey-forest-tirta-empul-and-waterfall-tour-in-ubud/img0/1600.webp" },
+          },
+          {
+            title: "If you want a fuller day of nature",
+            content: "This version combines the forest with a waterfall and the Tegalalang rice terraces in one private day, worth it for travelers who want the Monkey Forest as part of a complete Ubud sightseeing circuit.",
+            tourCard: { slug: "waterfall-rice-terraces-and-monkey-forest-private-tour-in-ubud", title: "Waterfall, Rice Terraces and Monkey Forest Private Tour in Ubud", description: "A full day combining the Monkey Forest with a waterfall and the Tegalalang rice terraces.", price: "From $53", duration: "5 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/waterfall-rice-terraces-and-monkey-forest-private-tour-in-ubud/img0/1600.webp" },
+          },
+          {
+            title: "Practical Tips",
+            content: "Keep food, sunglasses, and loose items secured, the macaques are genuinely bold and will grab anything that looks interesting, including items in open bags or hands. Don't make direct prolonged eye contact or bare your teeth at the monkeys, both can be read as a threat and provoke a reaction."
+          }
+        ],
+        faqs: [
+          { q: "What is the best Monkey Forest tour in Ubud?", a: "A straightforward entry ticket with a guided walk suits most visitors, since the forest sits centrally in Ubud and doesn't need a half-day commitment on its own." },
+          { q: "Is it safe to visit the Sacred Monkey Forest?", a: "Yes, but keep food and loose items secured since the macaques are bold and will grab anything accessible, and avoid prolonged direct eye contact with them." },
+          { q: "Can the Monkey Forest be combined with other Ubud sights?", a: "Yes, it's commonly paired with Campuhan Ridge, the Tirta Empul holy spring, waterfalls, or the Tegalalang rice terraces in half-day or full-day combo tours." }
+        ],
+        jsonLd: {
+          "@context": "https://schema.org",
+          "@type": "FAQPage",
+          "mainEntity": [
+            { "@type": "Question", "name": "What is the best Monkey Forest tour in Ubud?", "acceptedAnswer": { "@type": "Answer", "text": "A straightforward entry ticket with a guided walk suits most visitors." } },
+            { "@type": "Question", "name": "Is it safe to visit the Sacred Monkey Forest?", "acceptedAnswer": { "@type": "Answer", "text": "Yes, but keep food and loose items secured since the macaques are bold." } }
+          ]
+        },
+      };
+
     case "best-mount-batur-sunrise-tour":
       return {
         title: "Which Is the Best Mount Batur Sunrise Tour?",
