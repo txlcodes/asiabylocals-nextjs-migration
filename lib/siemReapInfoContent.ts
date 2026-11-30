@@ -1500,6 +1500,45 @@ export function getSiemReapInfoContent(slug: string): CityInfoData | null {
                 },
             };
 
+        case "best-banteay-srei-tour-siem-reap":
+            return {
+                title: "Which Is the Best Banteay Srei Tour from Siem Reap?",
+                seoTitle: "Best Banteay Srei Tour from Siem Reap 2026: 4 Real Options",
+                description: "A standard Grand Circuit combo, a Grand 5 Temple version, a sunrise tour with Bayon and Ta Prohm, or a pairing with Kbal Spean: an honest comparison of Banteay Srei temple tours.",
+                heroImage: "https://images.asiabylocals.com/asiabylocals/tours/banteay-srei-and-grand-circuit-heritage-tour/img0/1600.webp",
+                sections: [
+                    {
+                        title: "The Short Answer",
+                        content: "For most travelers the best Banteay Srei tour pairs it with the Grand Circuit temples, since Banteay Srei's intricate pink sandstone carving, the finest in Khmer architecture, sits far enough from Angkor Wat that it's rarely visited alone, and this combo covers both at a reasonable price.",
+                        tourCard: { slug: "banteay-srei-and-grand-circuit-heritage-tour", title: "Banteay Srei and Grand Circuit Heritage Tour", description: "A tour combining Banteay Srei with the Grand Circuit temples.", price: "From $25", duration: "9 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/banteay-srei-and-grand-circuit-heritage-tour/img0/1600.webp" },
+                    },
+                    {
+                        title: "If you want a wider temple selection",
+                        content: "This version pairs Banteay Srei with four other major temples in a single day, worth it for travelers who want to cover more of the Angkor complex rather than focusing narrowly on the Grand Circuit.",
+                        tourCard: { slug: "from-siem-reap-banteay-srei-temple-and-grand-5", title: "From Siem Reap: Banteay Srei Temple and Grand 5 Temple Tour", description: "A tour covering Banteay Srei alongside four other major Angkor temples.", price: "From $26", duration: "9 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/from-siem-reap-banteay-srei-temple-and-grand-5-temple-tour/img0/1600.webp" },
+                    },
+                    {
+                        title: "If you want it with sunrise at Angkor Wat",
+                        content: "This version starts with the Angkor Wat sunrise before continuing to Bayon, Ta Prohm, and Banteay Srei, worth it for travelers who want the sunrise moment and Banteay Srei covered in the same full day.",
+                        tourCard: { slug: "angkor-wat-sunrise-shared-tours-bayon-ta-prohm-ban", title: "Angkor Wat Sunrise Shared Tours: Bayon-Ta Prohm-Banteay Srei", description: "A sunrise tour of Angkor Wat continuing to Bayon, Ta Prohm, and Banteay Srei.", price: "From $36", duration: "9 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/angkor-wat-sunrise-shared-tours-bayon-ta-prohm-banteay-srei/img0/1600.webp" },
+                    },
+                    {
+                        title: "If you want it paired with Kbal Spean",
+                        content: "This version combines Banteay Srei with Kbal Spean's riverbed carvings deeper in the jungle, worth it for travelers who want a short jungle walk added to the temple visit.",
+                        tourCard: { slug: "banteay-srei-and-kbal-spean-day-trip", title: "Banteay Srei and Kbal Spean Day Trip", description: "A day trip combining Banteay Srei with the Kbal Spean riverbed carvings.", price: "From $36", duration: "8 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/banteay-srei-and-kbal-spean-day-trip/img0/1600.webp" },
+                    },
+                    {
+                        title: "Practical Tips",
+                        content: "Banteay Srei sits further from the main Angkor complex than most temples, roughly a 40-minute drive, so it's rarely worth visiting on its own; pairing it with another site or circuit makes the most of the trip. Its small scale and fine carving reward a slower, closer look rather than a quick photo stop."
+                    }
+                ],
+                faqs: [
+                    { q: "What is the best Banteay Srei tour from Siem Reap?", a: "A Grand Circuit combo suits most visitors; add a wider temple selection, sunrise at Angkor Wat, or Kbal Spean depending on your priorities." },
+                    { q: "Why is Banteay Srei called the 'pink temple'?", a: "It's built from pink sandstone with exceptionally fine, intricate carving, considered among the finest examples of Khmer architecture." },
+                    { q: "Can I visit Banteay Srei on its own?", a: "It's possible but uncommon; it sits far enough from the main Angkor complex that most visitors pair it with another temple or circuit." }
+                ],
+            };
+
         case "best-phnom-kulen-tour-siem-reap":
             return {
                 title: "Which Is the Best Phnom Kulen Tour from Siem Reap?",
