@@ -224,7 +224,7 @@ export const JAIPUR_INFO_SLUGS = [
   'should-i-book-jaipur-tour-direct-or-through-app',
   'how-much-should-a-private-tour-guide-cost-in-jaipur',
   // Tour-selling pages (2026-11-10)
-  'best-amber-fort-tour-jaipur', 'best-ranthambore-tiger-safari-tour-jaipur', 'best-hawa-mahal-tour-jaipur', 'best-jaipur-shopping-tour',
+  'best-amber-fort-tour-jaipur', 'best-ranthambore-tiger-safari-tour-jaipur', 'best-chand-baori-stepwell-tour-jaipur', 'best-hawa-mahal-tour-jaipur', 'best-jaipur-shopping-tour',
   'best-nahargarh-fort-tour-jaipur', 'best-jantar-mantar-tour-jaipur',
   'best-jal-mahal-tour-jaipur',
   'is-block-printing-workshop-worth-it-jaipur', 'is-home-cooking-class-worth-it-jaipur',

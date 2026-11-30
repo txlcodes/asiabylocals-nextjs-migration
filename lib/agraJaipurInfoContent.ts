@@ -1343,6 +1343,53 @@ export function getAgraJaipurInfoContent(slug: string): CityInfoData | null {
         },
       };
 
+    case "best-chand-baori-stepwell-tour-jaipur":
+      return {
+        title: "Which Is the Best Chand Baori Stepwell Tour from Jaipur?",
+        seoTitle: "Best Chand Baori Stepwell Tour Jaipur 2026: 4 Real Options",
+        description: "A standalone private tour, a village life add-on, a haunted Bhangarh Fort combo, or a same-day dual-stepwell trip: an honest comparison of Chand Baori and Abhaneri tours from Jaipur.",
+        heroImage: "https://images.asiabylocals.com/asiabylocals/tours/from-jaipur-abhaneri-stepwell-private-tour/img0/1600.webp",
+        sections: [
+          {
+            title: "The Short Answer",
+            content: "For most travelers the best way to see Chand Baori is a standalone private tour to Abhaneri, since the stepwell's dramatic symmetrical staircases, famously featured in films, reward unhurried time without being rushed onward to another site.",
+            tourCard: { slug: "from-jaipur-abhaneri-stepwell-private-tour", title: "From Jaipur: Abhaneri Stepwell Private Tour", description: "A standalone private tour to the Chand Baori stepwell at Abhaneri.", price: "From $45", duration: "7 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/from-jaipur-abhaneri-stepwell-private-tour/img0/1600.webp" },
+          },
+          {
+            title: "If you want local village life added",
+            content: "This version pairs the stepwell visit with a genuine look at rural village life around Abhaneri, worth it for travelers who want more than just the monument itself.",
+            tourCard: { slug: "jaipur-abhaneri-stepwell-village-life-experience", title: "Jaipur: Abhaneri Stepwell & Village Life Experience", description: "The Chand Baori stepwell paired with a village life experience.", price: "From $42", duration: "8 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/jaipur-abhaneri-stepwell-village-life-experience/img0/1600.webp" },
+          },
+          {
+            title: "Best for Something Unusual: Haunted Bhangarh Fort",
+            content: "Pairing Chand Baori with the famously 'haunted' ruins of Bhangarh Fort, one of India's most talked-about reportedly haunted sites, makes for a genuinely memorable day that goes beyond standard sightseeing.",
+            tourCard: { slug: "jaipur-haunted-bhangarh-fort-and-abhaneri", title: "Jaipur: Haunted Bhangarh Fort and Abhaneri Stepwell Day Trip", description: "Chand Baori paired with the reportedly haunted ruins of Bhangarh Fort.", price: "From $45", duration: "1 days", image: "https://images.asiabylocals.com/asiabylocals/tours/jaipur-haunted-bhangarh-fort-and-abhaneri/img0/1600.webp" },
+          },
+          {
+            title: "Cheapest Combo: Same-Day Bhangarh Fort & Chand Baori",
+            content: "At the lowest price among the combo options, this still covers both the haunted fort and the stepwell in one day, worth it for budget-conscious travelers who still want both stops.",
+            tourCard: { slug: "jaipur-same-day-bhangarh-fort-chand-baori", title: "Jaipur: Same-Day Bhangarh Fort & Chand Baori Stepwell Tour", description: "The lowest-priced combo of Bhangarh Fort and Chand Baori in one day.", price: "From $37", duration: "8 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/jaipur-same-day-bhangarh-fort-chand-baori/img0/1600.webp" },
+          },
+          {
+            title: "Practical Tips",
+            content: "Bhangarh Fort has restricted entry hours set by the Archaeological Survey of India, with visitors not permitted after sunset or before sunrise, officially due to safety and wildlife rather than the haunted reputation, so plan your day's timing around that. Chand Baori is one of India's deepest and oldest stepwells, featured in several Bollywood and international films, so it's worth more than a quick photo stop."
+          }
+        ],
+        faqs: [
+          { q: "What is the best Chand Baori stepwell tour from Jaipur?", a: "A standalone private tour suits travelers who want unhurried time at the stepwell; pair it with Bhangarh Fort for something more unusual." },
+          { q: "Is Bhangarh Fort actually haunted?", a: "It's one of India's most famously reputed haunted sites, though the restricted sunset-to-sunrise entry hours are officially attributed to safety and wildlife by the Archaeological Survey of India." },
+          { q: "What makes Chand Baori worth visiting?", a: "It's one of India's deepest and oldest stepwells, with dramatic symmetrical staircases that have been featured in several Bollywood and international films." }
+        ],
+        jsonLd: {
+          "@context": "https://schema.org",
+          "@type": "FAQPage",
+          "mainEntity": [
+            { "@type": "Question", "name": "What is the best Chand Baori stepwell tour from Jaipur?", "acceptedAnswer": { "@type": "Answer", "text": "A standalone private tour suits travelers who want unhurried time at the stepwell." } },
+            { "@type": "Question", "name": "Is Bhangarh Fort actually haunted?", "acceptedAnswer": { "@type": "Answer", "text": "It's one of India's most famously reputed haunted sites, with restricted entry hours." } },
+          ],
+        },
+      };
+
     case "best-hawa-mahal-tour-jaipur":
       return {
         title: "Which Is the Best Hawa Mahal Tour in Jaipur?",
