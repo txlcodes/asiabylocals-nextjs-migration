@@ -1281,6 +1281,45 @@ export function getPhnomPenhInfoContent(slug: string): CityInfoData | null {
                 ],
             };
 
+        case "best-food-tour-phnom-penh":
+            return {
+                title: "Which Is the Best Food Tour in Phnom Penh?",
+                seoTitle: "Best Food Tour Phnom Penh 2026",
+                description: "A budget walking, food, and sunset cruise combo, a street art and food tour by tuk-tuk, an evening tour with drinks included, or an authentic walking food tour with a local guide: an honest comparison of Phnom Penh food tours.",
+                heroImage: "https://images.asiabylocals.com/asiabylocals/tours/walking-tour-food-tour-and-sunset-cruise-in-phnom/img0/1600.webp",
+                sections: [
+                    {
+                        title: "The Short Answer",
+                        content: "For most travelers the best food tour combines a walking tour with a sunset cruise, since it covers street food tastings alongside a Mekong River sunset at the lowest price among the real options.",
+                        tourCard: { slug: "walking-tour-food-tour-and-sunset-cruise-in-phnom", title: "Walking Tour, Food Tour and Sunset Cruise in Phnom Penh", description: "A walking tour combining street food tastings with a Mekong sunset cruise.", price: "From $46", duration: "4 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/walking-tour-food-tour-and-sunset-cruise-in-phnom/img0/1600.webp" },
+                    },
+                    {
+                        title: "If you want street art added",
+                        content: "This version pairs the food tastings with Phnom Penh's street art scene by tuk-tuk, worth it for travelers who want a visual, creative angle alongside the eating.",
+                        tourCard: { slug: "street-art-and-food-tour-by-tuk-tuk-in", title: "Street Art and Food Tour by Tuk-Tuk in Phnom Penh", description: "A tuk-tuk tour combining street art and food tastings.", price: "From $52", duration: "4 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/street-art-and-food-tour-by-tuk-tuk-in/img0/1600.webp" },
+                    },
+                    {
+                        title: "If you want it in the evening with drinks",
+                        content: "This version runs after dark with drinks and tuk-tuk transport included, worth it for travelers who want the city's evening food scene and atmosphere rather than a daytime walk.",
+                        tourCard: { slug: "phnom-penh-evening-food-tour-with-drinks-tuk-tuk", title: "Phnom Penh: Evening Food Tour with Drinks & Tuk Tuk Included", description: "An evening food tour with drinks and tuk-tuk transport included.", price: "From $64", duration: "3 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/phnom-penh-evening-food-tour-with-drinks-tuk-tuk/img0/1600.webp" },
+                    },
+                    {
+                        title: "If you want a deeper local guide",
+                        content: "This version is an authentic walking food tour with a local guide, worth it for travelers who want real context and stories behind each dish rather than just moving quickly between stalls.",
+                        tourCard: { slug: "authentic-walking-food-tour-with-local-guide-in-ph", title: "Authentic Walking Food Tour with Local Guide in Phnom Penh", description: "An authentic walking food tour with a local guide in Phnom Penh.", price: "From $103", duration: "3 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/authentic-walking-food-tour-with-local-guide-in-ph/img0/1600.webp" },
+                    },
+                    {
+                        title: "Practical Tips",
+                        content: "Come hungry and pace yourself; most food tours involve 8-12 small tastings over 3-4 hours, which adds up to a full meal by the end. Evening tours tend to have a livelier street atmosphere than daytime ones, since food stalls and night markets pick up after dark."
+                    }
+                ],
+                faqs: [
+                    { q: "What is the best food tour in Phnom Penh?", a: "A walking tour with a sunset cruise suits most visitors at the lowest price; add street art for a creative angle, go evening for atmosphere, or pick a local-guided version for more depth." },
+                    { q: "How many tastings are included on a Phnom Penh food tour?", a: "Most include 8-12 small tastings across multiple stops, enough to count as a full meal." },
+                    { q: "Is an evening or daytime food tour better in Phnom Penh?", a: "Evening tours tend to have a livelier atmosphere, since food stalls and night markets pick up after dark." },
+                ],
+            };
+
         case "best-bamboo-train-tour-battambang":
             return {
                 title: "Which Is the Best Bamboo Train Tour in Battambang?",
