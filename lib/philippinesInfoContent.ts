@@ -2802,6 +2802,42 @@ export function getPhilippinesInfoContent(slug: string): CityInfoData | null {
         ],
       };
 
+    case "best-port-barton-island-hopping-tour":
+      return {
+        title: "Which Is the Best Port Barton Island Hopping Tour?",
+        seoTitle: "Best Port Barton Island Hopping Tour 2026",
+        description: "A budget tour to swim with sea turtles, a full-day shared Tour A, a version with drone and underwater photos, or a 2-day trip from Puerto Princesa: an honest comparison of Port Barton island hopping tours.",
+        heroImage: "https://images.asiabylocals.com/asiabylocals/tours/port-barton-island-hopping-tour-to-swim-with-sea/img0/1600.webp",
+        sections: [
+          {
+            title: "The Short Answer",
+            content: "For most travelers the best Port Barton island hopping tour is one built around swimming with sea turtles, since it covers the area's calmer, quieter waters and genuine wildlife encounter at the lowest price among the real options.",
+            tourCard: { slug: "port-barton-island-hopping-tour-to-swim-with-sea", title: "Port Barton: Island-Hopping Tour to Swim with Sea Turtles", description: "An island-hopping tour in Port Barton to swim with sea turtles.", price: "From $41", duration: "Flexible", image: "https://images.asiabylocals.com/asiabylocals/tours/port-barton-island-hopping-tour-to-swim-with-sea/img0/1600.webp" },
+          },
+          {
+            title: "If you want the standard shared route",
+            content: "This version is the full-day shared Tour A, worth it for travelers who want the standard, most commonly booked island-hopping circuit around Port Barton.",
+            tourCard: { slug: "port-barton-full-day-shared-island-hopping-tour-a", title: "Port Barton: Full-day Shared Island Hopping Tour A", description: "A full-day shared island hopping tour, Tour A, in Port Barton.", price: "From $44", duration: "Full day", image: "https://images.asiabylocals.com/asiabylocals/tours/port-barton-full-day-shared-island-hopping-tour-a/img0/1600.webp" },
+          },
+          {
+            title: "If you want polished photos and video",
+            content: "This version includes drone and underwater photography, worth it for travelers who want professional-quality footage of the trip without arranging their own equipment.",
+            tourCard: { slug: "port-barton-island-hopping-with-drone-and", title: "Port Barton: Island Hopping with Drone and Underwater Photos", description: "An island hopping tour in Port Barton including drone and underwater photography.", price: "From $52", duration: "Flexible", image: "https://images.asiabylocals.com/asiabylocals/tours/port-barton-island-hopping-with-drone-and/img0/1600.webp" },
+          },
+          {
+            title: "If you want more time overall",
+            content: "This version is a 2-day trip from Puerto Princesa, worth it for travelers who want to extend their Port Barton time across multiple days rather than a single rushed day trip.",
+            tourCard: { slug: "from-puerto-princesa-2-day-port-barton-island", title: "From Puerto Princesa: 2-Day Port Barton Island Hopping Tour", description: "A 2-day Port Barton island hopping tour from Puerto Princesa.", price: "From $151", duration: "2 days", image: "https://images.asiabylocals.com/asiabylocals/tours/from-puerto-princesa-2-day-port-barton-island/img0/1600.webp" },
+          },
+          { title: "Practical Tips", content: "Port Barton is noticeably less developed and crowded than El Nido or Coron, so it suits travelers who want a quieter, more laid-back version of Palawan's island hopping scene. The drive from Puerto Princesa takes a few hours over rough roads, so build real travel time into your schedule if doing it as a day trip." },
+        ],
+        faqs: [
+          { q: "What is the best Port Barton island hopping tour?", a: "A tour built around swimming with sea turtles suits most visitors at the lowest price; the standard shared Tour A is the most commonly booked route, and a 2-day trip suits those wanting more time." },
+          { q: "Is Port Barton quieter than El Nido or Coron?", a: "Yes, it's noticeably less developed and crowded, suiting travelers who want a more laid-back island hopping experience." },
+          { q: "How far is Port Barton from Puerto Princesa?", a: "A few hours by road over rough terrain, so build real travel time into your schedule, especially for a day trip." },
+        ],
+      };
+
     case "best-coron-island-hopping-tour":
       return {
         title: "Which Is the Best Coron Island Hopping Tour?",
