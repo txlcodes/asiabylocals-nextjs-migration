@@ -892,6 +892,42 @@ export function getHanoiInfoContent(slug: string): CityInfoData | null {
         ],
       };
 
+    case "best-train-street-food-tour-hanoi":
+      return {
+        title: "Which Is the Best Train Street Food Tour in Hanoi?",
+        seoTitle: "Best Train Street Food Tour Hanoi 2026",
+        description: "A standard guided street food tour with a Train Street stop, a cheaper version, a vegan option, or a private tour: an honest comparison of Hanoi's Train Street food tours.",
+        heroImage: "https://images.asiabylocals.com/asiabylocals/tours/7-tastings-street-food-tour-with-train-street-in-hanoi/img0/1600.webp",
+        sections: [
+          {
+            title: "The Short Answer",
+            content: "For most travelers the best Train Street food tour is the 7-tastings version, since it covers a solid sampling of local dishes alongside a stop at Hanoi's famously narrow railway alley, where a working train passes just feet from cafe tables.",
+            tourCard: { slug: "7-tastings-street-food-tour-with-train-street-in-hanoi", title: "7 Tastings Street Food Tour with Train Street in Hanoi", description: "A guided food tour with 7 tastings and a stop at Train Street.", price: "From $47", duration: "3 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/7-tastings-street-food-tour-with-train-street-in-hanoi/img0/1600.webp" },
+          },
+          {
+            title: "Cheapest: Guided Food Tour with Train Street",
+            content: "A lower-priced version covering the same essentials, good for travelers who want the Train Street photo and a few tastings without the fuller 7-stop format.",
+            tourCard: { slug: "guided-street-food-tour-with-train-street-experience-in-hanoi", title: "Guided Street Food Tour with Train Street Experience", description: "A budget guided food tour with a Train Street stop.", price: "From $23", duration: "Flexible", image: "https://images.asiabylocals.com/asiabylocals/tours/guided-street-food-tour-with-train-street-experience-in-hanoi/img0/1600.webp" },
+          },
+          {
+            title: "If you want a vegan version",
+            content: "This version is built around vegan local street food alongside the Train Street stop, worth it for travelers who want to see the famous alley without the usual meat-heavy tasting route.",
+            tourCard: { slug: "vegan-local-street-food-and-train-street-in-hanoi", title: "Vegan Local Street Food and Train Street in Hanoi", description: "A vegan street food tour with a Train Street stop.", price: "From $33", duration: "Flexible", image: "https://images.asiabylocals.com/asiabylocals/tours/vegan-local-street-food-and-train-street-in-hanoi/img0/1600.webp" },
+          },
+          {
+            title: "If you want it private",
+            content: "This version runs privately rather than as a shared group, worth it for travelers who want the guide's full attention and flexibility on pacing and dietary preferences.",
+            tourCard: { slug: "private-food-tour-and-train-street-experience-in-hanoi", title: "Private Food Tour and Train Street Experience", description: "A private food tour with a Train Street experience.", price: "From $47", duration: "Flexible", image: "https://images.asiabylocals.com/asiabylocals/tours/private-food-tour-and-train-street-experience-in-hanoi/img0/1600.webp" },
+          },
+          { title: "Practical Tips", content: "Train schedules at Train Street change periodically, so check with your guide about the current passing times before setting expectations. Come hungry, since the tastings add up to a full meal across multiple stops." },
+        ],
+        faqs: [
+          { q: "What is the best Train Street food tour in Hanoi?", a: "A 7-tastings version suits most visitors; go cheaper, vegan, or private depending on your budget and dietary needs." },
+          { q: "Does a train actually pass through Train Street during the tour?", a: "It depends on the current schedule, which changes periodically, so check with your guide about passing times." },
+          { q: "Is Train Street safe to visit?", a: "Yes, with a guide who knows the schedule and keeps you at a safe distance when a train passes." },
+        ],
+      };
+
     case "is-train-street-food-tour-worth-it-hanoi":
       return {
         title: "Is the Train Street Food Tour Worth It in Hanoi?",
