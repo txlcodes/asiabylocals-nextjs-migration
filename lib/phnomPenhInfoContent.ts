@@ -1281,6 +1281,45 @@ export function getPhnomPenhInfoContent(slug: string): CityInfoData | null {
                 ],
             };
 
+        case "best-bamboo-train-tour-battambang":
+            return {
+                title: "Which Is the Best Bamboo Train Tour in Battambang?",
+                seoTitle: "Best Bamboo Train Tour Battambang 2026",
+                description: "A cheap tuk-tuk combo that also supports a local school, a bat cave and killing cave add-on, a rice noodle village version, or a full day trip from Siem Reap: an honest comparison of Battambang bamboo train tours.",
+                heroImage: "https://images.asiabylocals.com/asiabylocals/tours/battambang-bamboo-train-bat-cave-and-killing-cave-tour/img0/1600.webp",
+                sections: [
+                    {
+                        title: "The Short Answer",
+                        content: "For most travelers the best bamboo train tour pairs the ride with the bat cave and killing cave by tuk-tuk, since this combo covers Battambang's three signature half-day sights at a low price without needing a car.",
+                        tourCard: { slug: "battambang-bamboo-train-bat-cave-and-killing-cave-", title: "Battambang: Bamboo Train, Bat Cave and Killing Cave Tour", description: "A tuk-tuk tour combining the bamboo train, bat cave and killing cave in Battambang.", price: "From $16", duration: "6 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/battambang-bamboo-train-bat-cave-and-killing-cave-tour/img0/1600.webp" }
+                    },
+                    {
+                        title: "If you want to support a local school",
+                        content: "This version is the cheapest option and includes a stop supporting the AKD school, worth it for travelers who want their tuk-tuk fee to help fund a local community project alongside the ride.",
+                        tourCard: { slug: "battambang-tuk-tuk-tour-bamboo-train-and-support-a", title: "Battambang Tuk-Tuk Tour: Bamboo Train and Support AKD School", description: "A tuk-tuk tour combining the bamboo train with a visit supporting the local AKD school.", price: "From $13", duration: "6 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/battambang-tuk-tuk-tour-bamboo-train-and-support-akd-school/img0/1600.webp" }
+                    },
+                    {
+                        title: "If you want the rice noodle village too",
+                        content: "This version adds a stop at a rice noodle village alongside the bamboo train and bat cave, worth it for travelers who want to see how the local noodles are made by hand.",
+                        tourCard: { slug: "battambang-bamboo-train-rice-noodle-village-and-ba", title: "Battambang: Bamboo Train, Rice Noodle Village and Bat Cave", description: "A tuk-tuk tour combining the bamboo train, a rice noodle village and the bat cave in Battambang.", price: "From $17", duration: "7 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/battambang-bamboo-train-rice-noodle-village-and-bat-cave/img0/1600.webp" }
+                    },
+                    {
+                        title: "If you're coming from Siem Reap",
+                        content: "This version is a full-day trip from Siem Reap that includes the bamboo train and Battambang's countryside, worth it for travelers based in Siem Reap who don't want to arrange separate transport.",
+                        tourCard: { slug: "siem-reap-to-battambang-bamboo-train-countryside-e", title: "Siem Reap to Battambang: Bamboo Train Countryside Experience", description: "A full-day trip from Siem Reap to Battambang with the bamboo train and countryside.", price: "From $129", duration: "1 day", image: "https://images.asiabylocals.com/asiabylocals/tours/siem-reap-to-battambang-bamboo-train-countryside-experience/img0/1600.webp" }
+                    },
+                    {
+                        title: "Practical Tips",
+                        content: "The bamboo train itself only runs for about 20-30 minutes each way on a short stretch of track, so most of a tour's value comes from the bat cave and other stops bundled with it. Time a bat cave visit for dusk if your route allows it, when millions of bats stream out of the cave entrance in a single continuous ribbon."
+                    }
+                ],
+                faqs: [
+                    { q: "What is the best bamboo train tour in Battambang?", a: "A tuk-tuk combo with the bat cave and killing cave suits most visitors; pick the AKD school version for a cheaper, community-supporting option, or a Siem Reap day trip if you're not staying in Battambang." },
+                    { q: "How long is the Battambang bamboo train ride?", a: "About 20-30 minutes each way on a short stretch of converted rail track, usually bundled with other half-day stops." },
+                    { q: "What time should I visit the bat cave?", a: "At dusk, when millions of bats exit the cave in a continuous stream, usually timed as the last stop on a half-day tour." }
+                ],
+            };
+
         case "best-silk-island-tour-phnom-penh":
             return {
                 title: "Which Is the Best Silk Island Tour from Phnom Penh?",
