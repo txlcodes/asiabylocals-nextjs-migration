@@ -988,6 +988,51 @@ export function getSigiriyaInfoContent(slug: string): CityInfoData | null {
         ],
       };
 
+    case "best-trincomalee-tour-sigiriya":
+      return {
+        title: "Which Is the Best Trincomalee Tour from Sigiriya?",
+        seoTitle: "Best Trincomalee Tour Sigiriya 2026: Real Options",
+        description: "A budget heritage and wildlife tour, a kayaking and floating restaurant version, a Minneriya safari combo, or a private transfer — which Trincomalee tour from Sigiriya to pick, with real prices.",
+        heroImage: "https://images.asiabylocals.com/asiabylocals/tours/sl-1241747/img0/1600.webp",
+        sections: [
+          {
+            title: "The Short Answer",
+            content: "For most travelers the best pick is the **guided heritage and wildlife tour** — it covers Trincomalee's temples and coastal scenery at a reasonable price without needing a separate transfer booking.",
+            tourCard: { slug: "from-sigiriya-trincomalee-guided-heritage", title: "From Sigiriya: Trincomalee Guided Heritage & Wildlife Tour", description: "A guided heritage and wildlife tour from Sigiriya to Trincomalee.", price: "From $134", duration: "12 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/sl-1241747/img0/1600.webp" },
+          },
+          {
+            title: "If you want kayaking added",
+            content: "This version adds kayaking and a floating restaurant stop to the trip, worth it for travelers who want an active, on-the-water experience beyond the standard temple and beach sightseeing.",
+            tourCard: { slug: "sigiriya-to-trincomalee-kayaking-floating", title: "Sigiriya to Trincomalee: Kayaking & Floating Restaurant Tour", description: "A Trincomalee tour from Sigiriya with kayaking and a floating restaurant stop.", price: "From $119", duration: "12 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/sl-1241747/img0/1600.webp" },
+          },
+          {
+            title: "If you want a Minneriya safari combo",
+            content: "This version pairs Trincomalee with a Minneriya National Park safari and a drop-off, worth it for travelers who want wildlife viewing built into the coastal trip.",
+            tourCard: { slug: "sigiriya-minneriya-national-park-safari", title: "Sigiriya: Minneriya National Park Safari & Trincomalee Drop", description: "A Minneriya National Park safari combined with a drop-off at Trincomalee.", price: "From $193", duration: "Full day", image: "https://images.asiabylocals.com/asiabylocals/tours/sl-1241747/img0/1600.webp" },
+          },
+          {
+            title: "If you just need a direct transfer",
+            content: "A private city-to-city transfer skips the guided sightseeing entirely, worth it for travelers who already have plans in Trincomalee and just need reliable transport there.",
+            tourCard: { slug: "sigiriya-city-to-trincomalee-city-private-transfer", title: "Sigiriya City to Trincomalee City Private Transfer", description: "A private transfer from Sigiriya to Trincomalee.", price: "From $136", duration: "Flexible", image: "https://images.asiabylocals.com/asiabylocals/tours/sl-1241747/img0/1600.webp" },
+          },
+          { title: "Practical Tips", content: "Trincomalee sits on Sri Lanka's east coast, genuinely different in character from the inland Cultural Triangle ruins at Sigiriya, Polonnaruwa, and Anuradhapura, so it's worth the long day trip for coastal variety. Budget a full day given the distance rather than combining it with other inland sightseeing." },
+        ],
+        faqs: [
+          { q: "What is the best Trincomalee tour from Sigiriya?", a: "The guided heritage and wildlife tour suits most visitors, covering temples and coastal scenery at a reasonable price." },
+          { q: "How far is Trincomalee from Sigiriya?", a: "Far enough that it's a long day trip, typically around 12 hours round trip." },
+          { q: "Can I combine Trincomalee with a wildlife safari?", a: "Yes, some tours pair the coastal trip with a Minneriya National Park safari." },
+        ],
+        jsonLd: {
+          "@context": "https://schema.org",
+          "@type": "FAQPage",
+          "mainEntity": [
+            { "@type": "Question", "name": "What is the best Trincomalee tour from Sigiriya?", "acceptedAnswer": { "@type": "Answer", "text": "The guided heritage and wildlife tour suits most visitors." } },
+            { "@type": "Question", "name": "How far is Trincomalee from Sigiriya?", "acceptedAnswer": { "@type": "Answer", "text": "Far enough that it's a long day trip, around 12 hours round trip." } },
+            { "@type": "Question", "name": "Can I combine Trincomalee with a wildlife safari?", "acceptedAnswer": { "@type": "Answer", "text": "Yes, with a Minneriya National Park safari." } },
+          ],
+        },
+      };
+
     case "best-hurulu-eco-park-safari-tour-sigiriya":
       return {
         title: "Which Is the Best Hurulu Eco Park Safari from Sigiriya?",
