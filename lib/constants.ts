@@ -3447,6 +3447,7 @@ export const HO_CHI_MINH_CITY_INFO_SLUGS = [
   'best-cu-chi-tunnels-tour-ho-chi-minh-city',
   'mekong-delta-day-trip-guide',
   'best-mekong-delta-tour-ho-chi-minh-city',
+  'best-food-tour-ho-chi-minh-city',
   'saigon-street-food-guide',
   'best-time-to-visit-ho-chi-minh-city',
   'saigon-motorbike-tours-guide',

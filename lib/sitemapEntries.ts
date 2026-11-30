@@ -3253,6 +3253,7 @@ async function buildAllEntries(): Promise<MetadataRoute.Sitemap> {
     'best-cu-chi-tunnels-tour-ho-chi-minh-city',
     'mekong-delta-day-trip-guide',
     'best-mekong-delta-tour-ho-chi-minh-city',
+    'best-food-tour-ho-chi-minh-city',
     'saigon-street-food-guide',
     'best-time-to-visit-ho-chi-minh-city',
     'saigon-motorbike-tours-guide',

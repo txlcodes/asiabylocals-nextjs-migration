@@ -800,6 +800,42 @@ export function getHoChiMinhCityInfoContent(slug: string): CityInfoData | null {
         ],
       };
 
+    case "best-food-tour-ho-chi-minh-city":
+      return {
+        title: "Which Is the Best Food Tour in Ho Chi Minh City?",
+        seoTitle: "Best Food Tour Ho Chi Minh City 2026",
+        description: "A standard motorbike street food tour with 12 tastings, a vegetarian version, a Michelin-recognized option, or a nighttime motorbike tour: an honest comparison of Ho Chi Minh City food tours.",
+        heroImage: "https://images.asiabylocals.com/asiabylocals/tours/motorbike-street-food-tour-12-tastings-in-ho-chi-minh-city/img0/1600.webp",
+        sections: [
+          {
+            title: "The Short Answer",
+            content: "For most travelers the best food tour is a standard motorbike street food tour with 12 tastings, since riding on the back of a motorbike to multiple local eateries is the classic way to experience Saigon's street food scene at a reasonable price.",
+            tourCard: { slug: "motorbike-street-food-tour-12-tastings-in-ho-chi-minh-city", title: "Motorbike Street Food Tour - 12 Tastings", description: "A standard motorbike street food tour with 12 tastings.", price: "From $40", duration: "3.5 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/motorbike-street-food-tour-12-tastings-in-ho-chi-minh-city/img0/1600.webp" },
+          },
+          {
+            title: "If you want a vegetarian version",
+            content: "This version is a dedicated vegetarian street food tour, worth it for travelers who want the full street food experience without the usual meat-heavy tasting route.",
+            tourCard: { slug: "vegetarian-street-food-tour-in-saigon", title: "Vegetarian Street Food Tour in Saigon", description: "A vegetarian street food tour through Saigon.", price: "From $35", duration: "3 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/vegetarian-street-food-tour-in-saigon/img0/1600.webp" },
+          },
+          {
+            title: "If you want Michelin-recognized stops",
+            content: "This version is built around Michelin-recognized eateries, worth it for travelers who want some assurance of quality behind the stops rather than a purely local, word-of-mouth route.",
+            tourCard: { slug: "michelin-recognized-food-tour-by-motorbike-in-ho-chi-minh-city", title: "Michelin-Recognized Food Tour by Motorbike", description: "A motorbike food tour built around Michelin-recognized eateries.", price: "From $62", duration: "4 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/michelin-recognized-food-tour-by-motorbike-in-ho-chi-minh-city/img0/1600.webp" },
+          },
+          {
+            title: "If you want it at night",
+            content: "This version runs after dark, worth it for travelers who want to see the city's street food scene come alive in the evening rather than during the day.",
+            tourCard: { slug: "nighttime-street-food-tour-by-motorbike-in-ho-chi-minh-city", title: "Nighttime Street Food Tour by Motorbike", description: "A nighttime motorbike street food tour.", price: "From $55", duration: "4 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/nighttime-street-food-tour-by-motorbike-in-ho-chi-minh-city/img0/1600.webp" },
+          },
+          { title: "Practical Tips", content: "Come hungry; most tours cover 10-12 small tastings across multiple stops, enough to count as a full meal. Mention dietary restrictions when booking, since several versions can be adapted or are already vegetarian-focused." },
+        ],
+        faqs: [
+          { q: "What is the best food tour in Ho Chi Minh City?", a: "A standard motorbike tour with 12 tastings suits most visitors; go vegetarian, Michelin-focused, or nighttime depending on your preferences." },
+          { q: "Is riding on a motorbike safe for a food tour?", a: "Yes, experienced local drivers handle the riding while you sit as a passenger, a standard and safe format for these tours." },
+          { q: "How many dishes are included on a Ho Chi Minh City food tour?", a: "Most include 10-12 small tastings across several stops, enough to count as a full meal." },
+        ],
+      };
+
     case "is-vespa-food-tour-worth-it-ho-chi-minh-city":
       return {
         title: "Is the Saigon Vespa Food Tour Worth It in Ho Chi Minh City?",
