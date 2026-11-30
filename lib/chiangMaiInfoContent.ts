@@ -644,6 +644,30 @@ export function getChiangMaiInfoContent(slug: string): CityInfoData | null {
                 ] },
             };
 
+        case "best-doi-suthep-tour-chiang-mai":
+            return {
+                title: "Which Is the Best Doi Suthep Temple Tour from Chiang Mai?",
+                seoTitle: "Best Doi Suthep Tour Chiang Mai 2026: 4 Real Options",
+                description: "A cheap red-truck ride, a version with a hidden jungle temple, a Hmong village combo, or a sunrise tour: an honest comparison of Doi Suthep tours from Chiang Mai.",
+                heroImage: "https://images.asiabylocals.com/asiabylocals/tours/3-hour-doi-suthep-temple-tour-with-red-car-ride/img0/1600.webp",
+                sections: [
+                    { title: "The Short Answer", content: "For most travelers the best Doi Suthep tour is the standard 3-hour visit by red truck, since it covers the golden hilltop temple at a low price, Doi Suthep is Chiang Mai's single most important temple, without adding extra stops you may not need.", tourCard: { slug: "3-hour-doi-suthep-temple-tour-with-red-car-ride", title: "3-Hour Doi Suthep Temple Tour with Red Car Ride", description: "A standard 3-hour visit to Doi Suthep temple by red truck.", price: "From $15", duration: "3 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/3-hour-doi-suthep-temple-tour-with-red-car-ride/img0/1600.webp" } },
+                    { title: "If you want a hidden jungle temple added", content: "This version adds Wat Pha Lat, a quieter jungle temple on the mountain road, alongside a waterfall stop, worth it for travelers who want more than just the main temple.", tourCard: { slug: "chiang-mai-doi-suthep-wat-pha-lat-red-truck-tour", title: "Chiang Mai: Doi Suthep, Hidden Jungle Temple & Waterfall by Red Truck", description: "A tour combining Doi Suthep with the hidden Wat Pha Lat jungle temple and a waterfall.", price: "From $19", duration: "4 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/doi-suthep-temple-and-hmong-village-tour/img0/1600.webp" } },
+                    { title: "If you want a Hmong village added", content: "This version pairs the temple with a visit to a local Hmong hill tribe village, worth it for travelers who want a look at the area's ethnic minority culture alongside the temple visit.", tourCard: { slug: "doi-suthep-temple-and-hmong-village-tour", title: "Doi Suthep Temple and Hmong Village Tour", description: "A tour combining Doi Suthep temple with a Hmong village visit.", price: "From $27", duration: "4 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/doi-suthep-temple-and-hmong-village-tour/img0/1600.webp" } },
+                    { title: "If you want it at sunrise", content: "This version times the visit for sunrise, pairing Doi Suthep with Wat Umong and Pha Lat before the crowds arrive, worth it for travelers who want calmer temple grounds and better light.", tourCard: { slug: "doi-suthep-wat-umong-and-pha-lat-sunrise-tour", title: "Doi Suthep, Wat Umong, and Pha Lat Sunrise Tour", description: "A sunrise tour combining Doi Suthep, Wat Umong, and Pha Lat.", price: "From $36", duration: "4 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/doi-suthep-wat-umong-and-pha-lat-sunrise-tour/img0/1600.webp" } },
+                    { title: "Practical Tips", content: "Dress modestly, shoulders and knees covered, since Doi Suthep is an active temple with strict entry rules. The climb to the main chedi involves a steep staircase of over 300 steps, though a funicular alternative exists for those who'd rather skip it." }
+                ],
+                faqs: [
+                    { q: "What is the best Doi Suthep tour from Chiang Mai?", a: "A standard 3-hour red truck visit suits most people; add a Hmong village, a hidden jungle temple, or sunrise timing depending on your interests." },
+                    { q: "Is there a dress code for Doi Suthep?", a: "Yes, shoulders and knees covered, since it's an active Buddhist temple." },
+                    { q: "Do I have to climb stairs at Doi Suthep?", a: "The main chedi is reached by a staircase of over 300 steps, but a funicular is available for those who prefer not to climb." }
+                ],
+                jsonLd: { "@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
+                    { "@type": "Question", "name": "What is the best Doi Suthep tour from Chiang Mai?", "acceptedAnswer": { "@type": "Answer", "text": "A standard 3-hour red truck visit suits most people; add a Hmong village or sunrise timing for more." } },
+                    { "@type": "Question", "name": "Is there a dress code for Doi Suthep?", "acceptedAnswer": { "@type": "Answer", "text": "Yes, shoulders and knees covered, since it's an active Buddhist temple." } }
+                ] },
+            };
+
         case "best-elephant-sanctuary-chiang-mai":
             return {
                 title: "Which Is the Best Elephant Sanctuary in Chiang Mai?",
