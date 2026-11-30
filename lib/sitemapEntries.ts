@@ -511,7 +511,7 @@ async function buildAllEntries(): Promise<MetadataRoute.Sitemap> {
 
   // Qatar info pages (Doha), country slug 'qatar'
   const dohaInfoPages = [
-    'best-time-to-visit-doha', 'best-desert-safari-tour-doha', 'best-souq-waqif-tour-doha', 'things-to-do-in-doha', 'doha-travel-guide-2026',
+    'best-time-to-visit-doha', 'best-desert-safari-tour-doha', 'best-souq-waqif-tour-doha', 'best-dhow-cruise-tour-doha', 'things-to-do-in-doha', 'doha-travel-guide-2026',
     'doha-1-day-itinerary', 'doha-3-day-itinerary', 'qatar-visa-guide-for-tourists',
     'museum-of-islamic-art-doha', 'souq-waqif-guide', 'doha-desert-safari-guide',
     'the-pearl-qatar-guide', 'doha-corniche-guide', 'katara-cultural-village-guide',

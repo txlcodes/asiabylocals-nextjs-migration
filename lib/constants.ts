@@ -1550,7 +1550,7 @@ export const ISTANBUL_INFO_SLUGS = [
 // getQatarInfoContent() -> getCityInfoContent(). Re-add a slug here ONLY
 // once its page exists in lib/qatarInfoContent.ts — isInfoSlug() gates the route.
 export const DOHA_INFO_SLUGS = [
-  'best-time-to-visit-doha', 'best-desert-safari-tour-doha', 'best-souq-waqif-tour-doha', 'things-to-do-in-doha', 'doha-travel-guide-2026',
+  'best-time-to-visit-doha', 'best-desert-safari-tour-doha', 'best-souq-waqif-tour-doha', 'best-dhow-cruise-tour-doha', 'things-to-do-in-doha', 'doha-travel-guide-2026',
   'doha-1-day-itinerary', 'doha-3-day-itinerary', 'qatar-visa-guide-for-tourists',
   'museum-of-islamic-art-doha', 'souq-waqif-guide', 'doha-desert-safari-guide',
   'the-pearl-qatar-guide', 'doha-corniche-guide', 'katara-cultural-village-guide',

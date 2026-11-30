@@ -1144,6 +1144,49 @@ export function getQatarInfoContent(slug: string): CityInfoData | null {
         ] },
       };
 
+    case "best-dhow-cruise-tour-doha":
+      return {
+        title: "Which Is the Best Dhow Cruise in Doha?",
+        seoTitle: "Best Dhow Cruise Doha 2026: 4 Real Options",
+        description: "A budget harbor cruise, a quick pickup-included version, a traditional sunset cruise, or a dhow dinner with Arabic qahwa and BBQ: an honest comparison of Doha dhow cruises.",
+        heroImage: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/c79071ddb93a209cbadc7f3b633f6133a15bfa3dedb17afb96a715c938e049e5.jpeg",
+        sections: [
+          {
+            title: "The Short Answer",
+            content: "For most travelers the best dhow cruise is a traditional sunset cruise with an optional dinner, since cruising past the West Bay skyline on a traditional wooden dhow as it lights up after dark is genuinely one of the most photographed views in Doha, and the sunset timing is what makes the ride worthwhile beyond just a boat ride.",
+            tourCard: { slug: "doha-traditional-dhow-sunset-cruise-with-optional", title: "Doha: Traditional Dhow Sunset Cruise with Optional Dinner", description: "A traditional sunset dhow cruise with an optional dinner.", price: "From $24", duration: "1 hour", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/c79071ddb93a209cbadc7f3b633f6133a15bfa3dedb17afb96a715c938e049e5.jpeg" },
+          },
+          {
+            title: "Cheapest: Harbor Cruise with Refreshments",
+            content: "At the lowest price among comparable options, this still includes dinner, refreshments, and transfer, worth it for budget-conscious travelers who still want a proper evening cruise rather than just a bare boat ride.",
+            tourCard: { slug: "doha-harbor-dhow-cruise-with-dinnerrefreshments", title: "Doha: Harbor Dhow Cruise with Dinner, Refreshments & Transfer", description: "A budget harbor dhow cruise with dinner, refreshments, and transfer.", price: "From $17", duration: "30 minutes", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/7522a00d1a609a8315274dd90465891e8684e5571b40228566e83789cef39266.jpg" },
+          },
+          {
+            title: "If you want pickup handled",
+            content: "This version includes pickup, drop-off, and tea or refreshments, worth it for travelers who don't want to arrange their own transport to the dhow departure point.",
+            tourCard: { slug: "doha-dhow-cruise-with-pickup-drop-off-tea", title: "Doha: Dhow Cruise with Pickup, Drop-Off, Tea & Refreshments", description: "A dhow cruise with pickup, drop-off, and tea included.", price: "From $24", duration: "30 minutes", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/e957b86fbf781cb954cd0fe62b3cea9034f1927715345e8e3bab7ce0d279c6a1.jpg" },
+          },
+          {
+            title: "If food is the real reason you're going",
+            content: "This version pairs the cruise with traditional Arabic qahwa and a BBQ dinner, worth it for travelers who want the dhow cruise to double as a proper evening meal rather than a quick sightseeing ride.",
+            tourCard: { slug: "doha-traditional-dhow-cruise-with-arabic-qahwa", title: "Doha Traditional Dhow Cruise with Arabic Qahwa & BBQ Dinner", description: "A dhow cruise with Arabic qahwa and a BBQ dinner.", price: "From $33", duration: "1 hour", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/80dc1d902d1b1bf9ef9357bccc06a04e7bf34d6e6b470a92c12c7f8510f15d9e.jpeg" },
+          },
+          {
+            title: "Practical Tips",
+            content: "Book a sunset slot specifically, since the West Bay skyline looks dramatically different lit up after dark compared to a plain daytime cruise, and most operators list sunset departures separately. With dozens of similar-looking dhow listings at similar prices, confirm the exact departure point and whether dinner is included or optional before booking."
+          }
+        ],
+        faqs: [
+          { q: "What is the best dhow cruise in Doha?", a: "A traditional sunset cruise with optional dinner suits most visitors, since the skyline view after dark is the main reason to book a dhow cruise over just walking the Corniche." },
+          { q: "Should I book a dhow cruise with dinner included?", a: "Worth considering if you want the cruise to double as your evening meal; otherwise a shorter cruise without dinner costs less." },
+          { q: "What time should I book a Doha dhow cruise?", a: "Sunset, since the West Bay skyline lit up after dark is genuinely one of the most photographed views in Doha and the main reason the cruise is worth doing." }
+        ],
+        jsonLd: { "@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
+          { "@type": "Question", "name": "What is the best dhow cruise in Doha?", "acceptedAnswer": { "@type": "Answer", "text": "A traditional sunset cruise with optional dinner suits most visitors." } },
+          { "@type": "Question", "name": "What time should I book a Doha dhow cruise?", "acceptedAnswer": { "@type": "Answer", "text": "Sunset, for the lit-up West Bay skyline view." } }
+        ] },
+      };
+
     case "best-tours-in-doha":
       return {
         title: "Best Tours in Doha — 2026, Honestly Compared",
