@@ -1437,6 +1437,53 @@ export function getAgraJaipurInfoContent(slug: string): CityInfoData | null {
         },
       };
 
+    case "best-city-palace-tour-jaipur":
+      return {
+        title: "Which Is the Best City Palace Tour in Jaipur?",
+        seoTitle: "Best City Palace Tour Jaipur 2026: 4 Real Options",
+        description: "A budget direct entry ticket, a Hawa Mahal combo, a Govind Devji Temple pairing, or a full iconic landmarks tour: an honest comparison of City Palace tours in Jaipur.",
+        heroImage: "https://images.asiabylocals.com/asiabylocals/tours/jaipur-city-palace-museum-direct-official-ticket/img0/1600.webp",
+        sections: [
+          {
+            title: "The Short Answer",
+            content: "For most travelers the best way to see City Palace is a direct official entry ticket, since the palace's royal courtyards and museum collection are the main draw and a straightforward ticket skips arranging a guide for travelers comfortable exploring on their own.",
+            tourCard: { slug: "jaipur-city-palace-museum-direct-official-ticket", title: "Jaipur: City Palace Museum - Direct Official Ticket", description: "A direct official entry ticket to City Palace Museum in Jaipur.", price: "From $16", duration: "Flexible", image: "https://images.asiabylocals.com/asiabylocals/tours/jaipur-city-palace-museum-direct-official-ticket/img0/1600.webp" },
+          },
+          {
+            title: "If you want Hawa Mahal added",
+            content: "This version pairs City Palace with a guided visit to Hawa Mahal, Jaipur's iconic honeycomb-facade palace, worth it for travelers who want both of the old city's signature landmarks explained in one booking.",
+            tourCard: { slug: "jaipur-city-palace-hawa-mahal-guided-tour-with-ent", title: "Jaipur: City Palace Hawa Mahal Guided Tour with Entry Ticket", description: "A guided tour of City Palace and Hawa Mahal with entry tickets.", price: "From $18", duration: "4 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/jaipur-city-palace-hawa-mahal-guided-tour-with-ent/img0/1600.webp" },
+          },
+          {
+            title: "If you want the temple added",
+            content: "This private tour pairs City Palace with Govind Devji Temple, an active Krishna shrine within the palace grounds, worth it for travelers who want a spiritual dimension alongside the royal history.",
+            tourCard: { slug: "jaipur-govind-devji-temple-city-palace-private-tou", title: "Jaipur: Govind Devji Temple & City Palace Private Tour", description: "A private tour of Govind Devji Temple and City Palace.", price: "From $32", duration: "4 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/jaipur-govind-devji-temple-city-palace-private-tou/img0/1600.webp" },
+          },
+          {
+            title: "Most Comprehensive: Iconic Landmarks Tour",
+            content: "This fits City Palace, Hawa Mahal, and Jantar Mantar together in one guided day, worth it for travelers who want all three of Jaipur's old-city landmarks covered thoroughly rather than piecing together separate visits.",
+            tourCard: { slug: "hawa-mahal-landmarks-guided-tour", title: "Jaipur: Iconic Landmarks Tour – City Palace, Hawa Mahal & Jantar Mantar", description: "A comprehensive guided tour covering City Palace, Hawa Mahal, and Jantar Mantar.", price: "From $201", duration: "6 hours", image: "https://res.cloudinary.com/dx2fxyaft/image/upload/v1776928541/tours/jaipur/tours/jaipur_1776928540982_0.jpg" },
+          },
+          {
+            title: "Practical Tips",
+            content: "Part of City Palace remains the private residence of the former royal family, so certain wings are closed to the public regardless of which ticket or tour you book. A separate, pricier ticket grants access to the Chandra Mahal's upper floors, worth it only if you specifically want to see the royal family's private quarters."
+          }
+        ],
+        faqs: [
+          { q: "What is the best City Palace tour in Jaipur?", a: "A direct official entry ticket suits travelers comfortable exploring on their own; add Hawa Mahal or a full landmarks tour for more guided context." },
+          { q: "Is City Palace still a royal residence?", a: "Yes, part of it remains the private residence of the former royal family, which is why certain wings stay closed to the public." },
+          { q: "What is the Chandra Mahal ticket at City Palace?", a: "A separate, pricier ticket granting access to the Chandra Mahal's upper floors, the royal family's private quarters, worth it only if that specific access matters to you." }
+        ],
+        jsonLd: {
+          "@context": "https://schema.org",
+          "@type": "FAQPage",
+          "mainEntity": [
+            { "@type": "Question", "name": "What is the best City Palace tour in Jaipur?", "acceptedAnswer": { "@type": "Answer", "text": "A direct official entry ticket suits most independent travelers." } },
+            { "@type": "Question", "name": "Is City Palace still a royal residence?", "acceptedAnswer": { "@type": "Answer", "text": "Yes, part of it remains the private residence of the former royal family." } }
+          ]
+        },
+      };
+
     case "best-hawa-mahal-tour-jaipur":
       return {
         title: "Which Is the Best Hawa Mahal Tour in Jaipur?",
