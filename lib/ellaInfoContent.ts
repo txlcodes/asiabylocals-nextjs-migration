@@ -1016,6 +1016,42 @@ export function getEllaInfoContent(slug: string): CityInfoData | null {
         },
       };
 
+    case "best-nine-arch-bridge-tour-ella":
+      return {
+        title: "Which Is the Best Nine Arch Bridge Tour in Ella?",
+        seoTitle: "Best Nine Arch Bridge Tour Ella 2026: Honest Comparison",
+        description: "A cheap tuk-tuk tour, a half-day combo with Little Adam's Peak, a full Ella highlights day, or a cycling tour to Demodara: an honest comparison of Nine Arch Bridge tours.",
+        heroImage: "https://images.asiabylocals.com/asiabylocals/tours/sl-1270397/img0/1600.webp",
+        sections: [
+          {
+            title: "The Short Answer",
+            content: "For most travelers the best way to see the Nine Arch Bridge is a short tuk-tuk tour, since it's cheap, quick, and gets you there for the classic photo without committing a full day, especially if you're also hiking Little Adam's Peak the same morning.",
+            tourCard: { slug: "ella-nine-arch-bridge-tuk-tuk-tour", title: "Ella: Nine Arch Bridge Tuk-Tuk Tour", description: "A quick tuk-tuk tour to the Nine Arch Bridge.", price: "From $15", duration: "1 hour", image: "https://images.asiabylocals.com/asiabylocals/tours/sl-1270397/img0/1600.webp" },
+          },
+          {
+            title: "If you want it paired with Little Adam's Peak",
+            content: "This version combines the bridge with Little Adam's Peak, Ella's two must-do stops, in a single booking, worth it for travelers who want both covered without arranging separate transport.",
+            tourCard: { slug: "ella-essentials-day-tour-little-adams-peak-and-the-nine-arch-bridge", title: "Ella Essentials Day Tour: Little Adam's Peak and the Nine Arch Bridge", description: "A day tour combining Little Adam's Peak and the Nine Arch Bridge.", price: "From $27", duration: "8 hours", image: "https://res.cloudinary.com/dx2fxyaft/image/upload/v1788462938/asiabylocals/tours/ella-little-adam-s-peak-nine-arches-bridge-day-tours/img0.jpg" },
+          },
+          {
+            title: "If you want a fuller half-day with a tea factory",
+            content: "This half-day version adds the Halpewatte tea factory and Ravana Falls alongside the bridge, worth it for travelers who want a broader taste of the Ella area beyond just the bridge and a hike.",
+            tourCard: { slug: "ella-highlights-half-day-tour-nine-arch-bridge-halpewatte-tea-factory", title: "Ella Highlights Half-Day Tour: Nine Arch Bridge, Halpewatte Tea Factory and Ravana Falls", description: "A half-day tour covering the Nine Arch Bridge, a tea factory, and Ravana Falls.", price: "From $25", duration: "6 hours", image: "https://res.cloudinary.com/dx2fxyaft/image/upload/v1788462678/asiabylocals/tours/explore-ella-bridge-falls-temples-tea-factory-more/img0.jpg" },
+          },
+          {
+            title: "If you want an active alternative: cycling to Demodara",
+            content: "This version swaps a standing visit for a cycling tour past the bridge to Demodara with a train ride back, worth it for travelers who want more activity built into their time at the bridge.",
+            tourCard: { slug: "ella-to-demodara-cycling-tour-with-the-nine-arch-bridge-and-a-train", title: "Ella to Demodara Cycling Tour with the Nine Arch Bridge and a Train Ride Back", description: "A cycling tour past the Nine Arch Bridge to Demodara with a train ride back.", price: "From $27", duration: "4 hours", image: "https://res.cloudinary.com/dx2fxyaft/image/upload/v1788462774/asiabylocals/tours/ella-demodara-cycling-tour-with-train-ride/img0.jpg" },
+          },
+          { title: "Practical Tips", content: "Go before 8am for the best light and before the crowds, and check the train timetable so your visit lines up with an actual crossing — trains run roughly every two hours and are frequently late. Stay off the bridge deck itself when a train is due; there's no walkway or railing and it's a working railway line." },
+        ],
+        faqs: [
+          { q: "What is the best Nine Arch Bridge tour in Ella?", a: "A quick tuk-tuk tour suits most visitors; combine it with Little Adam's Peak or a tea factory stop for a fuller morning." },
+          { q: "How often do trains cross the Nine Arch Bridge?", a: "Roughly every two hours, though Sri Lankan trains run late as a matter of routine, so check at the station." },
+          { q: "Is it safe to walk on the Nine Arch Bridge itself?", a: "It's a working railway with no walkway or railing, so get off well before a train arrives rather than as it does." },
+        ],
+      };
+
     case "is-cooking-class-worth-it-ella":
       return {
         title: "Is a Sri Lankan Cooking Class Worth It in Ella?",
