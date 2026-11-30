@@ -1743,6 +1743,42 @@ export function getUbudInfoContent(slug: string): CityInfoData | null {
 
     // Tour-selling pages (2026-11-10) — each section sells one specific
     // real tour, not a generic FAQ. Pattern from lib/agraBestInfoContent.ts.
+    case "best-rafting-tour-ubud":
+      return {
+        title: "Which Is the Best River Rafting Tour near Ubud?",
+        seoTitle: "Best Rafting Tour Ubud 2026: Honest Comparison",
+        description: "A standard Ayung River rafting trip with lunch, a cheaper ATV-and-tubing combo, a version with waterfalls and rainforest, or a Telaga Waja small-group tour: an honest comparison of rafting tours near Ubud.",
+        heroImage: "https://images.asiabylocals.com/asiabylocals/tours/ayung-river-rafting-includes-lunch-in-ubud/img0/1600.webp",
+        sections: [
+          {
+            title: "The Short Answer",
+            content: "For most travelers the best rafting tour is a standard Ayung River trip with lunch, since the Ayung is Bali's most popular rafting river, with Class II-III rapids suited to beginners, and this version covers the full experience without extra add-ons you may not need.",
+            tourCard: { slug: "ayung-river-rafting-includes-lunch-in-ubud", title: "Ayung River Rafting Includes Lunch in Ubud", description: "A standard Ayung River rafting trip with lunch included.", price: "From $30", duration: "3 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/ayung-river-rafting-includes-lunch-in-ubud/img0/1600.webp" },
+          },
+          {
+            title: "Cheapest: with ATV and Tubing Added",
+            content: "This version bundles rafting with an ATV ride and tubing, good for budget-conscious travelers who want more than one adventure activity for a similar price.",
+            tourCard: { slug: "rafting-atv-ride-and-tubing-adventure-with-lunch-in-ubud", title: "Rafting, ATV Ride and Tubing Adventure With Lunch", description: "A budget combo of rafting, ATV riding, and tubing with lunch.", price: "From $23", duration: "1.5 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/rafting-atv-ride-and-tubing-adventure-with-lunch-in-ubud/img0/1600.webp" },
+          },
+          {
+            title: "If you want waterfalls and rainforest scenery",
+            content: "This version emphasizes the waterfalls and rainforest scenery along the Ayung River gorge, worth it for travelers who want the scenic payoff to be a bigger part of the trip than just the rapids.",
+            tourCard: { slug: "ayung-river-rafting-with-waterfalls-and-rainforest-in-ubud", title: "Ayung River Rafting with Waterfalls and Rainforest", description: "An Ayung River rafting trip emphasizing waterfalls and rainforest scenery.", price: "From $33", duration: "2.5 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/ayung-river-rafting-with-waterfalls-and-rainforest-in-ubud/img0/1600.webp" },
+          },
+          {
+            title: "If you want a different, more technical river",
+            content: "This version runs on the Telaga Waja River in a small group, worth it for travelers who want more technical rapids than the Ayung's gentler Class II-III sections offer.",
+            tourCard: { slug: "telaga-waja-river-rafting-small-group-tour-with-lunch-in-ubud", title: "Telaga Waja River Rafting Small-Group Tour with Lunch", description: "A small-group rafting tour on the Telaga Waja River with lunch.", price: "From $34", duration: "3.5 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/telaga-waja-river-rafting-small-group-tour-with-lunch-in-ubud/img0/1600.webp" },
+          },
+          { title: "Practical Tips", content: "No prior rafting experience is needed for the Ayung; guides handle the technical paddling while you ride along. Bring a change of clothes and a dry bag for your phone, since you will get wet." },
+        ],
+        faqs: [
+          { q: "What is the best rafting tour near Ubud?", a: "A standard Ayung River trip with lunch suits most visitors; add ATV and tubing for a budget combo, or try the Telaga Waja for more technical rapids." },
+          { q: "Is Ayung River rafting suitable for beginners?", a: "Yes, its Class II-III rapids are suited to first-time rafters, and guides handle the technical paddling." },
+          { q: "What should I bring on a rafting tour?", a: "A change of clothes and a dry bag for your phone, since you will get wet throughout the trip." },
+        ],
+      };
+
     case "best-waterfall-tour-ubud":
       return {
         title: "Which Is the Best Waterfall Tour near Ubud?",
