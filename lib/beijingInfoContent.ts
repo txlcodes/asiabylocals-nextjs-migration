@@ -1282,6 +1282,42 @@ export function getBeijingInfoContent(slug: string): CityInfoData | null {
         ],
       };
 
+    case "best-terracotta-warriors-tour-beijing":
+      return {
+        title: "Which Is the Best Terracotta Warriors Tour from Beijing?",
+        seoTitle: "Best Terracotta Warriors Tour from Beijing 2026",
+        description: "A budget roundtrip bullet train tour, a flight-based day trip, an all-tickets-included train version, or a longer 3-day Great Wall and Terracotta Army tour: an honest comparison of Terracotta Warriors tours from Beijing.",
+        heroImage: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/c01970bf1a005a2fbccbdc9479e7ad1a487170e7005661adce032d7b2478a1a9.jpeg",
+        sections: [
+          {
+            title: "The Short Answer",
+            content: "For most travelers the best Terracotta Warriors tour is a roundtrip bullet train trip to Xi'an, since it covers the archaeological site at the lowest price among the real options with a more comfortable ride than flying.",
+            tourCard: { slug: "beijing-to-xian-terracotta-tour-by-roundtrip", title: "Beijing to Xi'an Terracotta Tour by Roundtrip Bullet Train", description: "A roundtrip bullet train tour from Beijing to Xi'an to see the Terracotta Warriors.", price: "From $422", duration: "Flexible", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/c01970bf1a005a2fbccbdc9479e7ad1a487170e7005661adce032d7b2478a1a9.jpeg" },
+          },
+          {
+            title: "If you'd rather fly",
+            content: "This version is a 1-day flight-based tour, worth it for travelers who want the fastest possible round trip rather than spending extra hours on a train.",
+            tourCard: { slug: "1-day-terracotta-warriors-tour-from", title: "1-Day Terracotta Warriors Tour from Beijing/Chengdu/Shanghai", description: "A 1-day flight-based tour to see the Terracotta Warriors.", price: "From $666", duration: "16 hours", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/c01970bf1a005a2fbccbdc9479e7ad1a487170e7005661adce032d7b2478a1a9.jpeg" },
+          },
+          {
+            title: "If you want all tickets handled",
+            content: "This version bundles all entry tickets into the train-based tour price, worth it for travelers who don't want to arrange separate site admission on arrival.",
+            tourCard: { slug: "beijing-xian-terracotta-tour-by-train-all-tickets", title: "Beijing: Xi'an Terracotta Tour by Train, All Tickets Included", description: "A train-based Terracotta Warriors tour from Beijing with all tickets included.", price: "From $831", duration: "Flexible", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/c01970bf1a005a2fbccbdc9479e7ad1a487170e7005661adce032d7b2478a1a9.jpeg" },
+          },
+          {
+            title: "If you want more of China in one trip",
+            content: "This version is a 3-day tour combining the Great Wall and the Terracotta Army, worth it for travelers who want to cover two of China's biggest landmarks in a single itinerary.",
+            tourCard: { slug: "beijing-xian-3-day-great-wall-terracotta-army", title: "Beijing & Xi'an: 3-Day Great Wall, Terracotta Army", description: "A 3-day tour combining the Great Wall in Beijing with the Terracotta Army in Xi'an.", price: "From $1674", duration: "3 days", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/c01970bf1a005a2fbccbdc9479e7ad1a487170e7005661adce032d7b2478a1a9.jpeg" },
+          },
+          { title: "Practical Tips", content: "The Terracotta Army is roughly 1,100 km from Beijing, so a single-day round trip by train or flight makes for a genuinely long, exhausting day regardless of which option you pick; an overnight stay in Xi'an gives a far more relaxed pace if your schedule allows it. The site is still an active archaeological excavation, with new figures occasionally uncovered, so a knowledgeable guide adds real context beyond what's visible at first glance." },
+        ],
+        faqs: [
+          { q: "What is the best Terracotta Warriors tour from Beijing?", a: "A roundtrip bullet train tour suits most visitors at the lowest price; fly if speed matters more than comfort, or book a 3-day tour to combine it with the Great Wall." },
+          { q: "How far is Xi'an from Beijing?", a: "Roughly 1,100 km, making a single-day round trip by train or flight a genuinely long day; an overnight stay gives a more relaxed pace." },
+          { q: "Is the Terracotta Army still being excavated?", a: "Yes, it remains an active archaeological site, with new figures occasionally uncovered, so a knowledgeable guide adds real context." },
+        ],
+      };
+
     case "is-hutong-sidecar-tour-worth-it-beijing":
       return {
         title: "Is the Beijing Hutong Sidecar Tour Worth It?",
