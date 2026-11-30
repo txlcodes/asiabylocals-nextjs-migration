@@ -3553,6 +3553,45 @@ export function getMalaysiaInfoContent(slug: string): CityInfoData | null {
                 ],
             };
 
+        case "best-sunway-lagoon-tour-kuala-lumpur":
+            return {
+                title: "Which Is the Best Sunway Lagoon Tour from Kuala Lumpur?",
+                seoTitle: "Best Sunway Lagoon Tour from Kuala Lumpur 2026",
+                description: "A budget full-day admission ticket, a version with one-way transfer, a 6 parks pass with dinner, or a multi-day KL tour including Sunway Lagoon: an honest comparison of Sunway Lagoon tours from Kuala Lumpur.",
+                heroImage: "https://images.asiabylocals.com/asiabylocals/tours/sunway-lagoon-full-day-admission-tickets/img0/1600.webp",
+                sections: [
+                    {
+                        title: "The Short Answer",
+                        content: "For most travelers the best Sunway Lagoon tour is a full-day admission ticket, since it covers the water park and theme park at the lowest price among the real options.",
+                        tourCard: { slug: "sunway-lagoon-full-day-admission-tickets", title: "Sunway Lagoon Full Day Admission Tickets", description: "A full-day admission ticket to Sunway Lagoon.", price: "From $128", duration: "Flexible", image: "https://images.asiabylocals.com/asiabylocals/tours/sunway-lagoon-full-day-admission-tickets/img0/1600.webp" },
+                    },
+                    {
+                        title: "If you want transfer included",
+                        content: "This version bundles a one-way transfer with the entry ticket, worth it for travelers who don't want to arrange their own transport to the park.",
+                        tourCard: { slug: "kuala-lumpur-sunway-lagoon-ticket-1-way-transfer", title: "Kuala Lumpur: Sunway Lagoon Ticket & 1-Way Transfer", description: "A Sunway Lagoon ticket with one-way transfer from Kuala Lumpur.", price: "From $163", duration: "Flexible", image: "https://images.asiabylocals.com/asiabylocals/tours/kuala-lumpur-sunway-lagoon-ticket-1-way-transfer/img0/1600.webp" },
+                    },
+                    {
+                        title: "If you want to cover all 6 parks",
+                        content: "This version is a 6 parks pass with transfers and dinner included, worth it for travelers who want to experience the full Sunway Lagoon complex rather than just the main water and theme park sections.",
+                        tourCard: { slug: "sunway-lagoon-6-parks-pass-with-transfers-dinner", title: "Sunway Lagoon 6 Parks Pass with Transfers & Dinner", description: "A 6 parks pass for Sunway Lagoon including transfers and dinner.", price: "From $181", duration: "Flexible", image: "https://images.asiabylocals.com/asiabylocals/tours/sunway-lagoon-6-parks-pass-with-transfers-dinner/img0/1600.webp" },
+                    },
+                    {
+                        title: "If you want it as part of a bigger trip",
+                        content: "This version is a 4-day, 3-night tour covering KL, Batu Caves, Genting, Putrajaya, and Sunway Lagoon, worth it for travelers who want the park folded into a broader Kuala Lumpur itinerary.",
+                        tourCard: { slug: "4d3n-kl-batu-caves-genting-putrajaya-sunway", title: "4D3N KL, Batu Caves, Genting, Putrajaya & Sunway Lagoon Tour", description: "A 4-day, 3-night tour covering KL, Batu Caves, Genting, Putrajaya, and Sunway Lagoon.", price: "From $293", duration: "4 days", image: "https://images.asiabylocals.com/asiabylocals/tours/4d3n-kl-batu-caves-genting-putrajaya-sunway/img0/1600.webp" },
+                    },
+                    {
+                        title: "Practical Tips",
+                        content: "Sunway Lagoon actually spans 6 separate parks (water park, amusement park, wildlife park, extreme park, and more), so a single-day ticket may not let you experience everything if you want to cover all zones thoroughly. Bring a swimsuit and sunscreen regardless of which ticket you book, since the water park sections are a core part of the experience."
+                    }
+                ],
+                faqs: [
+                    { q: "What is the best Sunway Lagoon tour from Kuala Lumpur?", a: "A full-day admission ticket suits most visitors at the lowest price; add transfer for convenience, or go for the 6 parks pass if you want to cover the whole complex." },
+                    { q: "How many parks does Sunway Lagoon have?", a: "6 separate parks, including a water park, amusement park, and wildlife park, so a single-day ticket may not cover everything thoroughly." },
+                    { q: "Do I need a swimsuit for Sunway Lagoon?", a: "Yes, the water park sections are a core part of the experience regardless of which ticket you book." },
+                ],
+            };
+
         case "best-genting-highlands-tour-kuala-lumpur":
             return {
                 title: "Which Is the Best Genting Highlands Day Tour from Kuala Lumpur?",
