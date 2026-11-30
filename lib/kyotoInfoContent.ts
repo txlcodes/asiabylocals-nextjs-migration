@@ -2509,6 +2509,45 @@ export function getKyotoInfoContent(slug: string): CityInfoData | null {
         },
       };
 
+    case "best-gion-tour-kyoto":
+      return {
+        title: "Which Is the Best Gion District Tour in Kyoto?",
+        seoTitle: "Best Gion Tour Kyoto 2026: 4 Real Options",
+        description: "A cheap nighttime walk with souvenir and snack, a geisha-focused night walk, a hidden gems and geisha culture version, or a sake and hidden gems night tour: an honest comparison of Gion district tours in Kyoto.",
+        heroImage: "https://images.asiabylocals.com/asiabylocals/tours/gion-district-nighttime-walk-with-souvenir-and-snack/img0/1600.webp",
+        sections: [
+          {
+            title: "The Short Answer",
+            content: "For most visitors the best Gion tour is a nighttime walk with a souvenir and snack included, since it covers the district's lantern-lit streets at the lowest price while still including a small keepsake and bite to eat.",
+            tourCard: { slug: "gion-district-nighttime-walk-with-souvenir-and-snack", title: "Gion District Nighttime Walk with Souvenir and Snack", description: "A nighttime walking tour of Gion including a souvenir and snack.", price: "From $12", duration: "Flexible", image: "https://images.asiabylocals.com/asiabylocals/tours/gion-district-nighttime-walk-with-souvenir-and-snack/img0/1600.webp" },
+          },
+          {
+            title: "If geisha culture is the real draw",
+            content: "This version focuses specifically on the stories and history behind Gion's geisha culture, worth it for travelers who want more context on the district's traditions rather than just a scenic walk.",
+            tourCard: { slug: "gion-geisha-district-walking-tour-stories-of-geisha", title: "Gion Geisha District Walking Tour: Stories of Geisha", description: "A walking tour of Gion focused on the stories and history of geisha culture.", price: "From $23", duration: "2 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/gion-geisha-district-walking-tour-stories-of-geisha/img0/1600.webp" },
+          },
+          {
+            title: "If you want hidden gems included",
+            content: "This version pairs the geisha culture angle with lesser-known hidden spots in Gion, worth it for travelers who've already seen the main streets and want to go beyond the obvious photo stops.",
+            tourCard: { slug: "gion-hidden-gems-and-geisha-culture-guided-tour", title: "Gion Hidden Gems and Geisha Culture Guided Tour", description: "A guided tour of Gion covering hidden gems and geisha culture.", price: "From $30", duration: "2 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/gion-hidden-gems-and-geisha-culture-guided-tour/img0/1600.webp" },
+          },
+          {
+            title: "If you want sake added to the night",
+            content: "This version combines the geisha district walk with a sake stop and other hidden gems, worth it for travelers who want a drink included as part of the evening rather than just a guided walk.",
+            tourCard: { slug: "kyoto-gion-night-tour-geisha-district-sake-and-hidden-gems-by-local-operator", title: "Kyoto Gion Night Tour: Geisha District, Sake and Hidden Gems", description: "A night tour of Gion's geisha district including sake and hidden gems.", price: "From $54", duration: "1.5 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/kyoto-gion-night-tour-geisha-district-sake-and-hidden-gems-by-local-operator/img0/1600.webp" },
+          },
+          {
+            title: "Practical Tips",
+            content: "What locals call geiko and maiko in Kyoto's dialect, visitors usually call geisha; both terms refer to the same trained entertainers, and spotting one hurrying between appointments in the early evening is common but photographing them up close without permission is considered rude and in parts of Gion is now fined. Early evening is the best time to walk Gion's main streets, when the paper lanterns are lit but before the biggest crowds arrive."
+          }
+        ],
+        faqs: [
+          { q: "What is the best Gion tour in Kyoto?", a: "A nighttime walk with a souvenir and snack suits most visitors at the lowest price; go geisha-focused or add sake for more depth on the district's culture." },
+          { q: "Is it okay to photograph geisha in Gion?", a: "Only with permission; photographing geiko or maiko up close without asking is considered rude, and in parts of Gion it's now fined." },
+          { q: "What is the difference between geisha, geiko and maiko?", a: "Geisha is the general term; geiko and maiko are the Kyoto dialect terms for a fully trained entertainer and an apprentice, respectively." }
+        ],
+      };
+
     // GEO trust page (2026-10)
     case "should-i-book-kyoto-tour-direct-or-through-app":
       return {
