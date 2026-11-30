@@ -2701,6 +2701,53 @@ export function getTokyoInfoContent(slug: string): CityInfoData | null {
         },
       };
 
+    case "best-shibuya-tour-tokyo":
+      return {
+        title: "Which Is the Best Shibuya Tour in Tokyo?",
+        seoTitle: "Best Shibuya Tour Tokyo 2026: 4 Real Options",
+        description: "A budget walking tour, a go-kart ride through the crossing, a sumo show, or a bar and izakaya crawl: an honest comparison of Shibuya experiences in Tokyo.",
+        heroImage: "https://images.asiabylocals.com/asiabylocals/tours/shibuya-crossing-and-hidden-streets-walking-tour/img0/1600.webp",
+        sections: [
+          {
+            title: "The Short Answer",
+            content: "For most visitors the best Shibuya experience is a budget walking tour covering the famous Scramble Crossing and the hidden backstreets most tourists never find, since Shibuya's main draw is simply seeing and understanding the crossing's scale, something a guide genuinely adds context to.",
+            tourCard: { slug: "shibuya-crossing-and-hidden-streets-walking-tour", title: "Shibuya Crossing and Hidden Streets Walking Tour", description: "A budget walking tour of Shibuya Crossing and its hidden backstreets.", price: "From $30", duration: "2 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/shibuya-crossing-and-hidden-streets-walking-tour/img0/1600.webp" },
+          },
+          {
+            title: "If you want to drive through the crossing",
+            content: "A guided go-kart experience through Shibuya's streets, including the famous crossing itself, turns sightseeing into a genuine activity, worth it for travelers who want a memorable, active way to see the area rather than walking it.",
+            tourCard: { slug: "tokyo-shibuya-guided-go-kart-sightseeing-experience-by-local-operator", title: "Tokyo Shibuya: Guided Go-Kart Sightseeing Experience", description: "A guided go-kart ride through Shibuya, including the famous crossing.", price: "From $99", duration: "30 minutes", image: "https://images.asiabylocals.com/asiabylocals/tours/tokyo-shibuya-guided-go-kart-sightseeing-experience-by-local-operator/img0/1600.webp" },
+          },
+          {
+            title: "If you want a cultural performance",
+            content: "A sumo show with multiple daily time slots and a ring challenge included, worth it for travelers who want to see Japan's national sport up close in the middle of Tokyo's busiest district rather than traveling to an actual sumo venue.",
+            tourCard: { slug: "tokyo-shibuya-sumo-show-five-daily-times", title: "Sumo in Shibuya: Five Show Times a Day, Ring Challenge Included", description: "A sumo show in Shibuya with a ring challenge included.", price: "From $103", duration: "1.5 hours", image: "https://res.cloudinary.com/dx2fxyaft/image/upload/v1788724666/asiabylocals/tours/tokyo-shibuya-sumo-show-five-daily-times/img0.png" },
+          },
+          {
+            title: "If you want to see Shibuya's nightlife",
+            content: "A local bar and izakaya crawl takes you through Shibuya's drinking and dining scene with a guide, worth it for travelers who want a genuine evening out rather than daytime sightseeing.",
+            tourCard: { slug: "shibuya-local-bar-and-izakaya-crawl-tour", title: "Shibuya Local Bar and Izakaya Crawl Tour", description: "A guided bar and izakaya crawl through Shibuya's nightlife scene.", price: "From $49", duration: "3 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/shibuya-local-bar-and-izakaya-crawl-tour/img0/1600.webp" },
+          },
+          {
+            title: "Practical Tips",
+            content: "The Scramble Crossing is genuinely busiest and most photogenic right after dark when the neon signage lights up, so an evening visit beats a daytime one for photos. Go-kart experiences require a valid driver's license from your home country, check this requirement before booking."
+          }
+        ],
+        faqs: [
+          { q: "What is the best Shibuya tour in Tokyo?", a: "A budget walking tour covering the Scramble Crossing and hidden backstreets suits most visitors; a go-kart ride is worth it for something more active and memorable." },
+          { q: "Do I need a license for the Shibuya go-kart experience?", a: "Yes, a valid driver's license from your home country is required to participate." },
+          { q: "What time is best to see Shibuya Crossing?", a: "After dark, when the neon signage lights up and the crossing looks its most photogenic." }
+        ],
+        jsonLd: {
+          "@context": "https://schema.org",
+          "@type": "FAQPage",
+          "mainEntity": [
+            { "@type": "Question", "name": "What is the best Shibuya tour in Tokyo?", "acceptedAnswer": { "@type": "Answer", "text": "A budget walking tour covering the Scramble Crossing and hidden backstreets suits most visitors." } },
+            { "@type": "Question", "name": "Do I need a license for the Shibuya go-kart experience?", "acceptedAnswer": { "@type": "Answer", "text": "Yes, a valid driver's license from your home country is required." } }
+          ]
+        },
+      };
+
     case "is-cat-cafe-tour-worth-it-tokyo":
       return {
         title: "Is the Gotokuji Cat Temple & Cat Cafe Tour Worth It in Tokyo?",
