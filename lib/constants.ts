@@ -2112,7 +2112,7 @@ export const KRABI_INFO_SLUGS = [
   'is-atv-kayak-sunset-khao-thong-hill-worth-it-krabi',
   'is-fishing-full-day-worth-it-krabi', 'is-khlong-nam-sai-sunrise-kayaking-worth-it-krabi',
   'is-quiet-krabi-mangroves-jungle-waterfall-worth-it-krabi',
-  'best-4-islands-tour-krabi', 'best-hong-island-tour-krabi', 'best-kayaking-tour-krabi',
+  'best-4-islands-tour-krabi', 'best-hong-island-tour-krabi', 'best-kayaking-tour-krabi', 'best-emerald-pool-tiger-cave-tour-krabi',
 ];
 // Re-add a slug here ONLY once its page exists in lib/tokyoInfoContent.ts.
 // Registering a slug without content ships a live, indexable page that renders

@@ -1025,6 +1025,45 @@ export function getKrabiInfoContent(slug: string): CityInfoData | null {
                 ],
             };
 
+        case "best-emerald-pool-tiger-cave-tour-krabi":
+            return {
+                title: "Which Is the Best Emerald Pool and Tiger Cave Tour in Krabi?",
+                seoTitle: "Best Emerald Pool Tiger Cave Tour Krabi 2026",
+                description: "A standard Emerald Pool, hot spring and temple tour, a version adding Tiger Cave, a shorter half-day option, or a full combo with the Blue Pool: an honest comparison of Krabi's inland jungle tours.",
+                heroImage: "https://images.asiabylocals.com/asiabylocals/tours/discover-krabi-emerald-pool-hot-spring-and-temple-tour-by-local-operator/img0/1600.webp",
+                sections: [
+                    {
+                        title: "The Short Answer",
+                        content: "For most travelers the best inland Krabi tour is the standard Emerald Pool, hot spring and temple day, since it covers the mineral-blue swimming pool, the natural hot spring tubs, and a temple stop, Krabi's three best non-island attractions, at a mid-range price.",
+                        tourCard: { slug: "discover-krabi-emerald-pool-hot-spring-and-temple-tour-by-local-operator", title: "Discover Krabi: Emerald Pool, Hot Spring and Temple Tour", description: "A standard tour combining the Emerald Pool, a hot spring, and a temple.", price: "From $45", duration: "8 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/discover-krabi-emerald-pool-hot-spring-and-temple-tour-by-local-operator/img0/1600.webp" }
+                    },
+                    {
+                        title: "If you want Tiger Cave Temple added",
+                        content: "This version adds the 1,260-step climb to Tiger Cave Temple's summit Buddha and 360-degree view, worth it for travelers willing to do the genuinely hard climb for the payoff at the top.",
+                        tourCard: { slug: "tiger-cave-temple-spiritual-tour", title: "Emerald Pool, Hot Springs and Tiger Cave Temple Day Out", description: "A tour combining the Emerald Pool, hot springs, and Tiger Cave Temple.", price: "From $51", duration: "9 hours", image: "https://res.cloudinary.com/dx2fxyaft/image/upload/v1786364390/asiabylocals/tours/krabi-602-krabi-tiger-cave-temple-emerald-pool-and-hot-springs-tour/hq_tour_img_1.jpg" }
+                    },
+                    {
+                        title: "Cheapest: Half-Day Version",
+                        content: "A shorter half-day trip covering just the Emerald Pool and hot spring waterfall, good for travelers who want the swimming stops without the full-day commitment or the Tiger Cave climb.",
+                        tourCard: { slug: "emerald-pool-and-hot-springs-waterfall-half-day-trip-in-krabi", title: "Emerald Pool and Hot Springs Waterfall Half-Day Trip", description: "A half-day trip to the Emerald Pool and hot spring waterfall.", price: "From $60", duration: "5 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/emerald-pool-and-hot-springs-waterfall-half-day-trip-in-krabi/img0/1600.webp" }
+                    },
+                    {
+                        title: "If you want the full combo",
+                        content: "This version adds the deeper Blue Pool alongside the Emerald Pool, hot springs, and Tiger Cave, worth it for travelers who want to see all of Krabi's inland highlights in a single long day.",
+                        tourCard: { slug: "emerald-and-blue-pool-hot-springs-and-tiger-cave-krabi", title: "Emerald and Blue Pool, Hot Springs and Tiger Cave", description: "A full combo tour covering the Emerald Pool, Blue Pool, hot springs, and Tiger Cave.", price: "From $72", duration: "12 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/emerald-and-blue-pool-hot-springs-and-tiger-cave-krabi/img0/1600.webp" }
+                    },
+                    {
+                        title: "Practical Tips",
+                        content: "If you're doing Tiger Cave Temple, go at opening (around 7am) and climb in the cool before the heat sets in; the 1,260 steps take most people 45-60 minutes and are genuinely hard. Watch the monkeys at the summit, who will take your water bottle given the chance."
+                    }
+                ],
+                faqs: [
+                    { q: "What is the best Emerald Pool and Tiger Cave tour in Krabi?", a: "A standard Emerald Pool, hot spring and temple tour suits most visitors; add Tiger Cave if you're up for the 1,260-step climb, or go half-day for a shorter trip." },
+                    { q: "Is the Tiger Cave Temple climb difficult?", a: "Yes, genuinely hard; 1,260 steps take most people 45-60 minutes, and going early beats the worst heat." },
+                    { q: "Can I swim in the Emerald Pool?", a: "Yes, it's swimmable; the nearby Blue Pool is deeper and meant for viewing rather than swimming." }
+                ],
+            };
+
         case "is-crystal-kayaking-cave-forest-cafe-worth-it-krabi":
             return {
                 title: "Is the Crystal Kayaking, Cave and Forest Cafe Day Worth It in Krabi?",
