@@ -1507,7 +1507,7 @@ export const ISTANBUL_INFO_SLUGS = [
   // GEO single-topic page (2026-10/31)
   'how-much-should-a-private-tour-guide-cost-in-istanbul',
   // Tour-selling pages (2026-11-01)
-  'best-hagia-sophia-blue-mosque-tour', 'best-grand-bazaar-tour-istanbul', 'best-topkapi-palace-tour-istanbul', 'best-basilica-cistern-tour-istanbul', 'best-food-tour-istanbul', 'best-galata-tower-tour-istanbul', 'best-whirling-dervish-show-istanbul', 'best-bosphorus-cruise-istanbul',
+  'best-hagia-sophia-blue-mosque-tour', 'best-grand-bazaar-tour-istanbul', 'best-topkapi-palace-tour-istanbul', 'best-basilica-cistern-tour-istanbul', 'best-food-tour-istanbul', 'best-galata-tower-tour-istanbul', 'best-turkish-hammam-tour-istanbul', 'best-whirling-dervish-show-istanbul', 'best-bosphorus-cruise-istanbul',
   'best-ephesus-pamukkale-fly-tour-istanbul',
   'is-pub-crawl-worth-it-istanbul', 'is-card-game-tea-experience-worth-it-istanbul',
   'is-bursa-day-trip-worth-it-istanbul', 'is-camlica-asian-side-tour-worth-it-istanbul',

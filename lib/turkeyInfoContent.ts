@@ -1418,6 +1418,45 @@ export function getTurkeyInfoContent(slug: string): CityInfoData | null {
         ],
       };
 
+    case "best-turkish-hammam-tour-istanbul":
+      return {
+        title: "Which Is the Best Turkish Hammam in Istanbul?",
+        seoTitle: "Best Turkish Hammam Istanbul 2026",
+        description: "A budget traditional hammam, a historical Acemoglu entry ticket, a Turkish bath with foam and oil massage, or a private Taksim bath with a pool: an honest comparison of Istanbul's Turkish hammams.",
+        heroImage: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/dcf68b321ccac985456d2efce5ad90f9daa43d9ee56aee55d69bdf3bbb43258c.jpeg",
+        sections: [
+          {
+            title: "The Short Answer",
+            content: "For most visitors the best Turkish hammam is a standard traditional hammam experience, since it covers the ritual scrub and steam room at the lowest price among the real options.",
+            tourCard: { slug: "istanbul-traditional-turkish-hammam", title: "Istanbul: Traditional Turkish Hammam", description: "A traditional Turkish hammam experience in Istanbul.", price: "From $30", duration: "1 hour", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/dcf68b321ccac985456d2efce5ad90f9daa43d9ee56aee55d69bdf3bbb43258c.jpeg" },
+          },
+          {
+            title: "If you want real historical atmosphere",
+            content: "This version is an entry ticket to Acemoglu, a genuinely historical hammam building, worth it for travelers who want the Ottoman-era architecture alongside the bath itself.",
+            tourCard: { slug: "istanbul-acemoglu-historical-hammam-entry-ticket", title: "Istanbul: Acemoglu Historical Hammam Entry Ticket", description: "An entry ticket to the historical Acemoglu hammam.", price: "From $37", duration: "1 hour", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/dcf68b321ccac985456d2efce5ad90f9daa43d9ee56aee55d69bdf3bbb43258c.jpeg" },
+          },
+          {
+            title: "If you want a fuller massage",
+            content: "This version adds a foam and oil massage to the traditional bath ritual, worth it for travelers who want the full relaxation package rather than just the scrub and steam.",
+            tourCard: { slug: "istanbul-traditional-turkish-bath-with-foam-and", title: "Istanbul: Traditional Turkish Bath with Foam and Oil Massage", description: "A traditional Turkish bath experience with a foam and oil massage.", price: "From $51", duration: "30 minutes", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/dcf68b321ccac985456d2efce5ad90f9daa43d9ee56aee55d69bdf3bbb43258c.jpeg" },
+          },
+          {
+            title: "If you want it private with a pool",
+            content: "This version is a private Turkish bath with massage and pool access in Taksim, worth it for travelers who want a more exclusive experience rather than a shared bathhouse session.",
+            tourCard: { slug: "istanbul-private-turkish-bath-massage-and-pool-in", title: "Istanbul: Private Turkish Bath, Massage, and Pool in Taksim", description: "A private Turkish bath with massage and pool access in Taksim.", price: "From $66", duration: "50 minutes", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/dcf68b321ccac985456d2efce5ad90f9daa43d9ee56aee55d69bdf3bbb43258c.jpeg" },
+          },
+          {
+            title: "Practical Tips",
+            content: "A traditional hammam visit involves a vigorous full-body exfoliating scrub followed by a soap-foam wash and often a massage, so don't expect a gentle spa treatment; some travelers find the scrub surprisingly intense the first time. Men and women are typically bathed separately, either in separate sections or at different times, so confirm the arrangement when booking if that matters to you."
+          }
+        ],
+        faqs: [
+          { q: "What is the best Turkish hammam in Istanbul?", a: "A standard traditional hammam suits most visitors at the lowest price; go historical for Ottoman-era atmosphere, add a massage for a fuller treatment, or go private for more exclusivity." },
+          { q: "What happens during a Turkish hammam visit?", a: "A vigorous full-body exfoliating scrub followed by a soap-foam wash, often with a massage, so it's more intense than a typical spa treatment." },
+          { q: "Are men and women bathed separately at a Turkish hammam?", a: "Typically yes, either in separate sections or at different times, so confirm the arrangement when booking." },
+        ],
+      };
+
     case "best-food-tour-istanbul":
       return {
         title: "Which Is the Best Food Tour in Istanbul?",
