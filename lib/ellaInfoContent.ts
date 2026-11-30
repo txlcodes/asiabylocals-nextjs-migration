@@ -661,6 +661,42 @@ export function getEllaInfoContent(slug: string): CityInfoData | null {
         },
       };
 
+    case "best-diyaluma-falls-tour-ella":
+      return {
+        title: "Which Is the Best Diyaluma Falls Tour from Ella?",
+        seoTitle: "Best Diyaluma Falls Tour from Ella 2026",
+        description: "A budget tuk-tuk tour, a swim-and-cliff-jump version, an infinity pools trek, or a Yala wildlife combo: an honest comparison of Diyaluma Falls tours from Ella.",
+        heroImage: "https://res.cloudinary.com/dx2fxyaft/image/upload/v1788462365/asiabylocals/tours/ella-diyaluma-waterfalls-buduruwagala-temple-day-tour/img0.jpg",
+        sections: [
+          {
+            title: "The Short Answer",
+            content: "For most travelers the best pick is a straightforward tuk-tuk tour to Diyaluma Falls, since it covers the falls at a low price without needing a longer trek or combo itinerary.",
+            tourCard: { slug: "ella-diyaluma-falls-with-tuk-tuk-tour", title: "Ella: Diyaluma Falls with Tuk-Tuk Tour", description: "A tuk-tuk tour to Diyaluma Falls from Ella.", price: "From $64", duration: "7 hours", image: "https://res.cloudinary.com/dx2fxyaft/image/upload/v1788462365/asiabylocals/tours/ella-diyaluma-waterfalls-buduruwagala-temple-day-tour/img0.jpg" },
+          },
+          {
+            title: "If you want to swim and cliff jump",
+            content: "This version is built specifically around swimming and cliff jumping at the falls, worth it for travelers who want an active, adventurous visit rather than just sightseeing.",
+            tourCard: { slug: "ella-waterfall-tour-swim-cliff-jump-at-diyaluma", title: "Ella Waterfall Tour: Swim & Cliff Jump at Diyaluma Falls", description: "A Diyaluma Falls tour from Ella built around swimming and cliff jumping.", price: "From $77", duration: "6.5 hours", image: "https://res.cloudinary.com/dx2fxyaft/image/upload/v1788462365/asiabylocals/tours/ella-diyaluma-waterfalls-buduruwagala-temple-day-tour/img0.jpg" },
+          },
+          {
+            title: "If you want the Upper Diyaluma infinity pools and Ravana Falls",
+            content: "This version adds the natural infinity pools at Upper Diyaluma alongside Ravana Falls, worth it for travelers who want to combine both of the area's signature pool-and-waterfall sights in one trip.",
+            tourCard: { slug: "from-ella-upper-diyaluma-infinity-pools-bath", title: "From Ella: Upper Diyaluma Infinity Pools Bath & Ravana Falls", description: "A tour combining Upper Diyaluma's infinity pools with Ravana Falls from Ella.", price: "From $94", duration: "6 hours", image: "https://res.cloudinary.com/dx2fxyaft/image/upload/v1788462365/asiabylocals/tours/ella-diyaluma-waterfalls-buduruwagala-temple-day-tour/img0.jpg" },
+          },
+          {
+            title: "If you want wildlife and the coast added",
+            content: "This version pairs Diyaluma Falls with Yala wildlife viewing and a Hiriketiya stop, worth it for travelers who want waterfalls, safari, and coast combined in a single longer day.",
+            tourCard: { slug: "ella-diyaluma-falls-yala-wildlife-and-hiriketiya", title: "Ella: Diyaluma Falls, Yala Wildlife, and Hiriketiya Tour", description: "A tour combining Diyaluma Falls with Yala wildlife viewing and a Hiriketiya stop.", price: "From $110", duration: "8 hours", image: "https://res.cloudinary.com/dx2fxyaft/image/upload/v1788462365/asiabylocals/tours/ella-diyaluma-waterfalls-buduruwagala-temple-day-tour/img0.jpg" },
+          },
+          { title: "Practical Tips", content: "The Upper Diyaluma infinity pool section requires a scramble on wet rock, so wear proper footwear with grip and be cautious near the edge. Diyaluma is distinct from Ella's usual Nine Arch Bridge and Little Adam's Peak circuit, so it's a genuinely different landscape worth building into a separate day." },
+        ],
+        faqs: [
+          { q: "What is the best Diyaluma Falls tour from Ella?", a: "A straightforward tuk-tuk tour suits most visitors; go for the swim-and-cliff-jump version if an active experience matters more than sightseeing." },
+          { q: "Is Diyaluma Falls different from the Nine Arch Bridge area?", a: "Yes, it's a genuinely different landscape, distinct from Ella's usual Nine Arch Bridge and Little Adam's Peak circuit." },
+          { q: "Is the Upper Diyaluma infinity pool safe to swim in?", a: "It requires a scramble on wet rock to reach, so proper footwear with grip and caution near the edge matter." },
+        ],
+      };
+
     case "best-udawalawe-safari-tour-ella":
       return {
         title: "Which Is the Best Udawalawe Safari Tour from Ella?",
