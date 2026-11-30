@@ -1126,6 +1126,42 @@ export function getDubaiInfoContent(slug: string): CityInfoData | null {
         ],
       };
 
+    case "best-jet-ski-tour-dubai":
+      return {
+        title: "Which Is the Best Jet Ski Tour to Burj Al Arab in Dubai?",
+        seoTitle: "Best Dubai Jet Ski Tour 2026",
+        description: "A budget jet ski ride with free photos, a speedboat version past Marina and Atlantis, a tour adding Burj Khalifa views, or a longer jet ski tour to Atlantis Hotel: an honest comparison of Dubai jet ski tours.",
+        heroImage: "https://images.asiabylocals.com/asiabylocals/tours/dubai-jet-ski-ride-to-burj-al-arab-w/img0/1600.webp",
+        sections: [
+          {
+            title: "The Short Answer",
+            content: "For most travelers the best jet ski tour is a ride to Burj Al Arab with free photos and videos included, since it covers the sea-level view of Dubai's most photographed landmark at the lowest price among the real options.",
+            tourCard: { slug: "dubai-jet-ski-ride-to-burj-al-arab-w", title: "Dubai: Jet Ski Ride to Burj Al Arab with Free Photos & Videos", description: "A jet ski ride to Burj Al Arab with free photos and videos included.", price: "From $52", duration: "Flexible", image: "https://images.asiabylocals.com/asiabylocals/tours/dubai-jet-ski-ride-to-burj-al-arab-w/img0/1600.webp" },
+          },
+          {
+            title: "If you'd rather ride a speedboat",
+            content: "This version swaps the jet ski for a speedboat covering the Marina, Palm, Atlantis, and Burj Al Arab, worth it for travelers who want a more relaxed ride over driving their own jet ski.",
+            tourCard: { slug: "dubai-speedboat-tour-marina-palm-atlantis-and-burj-al-arab", title: "Dubai Speedboat Tour: Marina, Palm, Atlantis and Burj Al Arab", description: "A speedboat tour covering the Marina, Palm, Atlantis, and Burj Al Arab.", price: "From $53", duration: "Flexible", image: "https://images.asiabylocals.com/asiabylocals/tours/dubai-speedboat-tour-marina-palm-atlantis-and-burj-al-arab/img0/1600.webp" },
+          },
+          {
+            title: "If you want Burj Khalifa views added",
+            content: "This version combines the jet ski ride with views of both Burj Khalifa and Burj Al Arab, worth it for travelers who want to see two of Dubai's biggest landmarks from the water in one outing.",
+            tourCard: { slug: "dubai-jet-ski-adventure-w-burj-khalifa-burj-al", title: "Dubai: Jet Ski Adventure with Burj Khalifa & Burj Al Arab Views", description: "A jet ski adventure covering views of Burj Khalifa and Burj Al Arab.", price: "From $83", duration: "Flexible", image: "https://images.asiabylocals.com/asiabylocals/tours/dubai-jet-ski-adventure-w-burj-khalifa-burj-al/img0/1600.webp" },
+          },
+          {
+            title: "If you want a longer ride to Atlantis",
+            content: "This version is a jet ski tour specifically routed to Atlantis Hotel and Burj Al Arab, worth it for travelers who want more time on the water covering both landmarks.",
+            tourCard: { slug: "dubai-jet-ski-tour-to-atlantis-hotel-and-burj", title: "Dubai: Jet Ski Tour to Atlantis Hotel and Burj Al Arab", description: "A jet ski tour to Atlantis Hotel and Burj Al Arab.", price: "From $92", duration: "Flexible", image: "https://images.asiabylocals.com/asiabylocals/tours/dubai-jet-ski-tour-to-atlantis-hotel-and-burj/img0/1600.webp" },
+          },
+          { title: "Practical Tips", content: "No prior jet ski experience is required for most of these tours, since guides lead the route and ride alongside you, so this suits first-timers as well as experienced riders. Morning departures tend to have calmer water and cooler temperatures than afternoon slots." },
+        ],
+        faqs: [
+          { q: "What is the best jet ski tour to Burj Al Arab in Dubai?", a: "A standard jet ski ride with free photos suits most visitors at the lowest price; go speedboat for a more relaxed ride, or add Burj Khalifa views or Atlantis Hotel for a longer route." },
+          { q: "Do I need jet ski experience for a Dubai jet ski tour?", a: "No, guides lead the route and ride alongside you, so this suits first-timers as well as experienced riders." },
+          { q: "What is the best time of day for a Dubai jet ski tour?", a: "Morning, when the water is calmer and temperatures are cooler than later in the day." },
+        ],
+      };
+
     case "best-yacht-tour-dubai":
       return {
         title: "Which Is the Best Marina Yacht Tour in Dubai?",
