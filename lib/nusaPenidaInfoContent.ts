@@ -903,6 +903,42 @@ export function getNusaPenidaInfoContent(slug: string): CityInfoData | null {
         ],
       };
 
+    case "best-nusa-penida-day-tour":
+      return {
+        title: "Which Is the Best Nusa Penida Day Tour?",
+        seoTitle: "Best Nusa Penida Day Tour 2026: 4 Real Options",
+        description: "A full-day highlights tour, a west coast sightseeing version, a Kelingking-and-sunset-dinner combo, or a multi-pickup day trip: an honest comparison of Nusa Penida day tours.",
+        heroImage: "https://images.asiabylocals.com/asiabylocals/tours/full-day-nusa-penida-highlights-tour-with-transfer/img0/1600.webp",
+        sections: [
+          {
+            title: "The Short Answer",
+            content: "For most travelers the best Nusa Penida day tour is a full-day highlights tour with hotel transfer, since it covers the island's main west-coast viewpoints (Kelingking, Broken Beach, Angel's Billabong) in a single affordable day without needing to arrange your own transport on the island.",
+            tourCard: { slug: "full-day-nusa-penida-highlights-tour-with-transfer", title: "Full-Day Nusa Penida Highlights Tour with Transfer", description: "A full-day highlights tour covering the island's main west-coast viewpoints with hotel transfer.", price: "From $37", duration: "8 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/full-day-nusa-penida-highlights-tour-with-transfer/img0/1600.webp" },
+          },
+          {
+            title: "If you want a dedicated west coast tour",
+            content: "This version focuses specifically on the west coast sightseeing circuit, worth it if you want a slower pace at Kelingking and Broken Beach rather than a rushed highlights-reel day.",
+            tourCard: { slug: "day-tour-nusa-penida-west-coast-sightseeing-nusa-penida", title: "Day Tour Nusa Penida: West Coast Sightseeing", description: "A day tour focused on Nusa Penida's west coast sightseeing circuit.", price: "From $57", duration: "8 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/day-tour-nusa-penida-west-coast-sightseeing-nusa-penida/img0/1600.webp" },
+          },
+          {
+            title: "If you want Kelingking plus a sunset dinner",
+            content: "This version pairs the Kelingking and Broken Beach stops with a sunset dinner, worth it for travelers who want to end the day with a view rather than rushing back for the last boat.",
+            tourCard: { slug: "kelingking-beach-broken-beach-and-sunset-dinner-in-nusa-penida", title: "Kelingking Beach, Broken Beach and Sunset Dinner", description: "A day tour combining Kelingking Beach, Broken Beach, and a sunset dinner.", price: "From $43", duration: "5 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/kelingking-beach-broken-beach-and-sunset-dinner-in-nusa-penida/img0/1600.webp" },
+          },
+          {
+            title: "If you want flexible pickup and a longer day",
+            content: "This version offers various pickup points and a longer 10-hour day, worth it for travelers staying outside the usual Sanur or Kuta pickup zones.",
+            tourCard: { slug: "nusa-penida-day-trip-with-various-pickup-and-admission", title: "Nusa Penida: Day Trip with Various Pickup and Admission", description: "A Nusa Penida day trip with flexible pickup points and admission included.", price: "From $74", duration: "10 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/nusa-penida-day-trip-with-various-pickup-and-admission/img0/1600.webp" },
+          },
+          { title: "Practical Tips", content: "Nusa Penida's roads are rough and distances between viewpoints are longer than they look on a map, so a tour with a driver is far less stressful than renting a scooter. Book the earliest fast boat slot you can, since the island day starts the moment you land, not when you leave the mainland." },
+        ],
+        faqs: [
+          { q: "What is the best Nusa Penida day tour?", a: "A full-day highlights tour covering Kelingking, Broken Beach, and Angel's Billabong suits most visitors; add a sunset dinner or a dedicated west coast focus for a slower pace." },
+          { q: "Can I do Nusa Penida as a day trip from Bali?", a: "Yes, most tours include the fast-boat crossing from Sanur and return the same evening." },
+          { q: "Is one day enough to see Nusa Penida's highlights?", a: "It's enough for the main west-coast viewpoints, but an overnight stay lets you add the east coast or Nusa Lembongan as well." },
+        ],
+      };
+
     case "is-coral-reef-restoration-worth-it-nusa-penida":
       return {
         title: "Is Coral Reef Restoration with Marine Scientists Worth It in Nusa Penida?",
