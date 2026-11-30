@@ -1743,6 +1743,42 @@ export function getUbudInfoContent(slug: string): CityInfoData | null {
 
     // Tour-selling pages (2026-11-10) — each section sells one specific
     // real tour, not a generic FAQ. Pattern from lib/agraBestInfoContent.ts.
+    case "best-waterfall-tour-ubud":
+      return {
+        title: "Which Is the Best Waterfall Tour near Ubud?",
+        seoTitle: "Best Waterfall Tour Ubud 2026: Honest Comparison",
+        description: "A cheap Sekumpul and Fiji waterfall trek, a hidden waterfall hike, a jump-and-slide secret garden version, or a Sekumpul trek with a hanging cafe: an honest comparison of waterfall tours near Ubud.",
+        heroImage: "https://images.asiabylocals.com/asiabylocals/tours/sekumpul-and-fiji-waterfall-trekking-ticket-with-guide-in-ubud/img0/1600.webp",
+        sections: [
+          {
+            title: "The Short Answer",
+            content: "For most travelers the best waterfall tour is the Sekumpul and Fiji trek with a guide, since it's a low-priced way to see two genuinely impressive waterfalls, often considered Bali's most dramatic, rather than the more crowded, easily-accessed ones closer to Ubud itself.",
+            tourCard: { slug: "sekumpul-and-fiji-waterfall-trekking-ticket-with-guide-in-ubud", title: "Sekumpul and Fiji Waterfall Trekking Ticket With Guide", description: "A guided trekking ticket to Sekumpul and Fiji waterfalls.", price: "From $11", duration: "2 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/sekumpul-and-fiji-waterfall-trekking-ticket-with-guide-in-ubud/img0/1600.webp" },
+          },
+          {
+            title: "If you want a dedicated hidden waterfall hike",
+            content: "This version is a guided hike to a lesser-known hidden waterfall, worth it for travelers who want to get away from the crowds at Ubud's more famous, easily-reached falls like Tegenungan.",
+            tourCard: { slug: "hidden-waterfall-hiking-in-ubud", title: "Hidden Waterfall Hiking in Ubud", description: "A guided hike to a hidden, less-visited waterfall near Ubud.", price: "From $19", duration: "3 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/hidden-waterfall-hiking-in-ubud/img0/1600.webp" },
+          },
+          {
+            title: "If you want to jump and slide",
+            content: "This version adds jumping and sliding at the waterfall to the trek, worth it for travelers who want a more active, playful waterfall visit rather than just viewing and swimming.",
+            tourCard: { slug: "secret-garden-waterfall-jump-slide-and-trek-tour-in-ubud", title: "Secret Garden Waterfall Jump, Slide and Trek Tour", description: "A waterfall tour with jumping, sliding, and trekking.", price: "From $49", duration: "4 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/secret-garden-waterfall-jump-slide-and-trek-tour-in-ubud/img0/1600.webp" },
+          },
+          {
+            title: "If you want a hanging cafe and lunch",
+            content: "This version pairs the Sekumpul trek with a hanging cafe stop and lunch, worth it for travelers who want to turn the waterfall visit into a longer, more relaxed day out.",
+            tourCard: { slug: "sekumpul-waterfall-trek-hanging-cafe-and-lunch-tour-in-ubud", title: "Sekumpul Waterfall Trek, Hanging Cafe and Lunch Tour", description: "A Sekumpul waterfall trek combined with a hanging cafe and lunch.", price: "From $46", duration: "10 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/sekumpul-waterfall-trek-hanging-cafe-and-lunch-tour-in-ubud/img0/1600.webp" },
+          },
+          { title: "Practical Tips", content: "The more famous, easily-reached waterfalls near Ubud like Tegenungan get crowded by mid-morning, so a trek to a less-accessible fall like Sekumpul rewards the extra travel time with far fewer people. Wear shoes with good grip, since the paths down to most waterfalls are steep and can be slippery." },
+        ],
+        faqs: [
+          { q: "What is the best waterfall tour near Ubud?", a: "A guided Sekumpul and Fiji trek suits most visitors for genuinely impressive falls without the crowds; go for a hidden waterfall hike if you want something even quieter." },
+          { q: "Which Bali waterfall is considered the most impressive?", a: "Sekumpul is often considered among Bali's most dramatic, though it requires more travel and a trek to reach than the closer, busier falls." },
+          { q: "Are Ubud's waterfalls crowded?", a: "The closest, most accessible ones like Tegenungan get crowded by mid-morning; further ones like Sekumpul see far fewer visitors." },
+        ],
+      };
+
     case "best-tegalalang-rice-terrace-tour":
       return {
         title: "Which Is the Best Tegalalang Rice Terrace Tour?",
