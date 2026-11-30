@@ -568,7 +568,7 @@ async function buildAllEntries(): Promise<MetadataRoute.Sitemap> {
     'maldives-resort-vs-local-island-guide', 'male-local-island-guide', 'maldives-budget-travel-guide',
     'maldives-luxury-resort-guide', 'maldives-whale-shark-manta-ray-guide', 'maldives-sandbank-tour-guide',
     'male-city-guide', 'maldives-dolphin-watching-guide', 'maldives-airport-transfer-guide',
-    'best-tours-in-male', 'should-i-book-male-tour-direct-or-through-app',
+    'best-tours-in-male', 'best-snorkeling-tour-male', 'should-i-book-male-tour-direct-or-through-app',
     'how-much-should-a-private-tour-guide-cost-in-male',
     'maldives-submarine-tour-guide', 'male-atoll-surf-trip-guide',
     'island-to-island-zipline-adventure-guide',

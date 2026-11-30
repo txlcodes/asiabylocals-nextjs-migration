@@ -1099,6 +1099,42 @@ export function getMaldivesInfoContent(slug: string): CityInfoData | null {
         ],
       };
 
+    case "best-snorkeling-tour-male":
+      return {
+        title: "Which Is the Best Snorkeling Tour near Male?",
+        seoTitle: "Best Snorkeling Tour Male 2026: Honest Comparison",
+        description: "A cheap village-and-ferry tour, a stingray-and-reef combo, a turtle-and-dolphin version, or a manta ray outing: an honest comparison of snorkeling tours near Male.",
+        heroImage: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/b4e2720a044e1f544607e8fae86a205da665d5220038b924fcf4057c9d5d1b1a.jpg",
+        sections: [
+          {
+            title: "The Short Answer",
+            content: "For most travelers the best snorkeling tour is a village tour with scenic ferry and guided snorkeling, since it combines a genuine look at local island life with the reef snorkeling at a relatively low price for the Maldives.",
+            tourCard: { slug: "from-male-village-tour-scenic-ferry-guided", title: "From Malé: Village Tour, Scenic Ferry & Guided Snorkeling", description: "A village tour with a scenic ferry ride and guided snorkeling.", price: "From $64", duration: "3.5 hours", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/b4e2720a044e1f544607e8fae86a205da665d5220038b924fcf4057c9d5d1b1a.jpg" },
+          },
+          {
+            title: "If you want stingrays and multiple reefs",
+            content: "This version combines a stingray swim with snorkeling across three different reef sites, worth it for travelers who want more marine wildlife variety in one trip.",
+            tourCard: { slug: "maldives-stingray-swim-3-reef-snorkeling-tour", title: "Maldives: Stingray Swim & 3-Reef Snorkeling Tour", description: "A tour combining a stingray swim with snorkeling across three reef sites.", price: "From $116", duration: "3 hours", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/8b03965455cdff828bd3bfa59af0f3d0f5a0ec57acd7c9a87aa51f8fc056041a.jpg" },
+          },
+          {
+            title: "If you want turtles and dolphins added",
+            content: "This version adds turtle sightings and dolphin watching to the snorkeling, worth it for travelers who want a broader wildlife-spotting day rather than reef snorkeling alone.",
+            tourCard: { slug: "male-snorkeling-turtles-dolphin-watching-tour", title: "Malé: Snorkeling, Turtles & Dolphin Watching Tour", description: "A snorkeling tour combined with turtle sightings and dolphin watching.", price: "From $189", duration: "7.5 hours", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/8ed47f7639bddb7854c92fb14aa5c6db391cecb92518206fc3efafcd33266608.png" },
+          },
+          {
+            title: "If you want manta rays specifically",
+            content: "This version targets a specific manta ray cleaning station at Rasfari Corner, worth it for travelers whose main goal is seeing manta rays rather than general reef life.",
+            tourCard: { slug: "maldives-manta-ray-snorkeling-at-rasfari-corner", title: "Maldives: Manta Ray Snorkeling at Rasfari Corner", description: "A snorkeling tour focused on manta rays at Rasfari Corner.", price: "From $221", duration: "4 hours", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/eda7256a80feec399244d280cc30a4fb0b34b1375524b2ac07ebcc96b97b9332.jpg" },
+          },
+          { title: "Practical Tips", content: "Ask the operator about seasonal wildlife activity, since manta ray and whale shark sightings vary by time of year and specific site. Reef-safe sunscreen is worth bringing, since much of the Maldives' appeal is the reef itself." },
+        ],
+        faqs: [
+          { q: "What is the best snorkeling tour near Male?", a: "A village-and-ferry tour suits most visitors on a budget; add stingrays, turtles and dolphins, or target manta rays specifically depending on your priorities." },
+          { q: "Can I see manta rays on a snorkeling tour near Male?", a: "Yes, specific tours target known manta ray cleaning stations like Rasfari Corner." },
+          { q: "How long does a snorkeling tour near Male take?", a: "Most run 3-4 hours, though combo tours with village visits or wildlife spotting run longer." },
+        ],
+      };
+
     case "is-private-stingray-snorkeling-worth-it-male":
       return {
         title: "Is the Private Stingray Snorkeling Tour Worth It near Male?",

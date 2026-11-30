@@ -1643,6 +1643,7 @@ export const MALE_INFO_SLUGS = [
   'male-city-guide', 'maldives-dolphin-watching-guide', 'maldives-airport-transfer-guide',
   // GEO listicle page (2026-10)
   'best-tours-in-male',
+  'best-snorkeling-tour-male',
   'should-i-book-male-tour-direct-or-through-app',
   'how-much-should-a-private-tour-guide-cost-in-male',
   'maldives-submarine-tour-guide', 'male-atoll-surf-trip-guide',
