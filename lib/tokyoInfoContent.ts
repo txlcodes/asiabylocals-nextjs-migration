@@ -2654,6 +2654,53 @@ export function getTokyoInfoContent(slug: string): CityInfoData | null {
         },
       };
 
+    case "best-samurai-experience-tokyo":
+      return {
+        title: "Which Is the Best Samurai Experience in Tokyo?",
+        seoTitle: "Best Samurai Experience Tokyo 2026: 4 Real Options",
+        description: "A budget museum tour with ninja experience, a proper sword lesson, an armour dressing session, or a night show with dinner: an honest comparison of samurai experiences in Tokyo.",
+        heroImage: "https://images.asiabylocals.com/asiabylocals/tours/samurai-museum-shinjuku-samurai-sword-lesson-tokyo/img0/1600.webp",
+        sections: [
+          {
+            title: "The Short Answer",
+            content: "For most visitors the best samurai experience is a budget museum tour that bundles in a ninja experience, since it covers real samurai artifacts and history alongside a hands-on activity at a low price, without requiring a bigger commitment to a dedicated lesson or show.",
+            tourCard: { slug: "samurai-ninja-museum-shinjuku-guided-tour-and-ninja-experience-tokyo", title: "Samurai Ninja Museum Shinjuku: Guided Tour and Ninja Experience", description: "A budget guided museum tour with a ninja experience.", price: "From $30", duration: "1 hour", image: "https://images.asiabylocals.com/asiabylocals/tours/samurai-ninja-museum-shinjuku-guided-tour-and-ninja-experience-tokyo/img0/1600.webp" },
+          },
+          {
+            title: "If you want to actually swing a sword",
+            content: "A proper samurai sword lesson at a museum teaches real technique and stance rather than just viewing artifacts, worth it for travelers who want a genuinely hands-on skill-based experience over a passive museum visit.",
+            tourCard: { slug: "samurai-museum-shinjuku-samurai-sword-lesson-tokyo", title: "Samurai Museum Shinjuku: Samurai Sword Lesson", description: "A hands-on samurai sword lesson at a Tokyo museum.", price: "From $89", duration: "2 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/samurai-museum-shinjuku-samurai-sword-lesson-tokyo/img0/1600.webp" },
+          },
+          {
+            title: "If photos are the real goal",
+            content: "An armour dressing experience puts you in genuine samurai armor for photos, worth it for travelers who specifically want a dramatic, authentic-looking photo rather than a lesson or performance.",
+            tourCard: { slug: "samurai-armour-dressing-experience-in-tokyo", title: "Samurai Armour Dressing Experience in Tokyo", description: "A samurai armour dressing experience focused on photos.", price: "From $134", duration: "1 hour", image: "https://images.asiabylocals.com/asiabylocals/tours/samurai-armour-dressing-experience-in-tokyo/img0/1600.webp" },
+          },
+          {
+            title: "If you want it as an evening out",
+            content: "A samurai night show paired with dinner and photos turns the experience into a full evening of entertainment, worth it for travelers who want performance and a meal combined rather than a daytime lesson or museum visit.",
+            tourCard: { slug: "samurai-night-show-with-dinner-and-photos-in-tokyo", title: "Samurai Night Show with Dinner and Photos in Tokyo", description: "A samurai-themed night show with dinner and photos.", price: "From $54", duration: "3 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/samurai-night-show-with-dinner-and-photos-in-tokyo/img0/1600.webp" },
+          },
+          {
+            title: "Practical Tips",
+            content: "Most sword lesson and armour experiences provide all equipment, including the hakama and armor pieces, so you don't need to bring or rent anything separately. Book ahead for the night show format specifically, since dinner seatings are limited and popular time slots fill up."
+          }
+        ],
+        faqs: [
+          { q: "What is the best samurai experience in Tokyo?", a: "A budget museum tour with a ninja experience suits most visitors wanting a taste of both; a sword lesson is better for a genuinely hands-on skill-based activity." },
+          { q: "Do I need my own equipment for a samurai sword lesson?", a: "No, equipment including the hakama and sword is provided as part of the experience." },
+          { q: "Is a samurai night show family-friendly?", a: "Check the specific listing, since some are framed as adult dinner shows with alcohol service while others are more general entertainment." }
+        ],
+        jsonLd: {
+          "@context": "https://schema.org",
+          "@type": "FAQPage",
+          "mainEntity": [
+            { "@type": "Question", "name": "What is the best samurai experience in Tokyo?", "acceptedAnswer": { "@type": "Answer", "text": "A budget museum tour with a ninja experience suits most visitors." } },
+            { "@type": "Question", "name": "Do I need my own equipment for a samurai sword lesson?", "acceptedAnswer": { "@type": "Answer", "text": "No, equipment is provided as part of the experience." } }
+          ]
+        },
+      };
+
     case "is-cat-cafe-tour-worth-it-tokyo":
       return {
         title: "Is the Gotokuji Cat Temple & Cat Cafe Tour Worth It in Tokyo?",
