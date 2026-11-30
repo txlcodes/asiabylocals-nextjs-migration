@@ -1970,6 +1970,53 @@ export function getOsakaInfoContent(slug: string): CityInfoData | null {
         ],
       };
 
+    case "best-osaka-castle-tour-osaka":
+      return {
+        title: "Which Is the Best Osaka Castle Tour?",
+        seoTitle: "Best Osaka Castle Tour 2026: 4 Real Options",
+        description: "A budget walking tour, a night version, a museum add-on, or a private guided day: an honest comparison of Osaka Castle tours.",
+        heroImage: "https://images.asiabylocals.com/asiabylocals/tours/osaka-castle-walking-tour-by-local-operator/img0/1600.webp",
+        sections: [
+          {
+            title: "The Short Answer",
+            content: "For most visitors the best Osaka Castle tour is a budget walking tour, since the castle's exterior grounds, moats, and stone walls are the main visual draw and a short guided walk covers the history without a long time commitment.",
+            tourCard: { slug: "osaka-castle-walking-tour-by-local-operator", title: "Osaka Castle Walking Tour", description: "A budget walking tour of Osaka Castle's grounds.", price: "From $26", duration: "1 hour", image: "https://images.asiabylocals.com/asiabylocals/tours/osaka-castle-walking-tour-by-local-operator/img0/1600.webp" },
+          },
+          {
+            title: "If you want it lit up after dark",
+            content: "A night walk shows the castle illuminated against the night sky, worth it for travelers who want a genuinely different atmosphere than the standard daytime visit and photos.",
+            tourCard: { slug: "osaka-castle-night-walk-and-guided-tour-by-local-operator", title: "Osaka Castle Night Walk and Guided Tour", description: "A guided night walk and tour of the illuminated Osaka Castle.", price: "From $25", duration: "1 hour", image: "https://images.asiabylocals.com/asiabylocals/tours/osaka-castle-night-walk-and-guided-tour-by-local-operator/img0/1600.webp" },
+          },
+          {
+            title: "If you want the museum included",
+            content: "This version adds the historical museum inside the castle keep, worth it for travelers who want to go beyond the exterior grounds and see actual artifacts and exhibits on the castle's history.",
+            tourCard: { slug: "osaka-castle-and-historical-museum-guided-tour", title: "Osaka Castle and Historical Museum Guided Tour", description: "A guided tour of Osaka Castle including the historical museum.", price: "From $90", duration: "1.5 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/osaka-castle-and-historical-museum-guided-tour/img0/1600.webp" },
+          },
+          {
+            title: "If you want it fully private",
+            content: "A private three-hour guided tour gives you your own guide and pace rather than a shared group's schedule, worth it for travelers who want more time and flexibility to explore the castle grounds thoroughly.",
+            tourCard: { slug: "osaka-castle-three-hour-private-guided-tour-by-local-operator", title: "Osaka Castle: Three-Hour Private Guided Tour", description: "A private three-hour guided tour of Osaka Castle.", price: "From $286", duration: "3 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/osaka-castle-three-hour-private-guided-tour-by-local-operator/img0/1600.webp" },
+          },
+          {
+            title: "Practical Tips",
+            content: "The current castle keep is a 20th-century concrete reconstruction rather than the original wooden structure, which several tours explain as part of the history rather than hiding, so don't expect centuries-old interior woodwork. The surrounding park is especially popular during cherry blossom season, which also means noticeably larger crowds."
+          }
+        ],
+        faqs: [
+          { q: "What is the best Osaka Castle tour?", a: "A budget walking tour suits most visitors, since the exterior grounds are the main draw; add the museum or go at night for a different angle." },
+          { q: "Is Osaka Castle the original structure?", a: "No, the current keep is a 20th-century concrete reconstruction, which most guided tours explain as part of the castle's history." },
+          { q: "When is Osaka Castle busiest?", a: "During cherry blossom season, when the surrounding park draws significantly larger crowds than other times of year." }
+        ],
+        jsonLd: {
+          "@context": "https://schema.org",
+          "@type": "FAQPage",
+          "mainEntity": [
+            { "@type": "Question", "name": "What is the best Osaka Castle tour?", "acceptedAnswer": { "@type": "Answer", "text": "A budget walking tour suits most visitors." } },
+            { "@type": "Question", "name": "Is Osaka Castle the original structure?", "acceptedAnswer": { "@type": "Answer", "text": "No, the current keep is a 20th-century concrete reconstruction." } }
+          ]
+        },
+      };
+
     // GEO trust page (2026-10)
     case "should-i-book-osaka-tour-direct-or-through-app":
       return {

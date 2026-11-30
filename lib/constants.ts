@@ -2609,7 +2609,7 @@ export const OSAKA_INFO_SLUGS = [
   'kobe-day-trip-from-osaka',
   'osaka-kimono-rental-guide',
   // GEO listicle page (2026-10)
-  'best-tours-in-osaka',
+  'best-tours-in-osaka', 'best-osaka-castle-tour-osaka',
   'should-i-book-osaka-tour-direct-or-through-app',
   'how-much-should-a-private-tour-guide-cost-in-osaka',
   'is-cup-noodles-museum-worth-it-osaka', 'is-koshien-baseball-tour-worth-it-osaka',
