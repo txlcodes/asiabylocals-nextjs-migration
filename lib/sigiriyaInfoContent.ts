@@ -952,6 +952,42 @@ export function getSigiriyaInfoContent(slug: string): CityInfoData | null {
         ],
       };
 
+    case "best-sigiriya-rock-tour-sigiriya":
+      return {
+        title: "Which Is the Best Sigiriya Rock Fortress Tour?",
+        seoTitle: "Best Sigiriya Rock Fortress Tour 2026",
+        description: "A budget private guided hike, a tuk-tuk art and history version, a hidden gems tour with secret spots, or a sunrise combo with Pidurangala: an honest comparison of Sigiriya Rock Fortress tours.",
+        heroImage: "https://images.asiabylocals.com/asiabylocals/tours/sigiriya-rock-private-guided-hiking-tour-with/img0/1600.webp",
+        sections: [
+          {
+            title: "The Short Answer",
+            content: "For most travelers the best Sigiriya Rock tour is a private guided hike with history, since it covers the climb up the ancient rock fortress with real context on its 5th-century royal palace ruins at the lowest price among the real options.",
+            tourCard: { slug: "sigiriya-rock-private-guided-hiking-tour-with", title: "Sigiriya Rock: Private Guided Hiking Tour with History", description: "A private guided hiking tour of Sigiriya Rock Fortress with historical context.", price: "From $21", duration: "3 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/sigiriya-rock-private-guided-hiking-tour-with/img0/1600.webp" },
+          },
+          {
+            title: "If you want it by tuk-tuk with art focus",
+            content: "This version travels by tuk-tuk and focuses specifically on the rock's famous frescoes and rock art, worth it for travelers who want more depth on the site's ancient paintings rather than just the climb itself.",
+            tourCard: { slug: "sigiriya-rock-art-experience-by-tuk-tuk", title: "Sigiriya Rock Art Experience by Tuk Tuk", description: "A tuk-tuk tour focused on Sigiriya Rock's famous frescoes and rock art.", price: "From $51", duration: "12 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/sigiriya-rock-art-experience-by-tuk-tuk/img0/1600.webp" },
+          },
+          {
+            title: "If you want hidden gems added",
+            content: "This version pairs the Lion Rock views with secret spots around the site, worth it for travelers who've researched Sigiriya already and want to go beyond the standard climb and viewing platforms.",
+            tourCard: { slug: "sigiriya-hidden-gems-tour-lion-rock-views-secret", title: "Sigiriya Hidden Gems Tour: Lion Rock Views & Secret Spots", description: "A tour of Sigiriya Rock covering hidden gems and secret viewing spots.", price: "From $60", duration: "8 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/sigiriya-hidden-gems-tour-lion-rock-views-secret/img0/1600.webp" },
+          },
+          {
+            title: "If you want sunrise at both rocks",
+            content: "This version combines a sunrise climb up Pidurangala with a visit to Sigiriya Rock itself, worth it for travelers who want the best photo of Sigiriya from Pidurangala's summit before climbing Sigiriya in daylight.",
+            tourCard: { slug: "from-sigiriya-sunrise-pidurangala-sigiriya-rock", title: "From Sigiriya: Sunrise Pidurangala & Sigiriya Rock Tour", description: "A sunrise tour combining Pidurangala Rock and Sigiriya Rock Fortress.", price: "From $65", duration: "3 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/from-sigiriya-sunrise-pidurangala-sigiriya-rock/img0/1600.webp" },
+          },
+          { title: "Practical Tips", content: "The climb involves roughly 1,200 steps including a steep final metal staircase past the famous lion's paw gateway, so it's a genuine physical effort rather than a casual walk; start early to avoid both the heat and the crowds. Entry to Sigiriya is one of Sri Lanka's more expensive tickets for foreign visitors, so confirm whether it's included in the tour price or paid separately at the gate." },
+        ],
+        faqs: [
+          { q: "What is the best Sigiriya Rock Fortress tour?", a: "A private guided hike with history suits most visitors at the lowest price; go for a tuk-tuk art-focused version for the frescoes, or a sunrise combo with Pidurangala for the best photos of the rock itself." },
+          { q: "How many steps are there to climb Sigiriya Rock?", a: "Roughly 1,200 steps, including a steep final metal staircase past the lion's paw gateway near the summit." },
+          { q: "Is the Sigiriya entry ticket included in tours?", a: "Not always, check the specific listing, since Sigiriya's entry fee for foreign visitors is one of Sri Lanka's more expensive tickets and is sometimes paid separately at the gate." },
+        ],
+      };
+
     case "is-pidurangala-rock-worth-it-sigiriya":
       return {
         title: "Is Pidurangala Rock Worth It Instead of (or Alongside) Sigiriya?",
