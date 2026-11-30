@@ -1379,6 +1379,42 @@ export function getTurkeyInfoContent(slug: string): CityInfoData | null {
         ],
       };
 
+    case "best-food-tour-istanbul":
+      return {
+        title: "Which Is the Best Food Tour in Istanbul?",
+        seoTitle: "Best Food Tour Istanbul 2026: Honest Comparison",
+        description: "A budget Fener and Balat street food walk, a two-continent food tour with ferry ride, a Kadikoy market version with 12+ tastings, or a 14-tasting Bosphorus crawl: an honest comparison of Istanbul food tours.",
+        heroImage: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/7f9f472a2991b86a0de3d98c7c86a2b13277cac1458e39b49072d9c9e33f85d4.png",
+        sections: [
+          {
+            title: "The Short Answer",
+            content: "For most travelers the best food tour covers the Fener and Balat neighborhoods, since these colorful, lesser-touristed districts give genuine street food variety at the lowest price among the real options.",
+            tourCard: { slug: "istanbul-fener-balat-food-tour", title: "Istanbul: Fener & Balat Food Tour", description: "A food tour through the Fener and Balat neighborhoods of Istanbul.", price: "From $52", duration: "3 hours", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/7f9f472a2991b86a0de3d98c7c86a2b13277cac1458e39b49072d9c9e33f85d4.png" },
+          },
+          {
+            title: "If you want to cross continents",
+            content: "This version includes a ferry ride across the Bosphorus between Europe and Asia alongside the tastings, worth it for travelers who want the city's geography built directly into the food experience.",
+            tourCard: { slug: "istanbul-two-continent-food-tour-with-ferry-ride", title: "Istanbul: Two-Continent Food Tour with Ferry Ride", description: "A food tour spanning both continents of Istanbul with a ferry ride included.", price: "From $88", duration: "3 hours", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/7f9f472a2991b86a0de3d98c7c86a2b13277cac1458e39b49072d9c9e33f85d4.png" },
+          },
+          {
+            title: "If you want the Kadikoy market side",
+            content: "This version focuses on Kadikoy, Istanbul's Asian-side market district, with 12 or more tastings, worth it for travelers who want a deeper, market-heavy food experience away from the main tourist areas.",
+            tourCard: { slug: "istanbul-kadikoy-food-tour-with-12-delicacies", title: "Istanbul: Kadikoy Food Tour with 12+ Delicacies Tastings", description: "A food tour through Kadikoy market with 12 or more tastings.", price: "From $140", duration: "3 hours", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/7f9f472a2991b86a0de3d98c7c86a2b13277cac1458e39b49072d9c9e33f85d4.png" },
+          },
+          {
+            title: "If you want maximum tastings",
+            content: "This version packs in 14 or more tastings across both continents, worth it for travelers who want the fullest possible sampling of Istanbul's food scene in a single outing.",
+            tourCard: { slug: "istanbul-bosphorus-bites-food-tour-14tastings2", title: "Istanbul: Bosphorus Bites Food Tour 14+ Tastings/2 Continents", description: "A food tour with 14 or more tastings spanning both continents of Istanbul.", price: "From $128", duration: "4 hours", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/7f9f472a2991b86a0de3d98c7c86a2b13277cac1458e39b49072d9c9e33f85d4.png" },
+          },
+          { title: "Practical Tips", content: "Come with an empty stomach and skip breakfast; most food tours involve 10-14 small tastings over 3-4 hours, which adds up to a full meal by the end. Evening versions tend to have a livelier atmosphere than daytime ones, since many stalls and tea houses fill up after dark." },
+        ],
+        faqs: [
+          { q: "What is the best food tour in Istanbul?", a: "A Fener and Balat street food walk suits most visitors at the lowest price; go for a two-continent version with a ferry ride, or a Kadikoy market tour for a deeper local food experience." },
+          { q: "How many tastings are included on an Istanbul food tour?", a: "Most include 10-14 small tastings across multiple stops, enough to count as a full meal." },
+          { q: "Should I eat beforehand on an Istanbul food tour?", a: "No, skip a heavy meal beforehand since the tastings genuinely add up over the course of 3-4 hours." },
+        ],
+      };
+
     case "best-hagia-sophia-blue-mosque-tour":
       return {
         title: "Which Is the Best Hagia Sophia & Blue Mosque Tour?",
