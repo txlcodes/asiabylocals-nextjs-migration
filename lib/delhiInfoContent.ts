@@ -1225,6 +1225,55 @@ export function getDelhiInfoContent(slug: string): CityInfoData | null {
         },
       };
 
+    case "best-ranthambore-tiger-safari-tour-delhi":
+      return {
+        title: "Which Is the Best Ranthambore Tiger Safari Tour from Delhi?",
+        seoTitle: "Best Ranthambore Tiger Safari Tour from Delhi 2026",
+        description: "A single day trip, a 2-day safari expedition, a combo with Agra, or the full Golden Triangle plus Ranthambore: an honest comparison of tiger safari tours from Delhi.",
+        heroImage: "https://images.asiabylocals.com/asiabylocals/tours/from-delhi-ranthambore-national-park-day-trip/img0/1600.webp",
+        sections: [
+          {
+            title: "The Short Answer",
+            content: "Ranthambore is roughly a 5 to 6 hour drive from Delhi, so most travelers either commit to a long single day covering the drive and a safari, or build it into a 2-day or multi-day trip that doesn't rush the journey. For most people the best option is a dedicated 2-day safari expedition with a car and guide, giving two separate safari drives rather than squeezing everything into one exhausting day trip.",
+            tourCard: { slug: "delhi-2-day-ranthambore-safari-expedition-with", title: "Delhi: 2-Day Ranthambore Safari Expedition with Car & Guide", description: "A 2-day Ranthambore tiger safari trip from Delhi with two separate safari drives.", price: "From $141", duration: "2 days", image: "https://images.asiabylocals.com/asiabylocals/tours/delhi-2-day-ranthambore-safari-expedition-with/img0/1600.webp" },
+          },
+          {
+            title: "Cheapest: Single Day Trip",
+            content: "A long single day covering the drive and one safari is the lowest-commitment option, worth it for travelers genuinely short on time who are willing to accept a very long day and only one shot at a tiger sighting.",
+            tourCard: { slug: "from-delhi-ranthambore-national-park-day-trip", title: "From Delhi: Ranthambore National Park Day Trip with Safari", description: "A single long day trip from Delhi covering the drive and one safari.", price: "From $157", duration: "12 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/from-delhi-ranthambore-national-park-day-trip/img0/1600.webp" },
+          },
+          {
+            title: "Best Combo: Agra and Ranthambore",
+            content: "This pairs a Ranthambore safari with the Taj Mahal and Agra Fort, worth it for travelers who want to combine the wildlife safari with Agra's monuments rather than treating them as two separate trips from Delhi.",
+            tourCard: { slug: "2-day-agra-and-ranthambore-tour-from-delhi", title: "2-Day Agra and Ranthambore Tour from Delhi", description: "A 2-day combo of Agra's monuments and a Ranthambore tiger safari.", price: "From $188", duration: "2 days", image: "https://images.asiabylocals.com/asiabylocals/tours/2-day-agra-and-ranthambore-tour-from-delhi/img0/1600.webp" },
+          },
+          {
+            title: "Most Comprehensive: Golden Triangle with Ranthambore",
+            content: "This fits Delhi, Agra, and Jaipur's full Golden Triangle circuit together with a Ranthambore safari over four days, worth it for travelers who want to see India's three most iconic cities and tigers in a single, well-paced trip rather than booking separate excursions.",
+            tourCard: { slug: "from-delhi-4-day-golden-triangle-ranthambore-tour", title: "From Delhi: 4-Day Golden Triangle & Ranthambore Guided Tour", description: "The full 4-day Golden Triangle circuit combined with a Ranthambore tiger safari.", price: "From $110", duration: "4 days", image: "https://images.asiabylocals.com/asiabylocals/tours/from-delhi-4-day-golden-triangle-ranthambore-tour/img0/1600.webp" },
+          },
+          {
+            title: "Practical Tips",
+            content: "Ranthambore National Park closes entirely during the monsoon (roughly July to September), so plan outside that window if a tiger sighting matters to you. Tiger sightings are never guaranteed on any single safari, so a 2-day trip with two separate drives genuinely improves your odds over a single-day visit with only one chance."
+          }
+        ],
+        faqs: [
+          { q: "What is the best Ranthambore tiger safari tour from Delhi?", a: "A 2-day safari expedition with two separate drives gives better odds of a tiger sighting than a single long day trip, and suits most travelers better than rushing the 5 to 6 hour drive each way in one day." },
+          { q: "Can Ranthambore be combined with Agra or the Golden Triangle?", a: "Yes, several tours pair a Ranthambore safari with Agra's Taj Mahal and Agra Fort, or with the full Delhi-Agra-Jaipur Golden Triangle circuit over 4 or more days." },
+          { q: "Are tiger sightings guaranteed at Ranthambore?", a: "No, sightings are never guaranteed on any safari, which is why a 2-day trip with two separate drives improves your odds over a single-day visit with only one chance." },
+          { q: "When is Ranthambore National Park closed?", a: "The park closes entirely during the monsoon season, roughly July through September, so plan a safari trip outside that window." }
+        ],
+        jsonLd: {
+          "@context": "https://schema.org",
+          "@type": "FAQPage",
+          "mainEntity": [
+            { "@type": "Question", "name": "What is the best Ranthambore tiger safari tour from Delhi?", "acceptedAnswer": { "@type": "Answer", "text": "A 2-day safari expedition with two separate drives gives better odds than a single long day trip." } },
+            { "@type": "Question", "name": "Can Ranthambore be combined with Agra or the Golden Triangle?", "acceptedAnswer": { "@type": "Answer", "text": "Yes, several tours pair it with Agra or the full Delhi-Agra-Jaipur Golden Triangle circuit." } },
+            { "@type": "Question", "name": "Are tiger sightings guaranteed at Ranthambore?", "acceptedAnswer": { "@type": "Answer", "text": "No, which is why a 2-day trip with two drives improves the odds over a single visit." } }
+          ]
+        },
+      };
+
     case "is-humayuns-tomb-tour-worth-it-delhi":
       return {
         title: "Is the Humayun's Tomb Skip-the-Line Tour Worth It in Delhi?",
