@@ -1294,6 +1294,30 @@ export function getKrabiInfoContent(slug: string): CityInfoData | null {
                 ] },
             };
 
+        case "best-hong-island-tour-krabi":
+            return {
+                title: "Which Is the Best Hong Island Tour from Krabi?",
+                seoTitle: "Best Hong Island Tour from Krabi 2026: 4 Real Options",
+                description: "Budget speedboat, premium island-hopping, small luxury group, or sunset with bioluminescent plankton: an honest comparison of Hong Island tours from Krabi.",
+                heroImage: "https://res.cloudinary.com/dx2fxyaft/image/upload/v1786364536/asiabylocals/tours/krabi-615-krabi-hong-islands-speedboat-tour-with-lunch-snorkeling/hq_tour_img_1.jpg",
+                sections: [
+                    { title: "The Short Answer", content: "For most travelers the best Hong Island tour from Krabi is the standard speedboat trip covering snorkeling, the lagoon, and a beach lunch. Hong Island's lagoon and white-sand beach are the main draw no matter which operator you book, so the real decision is about boat type, group size, and timing rather than the destination itself.", tourCard: { slug: "hong-island-boat-tour", title: "Hong Islands by Speedboat: Snorkelling, Lagoon and Beach Lunch", description: "A standard speedboat day trip to Hong Island with snorkeling and a beach lunch.", price: "From $33", duration: "8 hours", image: "https://res.cloudinary.com/dx2fxyaft/image/upload/v1786364536/asiabylocals/tours/krabi-615-krabi-hong-islands-speedboat-tour-with-lunch-snorkeling/hq_tour_img_1.jpg" } },
+                    { title: "If you want more islands added on", content: "A premium island-hopping version extends the standard Hong Island trip to cover additional nearby islands in the same day, worth it if you want to maximize the number of stops rather than linger at just Hong Island itself.", tourCard: { slug: "premium-hong-islands-island-hopping-tour-with-lunch-krabi", title: "Premium Hong Islands Island-Hopping Tour with Lunch", description: "An extended island-hopping version of the Hong Island tour covering additional stops.", price: "From $50", duration: "8 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/premium-hong-islands-island-hopping-tour-with-lunch-krabi/img0/1600.webp" } },
+                    { title: "If you want a small group on a luxury longtail", content: "A small-group luxury longtail boat trades the usual crowded speedboat deck for a more comfortable, less rushed day with far fewer people aboard, worth it for travelers who'd rather pay more and share the boat with fewer strangers.", tourCard: { slug: "koh-hong-small-group-tour-by-luxury-longtail-boat-in-krabi", title: "Koh Hong Small Group Tour by Luxury Longtail Boat", description: "A small-group Hong Island tour on a luxury longtail boat.", price: "From $66", duration: "5 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/koh-hong-small-group-tour-by-luxury-longtail-boat-in-krabi/img0/1600.webp" } },
+                    { title: "If you want sunset and bioluminescent plankton", content: "This version runs into the evening, adding a sunset stop and the chance to see glowing plankton in the water after dark, a genuinely different experience from the standard daytime lagoon-and-beach trip.", tourCard: { slug: "hong-island-sunset-serenity-bioluminescent-dreams", title: "Hong Island – Sunset Serenity, Bioluminescent Dreams", description: "A Hong Island tour extended into the evening for sunset and bioluminescent plankton.", price: "From $62", duration: "7 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/hong-island-sunset-serenity-bioluminescent-dreams/img0/1600.webp" } },
+                    { title: "Practical Tips", content: "Hong Island's lagoon gets genuinely crowded by mid-morning once the day-trip boats from Ao Nang and Krabi Town arrive, so an early departure or a small-group tour both help you see it before the rush. The 360° viewpoint hike on some tours is a short but steep scramble, wear proper shoes rather than flip-flops." }
+                ],
+                faqs: [
+                    { q: "What makes Hong Island different from the 4 Islands tour?", a: "Hong Island is its own separate destination with a distinctive enclosed lagoon and a 360° viewpoint hike, not one of the four islands in Krabi's standard 4 Islands circuit, though both are popular day trips from the same departure points." },
+                    { q: "Speedboat or longtail boat for Hong Island?", a: "Speedboat is the standard, cost-effective choice and what most tours use. A small-group luxury longtail costs more but gives a calmer, less crowded day with fewer people aboard." },
+                    { q: "Is the sunset and plankton version worth it?", a: "Yes, if seeing bioluminescent plankton after dark genuinely interests you, though it means a longer day than the standard daytime lagoon trip." },
+                ],
+                jsonLd: { "@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
+                    { "@type": "Question", "name": "What makes Hong Island different from Krabi's 4 Islands tour?", "acceptedAnswer": { "@type": "Answer", "text": "Hong Island is a separate destination with its own enclosed lagoon and viewpoint hike, not part of the standard 4 Islands circuit." } },
+                    { "@type": "Question", "name": "Speedboat or longtail boat for Hong Island?", "acceptedAnswer": { "@type": "Answer", "text": "Speedboat is standard and cost-effective; a small-group luxury longtail is calmer and less crowded." } }
+                ] },
+            };
+
         default:
             return null;
     }
