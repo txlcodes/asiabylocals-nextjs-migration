@@ -577,6 +577,42 @@ export function getBeijingInfoContent(slug: string): CityInfoData | null {
         ],
       };
 
+    case "best-temple-of-heaven-tour-beijing":
+      return {
+        title: "Which Is the Best Temple of Heaven Tour in Beijing?",
+        seoTitle: "Best Temple of Heaven Tour Beijing 2026",
+        description: "A budget ticket with optional guide, a guided exploration, a combo with the Summer Palace, or a version with Tiananmen and the Forbidden City: an honest comparison of Temple of Heaven tours.",
+        heroImage: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/308cd6388f96f1fdef76aa87b212e5dc25a57b70e0e267bdcb8960c709a72e0c.jpg",
+        sections: [
+          {
+            title: "The Short Answer",
+            content: "For most travelers the best way to see the Temple of Heaven is a basic entry ticket with an optional guide, since the Ming-dynasty complex of altars and halls is easy to explore independently, and adding a guide only when you want deeper context keeps the visit affordable.",
+            tourCard: { slug: "beijing-temple-of-heaven-tickets-optional-guide", title: "Beijing: Temple of Heaven (Tickets, Optional Guide)", description: "A Temple of Heaven entry ticket with an optional guide.", price: "From $6", duration: "1 day", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/308cd6388f96f1fdef76aa87b212e5dc25a57b70e0e267bdcb8960c709a72e0c.jpg" },
+          },
+          {
+            title: "If you want a guided exploration",
+            content: "This version includes a dedicated guided walk through the complex, worth it for travelers who want the symbolism behind the circular altars and the famous Echo Wall explained rather than just reading signage.",
+            tourCard: { slug: "beijinga-wonderful-guided-exploration-of-temple", title: "Beijing: A Wonderful Guided Exploration of Temple of Heaven", description: "A guided exploration of the Temple of Heaven complex.", price: "From $10", duration: "2.5 hours", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/bf2c118eae93a2e0ada5e498d8bf07aa18dce5e6317cccb0a897ea234754e57e.jpeg" },
+          },
+          {
+            title: "If you want it combined with the Summer Palace",
+            content: "This version pairs Temple of Heaven entry with Summer Palace tickets and transfer, worth it for travelers who want to cover two of Beijing's major imperial sites in one booking.",
+            tourCard: { slug: "temple-of-heaven-summer-palace-entry-tickets", title: "Temple of Heaven & Summer Palace Entry Tickets & Transfer", description: "Entry tickets and transfer covering both the Temple of Heaven and the Summer Palace.", price: "From $42", duration: "8 hours", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/adccd1d54f7acf2d79fed639aff7b5187269fff18629139cb527bb8b241ac24f.png" },
+          },
+          {
+            title: "If you want a fuller day with Tiananmen and the Forbidden City",
+            content: "This version combines the Temple of Heaven with Tiananmen Square and the Forbidden City, worth it for travelers who want Beijing's three most central historic sites covered in a single long day.",
+            tourCard: { slug: "beijing-temple-of-heaven-tiananmen-forbidden-city", title: "Beijing: Temple of Heaven, Tiananmen, & Forbidden City Tour", description: "A tour combining the Temple of Heaven, Tiananmen Square, and the Forbidden City.", price: "From $56", duration: "10 hours", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/04bfb9fbaf4a7e7dfe3915f6822211f9589c5beea87131476e6ddcf2d7c07e8f.png" },
+          },
+          { title: "Practical Tips", content: "Go early in the morning if you want to see locals practicing tai chi, dancing, and playing traditional games in the surrounding park, a genuinely lively local scene beyond the historic buildings themselves." },
+        ],
+        faqs: [
+          { q: "What is the best Temple of Heaven tour in Beijing?", a: "A basic ticket with optional guide suits most visitors; add a guided exploration for deeper context, or combine it with the Summer Palace or Forbidden City for a fuller day." },
+          { q: "What is the Temple of Heaven known for?", a: "Its circular Ming-dynasty altars and halls used for imperial prayers for good harvests, plus the famous Echo Wall acoustic effect." },
+          { q: "What is the best time to visit the Temple of Heaven?", a: "Early morning, when locals practice tai chi, dance, and play traditional games in the surrounding park." },
+        ],
+      };
+
     case "best-great-wall-tour-beijing":
       return {
         title: "Which Section of the Great Wall Is Best to Visit from Beijing?",
