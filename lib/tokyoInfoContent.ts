@@ -2570,6 +2570,42 @@ export function getTokyoInfoContent(slug: string): CityInfoData | null {
         ],
       };
 
+    case "best-food-tour-tokyo":
+      return {
+        title: "Which Is the Best Food Tour in Tokyo?",
+        seoTitle: "Best Food Tour Tokyo 2026: Real Options",
+        description: "A budget 12-dishes deep dive, a Shinjuku izakaya crawl, a Shibuya multi-dish tasting, or a Ueno sushi and ramen walk — which Tokyo food tour to pick, with real prices. For a Tsukiji-specific comparison, see the dedicated Tsukiji market tour guide.",
+        heroImage: IMG.walking,
+        sections: [
+          {
+            title: "The Short Answer",
+            content: "For most visitors the best pick is the **guided food tour with 12 dishes at 4 local eateries** — it's an affordable way to sample a genuinely large spread of Tokyo cuisine beyond any single neighborhood's specialty.",
+            tourCard: { slug: "guided-food-tour-with-12-dishes-at-4-local-eateries-in-tokyo", title: "Guided Food Tour with 12 Dishes at 4 Local Eateries in Tokyo", description: "A budget guided food tour covering 12 dishes across 4 local eateries.", price: "From $103", duration: "Flexible", image: IMG.walking },
+          },
+          {
+            title: "If you want it in Ueno with sushi and ramen",
+            content: "This version focuses on Ueno's sushi, ramen, and other local favourites, worth it for travelers who want a neighborhood-specific tour away from the more touristy Shinjuku and Shibuya food crawls.",
+            tourCard: { slug: "tokyo-ueno-food-tour-sushi-ramen-and-local-favourites-by-local-operator", title: "Tokyo Ueno Food Tour: Sushi, Ramen and Local Favourites by Local Operator", description: "A Ueno food tour covering sushi, ramen, and local favourites.", price: "From $111", duration: "Flexible", image: IMG.walking },
+          },
+          {
+            title: "If you want it in Shinjuku with drinks",
+            content: "This version pairs Shinjuku's izakaya food culture with drinks, worth it for travelers who want a livelier evening crawl rather than a daytime food walk.",
+            tourCard: { slug: "shinjuku-izakaya-food-and-drink-tour-tokyo", title: "Shinjuku Izakaya Food and Drink Tour (Tokyo)", description: "A Shinjuku izakaya food and drink tour in Tokyo.", price: "From $165", duration: "Flexible", image: IMG.walking },
+          },
+          {
+            title: "If you want a Shibuya multi-dish tasting",
+            content: "This version covers thirteen dishes across three eateries plus dessert in Shibuya, worth it for travelers who want a dedicated deep dive in one of Tokyo's busiest neighborhoods.",
+            tourCard: { slug: "tokyo-shibuya-food-walk-thirteen-dishes", title: "Shibuya Food Walk: Thirteen Dishes, Three Eateries and Dessert", description: "A Shibuya food walk covering thirteen dishes across three eateries and dessert.", price: "From $140", duration: "Flexible", image: IMG.walking },
+          },
+          { title: "Practical Tips", content: "Come hungry and pace yourself across the stops, since most food tours involve multiple tastings that add up to a full meal. Shinjuku and Shibuya food crawls tend to suit an evening slot best, while a neighborhood tour like Ueno works well earlier in the day." },
+        ],
+        faqs: [
+          { q: "What is the best food tour in Tokyo?", a: "The guided food tour with 12 dishes at 4 local eateries suits most visitors, covering a genuinely large spread of Tokyo cuisine." },
+          { q: "Is there a neighborhood-specific food tour in Tokyo?", a: "Yes, a Ueno food tour covers sushi, ramen, and local favourites specific to that area." },
+          { q: "Is there an evening food tour option in Tokyo?", a: "Yes, Shinjuku's izakaya food and drink tour suits a livelier evening crawl." },
+        ],
+      };
+
     case "best-asakusa-sensoji-tour":
       return {
         title: "Which Is the Best Asakusa & Senso-ji Tour in Tokyo?",
