@@ -2363,6 +2363,49 @@ export function getPhilippinesInfoContent(slug: string): CityInfoData | null {
         ] },
       };
 
+    case "best-moalboal-sardine-run-tour-cebu":
+      return {
+        title: "Which Is the Best Moalboal Sardine Run Tour in Cebu?",
+        seoTitle: "Best Moalboal Sardine Run Tour Cebu 2026: 4 Real Options",
+        description: "Budget quick snorkel, a small-group full-day trip, a Pescador Island combo, or a scuba diving upgrade: an honest comparison of Moalboal sardine run tours.",
+        heroImage: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/47cf151b7e97928abc5310e98ae986197d90c1011765452938401009ed588867.png",
+        sections: [
+          {
+            title: "The Short Answer",
+            content: "For most travelers the best Moalboal sardine run tour is a budget-friendly snorkel trip, since swimming through the massive sardine shoal just offshore is the core experience regardless of which operator you book, and a quick dedicated session covers it without a full-day commitment.",
+            tourCard: { slug: "moalboal-cebu-snorkel-tour-sardines-run-turtle", title: "Moalboal Cebu: Snorkel Tour - Sardines Run & Turtle Watching", description: "A quick, budget-friendly snorkel tour of the Moalboal sardine run with turtle watching.", price: "From $30", duration: "45 minutes", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/47cf151b7e97928abc5310e98ae986197d90c1011765452938401009ed588867.png" },
+          },
+          {
+            title: "If you want it in a smaller group",
+            content: "A small-group version spreads the sardine run over a full day with fewer people sharing the boat, worth it for travelers who'd rather not snorkel alongside a large crowd in the water.",
+            tourCard: { slug: "moalboal-badian-small-group-sardine-run", title: "Moalboal & Badian: Small-Group Sardine Run Snorkeling Tour", description: "A small-group, full-day sardine run snorkeling tour.", price: "From $130", duration: "14 hours", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/3e339ca6d976458f444e3dea817d1c69f7edf3643284c468dc3538c123a565df.png" },
+          },
+          {
+            title: "If you want more snorkeling spots added",
+            content: "Pairing the sardine run with Pescador Island, known for its coral wall and marine life, and a stop at Mantayupan Falls, worth it for travelers who want multiple distinct snorkeling and sightseeing spots in one day rather than just the sardine shoal.",
+            tourCard: { slug: "cebu-pescador-island-sardine-run-mantayupan-falls", title: "Cebu: Pescador Island, Sardine Run & Mantayupan Falls", description: "A day combining Pescador Island, the sardine run, and Mantayupan Falls.", price: "From $97", duration: "10 hours", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/a6306bdcf4e4201edb1eee46d1bade53f6c7be4b76138a61bb662fd0fc558be5.png" },
+          },
+          {
+            title: "If you want to dive rather than snorkel",
+            content: "A scuba diving version lets certified divers get closer to the sardine shoal and Pescador Island's coral wall than snorkeling allows, worth it for travelers with diving experience who want a deeper, more immersive encounter.",
+            tourCard: { slug: "cebu-moalboal-scuba-diving-sardines-run-pescador", title: "Cebu: Moalboal Scuba Diving, Sardines Run & Pescador Snorkel", description: "A scuba diving tour of the sardine run and Pescador Island.", price: "From $259", duration: "8 hours", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/d2c79efd74626b51b0b930ddebb991094b0ecfe753eced67e4f2996403a29dd8.jpg" },
+          },
+          {
+            title: "Practical Tips",
+            content: "The sardine shoal's exact location just offshore can shift slightly day to day, so a boat and guide genuinely help rather than snorkeling out from the beach alone. Pair this with a turtle sighting where possible, since turtles often feed in the same area and most tours build in a chance to see them alongside the sardines."
+          }
+        ],
+        faqs: [
+          { q: "What is the best Moalboal sardine run tour in Cebu?", a: "A budget snorkel tour suits most visitors for a quick, affordable encounter; go small-group or add Pescador Island for a fuller day." },
+          { q: "Do I need to dive to see the Moalboal sardine run?", a: "No, the sardine shoal swims close enough to the surface that snorkeling is the standard way to see it; diving is an option for a deeper, more immersive view for certified divers." },
+          { q: "Can I see turtles on a Moalboal sardine run tour?", a: "Often, yes. Turtles frequently feed in the same waters, and most tours build in a chance to spot them alongside the sardine shoal." }
+        ],
+        jsonLd: { "@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
+          { "@type": "Question", "name": "What is the best Moalboal sardine run tour in Cebu?", "acceptedAnswer": { "@type": "Answer", "text": "A budget snorkel tour suits most visitors for a quick, affordable encounter." } },
+          { "@type": "Question", "name": "Do I need to dive to see the Moalboal sardine run?", "acceptedAnswer": { "@type": "Answer", "text": "No, snorkeling is the standard way to see it since the shoal swims close to the surface." } }
+        ] },
+      };
+
     case "best-tours-in-cebu":
       return {
         title: "Best Tours in Cebu — 2026, Honestly Compared",
