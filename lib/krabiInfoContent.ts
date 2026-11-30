@@ -986,6 +986,45 @@ export function getKrabiInfoContent(slug: string): CityInfoData | null {
                 ],
             };
 
+        case "best-kayaking-tour-krabi":
+            return {
+                title: "Which Is the Best Kayaking Tour in Krabi?",
+                seoTitle: "Best Kayaking Tour Krabi 2026: Honest Comparison",
+                description: "A cheap sunset Klong Root paddle, an Ao Thalane limestone-canyon tour, an early-morning version, or a half-day mangrove escape: an honest comparison of Krabi kayaking tours.",
+                heroImage: "https://images.asiabylocals.com/asiabylocals/tours/sunset-kayaking-through-klong-root-in-krabi/img0/1600.webp",
+                sections: [
+                    {
+                        title: "The Short Answer",
+                        content: "For most travelers the best kayaking tour is sunset kayaking through Klong Root, since the water there is genuinely clear enough that kayaks appear to float on air, and the sunset timing gives the best light for photos at a low price.",
+                        tourCard: { slug: "sunset-kayaking-through-klong-root-in-krabi", title: "Sunset Kayaking through Klong Root in Krabi", description: "A sunset kayaking tour through Klong Root's clear water.", price: "From $27", duration: "3 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/sunset-kayaking-through-klong-root-in-krabi/img0/1600.webp" }
+                    },
+                    {
+                        title: "If you want limestone canyons and mangroves",
+                        content: "This version paddles through Ao Thalane's limestone canyons and monkey coves, worth it for travelers who want dramatic karst scenery rather than the clear-water focus of Klong Root.",
+                        tourCard: { slug: "ao-thalane-guided-tour", title: "Ao Thalane Kayaking: Limestone Canyons and Monkey Coves", description: "A guided kayaking tour through Ao Thalane's limestone canyons.", price: "From $27", duration: "4 hours", image: "https://res.cloudinary.com/dx2fxyaft/image/upload/v1786364493/asiabylocals/tours/krabi-611-krabi-ao-thalane-mangrove-kayaking-tour-with-pickup/hq_tour_img_1.jpg" }
+                    },
+                    {
+                        title: "If you want it early morning",
+                        content: "This version departs at dawn, worth it for travelers who want calmer water and cooler temperatures, plus a better chance at wildlife sightings before the heat sets in.",
+                        tourCard: { slug: "khlong-rud-early-morning-kayaking-tour-in-krabi", title: "Khlong Rud Early Morning Kayaking Tour in Krabi", description: "An early-morning kayaking tour through Khlong Rud.", price: "From $28", duration: "3 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/khlong-rud-early-morning-kayaking-tour-in-krabi/img0/1600.webp" }
+                    },
+                    {
+                        title: "If you want a longer mangrove escape",
+                        content: "This half-day version spends more time in the Ao Thalane mangroves, worth it for travelers who want a slower, more immersive paddle rather than a quick 2-3 hour outing.",
+                        tourCard: { slug: "ao-thalane-bay-half-day-tour", title: "Paddle the Ao Thalane Mangroves: Half-Day Kayak Escape", description: "A half-day kayaking escape through the Ao Thalane mangroves.", price: "From $40", duration: "4.5 hours", image: "https://res.cloudinary.com/dx2fxyaft/image/upload/v1786364481/asiabylocals/tours/krabi-610-krabi-kayak-adventure-through-ao-thalane-mangrove-forest/hq_tour_img_1.png" }
+                    },
+                    {
+                        title: "Practical Tips",
+                        content: "Bring a dry bag for your phone or camera regardless of which tour you book, since kayaking involves real water exposure. Klong Root and Ao Thalane are inland, sheltered spots, so they run even when the sea is too rough for island-hopping boats."
+                    }
+                ],
+                faqs: [
+                    { q: "What is the best kayaking tour in Krabi?", a: "A sunset Klong Root paddle suits most visitors for clear water and good light; Ao Thalane suits those wanting dramatic limestone canyon scenery instead." },
+                    { q: "Does kayaking run in Krabi during rainy season?", a: "Yes, Klong Root and Ao Thalane are sheltered inland spots that run even when sea conditions are too rough for island-hopping boats." },
+                    { q: "What makes Klong Root's water so clear?", a: "It's a spring-fed waterway, clear enough that kayaks appear to float on air above the riverbed." }
+                ],
+            };
+
         case "is-crystal-kayaking-cave-forest-cafe-worth-it-krabi":
             return {
                 title: "Is the Crystal Kayaking, Cave and Forest Cafe Day Worth It in Krabi?",
