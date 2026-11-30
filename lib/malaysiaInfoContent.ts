@@ -3670,6 +3670,45 @@ export function getMalaysiaInfoContent(slug: string): CityInfoData | null {
                 ],
             };
 
+        case "best-kuala-selangor-firefly-tour-kuala-lumpur":
+            return {
+                title: "Which Is the Best Kuala Selangor Firefly and Blue Tears Tour from Kuala Lumpur?",
+                seoTitle: "Best Kuala Selangor Firefly Tour from Kuala Lumpur 2026",
+                description: "A budget night boat tour, a dedicated fireflies boat experience, a combo covering both fireflies and bioluminescent Blue Tears, or a version adding eagle watching: an honest comparison of Kuala Selangor firefly tours.",
+                heroImage: "https://images.asiabylocals.com/asiabylocals/tours/magical-blue-tears-night-boat-tour-in-kuala/img0/1600.webp",
+                sections: [
+                    {
+                        title: "The Short Answer",
+                        content: "For most travelers the best Kuala Selangor tour is a night boat tour focused on the bioluminescent Blue Tears phenomenon, since it covers the glowing water effect at the lowest price among the real options.",
+                        tourCard: { slug: "magical-blue-tears-night-boat-tour-in-kuala", title: "Magical Blue Tears Night Boat Tour in Kuala Selangor", description: "A night boat tour in Kuala Selangor focused on the bioluminescent Blue Tears phenomenon.", price: "From $15", duration: "Flexible", image: "https://images.asiabylocals.com/asiabylocals/tours/magical-blue-tears-night-boat-tour-in-kuala/img0/1600.webp" },
+                    },
+                    {
+                        title: "If fireflies are the priority",
+                        content: "This version is a dedicated fireflies boat experience, worth it for travelers who want to focus on the mangrove firefly displays rather than the Blue Tears effect.",
+                        tourCard: { slug: "fireflies-boat-experience-in-kuala-selangor", title: "Fireflies Boat Experience in Kuala Selangor", description: "A boat experience focused on Kuala Selangor's fireflies.", price: "From $16", duration: "Flexible", image: "https://images.asiabylocals.com/asiabylocals/tours/fireflies-boat-experience-in-kuala-selangor/img0/1600.webp" },
+                    },
+                    {
+                        title: "If you want both phenomena",
+                        content: "This version combines fireflies and Blue Tears in one night tour, worth it for travelers who want both of Kuala Selangor's signature nighttime sights covered in a single outing.",
+                        tourCard: { slug: "kuala-selangor-firefly-blue-tears-night-tour", title: "Kuala Selangor: Firefly & Blue Tears Night Tour", description: "A combined night tour covering both fireflies and Blue Tears in Kuala Selangor.", price: "From $77", duration: "Flexible", image: "https://images.asiabylocals.com/asiabylocals/tours/kuala-selangor-firefly-blue-tears-night-tour/img0/1600.webp" },
+                    },
+                    {
+                        title: "If you want daytime wildlife added",
+                        content: "This version adds eagle watching to the firefly and Blue Tears night tour, worth it for travelers who want both daytime and nighttime wildlife encounters in the same trip.",
+                        tourCard: { slug: "kuala-selangor-eagles-watching-fireflies-blue", title: "Kuala Selangor: Eagles Watching, Fireflies & Blue Tears", description: "A tour combining eagle watching, fireflies, and Blue Tears in Kuala Selangor.", price: "From $216", duration: "Flexible", image: "https://images.asiabylocals.com/asiabylocals/tours/kuala-selangor-eagles-watching-fireflies-blue/img0/1600.webp" },
+                    },
+                    {
+                        title: "Practical Tips",
+                        content: "Blue Tears is caused by bioluminescent plankton that glow when disturbed, similar to the phenomenon seen elsewhere in Southeast Asia, and sightings depend on tide, moon phase, and plankton activity rather than being guaranteed every night. Fireflies cluster in the mangrove trees along the river, so a quiet, patient boat ride rather than a noisy one gives the best viewing experience."
+                    }
+                ],
+                faqs: [
+                    { q: "What is the best Kuala Selangor firefly tour from Kuala Lumpur?", a: "A night boat tour focused on Blue Tears suits most visitors at the lowest price; go for a dedicated fireflies tour, a combo covering both, or add eagle watching for daytime wildlife too." },
+                    { q: "What causes the Blue Tears phenomenon?", a: "Bioluminescent plankton that glow when disturbed, similar to phenomena seen elsewhere in Southeast Asia; sightings depend on tide, moon phase, and plankton activity." },
+                    { q: "Are firefly sightings guaranteed in Kuala Selangor?", a: "Not guaranteed, though the mangrove river habitat makes sightings common on a quiet, patient boat ride." },
+                ],
+            };
+
         case "best-genting-highlands-tour-kuala-lumpur":
             return {
                 title: "Which Is the Best Genting Highlands Day Tour from Kuala Lumpur?",
