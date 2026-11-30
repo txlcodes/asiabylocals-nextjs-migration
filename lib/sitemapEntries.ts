@@ -464,7 +464,7 @@ async function buildAllEntries(): Promise<MetadataRoute.Sitemap> {
     'istanbul-with-kids-guide', 'istanbul-budget-travel-guide', 'istanbul-luxury-travel-guide',
     'istanbul-rainy-day-activities', 'dolmabahce-palace-guide', 'galata-tower-guide',
     'istanbul-whirling-dervishes-guide', 'istanbul-turkish-coffee-culture-guide', 'istanbul-weekend-guide',
-    'best-tours-in-istanbul', 'should-i-book-istanbul-tour-direct-or-through-app',
+    'best-tours-in-istanbul', 'best-cappadocia-tour-istanbul', 'should-i-book-istanbul-tour-direct-or-through-app',
     'how-much-should-a-private-tour-guide-cost-in-istanbul',
     'best-hagia-sophia-blue-mosque-tour', 'best-bosphorus-cruise-istanbul',
     'best-ephesus-pamukkale-fly-tour-istanbul',

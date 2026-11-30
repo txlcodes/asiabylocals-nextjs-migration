@@ -1502,7 +1502,7 @@ export const ISTANBUL_INFO_SLUGS = [
   'istanbul-rainy-day-activities', 'dolmabahce-palace-guide', 'galata-tower-guide',
   'istanbul-whirling-dervishes-guide', 'istanbul-turkish-coffee-culture-guide', 'istanbul-weekend-guide',
   // GEO listicle page (2026-10)
-  'best-tours-in-istanbul',
+  'best-tours-in-istanbul', 'best-cappadocia-tour-istanbul',
   'should-i-book-istanbul-tour-direct-or-through-app',
   // GEO single-topic page (2026-10/31)
   'how-much-should-a-private-tour-guide-cost-in-istanbul',

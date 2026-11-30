@@ -1096,6 +1096,53 @@ export function getTurkeyInfoContent(slug: string): CityInfoData | null {
         ]
       };
 
+    case "best-cappadocia-tour-istanbul":
+      return {
+        title: "Which Is the Best Cappadocia Tour from Istanbul?",
+        seoTitle: "Best Cappadocia Tour from Istanbul 2026: 4 Real Options",
+        description: "A budget flight day trip, a straightforward 1-day flight tour, a 2-day trip with optional balloon ride, or the full balloon-and-cave-hotel package: an honest comparison of Cappadocia tours from Istanbul.",
+        heroImage: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/0b66e76c8fb16f909925f2ce2a0378c2c07abaade2bc1bcab367e5e7cef0564a.jpeg",
+        sections: [
+          {
+            title: "The Short Answer",
+            content: "For most travelers the best Cappadocia tour from Istanbul is a day trip by flight with lunch, since Cappadocia is roughly 700km from Istanbul by road, making a flight the only practical way to see the region's famous fairy chimney rock formations in a single day. The real decision is whether a rushed single day is enough, or whether you want to stay overnight for a proper hot air balloon sunrise over the valleys.",
+            tourCard: { slug: "from-istanbul-day-trip-to-cappadocia-with-flight", title: "From Istanbul: Day Trip to Cappadocia with Flight & Lunch", description: "A budget day trip to Cappadocia from Istanbul by flight with lunch included.", price: "From $231", duration: "16 hours", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/0b66e76c8fb16f909925f2ce2a0378c2c07abaade2bc1bcab367e5e7cef0564a.jpeg" },
+          },
+          {
+            title: "If you want a shorter single day",
+            content: "This version trims the day trip to its most efficient format, worth it for travelers who specifically want to minimize total time away from Istanbul while still seeing Cappadocia's highlights.",
+            tourCard: { slug: "from-istanbul-cappadocia-day-trip-wflight", title: "From Istanbul: Cappadocia Day Trip w/Flight", description: "A streamlined single-day Cappadocia trip by flight from Istanbul.", price: "From $581", duration: "1 day", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/93e4b0bd945dd24e.jpeg" },
+          },
+          {
+            title: "If you want the option to balloon ride",
+            content: "A 2-day trip with an optional hot air balloon flight gives you the overnight needed for an early morning balloon launch, worth it for travelers who want the famous sunrise-over-fairy-chimneys photo without a mandatory balloon booking locked in upfront.",
+            tourCard: { slug: "istanbul-2-day-cappadocia-trip-with-optional", title: "Istanbul: 2-Day Cappadocia Trip with Optional Balloon Flight", description: "A 2-day Cappadocia trip from Istanbul with an optional balloon flight.", price: "From $645", duration: "2 days", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/95cc306238fc4dacb11816aa0fe3bef67d45ad8b26224a64501565dfcae3d28e.jpg" },
+          },
+          {
+            title: "Most Complete: Balloon Ride + Cave Hotel",
+            content: "This version includes both the balloon ride and an overnight stay in a traditional cave hotel, worth it for travelers who want the fullest, most immersive version of the Cappadocia experience with nothing left to arrange separately.",
+            tourCard: { slug: "from-istanbul-2-day-trip-to-cappadocia", title: "From Istanbul: 2-Day Trip to Cappadocia w/Balloon+Cave Hotel", description: "A complete 2-day Cappadocia trip with a balloon ride and cave hotel stay included.", price: "From $972", duration: "2 days", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/63568d8ca32ac.jpeg" },
+          },
+          {
+            title: "Practical Tips",
+            content: "Hot air balloon flights depend entirely on weather and are cancelled on windy mornings, so a 2-day trip gives a second-morning backup chance that a single day trip doesn't. Flights between Istanbul and Cappadocia's regional airports connect through Kayseri or Nevşehir, adding ground transfer time on both ends beyond the flight itself."
+          }
+        ],
+        faqs: [
+          { q: "What is the best Cappadocia tour from Istanbul?", a: "A day trip by flight with lunch suits most travelers short on time; a 2-day trip with a balloon ride is better if the sunrise balloon flight matters to you." },
+          { q: "Can Cappadocia be visited as a day trip from Istanbul?", a: "Yes, by flight, since the region is roughly 700km away by road. A day trip covers the main sights but doesn't allow time for an overnight stay or balloon ride." },
+          { q: "Is the hot air balloon flight guaranteed on a Cappadocia tour?", a: "No, balloon flights depend on weather and are cancelled on windy mornings, which is why a 2-day trip gives a backup second-morning chance that a single day trip doesn't." }
+        ],
+        jsonLd: {
+          "@context": "https://schema.org",
+          "@type": "FAQPage",
+          "mainEntity": [
+            { "@type": "Question", "name": "What is the best Cappadocia tour from Istanbul?", "acceptedAnswer": { "@type": "Answer", "text": "A day trip by flight with lunch suits most travelers short on time." } },
+            { "@type": "Question", "name": "Is the hot air balloon flight guaranteed on a Cappadocia tour?", "acceptedAnswer": { "@type": "Answer", "text": "No, balloon flights depend on weather and are cancelled on windy mornings." } }
+          ]
+        },
+      };
+
     // GEO trust page (2026-10)
     case "should-i-book-istanbul-tour-direct-or-through-app":
       return {
