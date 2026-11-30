@@ -2826,6 +2826,45 @@ export function getTokyoInfoContent(slug: string): CityInfoData | null {
         ],
       };
 
+    case "best-tsukiji-market-tour-tokyo":
+      return {
+        title: "Which Is the Best Tsukiji Market Tour in Tokyo?",
+        seoTitle: "Best Tsukiji Market Tour Tokyo 2026: 4 Real Options",
+        description: "A budget guided walking tour, a sushi making class with a pro chef, a food tour with 7 gourmet bites, or a Toyosu tuna auction combo: an honest comparison of Tsukiji market tours in Tokyo.",
+        heroImage: "https://images.asiabylocals.com/asiabylocals/tours/tsukiji-fish-market-guided-walking-tour/img0/1600.webp",
+        sections: [
+          {
+            title: "The Short Answer",
+            content: "For most visitors the best Tsukiji market tour is a guided walking tour of the outer market, since it covers the market's famous stalls and street food at an affordable price with a guide who knows which vendors are worth the queue.",
+            tourCard: { slug: "tsukiji-fish-market-guided-walking-tour", title: "Tsukiji Fish Market Guided Walking Tour", description: "A guided walking tour of the Tsukiji outer fish market.", price: "From $33", duration: "2 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/tsukiji-fish-market-guided-walking-tour/img0/1600.webp" },
+          },
+          {
+            title: "If you want to make sushi yourself",
+            content: "A sushi making class with a professional chef right after the market walk, worth it for travelers who want a hands-on skill out of the visit rather than just eating what's on offer.",
+            tourCard: { slug: "tsukiji-fish-market-sushi-making-class-with-pro-chef", title: "Tsukiji Fish Market Sushi Making Class with Pro Chef", description: "A sushi making class with a professional chef at Tsukiji market.", price: "From $69", duration: "75 minutes", image: "https://images.asiabylocals.com/asiabylocals/tours/tsukiji-fish-market-sushi-making-class-with-pro-chef/img0/1600.webp" },
+          },
+          {
+            title: "If you want more tastings",
+            content: "A local-guide food tour built around 7 gourmet bites across the market, worth it for travelers who want a genuinely fuller meal's worth of tastings rather than a quick walk-through.",
+            tourCard: { slug: "tsukiji-market-local-guide-food-tour-with-7-gourmet-bites-tokyo", title: "Tsukiji Market: Local Guide Food Tour with 7 Gourmet Bites", description: "A food tour of Tsukiji market with 7 gourmet bites included.", price: "From $124", duration: "1.5 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/tsukiji-market-local-guide-food-tour-with-7-gourmet-bites-tokyo/img0/1600.webp" },
+          },
+          {
+            title: "If you want the tuna auction too",
+            content: "This version adds the Toyosu tuna auction, held at dawn at the market's relocated wholesale site, before continuing to Tsukiji's outer market, worth it for travelers willing to wake up early for the auction itself.",
+            tourCard: { slug: "toyosu-and-tsukiji-market-tour-with-tuna-auction", title: "Toyosu and Tsukiji Market Tour with Tuna Auction", description: "A tour combining the Toyosu tuna auction with the Tsukiji outer market.", price: "From $164", duration: "3.5 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/toyosu-and-tsukiji-market-tour-with-tuna-auction/img0/1600.webp" },
+          },
+          {
+            title: "Practical Tips",
+            content: "Tsukiji's wholesale operations and the famous tuna auction moved to Toyosu in 2018; what remains at the original Tsukiji site is the outer market's food stalls and shops, still excellent for breakfast but not the auction itself. Go early, ideally before 9am, since the best stalls sell out and the crowds thicken fast after mid-morning."
+          }
+        ],
+        faqs: [
+          { q: "What is the best Tsukiji market tour in Tokyo?", a: "A guided walking tour of the outer market suits most visitors; add a sushi class for a hands-on skill, or the Toyosu tuna auction for the wholesale market experience." },
+          { q: "Is the tuna auction still at Tsukiji?", a: "No, it moved to Toyosu in 2018; Tsukiji's original site now holds only the outer market's food stalls and shops." },
+          { q: "What time should I visit Tsukiji market?", a: "Early, ideally before 9am, since the best stalls sell out and crowds thicken quickly after mid-morning." }
+        ],
+      };
+
     case "is-cat-cafe-tour-worth-it-tokyo":
       return {
         title: "Is the Gotokuji Cat Temple & Cat Cafe Tour Worth It in Tokyo?",
