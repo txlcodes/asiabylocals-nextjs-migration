@@ -795,6 +795,45 @@ export function getPattayaInfoContent(slug: string): CityInfoData | null {
                 ],
             };
 
+        case "best-floating-market-tour-pattaya":
+            return {
+                title: "Which Is the Best Floating Market Tour in Pattaya?",
+                seoTitle: "Best Floating Market Tour Pattaya 2026",
+                description: "A budget entry ticket, a version adding a Buddha temple and gems museum, a guided city tour with lunch, or a Maeklong railway combo: an honest comparison of Pattaya floating market tours.",
+                heroImage: "https://images.asiabylocals.com/asiabylocals/tours/buddha-floating-market-gems-museum-tour-and-lunch/img0/1600.webp",
+                sections: [
+                    {
+                        title: "The Short Answer",
+                        content: "For most visitors the best Pattaya floating market tour is a budget entry ticket, since it covers the market's boats and canal-side stalls at the lowest price without extra stops you may not need.",
+                        tourCard: { slug: "pattaya-floating-market-ticket-by-local-operator", title: "Pattaya Floating Market Ticket", description: "A standard entry ticket to the Pattaya floating market.", price: "From $4", duration: "Flexible", image: "https://images.asiabylocals.com/asiabylocals/tours/pattaya-floating-market-ticket-by-local-operator/img0/1600.webp" },
+                    },
+                    {
+                        title: "If you want more stops added",
+                        content: "This version pairs the floating market with a Buddha temple and a gems museum, plus lunch, worth it for travelers who want a fuller half-day rather than just the market itself.",
+                        tourCard: { slug: "buddha-floating-market-gems-museum-tour-and-lunch", title: "Buddha, Floating Market, Gems Museum Tour and Lunch", description: "A tour combining a Buddha temple, the floating market, and a gems museum, with lunch.", price: "From $21", duration: "5 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/buddha-floating-market-gems-museum-tour-and-lunch/img0/1600.webp" },
+                    },
+                    {
+                        title: "If you want a guided city tour",
+                        content: "This version folds the floating market into a broader guided city highlights tour with lunch, worth it for travelers who want the market as one stop within a wider sightseeing day.",
+                        tourCard: { slug: "guided-highlights-tour-with-floating-market-and-lunch", title: "Guided Highlights Tour with Floating Market and Lunch", description: "A guided city highlights tour including the floating market and lunch.", price: "From $65", duration: "5 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/guided-highlights-tour-with-floating-market-and-lunch/img0/1600.webp" },
+                    },
+                    {
+                        title: "If you want the Maeklong railway added",
+                        content: "This version pairs the floating market with the Maeklong railway market, where stalls are cleared seconds before a train passes, worth it for travelers who want two of Thailand's most distinctive markets in one trip.",
+                        tourCard: { slug: "maeklong-railway-and-floating-market-tour", title: "Maeklong Railway and Floating Market Tour", description: "A tour combining the Maeklong railway market and the Pattaya floating market.", price: "From $217", duration: "8 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/maeklong-railway-and-floating-market-tour/img0/1600.webp" },
+                    },
+                    {
+                        title: "Practical Tips",
+                        content: "Pattaya's floating market is a built, tourist-oriented recreation rather than a historic working market, so go for the photo opportunities and boat-based food stalls rather than expecting the older, more organic markets found near Bangkok. Bargaining is common for souvenirs, though food prices on the boats are typically fixed."
+                    }
+                ],
+                faqs: [
+                    { q: "What is the best floating market tour in Pattaya?", a: "A budget entry ticket suits most visitors at the lowest price; add a temple and gems museum stop, or go for the Maeklong railway combo for a fuller day." },
+                    { q: "Is Pattaya's floating market a real historic market?", a: "No, it's a built, tourist-oriented recreation rather than an older organic market, so go for the photo spots and food stalls rather than expecting authenticity." },
+                    { q: "Can I bargain at the floating market?", a: "Yes, for souvenirs, though food prices sold from the boats are typically fixed." },
+                ],
+            };
+
         case "is-coral-island-tour-worth-it-pattaya":
             return {
                 title: "Is the Coral Island Tour Worth It from Pattaya?",

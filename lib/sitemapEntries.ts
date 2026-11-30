@@ -1949,7 +1949,7 @@ async function buildAllEntries(): Promise<MetadataRoute.Sitemap> {
     'is-pattaya-worth-visiting', 'sanctuary-of-truth-pattaya',
     'koh-larn-island-guide', 'where-to-stay-in-pattaya',
     'best-time-to-visit-pattaya', 'nong-nooch-tropical-garden-pattaya',
-    'pattaya-2-day-itinerary', 'pattaya-cabaret-shows-guide', 'best-coral-island-tour-pattaya', 'best-sanctuary-of-truth-tour-pattaya',
+    'pattaya-2-day-itinerary', 'pattaya-cabaret-shows-guide', 'best-coral-island-tour-pattaya', 'best-sanctuary-of-truth-tour-pattaya', 'best-floating-market-tour-pattaya',
     'best-tours-in-pattaya', 'should-i-book-pattaya-tour-direct-or-through-app',
     'how-much-should-a-private-tour-guide-cost-in-pattaya',
     'is-art-in-paradise-worth-it-pattaya', 'is-jet-ski-worth-it-pattaya',
