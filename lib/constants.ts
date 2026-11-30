@@ -1456,7 +1456,7 @@ export const SEOUL_INFO_SLUGS = [
   'bukchon-hanok-village-guide', 'insadong-guide', 'gwangjang-market-guide',
   'seoul-palaces-guide', 'seoul-night-market-food-guide',
   // GEO listicle page (2026-10)
-  'best-tours-in-seoul', 'best-dmz-tour-seoul', 'best-gyeongbokgung-hanbok-tour-seoul',
+  'best-tours-in-seoul', 'best-dmz-tour-seoul', 'best-gyeongbokgung-hanbok-tour-seoul', 'best-nami-island-tour-seoul',
   'should-i-book-seoul-tour-direct-or-through-app',
   // GEO single-topic page (2026-10/31)
   'how-much-should-a-private-tour-guide-cost-in-seoul',

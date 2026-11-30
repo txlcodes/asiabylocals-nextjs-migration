@@ -1288,6 +1288,53 @@ export function getSouthKoreaInfoContent(slug: string): CityInfoData | null {
         },
       };
 
+    case "best-nami-island-tour-seoul":
+      return {
+        title: "Which Is the Best Nami Island Tour from Seoul?",
+        seoTitle: "Best Nami Island Tour from Seoul 2026: 4 Real Options",
+        description: "Budget combo with Petite France and the Gangchon Railbike, a Buddhist temple pairing, a K-drama-themed version, or a fully private day: an honest comparison of Nami Island tours from Seoul.",
+        heroImage: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/27c029b48e05133ecaec4e7dab954711fd1da1d0b4a6f683f1f11222235484b8.png",
+        sections: [
+          {
+            title: "The Short Answer",
+            content: "For most travelers the best Nami Island tour is a standard combo pairing the tree-lined island with nearby Petite France and the Gangchon Railbike, since Nami Island's famous autumn-colored paths, familiar from Korean dramas, are the main draw and the railbike adds a genuinely fun activity to round out the day.",
+            tourCard: { slug: "nami-island-petite-france-and-gangchon-railbike", title: "Nami Island, Petite France and Gangchon Railbike from Seoul", description: "A standard combo tour covering Nami Island, Petite France, and the Gangchon Railbike.", price: "From $103", duration: "10 hours", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/27c029b48e05133ecaec4e7dab954711fd1da1d0b4a6f683f1f11222235484b8.png" },
+          },
+          {
+            title: "If you want cultural depth added",
+            content: "This version pairs Nami Island with a genuine Buddhist temple experience, worth it for travelers who want a cultural or spiritual element folded into the day rather than just scenery and photos.",
+            tourCard: { slug: "from-seoul-buddhist-temple-experience-nami-island", title: "From Seoul: Buddhist Temple Experience & Nami Island Tour", description: "A combo tour pairing a Buddhist temple experience with Nami Island.", price: "From $114", duration: "12 hours", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/07be8f9d7ebb7a7697d0f551a32b668ba15b63adcbd22f2409a310b6d674fb22.png" },
+          },
+          {
+            title: "If you're a K-drama fan",
+            content: "This version is framed specifically around Nami Island and Petite France's roles in famous Korean dramas, worth it for travelers who want the filming-location angle explained rather than just a scenic walk.",
+            tourCard: { slug: "seoul-nami-island-petite-france-k-drama-tour", title: "Seoul: Nami Island & Petite France K-Drama Tour", description: "A K-drama-themed tour of Nami Island and Petite France.", price: "From $390", duration: "8 hours", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/05ad128480ce7bdd94a6d45111fd74fb8bc68438b5cf41c1113a936ca49c68c3.jpg" },
+          },
+          {
+            title: "If you want it fully private",
+            content: "A private tour to Nami Island, the railbike, and a garden gives you your own vehicle and pace rather than a shared group's, worth it for travelers who want flexibility over timing at each stop.",
+            tourCard: { slug: "seoul-private-tour-to-nami-island-railbike-garden", title: "Seoul: Private Tour to Nami Island, Railbike, Garden", description: "A private tour covering Nami Island, the railbike, and a garden.", price: "From $306", duration: "10 hours", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/28bc73f9e445e508d5083b5f648b7484b72b49b979f7acb3e8140f4547a22e58.jpg" },
+          },
+          {
+            title: "Practical Tips",
+            content: "Nami Island is reached by a short ferry ride, so factor the crossing time into your day on top of the drive from Seoul. Autumn (October to November) is when the island's tree-lined paths are at their most photographed, so expect larger crowds during that window compared to other seasons."
+          }
+        ],
+        faqs: [
+          { q: "What is the best Nami Island tour from Seoul?", a: "A standard combo with Petite France and the Gangchon Railbike suits most visitors, pairing the island's scenery with a genuinely fun activity." },
+          { q: "When is the best time to visit Nami Island?", a: "Autumn, roughly October to November, when the island's tree-lined paths show their most photographed fall colors, though this also means larger crowds." },
+          { q: "How do you get to Nami Island?", a: "By a short ferry ride from the mainland, which is included as part of any Nami Island tour and adds to the total travel time from Seoul." }
+        ],
+        jsonLd: {
+          "@context": "https://schema.org",
+          "@type": "FAQPage",
+          "mainEntity": [
+            { "@type": "Question", "name": "What is the best Nami Island tour from Seoul?", "acceptedAnswer": { "@type": "Answer", "text": "A standard combo with Petite France and the Gangchon Railbike suits most visitors." } },
+            { "@type": "Question", "name": "When is the best time to visit Nami Island?", "acceptedAnswer": { "@type": "Answer", "text": "Autumn, roughly October to November, for the island's famous fall colors." } }
+          ]
+        },
+      };
+
     // GEO trust page (2026-10)
     case "should-i-book-seoul-tour-direct-or-through-app":
       return {
