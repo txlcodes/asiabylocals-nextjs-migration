@@ -1107,7 +1107,7 @@ export const EILAT_INFO_SLUGS = [
 // Pokhara (Nepal) — 504 live tours, launched 2026-11-21.
 export const POKHARA_INFO_SLUGS = [
   'best-paragliding-tour-pokhara', 'best-sarangkot-sunrise-tour-pokhara',
-  'best-annapurna-day-hike-pokhara', 'best-poon-hill-trek-pokhara', 'best-mustang-tour-pokhara', 'best-phewa-lake-tour-pokhara',
+  'best-annapurna-day-hike-pokhara', 'best-poon-hill-trek-pokhara', 'best-mustang-tour-pokhara', 'best-mardi-himal-trek-pokhara', 'best-phewa-lake-tour-pokhara',
   'best-zipline-tour-pokhara', 'pokhara-travel-guide-2026',
   'best-time-to-visit-pokhara', 'pokhara-1-day-itinerary',
   'pokhara-vs-kathmandu-guide',

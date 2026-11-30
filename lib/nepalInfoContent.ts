@@ -1226,6 +1226,26 @@ export function getNepalInfoContent(slug: string): CityInfoData | null {
                 ],
             };
 
+        case "best-mardi-himal-trek-pokhara":
+            return {
+                title: "Which Is the Best Mardi Himal Trek from Pokhara?",
+                seoTitle: "Best Mardi Himal Trek from Pokhara 2026",
+                description: "A budget 4-day guided trek, a 3-day base camp version with jeep transfer, a private 4-day trek at 4500m, or an off-the-beaten-path version: an honest comparison of Mardi Himal treks from Pokhara.",
+                heroImage: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/b273225b0582cd12162ff2fdbac7b844732af9843934fd05551b737d6b5c27eb.png",
+                sections: [
+                    { title: "The Short Answer", content: "For most travelers the best Mardi Himal trek is a standard 4-day guided version, since it reaches the base camp's panoramic Annapurna and Machapuchare views at the lowest price among the real options without needing a full week.", tourCard: { slug: "pokhara-mardi-himal-trek-4-day-guided-tour", title: "Pokhara: Mardi Himal Trek 4-Day Guided Tour", description: "A standard 4-day guided Mardi Himal trek from Pokhara.", price: "From $185", duration: "4 days", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/b273225b0582cd12162ff2fdbac7b844732af9843934fd05551b737d6b5c27eb.png" } },
+                    { title: "If you want less walking to start", content: "This version uses a jeep transfer to cut down the approach walk, worth it for travelers who want more time at altitude and less time on the lower trail sections.", tourCard: { slug: "pokhara-3-day-mardi-himal-base-camp-trek-with", title: "Pokhara: 3-Day Mardi Himal Base Camp Trek with Jeep Transfer", description: "A 3-day Mardi Himal base camp trek with a jeep transfer to shorten the approach.", price: "From $195", duration: "3 days", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/b273225b0582cd12162ff2fdbac7b844732af9843934fd05551b737d6b5c27eb.png" } },
+                    { title: "If you want it private at full altitude", content: "This version runs privately and reaches the full base camp at 4,500 meters, worth it for travelers who want their own pace and guide rather than joining a shared group.", tourCard: { slug: "pokhara-4-day-private-mardi-himal-base-camp-trek", title: "Pokhara: 4-Day Private Mardi Himal Base Camp Trek at 4500M", description: "A private 4-day Mardi Himal base camp trek reaching 4,500 meters.", price: "From $234", duration: "4 days", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/b273225b0582cd12162ff2fdbac7b844732af9843934fd05551b737d6b5c27eb.png" } },
+                    { title: "If you want fewer crowds", content: "This version is framed specifically as an off-the-beaten-path route, worth it for travelers who want Mardi Himal's views without the heavier foot traffic that the more established Annapurna Base Camp and Poon Hill trails see.", tourCard: { slug: "from-pokhara-4-day-off-the-beaten-path-mardi", title: "From Pokhara: 4-Day Off-the-Beaten-Path Mardi Himal Trek", description: "A 4-day off-the-beaten-path Mardi Himal trek from Pokhara.", price: "From $398", duration: "4 days", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/b273225b0582cd12162ff2fdbac7b844732af9843934fd05551b737d6b5c27eb.png" } },
+                    { title: "Practical Tips", content: "Mardi Himal sees noticeably fewer trekkers than the Annapurna Base Camp or Poon Hill routes despite similarly dramatic Himalayan views, since it's a newer, less-established trail. The final push to base camp climbs above 4,000 meters, so some altitude awareness matters even though the trek overall is considered moderate rather than extreme." }
+                ],
+                faqs: [
+                    { q: "What is the best Mardi Himal trek from Pokhara?", a: "A standard 4-day guided trek suits most travelers at the lowest price; go for a jeep-transfer version to reduce walking time, or an off-the-beaten-path route for fewer crowds." },
+                    { q: "Is Mardi Himal less crowded than other Annapurna region treks?", a: "Yes, it sees noticeably fewer trekkers than Annapurna Base Camp or Poon Hill despite comparably dramatic Himalayan views." },
+                    { q: "How high does the Mardi Himal trek go?", a: "The final push to base camp climbs above 4,000 meters, so some altitude awareness matters, though the trek is generally considered moderate rather than extreme." },
+                ],
+            };
+
         case "best-phewa-lake-tour-pokhara":
             return {
                 title: "Which Is the Best Phewa Lake Experience in Pokhara?",
