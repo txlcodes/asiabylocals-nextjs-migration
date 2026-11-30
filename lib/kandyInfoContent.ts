@@ -1304,6 +1304,51 @@ export function getKandyInfoContent(slug: string): CityInfoData | null {
         ],
       };
 
+    case "best-food-tour-kandy":
+      return {
+        title: "Which Is the Best Food Tour in Kandy?",
+        seoTitle: "Best Food Tour Kandy 2026: Real Options",
+        description: "A budget tuk-tuk street food safari, a spice trail with transfers, a breakfast and brunch trail, or an all-inclusive private version — which Kandy food tour to pick, with real prices.",
+        heroImage: "https://images.asiabylocals.com/asiabylocals/tours/sl-847720/img0/1600.webp",
+        sections: [
+          {
+            title: "The Short Answer",
+            content: "For most visitors the best pick is the **Kandy Street Food Safari by tuk-tuk** — it covers a genuine sampling of Ceylon flavors at an affordable price with a guide who knows the right stalls.",
+            tourCard: { slug: "kandy-street-food-safari-by-tuk-tuk-flavors-of", title: "Kandy Street Food Safari by Tuk-Tuk – Flavors of the Ceylon", description: "A tuk-tuk street food safari covering Kandy's local flavors.", price: "From $17", duration: "Flexible", image: "https://images.asiabylocals.com/asiabylocals/tours/sl-847720/img0/1600.webp" },
+          },
+          {
+            title: "If you want a spice trail added",
+            content: "This version pairs the food tastings with a spice trail and transfers included, worth it for travelers who want Kandy's spice culture alongside the usual street food stops.",
+            tourCard: { slug: "kandy-food-tour-spice-trail-with-transfers", title: "Kandy Food Tour & Spice Trail with Transfers", description: "A Kandy food tour combined with a spice trail, transfers included.", price: "From $23", duration: "Flexible", image: "https://images.asiabylocals.com/asiabylocals/tours/sl-847720/img0/1600.webp" },
+          },
+          {
+            title: "If breakfast and brunch are the priority",
+            content: "This version focuses specifically on breakfast and brunch dishes across the Kandy hills, worth it for travelers who want a morning-focused food trail rather than an evening tasting crawl.",
+            tourCard: { slug: "kandy-hills-tuk-tuk-breakfast-and-brunch-food", title: "Kandy Hills Tuk-Tuk Breakfast and Brunch Food Trail", description: "A breakfast and brunch food trail through the Kandy hills by tuk-tuk.", price: "From $46", duration: "Flexible", image: "https://images.asiabylocals.com/asiabylocals/tours/sl-847720/img0/1600.webp" },
+          },
+          {
+            title: "If you want it all-inclusive and private",
+            content: "An all-inclusive private version gives your own pace and vehicle rather than a shared group's schedule, worth it for travelers who want more flexibility and a complete package without separate charges.",
+            tourCard: { slug: "kandy-local-food-tour-by-tuk-tuk-all-inclusive", title: "Kandy: Local Food Tour by Tuk-Tuk – All Inclusive", description: "An all-inclusive private local food tour in Kandy by tuk-tuk.", price: "From $77", duration: "Flexible", image: "https://images.asiabylocals.com/asiabylocals/tours/sl-847720/img0/1600.webp" },
+          },
+          { title: "Practical Tips", content: "Come hungry and pace yourself across the stops, since most tours involve multiple small tastings that add up to a full meal. Morning food trails suit travelers who want to start the day with local flavors, while evening versions tend to have a livelier street atmosphere." },
+        ],
+        faqs: [
+          { q: "What is the best food tour in Kandy?", a: "The street food safari by tuk-tuk suits most visitors, covering a genuine sampling of Ceylon flavors at an affordable price." },
+          { q: "Can I do a breakfast-focused food tour in Kandy?", a: "Yes, a dedicated breakfast and brunch food trail runs through the Kandy hills by tuk-tuk." },
+          { q: "Is a private food tour worth it in Kandy?", a: "Yes, if you want more flexibility over pace and timing rather than following a shared group's schedule." },
+        ],
+        jsonLd: {
+          "@context": "https://schema.org",
+          "@type": "FAQPage",
+          "mainEntity": [
+            { "@type": "Question", "name": "What is the best food tour in Kandy?", "acceptedAnswer": { "@type": "Answer", "text": "The street food safari by tuk-tuk suits most visitors." } },
+            { "@type": "Question", "name": "Can I do a breakfast-focused food tour in Kandy?", "acceptedAnswer": { "@type": "Answer", "text": "Yes, a dedicated breakfast and brunch food trail exists." } },
+            { "@type": "Question", "name": "Is a private food tour worth it in Kandy?", "acceptedAnswer": { "@type": "Answer", "text": "Yes, for more flexibility over pace and timing." } },
+          ],
+        },
+      };
+
     case "best-temple-of-the-tooth-tour-kandy":
       return {
         title: "Which Is the Best Temple of the Tooth Tour in Kandy?",
