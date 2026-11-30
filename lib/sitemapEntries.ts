@@ -271,7 +271,7 @@ async function buildAllEntries(): Promise<MetadataRoute.Sitemap> {
     'is-era-acrobatic-show-worth-it-shanghai',
     'is-tai-chi-class-worth-it-shanghai', 'is-giant-panda-tour-worth-it-shanghai',
     'is-jade-buddha-temple-tour-worth-it-shanghai', 'is-cheongsam-photoshoot-worth-it-shanghai',
-    'best-tours-in-shanghai', 'best-water-town-tour-shanghai', 'best-bund-cruise-tour-shanghai', 'best-yu-garden-tour-shanghai', 'best-food-tour-shanghai', 'best-french-concession-tour-shanghai', 'should-i-book-shanghai-tour-direct-or-through-app',
+    'best-tours-in-shanghai', 'best-water-town-tour-shanghai', 'best-bund-cruise-tour-shanghai', 'best-yu-garden-tour-shanghai', 'best-food-tour-shanghai', 'best-french-concession-tour-shanghai', 'best-suzhou-day-trip-tour-shanghai', 'should-i-book-shanghai-tour-direct-or-through-app',
     'how-much-should-a-private-tour-guide-cost-in-shanghai',
     'is-jin-mao-skywalk-worth-it-shanghai', 'is-van-gogh-starry-night-worth-it-shanghai',
     'is-hanfu-photoshoot-worth-it-shanghai', 'is-dragon-beard-candy-worth-it-shanghai',

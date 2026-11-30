@@ -1538,6 +1538,42 @@ export function getShanghaiInfoContent(slug: string): CityInfoData | null {
         ],
       };
 
+    case "best-suzhou-day-trip-tour-shanghai":
+      return {
+        title: "Which Is the Best Suzhou Day Trip from Shanghai?",
+        seoTitle: "Best Suzhou Day Trip from Shanghai 2026",
+        description: "A budget private day trip with bullet train, a glimpse-of-Suzhou group tour, a Hanfu dress-up experience on Pingjiang Road, or a full-day city tour by public transport: an honest comparison of Suzhou day trips from Shanghai.",
+        heroImage: "https://images.asiabylocals.com/asiabylocals/tours/shanghai-to-suzhou-one-day-private-tour-with/img0/1600.webp",
+        sections: [
+          {
+            title: "The Short Answer",
+            content: "For most travelers the best Suzhou day trip is a private tour with bullet train transport, since it covers the classical gardens and canal city at the lowest price among the real options while keeping the group private.",
+            tourCard: { slug: "shanghai-to-suzhou-one-day-private-tour-with", title: "Shanghai to Suzhou One Day Private Tour with Bullet Train", description: "A private day tour from Shanghai to Suzhou with bullet train transport.", price: "From $33", duration: "9 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/shanghai-to-suzhou-one-day-private-tour-with/img0/1600.webp" },
+          },
+          {
+            title: "If you want a shared group tour",
+            content: "This version is a group day tour framed as a general introduction to Suzhou, worth it for travelers who want an affordable overview without booking a private vehicle.",
+            tourCard: { slug: "a-glimpse-of-suzhou-one-day-tour-from-shanghai", title: "A Glimpse of Suzhou: One-Day Tour from Shanghai", description: "A group day tour giving an introduction to Suzhou from Shanghai.", price: "From $117", duration: "8 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/a-glimpse-of-suzhou-one-day-tour-from-shanghai/img0/1600.webp" },
+          },
+          {
+            title: "If you want to dress the part",
+            content: "This version includes a Hanfu traditional dress experience while walking Pingjiang Road, worth it for travelers who want photos in traditional Chinese clothing against Suzhou's canal-side streets.",
+            tourCard: { slug: "shanghai-to-suzhou-hanfu-experience-on-pingjiang", title: "Shanghai to Suzhou: Hanfu Experience on Pingjiang Road", description: "A Suzhou day trip including a Hanfu dress experience on Pingjiang Road.", price: "From $242", duration: "8 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/shanghai-to-suzhou-hanfu-experience-on-pingjiang/img0/1600.webp" },
+          },
+          {
+            title: "If you want to travel like a local",
+            content: "This version covers a full day in Suzhou using public transport rather than a private car or chartered bus, worth it for travelers who want a more authentic, budget-friendly way to move between the city's sights.",
+            tourCard: { slug: "from-shanghai-full-day-suzhou-city-tour-by-public", title: "From Shanghai: Full-day Suzhou City Tour by Public Transport", description: "A full-day Suzhou city tour from Shanghai using public transport.", price: "From $333", duration: "8 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/from-shanghai-full-day-suzhou-city-tour-by-public/img0/1600.webp" },
+          },
+          { title: "Practical Tips", content: "Suzhou is roughly 30 minutes from Shanghai by bullet train, making it one of the easiest classical-China day trips available, and it's famous for its UNESCO-listed classical gardens, among the best-preserved examples of traditional Chinese garden design. Book garden entry tickets in advance during peak season, since some of the most famous ones cap daily visitor numbers." },
+        ],
+        faqs: [
+          { q: "What is the best Suzhou day trip from Shanghai?", a: "A private tour with bullet train transport suits most visitors at the lowest price; a group tour is a more affordable shared option, and a Hanfu experience adds a cultural dress-up element." },
+          { q: "How far is Suzhou from Shanghai?", a: "Roughly 30 minutes by bullet train, making it one of the easiest and most popular day trips from the city." },
+          { q: "What is Suzhou known for?", a: "Its UNESCO-listed classical gardens, among the best-preserved examples of traditional Chinese garden design, along with its canal-lined old streets." },
+        ],
+      };
+
     case "best-french-concession-tour-shanghai":
       return {
         title: "Which Is the Best French Concession Tour in Shanghai?",
