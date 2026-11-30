@@ -2322,6 +2322,7 @@ export const GALLE_INFO_SLUGS = [
   'best-tours-in-galle',
   'should-i-book-galle-tour-direct-or-through-app',
   'how-much-should-a-private-tour-guide-cost-in-galle',
+  'best-turtle-hatchery-tour-galle',
   'is-surf-lesson-worth-it-galle', 'is-cooking-class-worth-it-galle',
   'is-ceylon-gem-workshop-worth-it-galle', 'is-koggala-lake-tour-worth-it-galle',
   'is-kayaking-village-tour-worth-it-galle',

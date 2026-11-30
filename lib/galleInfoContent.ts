@@ -669,6 +669,42 @@ export function getGalleInfoContent(slug: string): CityInfoData | null {
         ],
       };
 
+    case "best-turtle-hatchery-tour-galle":
+      return {
+        title: "Which Is the Best Turtle Hatchery Tour near Galle?",
+        seoTitle: "Best Turtle Hatchery Tour Galle 2026: Honest Comparison",
+        description: "A cheap combined fort-beaches-turtle tour, a dedicated turtle and boat safari version, a river safari option, or a cultural combo with cooking class: an honest comparison of turtle hatchery tours near Galle.",
+        heroImage: "https://images.asiabylocals.com/asiabylocals/tours/sl-1280471/img0/1600.webp",
+        sections: [
+          {
+            title: "The Short Answer",
+            content: "For most travelers the best turtle hatchery tour is a private city tour that bundles Galle Fort, the beaches, and a turtle hatchery visit in one booking, since it covers the area's main sights at a low price rather than paying for a dedicated turtle-only outing.",
+            tourCard: { slug: "galle-private-city-tour-with-fort-beaches-turtle", title: "Galle Private City Tour with Fort, Beaches & Turtle Hatchery", description: "A private city tour combining Galle Fort, the beaches, and a turtle hatchery visit.", price: "From $34", duration: "7 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/sl-1280471/img0/1600.webp" },
+          },
+          {
+            title: "If you want it focused on turtles and a boat safari",
+            content: "This version pairs the turtle hatchery visit with a boat safari, worth it for travelers who want a conservation-focused activity distinct from the area's usual beach and fort sightseeing.",
+            tourCard: { slug: "galle-private-day-tours-with-sea-turtles-visit", title: "Galle Private Day Tours with Sea Turtles Visit & Boat Safari", description: "A private day tour combining a sea turtle hatchery visit with a boat safari.", price: "From $77", duration: "6 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/sl-714407/img0/1600.webp" },
+          },
+          {
+            title: "If you want a river safari added",
+            content: "This version adds a river safari to the turtle hatchery visit, worth it for travelers who want more wildlife and scenery built into the day beyond just the hatchery itself.",
+            tourCard: { slug: "galle-private-day-tour-river-safari-turtle", title: "Galle Private Day Tour - River Safari, Turtle Hatchery", description: "A private day tour combining a river safari with a turtle hatchery visit.", price: "From $94", duration: "10 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/sl-1113378/img0/1600.webp" },
+          },
+          {
+            title: "If you want it with a market and cooking class",
+            content: "This version pairs the turtle farm with a local market tour and a cooking class, worth it for travelers who want a fuller cultural day rather than just the wildlife stop.",
+            tourCard: { slug: "galle-fort-market-cooking-class-and-turtle-farm", title: "Galle Fort, Market, Cooking Class and Turtle Farm Tour", description: "A tour combining Galle Fort, a local market, a cooking class, and a turtle farm.", price: "From $133", duration: "6 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/sl-1450714/img0/1600.webp" },
+          },
+          { title: "Practical Tips", content: "Ask whether the specific hatchery visited is a genuine conservation operation; standards vary between hatcheries along this coast, so a reputable guide matters more than the price." },
+        ],
+        faqs: [
+          { q: "What is the best turtle hatchery tour near Galle?", a: "A bundled city tour with Galle Fort, beaches, and a turtle hatchery visit suits most visitors; go dedicated with a boat or river safari for a more wildlife-focused day." },
+          { q: "Are turtle hatcheries near Galle genuine conservation projects?", a: "Standards vary between hatcheries, so it's worth confirming conservation credentials with your guide before booking." },
+          { q: "Can I combine the turtle hatchery with Galle Fort?", a: "Yes, most tours bundle the two together along with nearby beaches." },
+        ],
+      };
+
     case "is-turtle-hatchery-worth-it-galle":
       return {
         title: "Is the Sea Turtle Hatchery Visit Worth It near Galle?",
