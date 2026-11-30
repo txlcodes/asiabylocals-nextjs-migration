@@ -1101,6 +1101,42 @@ export function getQatarInfoContent(slug: string): CityInfoData | null {
         ] },
       };
 
+    case "best-zekreet-purple-island-tour-doha":
+      return {
+        title: "Which Is the Best Zekreet and Purple Island Tour from Doha?",
+        seoTitle: "Best Zekreet Purple Island Tour Doha 2026",
+        description: "A budget Al Zubarah Fort combo with Al Khor and Purple Island, a North Qatar highlights tour, a West Coast tour with sculptures and a museum, or a full North-West combo: an honest comparison of Zekreet and Purple Island tours from Doha.",
+        heroImage: "https://images.asiabylocals.com/asiabylocals/tours/from-doha-al-zubarah-fort-tour-via-al-khor/img0/1600.webp",
+        sections: [
+          {
+            title: "The Short Answer",
+            content: "For most travelers the best way to see this region is a combo covering Al Zubarah Fort via Al Khor and Purple Island, since it covers Qatar's UNESCO site alongside the mangrove-fringed island at the lowest price among the real options.",
+            tourCard: { slug: "from-doha-al-zubarah-fort-tour-via-al-khor", title: "From Doha: Al Zubarah Fort Tour via Al Khor & Purple Island", description: "A tour combining Al Zubarah Fort, Al Khor, and Purple Island from Doha.", price: "From $50", duration: "Flexible", image: "https://images.asiabylocals.com/asiabylocals/tours/from-doha-al-zubarah-fort-tour-via-al-khor/img0/1600.webp" },
+          },
+          {
+            title: "If you want more North Qatar stops",
+            content: "This version is framed as North Qatar highlights, covering forts, villages, and Purple Island, worth it for travelers who want a broader sweep of the northern coastline in one day.",
+            tourCard: { slug: "north-qatar-highlights-forts-villages-purple-island", title: "North Qatar Highlights: Forts, Villages & Purple Island", description: "A tour covering North Qatar's forts, villages, and Purple Island.", price: "From $59", duration: "Flexible", image: "https://images.asiabylocals.com/asiabylocals/tours/north-qatar-highlights-forts-villages-purple-island/img0/1600.webp" },
+          },
+          {
+            title: "If you want art and a museum stop",
+            content: "This version covers the West Qatar route with Zekreet, sculptures, and a museum, worth it for travelers who want a cultural and art angle alongside the desert landscape.",
+            tourCard: { slug: "doha-west-qatar-tour-with-zekreet-sculptures-museum", title: "Doha: West Qatar Tour with Zekreet, Sculptures & Museum", description: "A West Qatar tour covering Zekreet, sculptures, and a museum.", price: "From $156", duration: "Flexible", image: "https://images.asiabylocals.com/asiabylocals/tours/doha-west-qatar-tour-with-zekreet-sculptures-museum/img0/1600.webp" },
+          },
+          {
+            title: "If you want it all in one day",
+            content: "This version is the ultimate North-West combo, running from Zubarah to Film City, worth it for travelers who want to cover virtually every major stop outside Doha in a single full day.",
+            tourCard: { slug: "ultimate-north-west-combo-tour-from-zubarah-to-film-city", title: "Ultimate North-West Combo Tour: From Zubarah to Film City", description: "A full-day combo tour covering the North and West Qatar routes from Zubarah to Film City.", price: "From $390", duration: "Full day", image: "https://images.asiabylocals.com/asiabylocals/tours/ultimate-north-west-combo-tour-from-zubarah-to-film-city/img0/1600.webp" },
+          },
+          { title: "Practical Tips", content: "Purple Island is only reachable at low tide, so tours time the crossing around the tide schedule rather than a fixed clock time, which is worth knowing if you have a tight schedule elsewhere that day. Zekreet's limestone rock formations and the Richard Serra art installation sit scattered across open desert, so a guided tour genuinely helps you find the most striking spots rather than missing them on your own." },
+        ],
+        faqs: [
+          { q: "What is the best Zekreet and Purple Island tour from Doha?", a: "A combo covering Al Zubarah Fort, Al Khor, and Purple Island suits most visitors at the lowest price; go for the North Qatar highlights for more stops, or the full North-West combo to cover everything in one day." },
+          { q: "When can you visit Purple Island?", a: "Only at low tide, since the island is reachable by a tidal causeway, so tours time the crossing around the tide schedule rather than a fixed clock time." },
+          { q: "What is at Zekreet besides the rock formations?", a: "A rotating large-scale outdoor art installation, including works by Richard Serra, as part of Qatar Museums' public art program." },
+        ],
+      };
+
     case "best-souq-waqif-tour-doha":
       return {
         title: "Which Is the Best Souq Waqif Tour in Doha?",
