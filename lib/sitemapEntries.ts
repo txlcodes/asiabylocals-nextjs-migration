@@ -2361,7 +2361,7 @@ async function buildAllEntries(): Promise<MetadataRoute.Sitemap> {
     'getting-to-ella',
     'best-time-to-visit-ella',
     'ella-2-day-itinerary',
-    'yala-vs-udawalawe-from-ella', 'best-udawalawe-safari-tour-ella', 'best-diyaluma-falls-tour-ella',
+    'yala-vs-udawalawe-from-ella', 'best-udawalawe-safari-tour-ella', 'best-diyaluma-falls-tour-ella', 'best-horton-plains-tour-ella',
     'liptons-seat-and-ella-tea-country',
     'ella-waterfalls-and-day-tours',
     'leaving-ella-onward-transfers', 'best-tours-in-ella', 'should-i-book-ella-tour-direct-or-through-app',

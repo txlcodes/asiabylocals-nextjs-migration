@@ -661,6 +661,42 @@ export function getEllaInfoContent(slug: string): CityInfoData | null {
         },
       };
 
+    case "best-horton-plains-tour-ella":
+      return {
+        title: "Which Is the Best Horton Plains Tour from Ella?",
+        seoTitle: "Best Horton Plains Tour from Ella 2026",
+        description: "A budget version with Nuwara Eliya, a private tour with the scenic train to Ohiya, World's End included, or a fuller 2-day version: an honest comparison of Horton Plains tours from Ella.",
+        heroImage: "https://images.asiabylocals.com/asiabylocals/tours/sl-1153776/img0/1600.webp",
+        sections: [
+          {
+            title: "The Short Answer",
+            content: "For most travelers the best pick is the **budget version pairing Horton Plains with Nuwara Eliya**, since it's the cheapest way to see the plateau's cloud forest and grasslands alongside Sri Lanka's tea-country hill station.",
+            tourCard: { slug: "visit-horton-plains-and-nuwara-eliya-from-ella", title: "Visit Horton plains and Nuwara Eliya from Ella", description: "A budget tour of Horton Plains and Nuwara Eliya from Ella.", price: "From $68", duration: "Full day", image: "https://images.asiabylocals.com/asiabylocals/tours/sl-1153776/img0/1600.webp" },
+          },
+          {
+            title: "If you want the scenic train included",
+            content: "This version adds a scenic train ride alongside the Horton Plains visit, worth it for travelers who want the famous hill-country railway built into the same day.",
+            tourCard: { slug: "visit-horton-plains-scenic-train-ride-from-ella", title: "Visit Horton Plains & scenic Train ride from Ella", description: "A Horton Plains tour from Ella including a scenic train ride.", price: "From $220", duration: "Full day", image: "https://images.asiabylocals.com/asiabylocals/tours/sl-1153776/img0/1600.webp" },
+          },
+          {
+            title: "If you want World's End specifically",
+            content: "This version is framed specifically around World's End, Horton Plains' dramatic cliff-edge viewpoint, with the train to Ohiya, worth it for travelers who want that single iconic sight as the day's focus.",
+            tourCard: { slug: "horton-plains-and-worlds-end-from-ella-with-the-train-to-ohiya", title: "Horton Plains and World's End from Ella with the Train to Ohiya", description: "A Horton Plains and World's End tour from Ella with the train to Ohiya.", price: "From $260", duration: "Full day", image: "https://images.asiabylocals.com/asiabylocals/tours/sl-1153776/img0/1600.webp" },
+          },
+          {
+            title: "If you want it private",
+            content: "A private tour with the scenic train to Ohiya gives your own pace and vehicle rather than a shared group's schedule, worth it for travelers who want more flexibility on timing.",
+            tourCard: { slug: "private-horton-plains-tour-from-ella-with-the-scenic-train-to-ohiya", title: "Private Horton Plains Tour from Ella with the Scenic Train to Ohiya", description: "A private Horton Plains tour from Ella with the scenic train to Ohiya.", price: "From $286", duration: "Full day", image: "https://images.asiabylocals.com/asiabylocals/tours/sl-1153776/img0/1600.webp" },
+          },
+          { title: "Practical Tips", content: "Horton Plains is best visited early morning before clouds roll in and obscure the World's End viewpoint, so an early departure from Ella matters more than which specific tour you book. Bring warm layers — the plateau sits at high elevation and is noticeably colder than Ella itself." },
+        ],
+        faqs: [
+          { q: "What is the best Horton Plains tour from Ella?", a: "The budget version pairing Horton Plains with Nuwara Eliya suits most visitors; go private or add the scenic train for a fuller experience." },
+          { q: "What is World's End at Horton Plains?", a: "A dramatic cliff-edge viewpoint with a sheer drop, best seen early morning before clouds roll in." },
+          { q: "How cold is Horton Plains compared to Ella?", a: "Noticeably colder due to its high elevation, so bring warm layers regardless of which tour you pick." },
+        ],
+      };
+
     case "best-diyaluma-falls-tour-ella":
       return {
         title: "Which Is the Best Diyaluma Falls Tour from Ella?",
