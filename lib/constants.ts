@@ -3212,7 +3212,7 @@ export const HOI_AN_INFO_SLUGS = [
   'hoi-an-tailoring-guide',
   'my-son-sanctuary-guide',
   'best-my-son-sanctuary-tour-hoi-an',
-  'best-lantern-boat-tour-hoi-an',
+  'best-lantern-boat-tour-hoi-an', 'best-ancient-town-walking-tour-hoi-an',
   'best-basket-boat-tour-hoi-an',
   'best-cooking-class-hoi-an',
   'best-time-to-visit-hoi-an',

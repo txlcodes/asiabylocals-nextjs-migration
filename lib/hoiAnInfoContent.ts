@@ -961,6 +961,42 @@ export function getHoiAnInfoContent(slug: string): CityInfoData | null {
         ],
       };
 
+    case "best-ancient-town-walking-tour-hoi-an":
+      return {
+        title: "Which Is the Best Ancient Town Walking Tour in Hoi An?",
+        seoTitle: "Best Ancient Town Walking Tour Hoi An 2026",
+        description: "A budget walk with a local guide, a half-day version, a walk-through-time history tour, or a street food lunch tour: an honest comparison of Hoi An Ancient Town walking tours.",
+        heroImage: "https://images.asiabylocals.com/asiabylocals/tours/hoi-an-ancient-town-unique-walking-tour-with-a-local-by-local-operator/img0/1600.webp",
+        sections: [
+          {
+            title: "The Short Answer",
+            content: "For most travelers the best Ancient Town walking tour is a short guided walk with a local, since it covers the UNESCO-listed old town's lanes and historic shopfronts at the lowest price while a guide explains what you're actually looking at.",
+            tourCard: { slug: "hoi-an-ancient-town-unique-walking-tour-with-a-local-by-local-operator", title: "Hoi An Ancient Town: Unique Walking Tour with a Local", description: "A guided walking tour of Hoi An's Ancient Town with a local guide.", price: "From $16", duration: "2.5 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/hoi-an-ancient-town-unique-walking-tour-with-a-local-by-local-operator/img0/1600.webp" },
+          },
+          {
+            title: "If you want a fuller half day",
+            content: "This version extends the walk into a half-day tour, worth it for travelers who want more time covering the old town's temples, assembly halls, and markets rather than a quick morning stroll.",
+            tourCard: { slug: "hoi-an-ancient-town-half-day-tour-by-local-operator", title: "Hoi An Ancient Town Half-Day Tour", description: "A half-day walking tour of Hoi An's Ancient Town.", price: "From $34", duration: "9 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/hoi-an-ancient-town-half-day-tour-by-local-operator/img0/1600.webp" },
+          },
+          {
+            title: "If history is the focus",
+            content: "This version is framed specifically as a walk through time with a local guide, worth it for travelers who want real depth on the old town's trading-port history rather than a general sightseeing walk.",
+            tourCard: { slug: "hoi-an-ancient-town-walk-through-time-with-local-guide-by-local-operator", title: "Hoi An Ancient Town: Walk Through Time with Local Guide", description: "A history-focused walking tour of Hoi An's Ancient Town.", price: "From $36", duration: "2.5 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/hoi-an-ancient-town-walk-through-time-with-local-guide-by-local-operator/img0/1600.webp" },
+          },
+          {
+            title: "If you want food included",
+            content: "This version pairs the Ancient Town walk with a street food lunch, worth it for travelers who want to eat their way through the old town rather than just sightsee.",
+            tourCard: { slug: "hoi-an-ancient-town-street-food-lunch-tour", title: "Hoi An Ancient Town Street Food Lunch Tour", description: "A walking tour of Hoi An's Ancient Town including a street food lunch.", price: "From $59", duration: "4 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/hoi-an-ancient-town-street-food-lunch-tour/img0/1600.webp" },
+          },
+          { title: "Practical Tips", content: "The Ancient Town is a UNESCO World Heritage Site and some of its historic buildings, like the Japanese Covered Bridge and assembly halls, charge a small entry fee covered by a single old-town ticket, so confirm whether yours is included. Go in the morning for a calmer walk, and come back after dark separately for the lantern-lit atmosphere, since the daytime and nighttime old town feel like genuinely different places." },
+        ],
+        faqs: [
+          { q: "What is the best Ancient Town walking tour in Hoi An?", a: "A short guided walk with a local suits most visitors at the lowest price; go half-day for more depth, or add a street food lunch to combine sightseeing with eating." },
+          { q: "Is there an entry fee for Hoi An's Ancient Town?", a: "A single old-town ticket covers entry to select historic buildings like the Japanese Covered Bridge and assembly halls, so confirm whether your tour includes it." },
+          { q: "Is Hoi An's Ancient Town different at night?", a: "Yes, the lantern-lit evening atmosphere feels genuinely different from the daytime old town, so many travelers do both a daytime walk and a separate evening visit." },
+        ],
+      };
+
     case "is-lantern-boat-ride-worth-it-hoi-an":
       return {
         title: "Is the Hoai River Lantern Boat Ride Worth It in Hoi An?",
