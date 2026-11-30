@@ -1236,6 +1236,42 @@ export function getAgraJaipurInfoContent(slug: string): CityInfoData | null {
 
     // Tour-selling page (2026-11-10) — each section sells one specific
     // real tour, not a generic FAQ. Pattern from lib/agraBestInfoContent.ts.
+    case "best-food-tour-jaipur":
+      return {
+        title: "Which Is the Best Food Tour in Jaipur?",
+        seoTitle: "Best Food Tour Jaipur 2026: Real Options",
+        description: "A budget heritage walk with tastings, a spice market version, a luxury tuk-tuk option, or a night food and art walk — which Jaipur food tour to pick, with real prices.",
+        heroImage: "https://images.asiabylocals.com/asiabylocals/tours/jaipur-heritage-walk-street-food-tasting-tour/img0/1600.webp",
+        sections: [
+          {
+            title: "The Short Answer",
+            content: "For most visitors the best pick is the **heritage walk and street food tasting tour** — it's an affordable way to combine Jaipur's Pink City history with its street food in a single outing.",
+            tourCard: { slug: "jaipur-heritage-walk-street-food-tasting-tour", title: "Jaipur: Heritage Walk & Street Food Tasting Tour", description: "A heritage walk and street food tasting tour in Jaipur.", price: "From $15", duration: "Flexible", image: "https://images.asiabylocals.com/asiabylocals/tours/jaipur-heritage-walk-street-food-tasting-tour/img0/1600.webp" },
+          },
+          {
+            title: "If you want the spice market included",
+            content: "This version pairs the street food walk with a visit to a spice market, worth it for travelers who want to see where Jaipur's flavors come from alongside tasting them.",
+            tourCard: { slug: "jaipur-spice-market-and-street-food-walking-tour", title: "Jaipur: Spice Market and Street Food Walking Tour", description: "A spice market and street food walking tour in Jaipur.", price: "From $21", duration: "Flexible", image: "https://images.asiabylocals.com/asiabylocals/tours/jaipur-heritage-walk-street-food-tasting-tour/img0/1600.webp" },
+          },
+          {
+            title: "If you want it at night with art and hidden lanes",
+            content: "This version runs after dark and adds street art and hidden lanes to the food walk, worth it for travelers who want a more atmospheric evening version beyond daytime sightseeing.",
+            tourCard: { slug: "jaipur-by-night-food-walk-art-hidden-lanes", title: "Jaipur by Night: Food Walk, Art & Hidden Lanes", description: "A night food walk through Jaipur's art and hidden lanes.", price: "From $12", duration: "Flexible", image: "https://images.asiabylocals.com/asiabylocals/tours/jaipur-heritage-walk-street-food-tasting-tour/img0/1600.webp" },
+          },
+          {
+            title: "If you want a more luxurious tuk-tuk version",
+            content: "This version pairs the food tastings with a luxury tuk-tuk ride and photo stops, worth it for travelers who want a more comfortable, photogenic experience with pickup included.",
+            tourCard: { slug: "jaipur-luxury-tuk-tuk-food-photo-tour-with-pickup", title: "Jaipur: Luxury Tuk-Tuk Food & Photo Tour with Pickup", description: "A luxury tuk-tuk food and photo tour in Jaipur with pickup.", price: "From $16", duration: "Flexible", image: "https://images.asiabylocals.com/asiabylocals/tours/jaipur-heritage-walk-street-food-tasting-tour/img0/1600.webp" },
+          },
+          { title: "Practical Tips", content: "Come hungry and pace yourself across the stops, since most food tours involve multiple small tastings that add up to a full meal. Evening and night tours tend to have a livelier bazaar atmosphere than daytime ones, since many stalls are busiest after sunset." },
+        ],
+        faqs: [
+          { q: "What is the best food tour in Jaipur?", a: "A heritage walk and street food tasting tour suits most visitors, combining Pink City history with local street food." },
+          { q: "Should I book a day or night food tour in Jaipur?", a: "Night tours tend to have a livelier bazaar atmosphere, since many of Jaipur's street food stalls are busiest after sunset." },
+          { q: "Can I combine a food tour with a spice market visit in Jaipur?", a: "Yes, some versions pair the food walk with a dedicated spice market stop." },
+        ],
+      };
+
     case "best-amber-fort-tour-jaipur":
       return {
         title: "Which Is the Best Amber Fort Tour in Jaipur?",
