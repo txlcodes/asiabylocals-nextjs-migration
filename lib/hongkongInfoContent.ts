@@ -1437,6 +1437,42 @@ export function getHongKongInfoContent(slug: string): CityInfoData | null {
         ],
       };
 
+    case "best-lantau-big-buddha-tour-hong-kong":
+      return {
+        title: "Which Is the Best Lantau Island and Big Buddha Tour in Hong Kong?",
+        seoTitle: "Best Lantau Big Buddha Tour Hong Kong 2026",
+        description: "A budget Ngong Ping 360 cable car fast-lane ticket, a cable car and fish village combo, an in-depth Tai O version, or a VIP priority cable car tour: an honest comparison of Lantau Island and Big Buddha tours.",
+        heroImage: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/207dd90465dd6b901d24827a7b867448fc42101b69682ca46ced4a8e0c673833.jpg",
+        sections: [
+          {
+            title: "The Short Answer",
+            content: "For most travelers the best way to see Lantau and the Big Buddha is a fast-lane Ngong Ping 360 cable car ticket with hotel pickup, since it covers the scenic cable car ride up the mountain and the giant bronze Buddha statue at an affordable price without a long queue.",
+            tourCard: { slug: "ngong-ping-360-cable-car-fast-lane-ticket-with", title: "Ngong Ping 360 Cable Car Fast Lane Ticket with Hotel Pick Up", description: "A fast-lane Ngong Ping 360 cable car ticket with hotel pickup.", price: "From $68", duration: "3 hours", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/207dd90465dd6b901d24827a7b867448fc42101b69682ca46ced4a8e0c673833.jpg" },
+          },
+          {
+            title: "If you want a fishing village added",
+            content: "This version pairs the cable car and Big Buddha with a visit to a traditional fish village, worth it for travelers who want more local culture alongside the main sights.",
+            tourCard: { slug: "hong-kong-6-hours-cable-car-big-buddha-fish", title: "Hong Kong: 6 Hours Cable Car, Big Buddha & Fish Village Tour", description: "A tour combining the cable car, Big Buddha, and a fish village.", price: "From $92", duration: "6 hours", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/be6ad4af1f9ce26a835f5a9091f2c53bed0a094f73d6c5098717644155bba575.jpg" },
+          },
+          {
+            title: "If you want a more in-depth visit with Tai O",
+            content: "This version goes deeper into Lantau with Tai O fishing village included, worth it for travelers who want to see the stilt houses and local life beyond the Buddha and cable car.",
+            tourCard: { slug: "hk-in-depth-visit-of-lantau-big-buddha-tai", title: "HK: In Depth Visit of Lantau, Big Buddha, Tai O and Beyond", description: "An in-depth tour of Lantau, Big Buddha, and Tai O.", price: "From $108", duration: "6 hours", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/a68e57787a5709be24717b625fd80d89c2ac2e2eed5c35b1c5ed5da390711e2d.jpg" },
+          },
+          {
+            title: "If you want VIP priority access",
+            content: "This version includes VIP priority cable car access alongside Big Buddha and Tai O, worth it for travelers who want to skip the longest queues and move through the day more efficiently.",
+            tourCard: { slug: "hong-kong-lantau-vip-priority-cable-car-big", title: "Hong Kong: Lantau VIP Priority Cable Car, Big Buddha & Tai O", description: "A VIP priority cable car tour of Lantau, Big Buddha, and Tai O.", price: "From $131", duration: "7 hours", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/1b06e15f219028b4aa5249305d094571ec9394403bf321771f4700b13020c336.jpg" },
+          },
+          { title: "Practical Tips", content: "The cable car can close in high winds or bad weather, so build in flexibility if your schedule is tight; a bus alternative up the mountain usually still runs. Climbing the steps to the Buddha's base involves real stairs, so wear comfortable shoes." },
+        ],
+        faqs: [
+          { q: "What is the best Lantau and Big Buddha tour in Hong Kong?", a: "A fast-lane cable car ticket suits most visitors; add Tai O or a fish village for more local culture, or go VIP for priority access." },
+          { q: "Can the Ngong Ping cable car close due to weather?", a: "Yes, in high winds or bad weather it can close, though a bus alternative usually still runs up the mountain." },
+          { q: "What is Tai O known for?", a: "Its stilt houses and traditional fishing village life, a popular add-on to Big Buddha and Lantau tours." },
+        ],
+      };
+
     case "is-lantau-island-big-buddha-tour-worth-it-hong-kong":
       return {
         title: "Is the Lantau Island Big Buddha Tour Worth It?",

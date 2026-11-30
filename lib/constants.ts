@@ -1384,7 +1384,7 @@ export const HONG_KONG_INFO_SLUGS = [
   'hong-kong-cantonese-opera-guide', 'hong-kong-7-day-itinerary', 'hong-kong-budget-travel-guide',
   'hong-kong-luxury-travel-guide', 'hong-kong-rainy-day-activities', 'ocean-park-vs-disneyland-hong-kong',
   // GEO listicle page (2026-10)
-  'best-tours-in-hong-kong', 'best-victoria-peak-tour-hong-kong',
+  'best-tours-in-hong-kong', 'best-victoria-peak-tour-hong-kong', 'best-lantau-big-buddha-tour-hong-kong',
   'should-i-book-hong-kong-tour-direct-or-through-app',
   // GEO single-topic page (2026-10/31)
   'how-much-should-a-private-tour-guide-cost-in-hong-kong',
