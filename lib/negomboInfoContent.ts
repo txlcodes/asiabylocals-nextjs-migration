@@ -341,6 +341,42 @@ export function getNegomboInfoContent(slug: string): CityInfoData | null {
         },
       };
 
+    case "best-lagoon-boat-tour-negombo":
+      return {
+        title: "Which Is the Best Lagoon Boat Tour in Negombo?",
+        seoTitle: "Best Lagoon Boat Tour Negombo 2026: Honest Comparison",
+        description: "A cheap kayaking-or-motor-boat option, a city-plus-lagoon combo, a mangrove sightseeing boat, or a sunset safari with fishermen: an honest comparison of Negombo lagoon boat tours.",
+        heroImage: "https://images.asiabylocals.com/asiabylocals/tours/sl-1075382/img0/1600.webp",
+        sections: [
+          {
+            title: "The Short Answer",
+            content: "For most travelers the best lagoon boat tour is the simple kayaking-or-motor-boat option, since it gets you onto the water at a low price without bundling in extras you may not need, and still covers the lagoon's core mangrove and fishing-boat scenery.",
+            tourCard: { slug: "negombo-lagoon-kayaking-or-motor-boat-tour", title: "Negombo Lagoon: Kayaking or Motor Boat Tour", description: "A simple kayaking or motor boat tour of the Negombo lagoon.", price: "From $38", duration: "2 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/sl-1075382/img0/1600.webp" },
+          },
+          {
+            title: "Cheapest: City Tour with Lagoon Boat and Airport Transfer",
+            content: "This version bundles a city tour and lagoon boat ride with an airport transfer, worth it if you're arriving or departing and want to fit in some sightseeing along the way at the lowest overall cost.",
+            tourCard: { slug: "negombo-city-tour-lagoon-boat-airport-transfer", title: "Negombo: City Tour, Lagoon Boat & Airport Transfer", description: "A city tour and lagoon boat ride combined with an airport transfer.", price: "From $26", duration: "8 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/sl-1398959/img0/1600.webp" },
+          },
+          {
+            title: "If you want the mangroves included",
+            content: "This version focuses specifically on the lagoon's mangrove sections, worth it for travelers more interested in the ecosystem and birdlife than just a general boat ride.",
+            tourCard: { slug: "negombo-lagoon-and-mangrove-sightseeing-boat", title: "Negombo Lagoon and Mangrove Sightseeing Boat Safari", description: "A sightseeing boat safari through the Negombo lagoon's mangrove sections.", price: "From $51", duration: "2 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/sl-1317666/img0/1600.webp" },
+          },
+          {
+            title: "If you want it at sunset with local fishermen",
+            content: "This version times the boat ride for sunset and joins genuine local fishermen, worth it for the lighting and a more authentic look at the lagoon's traditional fishing culture.",
+            tourCard: { slug: "negombo-sunset-lagoon-safari-with-fishermen", title: "Negombo: Sunset Lagoon Safari with Fishermen & Wildlife", description: "A sunset lagoon safari joining local fishermen and spotting wildlife.", price: "From $97", duration: "2 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/sl-974576/img0/1600.webp" },
+          },
+          { title: "Practical Tips", content: "Morning and sunset slots tend to have calmer water and more active birdlife than midday; if photos of the fishing boats and mangroves matter to you, book one of those two windows rather than a midday departure." },
+        ],
+        faqs: [
+          { q: "What is the best lagoon boat tour in Negombo?", a: "A simple kayaking-or-motor-boat tour suits most visitors; add a sunset timing or mangrove focus depending on what you want to see." },
+          { q: "Is the Negombo lagoon worth visiting?", a: "Yes, it's known for mangroves, traditional fishing boats, and birdlife, and most tours run just 2-3 hours." },
+          { q: "Can I combine the lagoon tour with an airport transfer?", a: "Yes, some versions bundle a city tour and lagoon boat ride with pickup or drop-off at the airport." },
+        ],
+      };
+
     case "is-scuba-diving-worth-it-negombo":
       return {
         title: "Is Scuba Diving Worth It in Negombo?",
