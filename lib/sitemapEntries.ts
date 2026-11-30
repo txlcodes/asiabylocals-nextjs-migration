@@ -1593,6 +1593,7 @@ async function buildAllEntries(): Promise<MetadataRoute.Sitemap> {
     'is-filipino-cooking-class-worth-it-boracay', 'is-scuba-diving-intro-worth-it-boracay',
     'is-luna-spa-worth-it-boracay',
     'is-redwhale-party-yacht-sunset-cruise-worth-it-boracay', 'is-discovery-land-tour-worth-it-boracay',
+    'best-island-hopping-tour-boracay',
   ].map(slug => ({
     url: `${BASE_URL}/philippines/boracay/${slug}`,
     lastModified: new Date(),

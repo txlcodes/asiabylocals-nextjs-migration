@@ -23,6 +23,26 @@ export function getBoracayInfoContent(slug: string): CityInfoData | null {
                 ],
             };
 
+        case "best-island-hopping-tour-boracay":
+            return {
+                title: "Which Is the Best Island Hopping Tour in Boracay?",
+                seoTitle: "Best Island Hopping Tour Boracay 2026: 4 Real Options",
+                description: "A standard snorkeling tour with Crystal Cove, a budget version with optional buffet, a Red Wave water activities trip, or a cliff jumping version: an honest comparison of Boracay island hopping tours.",
+                heroImage: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/e11e4e4b52e795933f19fb0f7a9c84d068e7630a00ef1af66aa5835fc1ead803.jpg",
+                sections: [
+                    { title: "The Short Answer", content: "For most travelers the best island hopping tour is the standard version with snorkeling and a stop at Crystal Cove, since it covers the classic hopping-between-islets format with a genuinely worthwhile cave and lagoon stop at Crystal Cove.", tourCard: { slug: "boracay-island-hopping-with-snorkeling-and", title: "Boracay: Island Hopping with Snorkeling and Crystal Cove", description: "A standard island hopping tour with snorkeling and a Crystal Cove stop.", price: "From $36", duration: "5 hours", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/e11e4e4b52e795933f19fb0f7a9c84d068e7630a00ef1af66aa5835fc1ead803.jpg" } },
+                    { title: "Cheapest: with Optional Buffet Lunch", content: "A lower-priced version at a similar format, with an optional buffet lunch add-on, worth it for budget-conscious travelers who still want the core hopping-and-snorkeling experience.", tourCard: { slug: "boracay-island-hopping-snorkeling-optional-buffet", title: "Boracay: Island Hopping, Snorkeling & Optional Buffet Lunch", description: "A budget island hopping tour with an optional buffet lunch.", price: "From $25", duration: "5 hours", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/7de6776eae0ee2f25795cae84da9d52547a4bdc7c3e30f7e259aca10285f5f85.png" } },
+                    { title: "If you want more water activities added", content: "This version adds extra water activities to the standard hopping format, worth it for travelers who want more than just snorkeling built into the day.", tourCard: { slug: "boracay-red-wave-island-hopping-tour-with-water", title: "Boracay Red Wave Island Hopping Tour with Water Activities", description: "An island hopping tour with additional water activities included.", price: "From $54", duration: "5 hours", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/64d131769fa67eed864b0d014d1e2cb8a60d9247ec89afa37f52df06c37da66b.jpg" } },
+                    { title: "If you want cliff jumping added", content: "This version adds cliff jumping to the island hopping format, worth it for travelers who want a genuine adrenaline activity alongside the usual snorkeling and island stops.", tourCard: { slug: "haqqy-life-island-hopping-w-cliff-jumping-boracay", title: "Haqqy Life Island Hopping w/ Cliff Jumping", description: "An island hopping tour in Boracay with cliff jumping included.", price: "From $54", duration: "4 hours", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/c8c7575a6d88e2076d9d84a7187d4d864520e000706c0d74526efb9f5379e57e.jpg" } },
+                    { title: "Practical Tips", content: "Bring reef-safe sunscreen and your own snorkel mask if you have one, since rental gear quality on shared boats varies. If cliff jumping is the real draw for you, confirm the specific jump height and whether it's optional, since comfort levels vary widely among travelers." },
+                ],
+                faqs: [
+                    { q: "What is the best island hopping tour in Boracay?", a: "A standard tour with snorkeling and a Crystal Cove stop suits most visitors; add cliff jumping or extra water activities for more adventure." },
+                    { q: "Is Crystal Cove worth stopping at?", a: "Yes, it's a genuinely worthwhile cave and lagoon stop included on several standard island hopping tours." },
+                    { q: "Is cliff jumping included in all Boracay island hopping tours?", a: "No, only specific versions include it; check the listing if cliff jumping is a priority for you." },
+                ],
+            };
+
         case "is-whale-shark-watching-worth-it-boracay":
             return {
                 title: "Is Whale Shark Watching Worth It in Boracay?",
