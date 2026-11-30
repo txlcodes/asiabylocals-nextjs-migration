@@ -827,6 +827,42 @@ export function getShanghaiInfoContent(slug: string): CityInfoData | null {
         ]
       };
 
+    case "best-bund-cruise-tour-shanghai":
+      return {
+        title: "Which Is the Best Bund and Huangpu River Cruise Tour in Shanghai?",
+        seoTitle: "Best Bund Cruise Tour Shanghai 2026: Honest Comparison",
+        description: "A cheap night cruise with Bund views, a VIP guided version, a Bund walk combined with the cruise, or a full day with the Oriental Pearl Tower: an honest comparison of Shanghai Bund and Huangpu River cruise tours.",
+        heroImage: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/cd680c4b7cb6801e5078e4c72fcf9b428cd2110c0e198f61ec9ee32498b0635e.png",
+        sections: [
+          {
+            title: "The Short Answer",
+            content: "For most travelers the best way to see the Bund is a standard night cruise on the Huangpu River, since it puts both the Bund's colonial-era skyline and Pudong's futuristic towers on display at once, lit up after dark, at a low price without extra add-ons.",
+            tourCard: { slug: "shanghainight-cruise-with-iconic-bund-views", title: "Shanghai: Night Cruise with Iconic Bund Views", description: "A standard night cruise on the Huangpu River with Bund views.", price: "From $38", duration: "45 minutes", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/cd680c4b7cb6801e5078e4c72fcf9b428cd2110c0e198f61ec9ee32498b0635e.png" },
+          },
+          {
+            title: "If you want a VIP guided cruise",
+            content: "This version adds a guide to the same Huangpu night cruise, worth it for travelers who want context on the Bund's historic buildings rather than just the view.",
+            tourCard: { slug: "shanghaivip-huangpu-night-cruise-with-guide-bund", title: "Shanghai: VIP Huangpu Night Cruise with Guide & Bund Views", description: "A VIP night cruise with a guide and Bund views.", price: "From $41", duration: "45 minutes", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/502dc968a5a5e9e47188ca8d4a417a78ead553fb237e81f6190b3e05b227d2a0.png" },
+          },
+          {
+            title: "If you want a walking tour added",
+            content: "This version pairs a Bund walking tour with the river cruise, worth it for travelers who want to see the historic buildings up close on foot before or after the boat ride.",
+            tourCard: { slug: "shanghai-night-lights-bund-walk-huangpu-river", title: "Shanghai Night Lights: Bund Walk & Huangpu River Cruise", description: "A Bund walking tour combined with a Huangpu River cruise.", price: "From $307", duration: "3 hours", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/c7231c8a9acb27f7922f46b90096e6ab533ec82702ccbf5a8548be9a116a7927.jpg" },
+          },
+          {
+            title: "If you want a fuller day with the Oriental Pearl Tower",
+            content: "This version adds the Oriental Pearl Tower observation deck to the Bund and cruise, worth it for travelers who want an elevated Pudong skyline view alongside the river-level Bund experience.",
+            tourCard: { slug: "shanghai-oriental-pearl-huangpu-cruise-bund-day", title: "Shanghai: Oriental Pearl, Huangpu Cruise & Bund Day Tour", description: "A day tour combining the Oriental Pearl Tower, a Huangpu cruise, and the Bund.", price: "From $535", duration: "8 hours", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/2a6c35ffef1681762623e45a881e30ddfa5701e6b3c5d25347085dd2085a45d3.jpg" },
+          },
+          { title: "Practical Tips", content: "Night cruises are the most popular timing since the Bund's colonial buildings and Pudong's skyscrapers are both lit up, but the river and bank walkways get crowded on weekends, so arrive early for a good spot. The cruise itself is short, usually 45 minutes to an hour, so most people treat it as one stop in a longer evening rather than the whole night's plan." },
+        ],
+        faqs: [
+          { q: "What is the best Bund cruise tour in Shanghai?", a: "A standard night cruise suits most visitors; add a guide or a walking tour for more context, or go full-day with the Oriental Pearl Tower for an elevated view too." },
+          { q: "Is the Bund better at night or during the day?", a: "Night is more popular since both the Bund's historic buildings and Pudong's modern towers are lit up, though daytime offers clearer photos without the glare of lights." },
+          { q: "How long does a Huangpu River cruise last?", a: "Most run 45 minutes to an hour, short enough to pair with dinner or another evening activity." },
+        ],
+      };
+
     case "best-water-town-tour-shanghai":
       return {
         title: "Which Water Town Is Best to Visit from Shanghai?",
