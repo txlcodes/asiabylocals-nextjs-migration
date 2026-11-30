@@ -1001,6 +1001,42 @@ export function getBeijingInfoContent(slug: string): CityInfoData | null {
         ],
       };
 
+    case "best-798-art-district-tour-beijing":
+      return {
+        title: "Which Is the Best 798 Art District Tour in Beijing?",
+        seoTitle: "Best 798 Art District Tour Beijing 2026",
+        description: "A night tour from Bauhaus to contemporary art, a half-day combo with Panjiayuan Market, a Great Wall private tour, or a Forbidden City day tour: an honest comparison of 798 Art District tours.",
+        heroImage: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/3ef5fa5e274b4e61a85a3125bedb1bc8626ab85434b6a102af61c2cc30dc75c6.png",
+        sections: [
+          {
+            title: "The Short Answer",
+            content: "For most travelers the best 798 Art District tour is a night tour tracing the district's evolution from Bauhaus-era factory architecture to contemporary art galleries, since it covers the area's unique history and current creative scene in a focused evening outing.",
+            tourCard: { slug: "beijing-798-art-district-night-tour-bauhaus-to-art", title: "Beijing: 798 Art District Night Tour - Bauhaus to Art", description: "A night tour of 798 Art District covering its Bauhaus history and contemporary art.", price: "From $61", duration: "2 hours", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/3ef5fa5e274b4e61a85a3125bedb1bc8626ab85434b6a102af61c2cc30dc75c6.png" },
+          },
+          {
+            title: "If you want an antique market added",
+            content: "This half-day version pairs 798 with Panjiayuan Market, Beijing's famous antique and curio market, worth it for travelers who want shopping alongside the art district visit.",
+            tourCard: { slug: "beijing-798-art-zone-and-panjiayuan-market-half", title: "Beijing: 798 Art Zone and Panjiayuan Market Half Day Tour", description: "A half-day tour combining 798 Art Zone and Panjiayuan Market.", price: "From $245", duration: "4 hours", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/6377c73391a2839aae70864de7070a3d39c008ddd13bbaba95414fd3d06d2905.jpeg" },
+          },
+          {
+            title: "If you want it with the Great Wall",
+            content: "This private version pairs 798 with a Great Wall visit, worth it for travelers who want to contrast the city's ancient and contemporary creative sides in a single long day.",
+            tourCard: { slug: "beijing-great-wall-798-art-district-private-tour", title: "Beijing: Great Wall & 798 Art District Private Tour", description: "A private tour combining the Great Wall and 798 Art District.", price: "From $398", duration: "8 hours", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/fe67fc43b73f8c44aa3d297e5722820849bde47d46cfa4f0381daf6abd395b50.jpg" },
+          },
+          {
+            title: "If you want it with the Forbidden City",
+            content: "This guided day tour pairs 798 with the Forbidden City, worth it for travelers who want both of Beijing's imperial and contemporary art sides covered in one booking.",
+            tourCard: { slug: "beijing-forbidden-city-and-798-art-zone-guided", title: "Beijing: Forbidden City and 798 Art Zone Guided Day Tour", description: "A guided day tour combining the Forbidden City and 798 Art Zone.", price: "From $402", duration: "8 hours", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/91fe6e96cc216fe2cce77c30fa22485f1f1fccb91a850c5583cf703fdbdda943.jpg" },
+          },
+          { title: "Practical Tips", content: "798 Art District was originally a Soviet-designed Bauhaus-style factory complex, now repurposed into galleries, studios, and cafes, a genuinely different atmosphere from Beijing's imperial sites. Many galleries are free to enter, so budget time to wander beyond just the headline exhibitions." },
+        ],
+        faqs: [
+          { q: "What is the best 798 Art District tour in Beijing?", a: "A night tour tracing its Bauhaus-to-contemporary evolution suits most visitors; add Panjiayuan Market, the Great Wall, or the Forbidden City for a fuller day." },
+          { q: "What was 798 Art District originally?", a: "A Soviet-designed Bauhaus-style factory complex, now repurposed into galleries, studios, and cafes." },
+          { q: "Is 798 Art District free to visit?", a: "Many of its galleries are free to enter, though some special exhibitions may charge admission." },
+        ],
+      };
+
     case "is-798-art-district-tour-worth-it-beijing":
       return {
         title: "Is the 798 Art Zone Tour Worth It in Beijing?",
