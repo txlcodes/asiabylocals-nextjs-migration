@@ -1126,6 +1126,42 @@ export function getDubaiInfoContent(slug: string): CityInfoData | null {
         ],
       };
 
+    case "best-yacht-tour-dubai":
+      return {
+        title: "Which Is the Best Marina Yacht Tour in Dubai?",
+        seoTitle: "Best Dubai Marina Yacht Tour 2026: Honest Comparison",
+        description: "A cheap sunset yacht cruise with snacks and drinks, a Marina tour with breakfast or barbecue, a private yacht for up to 12 guests, or a luxury mega yacht dinner cruise: an honest comparison of Dubai Marina yacht tours.",
+        heroImage: "https://images.asiabylocals.com/asiabylocals/tours/dubai-sunset-yacht-cruise-with-snacks-and-drinks/img0/1600.webp",
+        sections: [
+          {
+            title: "The Short Answer",
+            content: "For most travelers the best Marina yacht tour is a sunset cruise with snacks and drinks included, since it covers the skyline at golden hour at the lowest price among the real options.",
+            tourCard: { slug: "dubai-sunset-yacht-cruise-with-snacks-and-drinks", title: "Dubai Sunset Yacht Cruise with Snacks and Drinks", description: "A sunset yacht cruise in Dubai Marina with snacks and drinks included.", price: "From $27", duration: "Flexible", image: "https://images.asiabylocals.com/asiabylocals/tours/dubai-sunset-yacht-cruise-with-snacks-and-drinks/img0/1600.webp" },
+          },
+          {
+            title: "If you want breakfast or a barbecue",
+            content: "This version gives a choice between breakfast or an onboard barbecue, worth it for travelers who want a full meal built into the cruise rather than just snacks.",
+            tourCard: { slug: "dubai-marina-yacht-tour-with-breakfast-or-barbecue", title: "Dubai Marina Yacht Tour with Breakfast or Barbecue", description: "A Dubai Marina yacht tour with a choice of breakfast or barbecue.", price: "From $33", duration: "Flexible", image: "https://images.asiabylocals.com/asiabylocals/tours/dubai-marina-yacht-tour-with-breakfast-or-barbecue/img0/1600.webp" },
+          },
+          {
+            title: "If you want it private",
+            content: "This version books the entire yacht privately for up to 12 guests, worth it for groups or families who'd rather not share the boat with strangers.",
+            tourCard: { slug: "dubai-private-yacht-tour-for-up-to-12-guests", title: "Dubai Private Yacht Tour for Up to 12 Guests", description: "A private yacht tour in Dubai for up to 12 guests.", price: "From $40", duration: "1 hour", image: "https://images.asiabylocals.com/asiabylocals/tours/dubai-private-yacht-tour-for-up-to-12-guests/img0/1600.webp" },
+          },
+          {
+            title: "If you want a full dinner cruise",
+            content: "This version is a mega yacht dinner cruise with an international buffet, worth it for travelers who want a complete evening on the water rather than a short sightseeing hour.",
+            tourCard: { slug: "dubai-marina-mega-yacht-dinner-cruise-with-international-buffet", title: "Dubai Marina Mega Yacht Dinner Cruise with International Buffet", description: "A mega yacht dinner cruise in Dubai Marina with an international buffet.", price: "From $107", duration: "Flexible", image: "https://images.asiabylocals.com/asiabylocals/tours/dubai-marina-mega-yacht-dinner-cruise-with-international-buffet/img0/1600.webp" },
+          },
+          { title: "Practical Tips", content: "A yacht tour differs from a dhow cruise mainly in speed and style; yachts are faster, more modern motor boats, while dhows are traditional wooden sailing vessels, so pick based on whether you want the skyline cruise or the more cultural dhow experience. Sunset departures book up fastest in cooler months, so reserve a day or two ahead if that time slot matters to you." },
+        ],
+        faqs: [
+          { q: "What is the best Marina yacht tour in Dubai?", a: "A sunset cruise with snacks and drinks suits most visitors at the lowest price; go private for groups, or a mega yacht dinner cruise for a full evening on the water." },
+          { q: "What is the difference between a yacht tour and a dhow cruise in Dubai?", a: "Yachts are faster, modern motor boats; dhows are traditional wooden sailing vessels with a more cultural, old-Dubai feel." },
+          { q: "How far ahead should I book a sunset yacht tour?", a: "A day or two ahead, especially in cooler months when sunset slots book up fastest." },
+        ],
+      };
+
     case "best-city-tour-dubai":
       return {
         title: "Which Is the Best City Tour in Dubai?",
