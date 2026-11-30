@@ -775,6 +775,42 @@ export function getSigiriyaInfoContent(slug: string): CityInfoData | null {
         },
       };
 
+    case "best-anuradhapura-tour-sigiriya":
+      return {
+        title: "Which Is the Best Anuradhapura Tour from Sigiriya?",
+        seoTitle: "Best Anuradhapura Tour Sigiriya 2026",
+        description: "A budget private Sacred City pilgrimage, a guided tour, a Polonnaruwa combo, or a version adding Minneriya safari: an honest comparison of Anuradhapura tours from Sigiriya.",
+        heroImage: "https://images.asiabylocals.com/asiabylocals/tours/from-sigiriya-private-anuradhapura-sacred-city/img0/1600.webp",
+        sections: [
+          {
+            title: "The Short Answer",
+            content: "For most travelers the best Anuradhapura tour is a private Sacred City pilgrimage, since it covers Sri Lanka's oldest capital and its great dagobas at the lowest price among the real options.",
+            tourCard: { slug: "from-sigiriya-private-anuradhapura-sacred-city", title: "From Sigiriya: Private Anuradhapura Sacred City Pilgrimage", description: "A private pilgrimage tour of Anuradhapura's Sacred City from Sigiriya.", price: "From $95", duration: "Flexible", image: "https://images.asiabylocals.com/asiabylocals/tours/from-sigiriya-private-anuradhapura-sacred-city/img0/1600.webp" },
+          },
+          {
+            title: "If you want a shared guided tour",
+            content: "This version is a guided tour with a shared group, worth it for travelers who want a knowledgeable guide explaining the site's history without the cost of a fully private booking.",
+            tourCard: { slug: "from-sigiriya-anuradhapura-sacred-city-tour-with", title: "From Sigiriya: Anuradhapura Sacred City Tour With a Guide", description: "A guided Anuradhapura Sacred City tour from Sigiriya.", price: "From $96", duration: "Flexible", image: "https://images.asiabylocals.com/asiabylocals/tours/from-sigiriya-anuradhapura-sacred-city-tour-with/img0/1600.webp" },
+          },
+          {
+            title: "If you want Polonnaruwa added",
+            content: "This version covers both Anuradhapura and Polonnaruwa in a single full day, worth it for travelers who want to compare Sri Lanka's two ancient capitals in one trip.",
+            tourCard: { slug: "sigiriya-to-anuradhapura-polonnaruwa-full-day-tour", title: "Sigiriya to Anuradhapura & Polonnaruwa: Full Day Tour", description: "A full-day tour covering Anuradhapura and Polonnaruwa from Sigiriya.", price: "From $144", duration: "1 day", image: "https://images.asiabylocals.com/asiabylocals/tours/sigiriya-to-anuradhapura-polonnaruwa-full-day-tour/img0/1600.webp" },
+          },
+          {
+            title: "If you want wildlife added",
+            content: "This version pairs Anuradhapura with a Minneriya safari adventure, worth it for travelers who want elephant sightings alongside the ancient city sightseeing.",
+            tourCard: { slug: "from-sigiriyaanuradhapura-city-minneriya", title: "From Sigiriya: Anuradhapura City & Minneriya Adventure Safari", description: "A tour combining Anuradhapura with a Minneriya safari adventure.", price: "From $198", duration: "Flexible", image: "https://images.asiabylocals.com/asiabylocals/tours/from-sigiriyaanuradhapura-city-minneriya/img0/1600.webp" },
+          },
+          { title: "Practical Tips", content: "Anuradhapura is still a living pilgrimage city, not simply a ruin, so the great dagobas are whitewashed and actively used, with pilgrims in white circling them daily, which means it rewards a slower, more respectful visit than a quick photo stop. White clothing is customary, and shoulders and knees must be covered with bare feet required inside shrines, so dress accordingly before you go." },
+        ],
+        faqs: [
+          { q: "What is the best Anuradhapura tour from Sigiriya?", a: "A private Sacred City pilgrimage suits most visitors at the lowest price; go for a shared guided tour on a budget, or add Polonnaruwa or a Minneriya safari for a fuller day." },
+          { q: "Is Anuradhapura a ruin or an active site?", a: "It's a living pilgrimage city, not simply a ruin; the great dagobas are whitewashed and in active use, with pilgrims circling them daily." },
+          { q: "What should I wear to Anuradhapura?", a: "White clothing is customary, with shoulders and knees covered and bare feet required inside shrines." },
+        ],
+      };
+
     case "anuradhapura-guide":
       return {
         title: "Anuradhapura: A Living Pilgrimage City, Not a Ruin",

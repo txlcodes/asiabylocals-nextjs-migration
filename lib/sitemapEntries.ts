@@ -2632,7 +2632,7 @@ async function buildAllEntries(): Promise<MetadataRoute.Sitemap> {
 
   const sigiriyaInfoPages = [
     'sigiriya-rock-guide', 'dambulla-cave-temple-guide', 'minneriya-elephant-gathering-guide', 'sigiriya-2-day-itinerary', 'best-time-to-visit-sigiriya', 'getting-around-sigiriya', 'polonnaruwa-guide', 'anuradhapura-guide',
-    'best-minneriya-safari-tour-sigiriya', 'best-dambulla-cave-temple-tour-sigiriya', 'best-sigiriya-rock-tour-sigiriya',
+    'best-minneriya-safari-tour-sigiriya', 'best-dambulla-cave-temple-tour-sigiriya', 'best-sigiriya-rock-tour-sigiriya', 'best-anuradhapura-tour-sigiriya',
     'is-pidurangala-rock-worth-it-sigiriya', 'is-kaudulla-safari-worth-it-sigiriya',
     'is-cooking-class-worth-it-sigiriya', 'is-village-tour-worth-it-sigiriya',
     'is-trincomalee-day-trip-worth-it-sigiriya', 'is-mihintale-tour-worth-it-sigiriya',
