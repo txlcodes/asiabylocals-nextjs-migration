@@ -654,6 +654,42 @@ export function getDaNangInfoContent(slug: string): CityInfoData | null {
         ],
       };
 
+    case "best-hue-imperial-city-tour-da-nang":
+      return {
+        title: "Which Is the Best Hue Imperial City Tour from Da Nang?",
+        seoTitle: "Best Hue Imperial City Tour Da Nang 2026",
+        description: "A budget Citadel, tombs, and Perfume River boat combo, a heritage train version, a group tour, or a day trip adding royal tombs and Thien Mu Pagoda: an honest comparison of Hue Imperial City tours from Da Nang.",
+        heroImage: "https://images.asiabylocals.com/asiabylocals/tours/hue-imperial-citadel-tombs-perfume-river-boat-tour-and-van-da-nang/img0/1600.webp",
+        sections: [
+          {
+            title: "The Short Answer",
+            content: "For most travelers the best Hue Imperial City tour combines the Citadel, royal tombs, and a Perfume River boat ride, since it covers the former imperial capital's main sights at the lowest price among the real options.",
+            tourCard: { slug: "hue-imperial-citadel-tombs-perfume-river-boat-tour-and-van-da-nang", title: "Hue Imperial Citadel, Tombs, Perfume River Boat Tour and Van", description: "A tour combining Hue's Imperial Citadel, royal tombs, and a Perfume River boat ride.", price: "From $21", duration: "Flexible", image: "https://images.asiabylocals.com/asiabylocals/tours/hue-imperial-citadel-tombs-perfume-river-boat-tour-and-van-da-nang/img0/1600.webp" },
+          },
+          {
+            title: "If you want the scenic train journey",
+            content: "This version is a heritage train journey paired with a cultural experience in Hue, worth it for travelers who want the classic rail approach to the old imperial capital.",
+            tourCard: { slug: "hue-heritage-train-journey-and-cultural-experience", title: "Hue Heritage Train Journey and Cultural Experience", description: "A heritage train journey to Hue with a cultural experience.", price: "From $30", duration: "Flexible", image: "https://images.asiabylocals.com/asiabylocals/tours/hue-heritage-train-journey-and-cultural-experience/img0/1600.webp" },
+          },
+          {
+            title: "If you want a shared group day",
+            content: "This version is a standard group tour of the Imperial City, worth it for travelers who want an affordable shared experience rather than a private booking.",
+            tourCard: { slug: "hue-imperial-city-by-group-tour", title: "Hue Imperial City by Group Tour", description: "A group tour of Hue's Imperial City.", price: "From $72", duration: "Flexible", image: "https://images.asiabylocals.com/asiabylocals/tours/hue-imperial-city-by-group-tour/img0/1600.webp" },
+          },
+          {
+            title: "If you want more temples and tombs",
+            content: "This version adds the royal tombs and Thien Mu Pagoda, Hue's most iconic pagoda, worth it for travelers who want a fuller sweep of the former capital's religious and royal sites.",
+            tourCard: { slug: "hue-imperial-city-royal-tombs-and-thien-mu-pagoda", title: "Hue Imperial City, Royal Tombs and Thien Mu Pagoda", description: "A tour covering Hue's Imperial City, royal tombs, and Thien Mu Pagoda.", price: "From $73", duration: "Flexible", image: "https://images.asiabylocals.com/asiabylocals/tours/hue-imperial-city-royal-tombs-and-thien-mu-pagoda/img0/1600.webp" },
+          },
+          { title: "Practical Tips", content: "Hue was Vietnam's imperial capital from 1802 to 1945 under the Nguyen Dynasty, and the Citadel and Imperial City are UNESCO World Heritage listed, so budget real time there rather than treating it as a quick photo stop. Hue sits roughly 2-3 hours from Da Nang, often via the scenic Hai Van Pass, so most day trips run long given the travel time each way." },
+        ],
+        faqs: [
+          { q: "What is the best Hue Imperial City tour from Da Nang?", a: "A combo covering the Citadel, tombs, and a Perfume River boat ride suits most visitors at the lowest price; go for the heritage train for a scenic approach, or add royal tombs and Thien Mu Pagoda for a fuller day." },
+          { q: "Why is Hue historically significant?", a: "It was Vietnam's imperial capital from 1802 to 1945 under the Nguyen Dynasty, and its Citadel and Imperial City are UNESCO World Heritage listed." },
+          { q: "How far is Hue from Da Nang?", a: "Roughly 2-3 hours, often via the scenic Hai Van Pass, making most day trips a genuinely long day given the travel time each way." },
+        ],
+      };
+
     case "best-hai-van-pass-tour-da-nang":
       return {
         title: "Which Is the Best Hai Van Pass Tour from Da Nang?",
