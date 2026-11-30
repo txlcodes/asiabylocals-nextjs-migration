@@ -1001,6 +1001,42 @@ export function getBeijingInfoContent(slug: string): CityInfoData | null {
         ],
       };
 
+    case "best-night-tour-beijing":
+      return {
+        title: "Which Is the Best City Night Tour in Beijing?",
+        seoTitle: "Best Night Tour Beijing 2026",
+        description: "A budget city highlights tour by 7-seater van, a scenic bus tour with Qianmen Street, a hutong night tour with hotpot, or a Qianmen night tour with cocktails: an honest comparison of Beijing city night tours.",
+        heroImage: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/63099c5913adb18a1742f437b5975c5acfd97fe422cb3f2ea83f9aad734e313a.jpg",
+        sections: [
+          {
+            title: "The Short Answer",
+            content: "For most travelers the best city night tour covers iconic highlights by van, since it's an affordable, flexible way to see Beijing's landmarks lit up after dark without the crowds of daytime sightseeing.",
+            tourCard: { slug: "beijing-night-tour-iconic-city-highlights-by-7", title: "Beijing Night Tour: Iconic City Highlights by 7-Seater Van", description: "A night tour of Beijing's iconic city highlights by van.", price: "From $129", duration: "3 hours", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/63099c5913adb18a1742f437b5975c5acfd97fe422cb3f2ea83f9aad734e313a.jpg" },
+          },
+          {
+            title: "If you want a scenic bus and Qianmen Street",
+            content: "This version rides a scenic bus with a walk through Qianmen Street and the hutongs, worth it for travelers who want a mix of riding and walking in the evening.",
+            tourCard: { slug: "beijing-night-tourscenic-bus-qianmen-street", title: "Beijing: Night Tour—Scenic Bus, Qianmen Street & Hutong Walk", description: "A night tour combining a scenic bus ride with a Qianmen Street and hutong walk.", price: "From $202", duration: "3 hours", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/bda356b24697819e4cc0eb3cd10c27aa7c036f44d9c7721b63828f24efb6d6b9.jpg" },
+          },
+          {
+            title: "If you want hotpot dinner included",
+            content: "This version pairs a hutong night walk with snacks and a hotpot dinner, worth it for travelers who want a full evening meal built into the tour rather than eating separately.",
+            tourCard: { slug: "beijinghutong-night-tour-with-snacks-and-hotpot", title: "Beijing: Hutong Night Tour with Snacks and Hotpot Dinner", description: "A hutong night tour with snacks and a hotpot dinner.", price: "From $111", duration: "3 hours", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/35e744ce7206403ff62473a7a44790feede2690d4a3759819453774f2a98d229.png" },
+          },
+          {
+            title: "If you want cocktails included",
+            content: "This version combines a Qianmen night tour with a sightseeing bus and cocktails, worth it for travelers who want a more social, drinks-included evening out.",
+            tourCard: { slug: "beijing-qianmen-night-tour-with-sightseeing-bus", title: "Beijing: Qianmen Night Tour with Sightseeing Bus & Cocktails", description: "A Qianmen night tour with a sightseeing bus and cocktails.", price: "From $283", duration: "3 hours", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/af5980f293d2ad3897e2247560762c11819921e1dc36ab58570adc4f11403f41.png" },
+          },
+          { title: "Practical Tips", content: "Night tours are a good way to see Beijing's lit-up landmarks without daytime crowds and heat, especially in summer. Bring a light jacket even in warmer months, since evenings cool down noticeably after dark." },
+        ],
+        faqs: [
+          { q: "What is the best city night tour in Beijing?", a: "A city highlights tour by van suits most visitors; add a hotpot dinner, cocktails, or a hutong walk depending on what kind of evening you want." },
+          { q: "Is a Beijing night tour worth it over a daytime tour?", a: "Yes, for seeing landmarks lit up without daytime crowds and heat, though some sites are only fully open during the day." },
+          { q: "Do Beijing night tours include food?", a: "Some do, like hotpot dinner or cocktail-included versions; others are sightseeing-only." },
+        ],
+      };
+
     case "best-798-art-district-tour-beijing":
       return {
         title: "Which Is the Best 798 Art District Tour in Beijing?",
