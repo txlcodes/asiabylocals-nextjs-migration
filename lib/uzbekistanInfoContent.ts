@@ -490,6 +490,30 @@ export function getUzbekistanInfoContent(slug: string): CityInfoData | null {
                 ] },
             };
 
+        case "best-metro-tour-tashkent":
+            return {
+                title: "Which Is the Best Tashkent Metro Tour?",
+                seoTitle: "Best Tashkent Metro Tour 2026: 4 Real Options",
+                description: "Budget walking tour, Chorsu Bazaar combo, a food-and-metro pairing, or a private full day: an honest comparison of Tashkent metro tour options.",
+                heroImage: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/3884e45dd71e08526bc2340e8f4c9b8f15a53e5350b7d5b3281cec9318801272.jpg",
+                sections: [
+                    { title: "The Short Answer", content: "For most travelers the best Tashkent metro tour is a budget-friendly walking tour that rides the metro as part of a broader city walk, since the ornately decorated Soviet-era stations are the same regardless of which operator's tour you take. The real decision is whether you want the metro alone, paired with a bazaar, paired with food, or on a fully private schedule.", tourCard: { slug: "tashkent-best-walking-tour-by-metro", title: "Tashkent: Best Walking Tour by Metro", description: "A budget-friendly walking tour of Tashkent incorporating a metro ride.", price: "From $26", duration: "2.5 hours", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/3884e45dd71e08526bc2340e8f4c9b8f15a53e5350b7d5b3281cec9318801272.jpg" } },
+                    { title: "If you want more stations and a bazaar", content: "This version specifically visits 8 of the metro's most ornate stations and pairs the ride with Chorsu Bazaar, worth it for travelers who want a fuller architectural tour of the system rather than just a couple of stops along a walking route.", tourCard: { slug: "tashkent-tour-of-8-tashkent-metro-stations-chorsu", title: "Tashkent: Tour of 8 Tashkent Metro Stations & Chorsu Bazaar", description: "A focused tour of 8 ornate Tashkent metro stations paired with Chorsu Bazaar.", price: "From $49", duration: "3 hours", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/576b4434c1c2fd43ab34bbe34302264e8299c042e9d3a838908c260c405d4068.jpg" } },
+                    { title: "If you want food included", content: "Pairing the metro ride with a traditional baker visit and a 6-dish tasting turns the architecture tour into a fuller half-day, worth it for travelers who'd rather combine sightseeing and a proper meal than book a separate food tour afterward.", tourCard: { slug: "tashkent-soviet-metro-tour-baker-visit-6-uzbek", title: "Tashkent: Soviet Metro Tour, Baker Visit & 6 Uzbek Dishes", description: "A metro tour paired with a traditional baker visit and a 6-dish Uzbek food tasting.", price: "From $65", duration: "3 hours", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/ad953abdd500c42667eb0bf152e2d19cf9cd1e7b8a86239655107f49b6ac691a.jpg" } },
+                    { title: "If you want it fully private", content: "A private walking and metro tour gives you your own guide and schedule rather than joining a shared group, worth it for travelers who want to set their own pace through the stations and the surrounding city.", tourCard: { slug: "tashkent-private-walking-and-metro-city-tour", title: "Tashkent: Private Walking and Metro City Tour", description: "A private, full-day walking and metro tour of Tashkent.", price: "From $104", duration: "6 hours", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/6efedf38d1fb22858d454c74128ace9744d38f26a2a362872563e0ba4ff8b191.jpeg" } },
+                    { title: "Practical Tips", content: "Photography inside the metro was once restricted, but rules have relaxed significantly; check current guidance with your guide before shooting. The stations are spread across the system, so a tour covering multiple stops will involve genuine metro riding between them, not just a single photo stop." }
+                ],
+                faqs: [
+                    { q: "Why is the Tashkent metro worth a tour?", a: "Its Soviet-era stations are ornately decorated with marble, chandeliers, and themed murals, architecture most visitors don't expect from a subway system." },
+                    { q: "Can I photograph inside the Tashkent metro?", a: "Yes, restrictions have relaxed significantly in recent years, though it's worth confirming current rules with your guide before shooting." },
+                    { q: "What's the difference between Tashkent metro tour options?", a: "The stations themselves are the same across tours; the differences are whether a bazaar, food, or private scheduling is added to the ride." }
+                ],
+                jsonLd: { "@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
+                    { "@type": "Question", "name": "Why is the Tashkent metro worth a tour?", "acceptedAnswer": { "@type": "Answer", "text": "Its Soviet-era stations are ornately decorated with marble, chandeliers, and themed murals." } },
+                    { "@type": "Question", "name": "Can I photograph inside the Tashkent metro?", "acceptedAnswer": { "@type": "Answer", "text": "Yes, restrictions have relaxed significantly, though it's worth confirming current rules with your guide." } }
+                ] },
+            };
+
         case "is-plov-samsa-cooking-class-worth-it-tashkent":
             return {
                 title: "Is the Plov & Samsa Cooking Class Worth It in Tashkent?",
