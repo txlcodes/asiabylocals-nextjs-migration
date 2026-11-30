@@ -1304,6 +1304,51 @@ export function getKandyInfoContent(slug: string): CityInfoData | null {
         ],
       };
 
+    case "best-temple-of-the-tooth-tour-kandy":
+      return {
+        title: "Which Is the Best Temple of the Tooth Tour in Kandy?",
+        seoTitle: "Best Temple of the Tooth Tour Kandy 2026: Real Options",
+        description: "A budget night tour, a cultural tour with other major temples, or a full-day private version with Peradeniya and a tea factory — which Temple of the Tooth tour in Kandy to pick, with real prices.",
+        heroImage: "https://images.asiabylocals.com/asiabylocals/tours/sl-847720/img0/1600.webp",
+        sections: [
+          {
+            title: "The Short Answer",
+            content: "For most travelers the best pick is the **budget night tour**, since the Temple of the Sacred Tooth Relic is often considered more atmospheric in the evening, when the daily puja ceremony draws devotees and the temple is lit for the night.",
+            tourCard: { slug: "kandy-night-tour-with-temple-of-the-sacred-tooth", title: "Kandy: Night Tour with Temple of the Sacred Tooth Relic", description: "A budget night tour of the Temple of the Sacred Tooth Relic in Kandy.", price: "From $6", duration: "Flexible", image: "https://images.asiabylocals.com/asiabylocals/tours/sl-847720/img0/1600.webp" },
+          },
+          {
+            title: "If you want other major temples included",
+            content: "A cultural tour pairing the Temple of the Tooth with other significant temples gives a fuller picture of Kandy's Buddhist heritage in a single outing, worth it for travelers with a genuine interest in the sites beyond the single most famous one.",
+            tourCard: { slug: "kandy-cultural-tour-temple-of-tooth-relicultimate", title: "Kandy: Cultural Tour, Temple of Tooth Relic, Ultimate Temples", description: "A cultural tour of Kandy pairing the Temple of the Tooth with other major temples.", price: "From $145", duration: "Flexible", image: "https://images.asiabylocals.com/asiabylocals/tours/sl-847720/img0/1600.webp" },
+          },
+          {
+            title: "If you want Peradeniya and a cultural show added",
+            content: "This full-day private version adds the Royal Botanical Garden at Peradeniya and a traditional cultural dance show, worth it for travelers who want a complete Kandy day built around the temple visit.",
+            tourCard: { slug: "kandy-full-day-private-tour-temple-of-the-tooth-peradeniya", title: "Kandy Full-Day Private Tour: Temple of the Tooth, Peradeniya and a Cultural Show", description: "A full-day private tour of the Temple of the Tooth, Peradeniya Botanical Garden, and a cultural show.", price: "From $182", duration: "Full day", image: "https://images.asiabylocals.com/asiabylocals/tours/sl-847720/img0/1600.webp" },
+          },
+          {
+            title: "If you want a tea factory visit included",
+            content: "This private day tour pairs the temple with a tea factory visit, worth it for travelers who want Kandy's tea heritage alongside its most famous religious site.",
+            tourCard: { slug: "kandy-private-day-tour-to-temple-of-the-tooth", title: "Kandy: Private Day Tour to Temple of the Tooth, Tea Factory", description: "A private day tour combining the Temple of the Tooth with a tea factory visit.", price: "From $491", duration: "Flexible", image: "https://images.asiabylocals.com/asiabylocals/tours/sl-847720/img0/1600.webp" },
+          },
+          { title: "Practical Tips", content: "Dress modestly with shoulders and knees covered, and remove shoes and hats before entering the temple, as at any active Buddhist site. The daily puja ceremony happens at set times in the morning, midday, and evening, so time your visit around one if you want to see it." },
+        ],
+        faqs: [
+          { q: "What is the best Temple of the Tooth tour in Kandy?", a: "A budget night tour suits most visitors, since the temple is often considered more atmospheric in the evening during the puja ceremony." },
+          { q: "What should I wear to visit the Temple of the Tooth?", a: "Modest clothing with shoulders and knees covered, and shoes and hats removed before entering, as at any active Buddhist site." },
+          { q: "Can I combine the Temple of the Tooth with other sights?", a: "Yes, several tours pair it with other major temples, the Royal Botanical Garden at Peradeniya, or a tea factory visit." },
+        ],
+        jsonLd: {
+          "@context": "https://schema.org",
+          "@type": "FAQPage",
+          "mainEntity": [
+            { "@type": "Question", "name": "What is the best Temple of the Tooth tour in Kandy?", "acceptedAnswer": { "@type": "Answer", "text": "A budget night tour suits most visitors." } },
+            { "@type": "Question", "name": "What should I wear to visit the Temple of the Tooth?", "acceptedAnswer": { "@type": "Answer", "text": "Modest clothing with shoulders and knees covered." } },
+            { "@type": "Question", "name": "Can I combine the Temple of the Tooth with other sights?", "acceptedAnswer": { "@type": "Answer", "text": "Yes, with other temples, Peradeniya, or a tea factory." } },
+          ],
+        },
+      };
+
     case "best-ella-train-tour-kandy":
       return {
         title: "Which Is the Best Kandy to Ella Train Tour?",
