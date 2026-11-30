@@ -2246,7 +2246,7 @@ async function buildAllEntries(): Promise<MetadataRoute.Sitemap> {
     'sapporo-3-day-itinerary',
     'furano-biei-guide', 'noboribetsu-onsen-guide', 'asahiyama-zoo-guide', 'sapporo-beer-chocolate-factories', 'lake-toya-shikotsu-guide',
     'where-to-stay-in-sapporo',
-    'sapporo-with-kids', 'best-tours-in-sapporo', 'best-otaru-day-trip-sapporo', 'should-i-book-sapporo-tour-direct-or-through-app',
+    'sapporo-with-kids', 'best-tours-in-sapporo', 'best-otaru-day-trip-sapporo', 'best-furano-biei-tour-sapporo', 'should-i-book-sapporo-tour-direct-or-through-app',
     'how-much-should-a-private-tour-guide-cost-in-sapporo',
     'is-ramen-making-class-worth-it-sapporo',
     'is-ice-fishing-worth-it-sapporo', 'is-mount-moiwa-hike-worth-it-sapporo',

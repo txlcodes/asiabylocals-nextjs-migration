@@ -1198,6 +1198,59 @@ export function getSapporoInfoContent(slug: string): CityInfoData | null {
         ],
       };
 
+    case "best-furano-biei-tour-sapporo":
+      return {
+        title: "Which Is the Best Furano and Biei Tour from Sapporo?",
+        seoTitle: "Best Furano Biei Tour Sapporo 2026: Real Options",
+        description: "Lavender fields, the Blue Pond, winter illuminations or a longer small-group version — which Furano and Biei tour from Sapporo to pick, with real prices.",
+        heroImage: "https://images.asiabylocals.com/asiabylocals/tours/sapporo-biei-furano-summer-day-trip-blue-pond/img0/1600.webp",
+        sections: [
+          {
+            title: "The Short Answer",
+            content: "For most visitors in summer the best pick is the **Biei and Furano day trip covering the Blue Pond, Shirahige Falls, and Shikisai-no-Oka** — it hits Hokkaido's three signature flower-country sights in one day at a fair price. Every option below is a live listing you can message about before you pay.",
+            tourCard: { slug: "sapporo-biei-furano-summer-day-trip-blue-pond", title: "Biei and Furano in a Day: The Blue Pond, Shirahige Falls and Shikisai-no-Oka", description: "A summer day trip covering the Blue Pond, Shirahige Falls, and Shikisai-no-Oka.", price: "From $74", duration: "10 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/sapporo-biei-furano-summer-day-trip-blue-pond/img0/1600.webp" },
+          },
+          {
+            title: "Cheapest: with a lavender pillow-making option",
+            content: "A lower-priced version that adds an optional lavender pillow-making activity, good for travelers who want a hands-on souvenir alongside the flower fields.",
+            tourCard: { slug: "furano-and-biei-day-tour-with-lavender-pillow-making-option-sapporo", title: "Furano and Biei Day Tour with Lavender Pillow-Making option", description: "A Furano and Biei day tour with an optional lavender pillow-making activity.", price: "From $62", duration: "10 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/furano-and-biei-day-tour-with-lavender-pillow-making-option-sapporo/img0/1600.webp" },
+          },
+          {
+            title: "If you want it in winter",
+            content: "This version swaps the summer flower fields for Furano and Biei's winter lights, including Ningle Terrace, worth it for travelers visiting outside the narrow July-August lavender window.",
+            tourCard: { slug: "furano-biei-and-ningle-terrace-winter-light-tour", title: "Furano, Biei and Ningle Terrace Winter Light Tour", description: "A winter tour covering Furano, Biei and the Ningle Terrace lights.", price: "From $78", duration: "10.5 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/furano-biei-and-ningle-terrace-winter-light-tour/img0/1600.webp" },
+          },
+          {
+            title: "If you want a longer small-group trip",
+            content: "A small-group version adds Asahikawa to the Biei and Furano stops, worth it for travelers who want a fuller day with fewer people on the tour.",
+            tourCard: { slug: "asahikawa-biei-and-furano-day-tour-in-small-group", title: "Asahikawa, Biei and Furano day Tour in small group", description: "A small-group day tour covering Asahikawa, Biei and Furano.", price: "From $136", duration: "10 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/asahikawa-biei-and-furano-day-tour-in-small-group/img0/1600.webp" },
+          },
+          {
+            title: "If you want a 2-day version",
+            content: "A 2-day trip that overnights near Furano gives genuine time at both the lavender fields and the Blue Pond without rushing between them in a single long day.",
+            tourCard: { slug: "sapporo-lavender-guided-tour", title: "Furano Lavender and Biei's Blue Pond: Two-Day Hokkaido Summer Tour", description: "A 2-day Hokkaido summer tour covering Furano's lavender and Biei's Blue Pond.", price: "From $380", duration: "2 days", image: "https://images.asiabylocals.com/asiabylocals/tours/sapporo-lavender-guided-tour/img0/1600.webp" },
+          },
+          {
+            title: "Practical Tips",
+            content: "Furano's lavender peak is narrow, roughly mid-July into early August — outside that window the fields are green rather than purple, so check a bloom report before committing to a summer trip. The Blue Pond's colour comes from dissolved minerals and is lit up after dark in winter, making it worth visiting in either season for a genuinely different look.",
+          },
+        ],
+        faqs: [
+          { q: "What is the best Furano and Biei tour from Sapporo?", a: "A day trip covering the Blue Pond, Shirahige Falls, and Shikisai-no-Oka suits most summer visitors." },
+          { q: "When is Furano's lavender in bloom?", a: "Roughly mid-July into early August, a narrow window — check a bloom report before planning a summer trip." },
+          { q: "Is Furano and Biei worth visiting in winter?", a: "Yes, a different experience entirely — the Blue Pond is lit up after dark and Ningle Terrace adds winter illuminations." },
+        ],
+        jsonLd: {
+          "@context": "https://schema.org",
+          "@type": "FAQPage",
+          "mainEntity": [
+            { "@type": "Question", "name": "What is the best Furano and Biei tour from Sapporo?", "acceptedAnswer": { "@type": "Answer", "text": "A day trip covering the Blue Pond, Shirahige Falls, and Shikisai-no-Oka suits most summer visitors." } },
+            { "@type": "Question", "name": "When is Furano's lavender in bloom?", "acceptedAnswer": { "@type": "Answer", "text": "Roughly mid-July into early August, a narrow window." } },
+            { "@type": "Question", "name": "Is Furano and Biei worth visiting in winter?", "acceptedAnswer": { "@type": "Answer", "text": "Yes, the Blue Pond is lit up after dark and Ningle Terrace adds winter illuminations." } },
+          ],
+        },
+      };
+
     case "best-otaru-day-trip-sapporo":
       return {
         title: "Which Is the Best Otaru Day Trip from Sapporo?",
