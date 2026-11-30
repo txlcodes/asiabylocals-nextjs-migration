@@ -1059,6 +1059,45 @@ export function getKrabiInfoContent(slug: string): CityInfoData | null {
                 ],
             };
 
+        case "best-railay-beach-tour-krabi":
+            return {
+                title: "Which Is the Best Railay Beach Tour in Krabi?",
+                seoTitle: "Best Railay Beach Tour Krabi 2026",
+                description: "A budget sunset plankton cruise, a 4-islands buffet combo, a rock climbing and bat cave adventure, or a 3-mountain sunrise trek: an honest comparison of Railay Beach tours in Krabi.",
+                heroImage: "https://images.asiabylocals.com/asiabylocals/tours/railay-phra-nang-and-diamond-cave-sunset-plankton-tour/img0/1600.webp",
+                sections: [
+                    {
+                        title: "The Short Answer",
+                        content: "For most travelers the best Railay Beach tour pairs Phra Nang and Diamond Cave with a sunset bioluminescent plankton swim, since it covers the area's famous beaches and glowing-water phenomenon at the lowest price among the real options.",
+                        tourCard: { slug: "railay-phra-nang-and-diamond-cave-sunset-plankton-tour", title: "Railay Phra Nang and Diamond Cave Sunset Plankton Tour", description: "A sunset tour of Railay's Phra Nang beach, Diamond Cave, and bioluminescent plankton.", price: "From $31", duration: "5 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/railay-phra-nang-and-diamond-cave-sunset-plankton-tour/img0/1600.webp" },
+                    },
+                    {
+                        title: "If you want more islands added",
+                        content: "This version combines Railay Bay with a 4-islands tour and buffet lunch, worth it for travelers who want to see beyond just Railay in the same outing.",
+                        tourCard: { slug: "railay-bay-and-4-islands-tour-with-buffet-lunch", title: "Railay Bay and 4 Islands Tour with Buffet Lunch", description: "A tour combining Railay Bay with a 4-islands trip and buffet lunch.", price: "From $37", duration: "5.5 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/railay-bay-and-4-islands-tour-with-buffet-lunch/img0/1600.webp" },
+                    },
+                    {
+                        title: "If climbing is the real draw",
+                        content: "This version is a guided rock climbing adventure with a bat cave visit and a viewpoint abseil, worth it for travelers who came to Railay specifically for its famous limestone cliffs rather than just the beaches.",
+                        tourCard: { slug: "railay-rock-climbing-bat-cave-and-viewpoint-abseil", title: "Railay Rock Climbing, Bat Cave and Viewpoint Abseil", description: "A guided rock climbing adventure in Railay with a bat cave visit and viewpoint abseil.", price: "From $68", duration: "4 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/railay-rock-climbing-bat-cave-and-viewpoint-abseil/img0/1600.webp" },
+                    },
+                    {
+                        title: "If you want a genuine hiking challenge",
+                        content: "This version is a 3-mountain trek with sunrise views, worth it for travelers who want a real physical challenge and panoramic views over Railay's limestone karst landscape rather than a boat-based day.",
+                        tourCard: { slug: "railay-island-3-mountain-trek-with-sunrise-views-krabi", title: "Railay Island: 3-Mountain Trek with Sunrise Views", description: "A 3-mountain sunrise trek on Railay Island.", price: "From $136", duration: "8 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/railay-island-3-mountain-trek-with-sunrise-views-krabi/img0/1600.webp" },
+                    },
+                    {
+                        title: "Practical Tips",
+                        content: "Railay has no road access and is reached only by longtail boat from Ao Nang or Krabi town, so build the boat crossing into your schedule regardless of which tour you book. Railay is world-famous among climbers for its limestone cliffs, so if climbing interests you even casually, this is one of the best places in the world to try it for the first time."
+                    }
+                ],
+                faqs: [
+                    { q: "What is the best Railay Beach tour in Krabi?", a: "A sunset Phra Nang and plankton tour suits most visitors at the lowest price; add a 4-islands combo for more scenery, or go for rock climbing or the 3-mountain trek for an active challenge." },
+                    { q: "How do you get to Railay Beach?", a: "Only by longtail boat from Ao Nang or Krabi town, since there's no road access to the peninsula." },
+                    { q: "Is Railay good for rock climbing?", a: "Yes, it's world-famous among climbers for its limestone cliffs, making it one of the best places globally to try climbing for the first time." },
+                ],
+            };
+
         case "best-emerald-pool-tiger-cave-tour-krabi":
             return {
                 title: "Which Is the Best Emerald Pool and Tiger Cave Tour in Krabi?",
