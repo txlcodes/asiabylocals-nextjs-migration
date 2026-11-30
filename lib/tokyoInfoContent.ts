@@ -2534,6 +2534,42 @@ export function getTokyoInfoContent(slug: string): CityInfoData | null {
 
     // Tour-selling pages (2026-11-02) — each section sells one specific
     // real tour, not a generic FAQ. Pattern from lib/agraBestInfoContent.ts.
+    case "best-kamakura-tour-tokyo":
+      return {
+        title: "Which Is the Best Kamakura Day Trip from Tokyo?",
+        seoTitle: "Best Kamakura Day Trip Tokyo 2026: Real Options",
+        description: "Kamakura and Enoshima by tram, a private customizable version, or a budget day trip with temple tickets — which Kamakura tour from Tokyo to pick, with real prices.",
+        heroImage: IMG.walking,
+        sections: [
+          {
+            title: "The Short Answer",
+            content: "For most visitors the best pick is the **Kamakura and Enoshima day tour with the tram ticket included** — it covers the Great Buddha, the coastal Enoden line, and Enoshima island in one trip without extra add-on costs. Every option below is a live listing you can message about before you pay: WhatsApp +91 84495 38716 or email, and a person answers.",
+            tourCard: { slug: "kamakura-and-enoshima-day-tour-tram-ticket-included", title: "Kamakura and Enoshima Day Tour (Tram ticket included)", description: "A Kamakura and Enoshima day tour with the Enoden tram ticket included.", price: "From $91", duration: "10 hours", image: IMG.walking },
+          },
+          {
+            title: "Cheapest: with temple tickets included",
+            content: "A lower-priced version that bundles in the temple entry tickets, good for travellers who want the core Kamakura and Enoshima sights without separately buying entry at each stop.",
+            tourCard: { slug: "kamakura-and-enoshima-day-trip-including-temple-tickets", title: "Kamakura and Enoshima Day Trip including Temple Tickets", description: "A Kamakura and Enoshima day trip with temple tickets included.", price: "From $74", duration: "9 hours", image: IMG.walking },
+          },
+          {
+            title: "If you want to choose between Kamakura, Enoshima or Yokohama",
+            content: "This version keeps the Enoden train ride but lets you pick the focus between Kamakura, Enoshima or Yokohama, worth it if you'd rather tailor the day than follow a fixed combined itinerary.",
+            tourCard: { slug: "enoshima-kamakura-or-yokohama-tour-enoden-included", title: "Enoshima, Kamakura or Yokohama Tour (Enoden Included)", description: "A flexible day trip letting you choose between Enoshima, Kamakura or Yokohama.", price: "From $75", duration: "11 hours", image: IMG.walking },
+          },
+          {
+            title: "If you want a private, customizable tour",
+            content: "A private all-in-one version lets you set the pace and focus entirely around what you want to see in Kamakura, worth the extra cost for travellers who don't want a fixed group itinerary.",
+            tourCard: { slug: "kamakura-private-and-customizable-tour-all-in-one-experience-tokyo", title: "Kamakura Private and Customizable Tour - All-in-One Experience", description: "A private, customizable all-in-one tour of Kamakura.", price: "From $115", duration: "2 hours", image: IMG.walking },
+          },
+          { title: "Practical Tips", content: "Kamakura is about an hour from Tokyo by the JR Yokosuka line, and most tours run as a full day covering both the Great Buddha and the Enoden coastal train toward Enoshima. Mid-June brings hydrangea season at Meigetsu-in and Hase-dera, worth timing your visit around if that's a priority. On AsiaByLocals, every option above can be questioned on WhatsApp or email before you pay, and we confirm with the operator and refund in full if they can't take your date." },
+        ],
+        faqs: [
+          { q: "What is the best Kamakura day trip from Tokyo?", a: "The Kamakura and Enoshima day tour with the tram ticket included suits most visitors, covering the Great Buddha and the coastal Enoden line in one trip." },
+          { q: "How far is Kamakura from Tokyo?", a: "About an hour by the JR Yokosuka line, making it an easy full-day trip." },
+          { q: "Should I add Enoshima to a Kamakura day trip?", a: "Yes, most tours already combine the two via the Enoden line, since they sit along the same coastal route." },
+        ],
+      };
+
     case "best-asakusa-sensoji-tour":
       return {
         title: "Which Is the Best Asakusa & Senso-ji Tour in Tokyo?",
