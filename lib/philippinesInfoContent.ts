@@ -2550,6 +2550,42 @@ export function getPhilippinesInfoContent(slug: string): CityInfoData | null {
         ],
       };
 
+    case "best-mactan-island-hopping-tour-cebu":
+      return {
+        title: "Which Is the Best Mactan Island Hopping Tour in Cebu?",
+        seoTitle: "Best Mactan Island Hopping Tour Cebu 2026",
+        description: "A budget sunset speedboat cruise, a clear-water snorkeling and island hopping combo, a private picnic lunch version, or a full 3-island hopping tour: an honest comparison of Mactan island hopping tours in Cebu.",
+        heroImage: "https://images.asiabylocals.com/asiabylocals/tours/cebu-mactan-island-sunset-speedboat-cruise-with/img0/1600.webp",
+        sections: [
+          {
+            title: "The Short Answer",
+            content: "For most travelers the best Mactan island hopping experience is a sunset speedboat cruise with drinks, since it covers the area's reefs and coastline at the lowest price among the real options without needing a full day.",
+            tourCard: { slug: "cebu-mactan-island-sunset-speedboat-cruise-with", title: "Cebu: Mactan Island Sunset Speedboat Cruise with Drinks", description: "A sunset speedboat cruise around Mactan Island with drinks included.", price: "From $65", duration: "Flexible", image: "https://images.asiabylocals.com/asiabylocals/tours/cebu-mactan-island-sunset-speedboat-cruise-with/img0/1600.webp" },
+          },
+          {
+            title: "If you want clear-water snorkeling",
+            content: "This version combines clear-water snorkeling with island hopping and lunch, worth it for travelers who want real time in the water rather than just a scenic boat ride.",
+            tourCard: { slug: "mactan-cebu-clear-water-snorkeling-island-hopping", title: "Mactan, Cebu: Clear-Water Snorkeling, Island Hopping & Lunch", description: "A Mactan island hopping tour combining clear-water snorkeling and lunch.", price: "From $130", duration: "Flexible", image: "https://images.asiabylocals.com/asiabylocals/tours/mactan-cebu-clear-water-snorkeling-island-hopping/img0/1600.webp" },
+          },
+          {
+            title: "If you want it private with a picnic",
+            content: "This version is a private tour with a picnic lunch, worth it for travelers who want their own boat and pace rather than joining a shared group.",
+            tourCard: { slug: "cebu-mactan-island-hopping-picnic-lunch-private", title: "Cebu Mactan Island Hopping + Picnic Lunch (Private Tour)", description: "A private Mactan island hopping tour with a picnic lunch.", price: "From $194", duration: "Flexible", image: "https://images.asiabylocals.com/asiabylocals/tours/cebu-mactan-island-hopping-picnic-lunch-private/img0/1600.webp" },
+          },
+          {
+            title: "If you want to cover 3 islands",
+            content: "This version extends the day to 3 islands with a fresh boat lunch, worth it for travelers who want to maximize the number of stops in a single outing.",
+            tourCard: { slug: "cebu-mactan-3-island-hopping-with-fresh-boat-lunch", title: "Cebu: Mactan 3-Island Hopping with Fresh Boat Lunch", description: "A 3-island hopping tour around Mactan with a fresh boat lunch.", price: "From $261", duration: "Flexible", image: "https://images.asiabylocals.com/asiabylocals/tours/cebu-mactan-3-island-hopping-with-fresh-boat-lunch/img0/1600.webp" },
+          },
+          { title: "Practical Tips", content: "Mactan's island hopping stays close to Cebu City and the airport, making it the more convenient choice over a Bohol-based island hopping day if you don't want the extra ferry crossing. Morning departures give calmer seas and better snorkeling visibility before afternoon winds pick up." },
+        ],
+        faqs: [
+          { q: "What is the best Mactan island hopping tour in Cebu?", a: "A sunset speedboat cruise suits most visitors at the lowest price; add snorkeling for water time, or go private or multi-island for a fuller day." },
+          { q: "Is Mactan or Bohol better for island hopping from Cebu?", a: "Mactan is more convenient since it stays close to Cebu City and the airport without a ferry crossing; Bohol requires more travel but reaches different islands like Balicasag and Virgin Island." },
+          { q: "What time is best for Mactan island hopping?", a: "Morning departures give calmer seas and better snorkeling visibility before afternoon winds pick up." },
+        ],
+      };
+
     case "best-chocolate-hills-tour-cebu":
       return {
         title: "Which Is the Best Chocolate Hills Tour in Bohol?",
