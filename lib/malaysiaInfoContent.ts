@@ -1253,6 +1253,53 @@ export function getMalaysiaInfoContent(slug: string): CityInfoData | null {
                 },
             };
 
+        case "best-batu-caves-tour-kuala-lumpur":
+            return {
+                title: "Which Is the Best Batu Caves Tour in Kuala Lumpur?",
+                seoTitle: "Best Batu Caves Tour Kuala Lumpur 2026: 4 Real Options",
+                description: "Budget half-day visit, a private tour, a Ramayana Cave and waterfall combo, or a full city highlights day: an honest comparison of Batu Caves tours in Kuala Lumpur.",
+                heroImage: "https://images.asiabylocals.com/asiabylocals/tours/my-236817/img0/1600.webp",
+                sections: [
+                    {
+                        title: "The Short Answer",
+                        content: "For most travelers the best Batu Caves tour is a budget half-day visit with pick-up, since the limestone caves and the towering golden Murugan statue are the same regardless of which operator you book, and a focused half day covers it without padding the trip with stops you may not want.",
+                        tourCard: { slug: "kuala-lumpur-batu-caves-half-day-tour-with-pick", title: "Kuala Lumpur: Batu Caves Half-Day Tour with Pick-Up Option", description: "A budget half-day visit to Batu Caves with pick-up included.", price: "From $21", duration: "3.5 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/my-236817/img0/1600.webp" },
+                    },
+                    {
+                        title: "If you want it private",
+                        content: "A private tour gives you your own vehicle and schedule rather than a shared group's, worth it for travelers who want to set their own pace climbing the 272 steps to the main cave.",
+                        tourCard: { slug: "kuala-lumpur-batu-caves-private-tour", title: "Kuala Lumpur: Batu Caves Private Tour", description: "A private tour of Batu Caves.", price: "From $57", duration: "3.5 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/my-761902/img0/1600.webp" },
+                    },
+                    {
+                        title: "If you want more than just the main cave",
+                        content: "This version adds the Ramayana Cave, with its painted scenes from the Hindu epic, and a waterfall stop, worth it for travelers who want to see more of the limestone hill complex beyond the main temple cave everyone photographs.",
+                        tourCard: { slug: "kuala-lumpur-batu-caves-ramayana-cave-waterfall", title: "Kuala Lumpur: Batu Caves, Ramayana Cave & Waterfall Tour", description: "Batu Caves paired with the Ramayana Cave and a waterfall stop.", price: "From $39", duration: "4.5 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/my-1483987/img0/1600.webp" },
+                    },
+                    {
+                        title: "If you want a fuller city day",
+                        content: "This guided tour pairs Batu Caves with KL's wider city highlights over a longer day, worth it for travelers who only have one day in Kuala Lumpur and want both the caves and the main city sights covered in a single booking.",
+                        tourCard: { slug: "kuala-lumpur-batu-caves-city-highlights-guided", title: "Kuala Lumpur: Batu Caves & City Highlights Guided Tour (SIC)", description: "Batu Caves combined with a full day of Kuala Lumpur city highlights.", price: "From $36", duration: "9 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/my-1117138/img0/1600.webp" },
+                    },
+                    {
+                        title: "Practical Tips",
+                        content: "Dress modestly since Batu Caves is an active Hindu temple, covering shoulders and knees, or expect to rent a sarong at the entrance if you don't. The 272 colorful steps up to the main cave are genuinely steep and can get crowded, and monkeys roam freely around the site, so keep food and loose bags secured."
+                    }
+                ],
+                faqs: [
+                    { q: "What is the best Batu Caves tour in Kuala Lumpur?", a: "A budget half-day visit with pick-up suits most visitors, since the caves and golden statue are the same across operators; add the Ramayana Cave or a city highlights combo for more variety." },
+                    { q: "How many steps are there at Batu Caves?", a: "272 colorful steps lead up to the main temple cave, and they're genuinely steep, so pace yourself in the heat." },
+                    { q: "What should I wear to Batu Caves?", a: "Modest clothing covering shoulders and knees, since it's an active Hindu temple; a sarong is available to rent at the entrance if needed." }
+                ],
+                jsonLd: {
+                    "@context": "https://schema.org",
+                    "@type": "FAQPage",
+                    "mainEntity": [
+                        { "@type": "Question", "name": "What is the best Batu Caves tour in Kuala Lumpur?", "acceptedAnswer": { "@type": "Answer", "text": "A budget half-day visit with pick-up suits most visitors." } },
+                        { "@type": "Question", "name": "How many steps are there at Batu Caves?", "acceptedAnswer": { "@type": "Answer", "text": "272 colorful steps lead up to the main temple cave." } }
+                    ]
+                },
+            };
+
         case "best-george-town-heritage-tour-penang":
             return {
                 title: "Which Is the Best George Town Heritage Tour in Penang?",
