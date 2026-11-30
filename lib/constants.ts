@@ -1812,7 +1812,7 @@ export const BENGALURU_INFO_SLUGS = [
 
 // Madaba (Jordan) — 33 live tours, launched 2026-11-22.
 export const MADABA_INFO_SLUGS = [
-  'is-madaba-mount-nebo-dead-sea-tour-worth-it', 'is-madaba-mosaic-workshop-worth-it',
+  'is-madaba-mount-nebo-dead-sea-tour-worth-it', 'best-madaba-mount-nebo-dead-sea-tour', 'is-madaba-mosaic-workshop-worth-it',
   'is-umm-ar-rasas-tour-worth-it-madaba',
 ];
 
