@@ -472,6 +472,42 @@ export function getNuwaraEliyaInfoContent(slug: string): CityInfoData | null {
         ],
       };
 
+    case "best-tea-factory-tour-nuwara-eliya":
+      return {
+        title: "Which Is the Best Tea Factory Tour near Nuwara Eliya?",
+        seoTitle: "Best Tea Factory Tour Nuwara Eliya 2026: Honest Comparison",
+        description: "A cheap standard Labookellie factory tour, a hands-on plucking version, a tea-and-waterfalls combo, or a private tea plantation day: an honest comparison of tea factory tours near Nuwara Eliya.",
+        heroImage: "https://images.asiabylocals.com/asiabylocals/tours/sl-1291965/img0/1600.webp",
+        sections: [
+          {
+            title: "The Short Answer",
+            content: "For most travelers the best tea factory tour is the standard Labookellie tour, since it's one of the most accessible, well-established factories right along the main road into Nuwara Eliya, covering the factory process and a tasting at a very low price.",
+            tourCard: { slug: "nuwara-eliya-labookellie-tea-factory-story-of", title: "Nuwara Eliya Labookellie Tea Factory Story of Ceylon Tea", description: "A standard guided tour of the Labookellie Tea Factory with tasting.", price: "From $10", duration: "3 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/sl-1291965/img0/1600.webp" },
+          },
+          {
+            title: "If you want to pick tea leaves yourself",
+            content: "This version adds a hands-on plucking experience to the factory visit, worth it for travelers who want to actually pick tea leaves rather than just tour the factory and taste the finished product.",
+            tourCard: { slug: "nuwaraeliya-labookellie-tea-factory-plucking", title: "Nuwaraeliya Labookellie Tea Factory - Plucking & Tasting Tour", description: "A tea factory tour with a hands-on plucking experience and tasting.", price: "From $15", duration: "3 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/sl-1231607/img0/1600.webp" },
+          },
+          {
+            title: "If you want it paired with waterfalls",
+            content: "This version combines the tea plantations with a viewpoint and nearby waterfalls, worth it for travelers who want more scenery built into the day than the factory visit alone provides.",
+            tourCard: { slug: "nuwara-eliya-tea-plantations-waterfalls-viewpoint", title: "Nuwara Eliya: Tea Plantations Waterfalls Viewpoint Adventure", description: "A tour combining tea plantations, a viewpoint, and waterfalls.", price: "From $38", duration: "3 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/sl-1004794/img0/1600.webp" },
+          },
+          {
+            title: "If you want a fuller private day",
+            content: "This version runs as a longer private day tour covering the tea plantation and waterfalls at your own pace, worth it for travelers who want more time and flexibility than a quick group stop allows.",
+            tourCard: { slug: "nuwara-eliya-tea-plantation-and-waterfalls", title: "Nuwara Eliya: Tea Plantation and Waterfalls Private Day Tour", description: "A private day tour covering a tea plantation and waterfalls.", price: "From $45", duration: "8 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/sl-1419033/img0/1600.webp" },
+          },
+          { title: "Practical Tips", content: "Labookellie's tour is more about the factory process and tasting; if hands-on plucking matters to you specifically, choose the plucking version rather than the standard one. Bring a light jacket, Nuwara Eliya's hill-country air is noticeably cooler than the coast." },
+        ],
+        faqs: [
+          { q: "What is the best tea factory tour near Nuwara Eliya?", a: "A standard Labookellie tour suits most visitors; add plucking, a waterfall combo, or a private day depending on what interests you." },
+          { q: "Can I pick tea leaves myself on a Nuwara Eliya tea tour?", a: "Yes, specific plucking-focused tours let you harvest leaves yourself, distinct from the standard factory-and-tasting format." },
+          { q: "Is Labookellie the best tea factory to visit?", a: "It's the most accessible and affordable option right along the main road, though other factories offer more hands-on or scenic combinations." },
+        ],
+      };
+
     case "is-labookellie-tea-factory-worth-it-nuwara-eliya":
       return {
         title: "Is the Labookellie Tea Factory Tour Worth It near Nuwara Eliya?",
