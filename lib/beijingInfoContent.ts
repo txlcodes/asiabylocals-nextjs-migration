@@ -925,6 +925,42 @@ export function getBeijingInfoContent(slug: string): CityInfoData | null {
         ],
       };
 
+    case "best-panda-house-tour-beijing":
+      return {
+        title: "Which Is the Best Panda House Tour in Beijing?",
+        seoTitle: "Best Panda House Tour Beijing 2026",
+        description: "A budget zoo entry ticket with the Panda House, a version with an audio guide, a half-day combo with the Summer Palace, or a private tour with the Great Wall: an honest comparison of Beijing Panda House tours.",
+        heroImage: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/fac30ccc7941744a4d97ee739600cb4066091a496b1ed6fad864fb8a28e88f0d.jpg",
+        sections: [
+          {
+            title: "The Short Answer",
+            content: "For most travelers the best way to see Beijing's pandas is a basic Beijing Zoo entry ticket that includes the Panda House, since it's the most affordable way to see the giant pandas without committing to a longer combined day.",
+            tourCard: { slug: "beijing-beijing-zoo-entry-ticket-with-panda-house", title: "Beijing: Beijing Zoo Entry Ticket with Panda House", description: "A Beijing Zoo entry ticket that includes the Panda House.", price: "From $8", duration: "2.5 hours", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/fac30ccc7941744a4d97ee739600cb4066091a496b1ed6fad864fb8a28e88f0d.jpg" },
+          },
+          {
+            title: "If you want an audio guide",
+            content: "This version adds an audio guide to the zoo and Panda House entry, worth it for travelers who want context on the animals and exhibits without a live guide.",
+            tourCard: { slug: "beijing-zoo-panda-house-entry-ticket-audio-guide", title: "Beijing Zoo & Panda House Entry Ticket + Audio Guide", description: "A Beijing Zoo and Panda House ticket with an audio guide.", price: "From $17", duration: "5 hours", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/500b2e4fd30517920f92796b07f1b780cd57937ff67d357e4cea7a64e533080d.jpg" },
+          },
+          {
+            title: "If you want it paired with the Summer Palace",
+            content: "This half-day version combines the Panda House with the Summer Palace, worth it for travelers who want two sights covered in the same trip to this part of the city.",
+            tourCard: { slug: "beijing-half-day-tour-to-panda-house-and-summer", title: "Beijing: Half Day Tour to Panda House and Summer Palace", description: "A half-day tour combining the Panda House and the Summer Palace.", price: "From $180", duration: "4 hours", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/1c01ac32dee8474dd4f2d77c89240ecd1816eb41db82883503cd00213386046d.jpg" },
+          },
+          {
+            title: "If you want a full day with the Great Wall",
+            content: "This private version combines the Panda House with the Mutianyu Great Wall, worth it for travelers who want to see pandas and the Wall in a single long day with a private driver.",
+            tourCard: { slug: "beijing-mutianyu-great-wall-and-panda-house", title: "Beijing: Mutianyu Great Wall and Panda House Private Tour", description: "A private tour combining Mutianyu Great Wall and the Panda House.", price: "From $307", duration: "9 hours", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/5a0dec4f6dbf8ca4dfa6cf0fb2dfbcae322e467def298681eb770d17fb97abbd.jpg" },
+          },
+          { title: "Practical Tips", content: "Go in the morning when pandas are most active; they tend to rest during the hotter midday hours. The zoo is large, so budget extra time for walking between the Panda House and other exhibits if you want to see the rest of the zoo too." },
+        ],
+        faqs: [
+          { q: "What is the best Panda House tour in Beijing?", a: "A basic zoo entry ticket suits most visitors; add an audio guide for context, or combine it with the Summer Palace or Great Wall for a fuller day." },
+          { q: "When are pandas most active at Beijing Zoo?", a: "In the morning; they tend to rest during the hotter midday hours." },
+          { q: "Can I combine the Panda House with the Great Wall?", a: "Yes, private tours pair the Panda House with the Mutianyu Great Wall section in a single long day." },
+        ],
+      };
+
     case "is-panda-house-worth-it-beijing":
       return {
         title: "Is the Beijing Zoo Panda House Worth It?",
