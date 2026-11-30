@@ -2047,7 +2047,7 @@ export const SIEM_REAP_INFO_SLUGS = [
     // GEO single-topic page (2026-10/31)
     'how-much-should-a-private-tour-guide-cost-in-siem-reap',
     // Tour-selling pages (2026-11-01)
-    'best-angkor-wat-sunrise-tour', 'best-floating-village-tour-siem-reap', 'best-phnom-kulen-tour-siem-reap', 'best-banteay-srei-tour-siem-reap', 'best-apsara-dance-show-siem-reap', 'best-cooking-class-siem-reap', 'best-quad-bike-tour-siem-reap',
+    'best-angkor-wat-sunrise-tour', 'best-floating-village-tour-siem-reap', 'best-phnom-kulen-tour-siem-reap', 'best-banteay-srei-tour-siem-reap', 'best-apsara-dance-show-siem-reap', 'best-cooking-class-siem-reap', 'best-quad-bike-tour-siem-reap', 'best-beng-mealea-tour-siem-reap',
     'is-apsara-dance-show-worth-it-siem-reap', 'is-quad-bike-tour-worth-it-siem-reap',
     'is-cooking-class-worth-it-siem-reap', 'is-silk-farm-tour-worth-it-siem-reap',
     'is-apopo-visitor-center-worth-it-siem-reap', 'is-local-market-khmer-life-tour-worth-it-siem-reap',

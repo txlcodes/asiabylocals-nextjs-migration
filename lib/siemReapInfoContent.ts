@@ -1763,6 +1763,45 @@ export function getSiemReapInfoContent(slug: string): CityInfoData | null {
                 ],
             };
 
+        case "best-beng-mealea-tour-siem-reap":
+            return {
+                title: "Which Is the Best Beng Mealea Tour from Siem Reap?",
+                seoTitle: "Best Beng Mealea Tour Siem Reap 2026",
+                description: "A budget Koh Ker and Beng Mealea combo, a guided temple pairing, a private lost-jungle-temple version, or a Banteay Srei and Kulen Mountain combo with picnic: an honest comparison of Beng Mealea tour options.",
+                heroImage: "https://images.asiabylocals.com/asiabylocals/tours/from-siem-reap-koh-ker-and-beng-mealea-temples-tour/img0/1600.webp",
+                sections: [
+                    {
+                        title: "The Short Answer",
+                        content: "For most travelers the best Beng Mealea tour pairs it with Koh Ker, since both remote jungle temples sit in the same direction outside the main Angkor complex and are impractical to visit on separate trips.",
+                        tourCard: { slug: "from-siem-reap-koh-ker-and-beng-mealea-temples", title: "From Siem Reap: Koh Ker and Beng Mealea Temples Tour", description: "A full-day combo tour covering the remote Koh Ker and Beng Mealea temples.", price: "From $38", duration: "8 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/from-siem-reap-koh-ker-and-beng-mealea-temples-tour/img0/1600.webp" }
+                    },
+                    {
+                        title: "If you want a guided temple pairing",
+                        content: "This version keeps the same Koh Ker and Beng Mealea pairing but frames it as a full guided day tour, worth it for travelers who want a dedicated guide walking them through both ruined temple complexes.",
+                        tourCard: { slug: "koh-ker-and-beng-mealea-temple-guided-tour", title: "Koh Ker and Beng Mealea Temple Guided Tour", description: "A guided full-day tour covering Koh Ker and Beng Mealea temples.", price: "From $52", duration: "1 day", image: "https://images.asiabylocals.com/asiabylocals/tours/koh-ker-and-beng-mealea-temple-guided-tour/img0/1600.webp" }
+                    },
+                    {
+                        title: "If you want it private and focused",
+                        content: "This version skips Koh Ker entirely and keeps the half-day focused purely on Beng Mealea itself, worth it for travelers who want a private, unhurried experience of the lost jungle temple without an extra stop.",
+                        tourCard: { slug: "private-beng-mealea-tour-the-lost-jungle-temple-ex", title: "Private Beng Mealea Tour: The Lost Jungle Temple Experience", description: "A private half-day tour focused on the Beng Mealea jungle temple.", price: "From $51", duration: "4 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/private-beng-mealea-tour-the-lost-jungle-temple-experience/img0/1600.webp" }
+                    },
+                    {
+                        title: "If you want to add Banteay Srei and a picnic",
+                        content: "This version pairs Beng Mealea with Banteay Srei and Kulen Mountain in a single long day with a picnic lunch, worth it for travelers who want to cover three outlying temple sites at once.",
+                        tourCard: { slug: "banteay-srei-beng-mealea-and-kulen-mountain-with-p", title: "Banteay Srei, Beng Mealea and Kulen Mountain with Picnic", description: "A full-day tour covering Banteay Srei, Beng Mealea and Kulen Mountain with a picnic lunch.", price: "From $63", duration: "10 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/banteay-srei-beng-mealea-and-kulen-mountain-with-picnic/img0/1600.webp" }
+                    },
+                    {
+                        title: "Practical Tips",
+                        content: "Beng Mealea sits about an hour and a half outside Siem Reap and is deliberately left unrestored, with collapsed galleries and tree roots left exactly as found, so wear closed shoes since parts of the walkway require some scrambling over rubble. It's a different experience from the manicured temples inside the main Angkor complex, more like exploring a genuine ruin than a tourist site."
+                    }
+                ],
+                faqs: [
+                    { q: "What is the best Beng Mealea tour from Siem Reap?", a: "A combo with Koh Ker suits most visitors, since both remote temples sit in the same direction; go private if you'd rather focus on Beng Mealea alone." },
+                    { q: "How far is Beng Mealea from Siem Reap?", a: "About an hour and a half by road, making it a half-day or full-day trip depending on what else is paired with it." },
+                    { q: "Is Beng Mealea restored like Angkor Wat?", a: "No, it's deliberately left unrestored with collapsed stonework and tree roots intact, giving it a rawer, jungle-ruin feel compared to the main Angkor temples." }
+                ],
+            };
+
         case "is-apsara-dance-show-worth-it-siem-reap":
             return {
                 title: "Is the Apsara Dance Show Worth It in Siem Reap?",
