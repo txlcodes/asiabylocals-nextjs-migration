@@ -853,6 +853,42 @@ export function getHoiAnInfoContent(slug: string): CityInfoData | null {
         ],
       };
 
+    case "best-lantern-boat-tour-hoi-an":
+      return {
+        title: "Which Is the Best Lantern Boat Tour in Hoi An?",
+        seoTitle: "Best Lantern Boat Tour Hoi An 2026",
+        description: "A cheap shared boat ride, a private version, a premium longer ride, or a combo with the Memories Show: an honest comparison of Hoi An's Hoai River lantern boat tours.",
+        heroImage: "https://images.asiabylocals.com/asiabylocals/tours/hoai-river-boat-trip-by-night-with-a-lantern-release-in-hoi-an-by-local-operator/img0/1600.webp",
+        sections: [
+          {
+            title: "The Short Answer",
+            content: "For most travelers the best lantern boat tour is the standard shared night boat trip, since it's cheap, short, and delivers the full experience — releasing a floating paper lantern on the Hoai River with the Ancient Town's own lanterns reflecting on the water — without paying extra for a private boat.",
+            tourCard: { slug: "hoai-river-boat-trip-by-night-with-a-lantern-release-in-hoi-an-by-local-operator", title: "Hoai River Boat Trip by Night with a Lantern Release", description: "A standard shared night boat trip with a floating lantern release on the Hoai River.", price: "From $13", duration: "15 minutes", image: "https://images.asiabylocals.com/asiabylocals/tours/hoai-river-boat-trip-by-night-with-a-lantern-release-in-hoi-an-by-local-operator/img0/1600.webp" },
+          },
+          {
+            title: "If you want it private",
+            content: "A private boat means it's just your group with the boatman, worth it for couples or families who'd rather not share the ride with strangers for an extra night-time moment on the water.",
+            tourCard: { slug: "private-lantern-boat-ride-on-the-hoai-river-in-hoi-an", title: "Private Lantern Boat Ride on the Hoai River", description: "A private lantern boat ride on the Hoai River.", price: "From $16", duration: "15 minutes", image: "https://images.asiabylocals.com/asiabylocals/tours/private-lantern-boat-ride-on-the-hoai-river-in-hoi-an/img0/1600.webp" },
+          },
+          {
+            title: "If you want a longer, premium ride",
+            content: "This version extends the ride to 20 minutes with a more premium boat, worth it for travelers who want more time on the water rather than the standard quick 15-minute loop.",
+            tourCard: { slug: "hoai-river-premium-boat-ride-and-floating-lantern-in-hoi-an", title: "Hoai River Premium Boat Ride and Floating Lantern", description: "A longer, premium lantern boat ride on the Hoai River.", price: "From $21", duration: "20 minutes", image: "https://images.asiabylocals.com/asiabylocals/tours/hoai-river-premium-boat-ride-and-floating-lantern-in-hoi-an/img0/1600.webp" },
+          },
+          {
+            title: "If you want it paired with the Memories Show",
+            content: "This version combines the lantern boat ride with Hoi An's Ancient Town and the Memories Show, worth it for travelers who want to turn the evening into a fuller cultural outing rather than just the boat ride.",
+            tourCard: { slug: "hoi-an-ancient-town-lantern-boat-ride-and-memories-show-by-local-operator", title: "Hoi An Ancient Town, Lantern Boat Ride and Memories Show", description: "A combined evening tour with the Ancient Town, a lantern boat ride, and the Memories Show.", price: "From $35", duration: "1 hour", image: "https://images.asiabylocals.com/asiabylocals/tours/hoi-an-ancient-town-lantern-boat-ride-and-memories-show-by-local-operator/img0/1600.webp" },
+          },
+          { title: "Practical Tips", content: "Go on or near a full moon night if possible — the Hoai River gets an extra festival atmosphere during the monthly Lantern Festival dates, when the Ancient Town turns off electric lights in favor of lanterns alone." },
+        ],
+        faqs: [
+          { q: "What is the best lantern boat tour in Hoi An?", a: "A standard shared night boat trip suits most visitors; go private for an intimate ride, or add the Memories Show for a fuller evening." },
+          { q: "How long does a lantern boat ride last?", a: "Most run 15-20 minutes, a short but memorable activity rather than a long outing." },
+          { q: "When is the best time to do a lantern boat ride?", a: "On or near a full moon night, when Hoi An's monthly Lantern Festival turns off electric lights in favor of lanterns alone." },
+        ],
+      };
+
     case "is-lantern-boat-ride-worth-it-hoi-an":
       return {
         title: "Is the Hoai River Lantern Boat Ride Worth It in Hoi An?",
