@@ -885,6 +885,54 @@ export function getDelhiInfoContent(slug: string): CityInfoData | null {
 
     // Tour-selling page (2026-11-10) — each section sells one specific
     // real tour, not a generic FAQ. Pattern from lib/agraBestInfoContent.ts.
+    case "best-amritsar-tour-delhi":
+      return {
+        title: "Which Is the Best Amritsar Tour from Delhi?",
+        seoTitle: "Best Amritsar Tour Delhi 2026: Real Options",
+        description: "By train, by flight, as a 2-day immersive trip or bundled into the Golden Triangle — which Amritsar tour from Delhi to pick, with real prices.",
+        heroImage: "https://images.asiabylocals.com/asiabylocals/tours/amritsar-2-days-tour-from-delhi-for-immersive/img0/1600.webp",
+        sections: [
+          {
+            title: "The Short Answer",
+            content: "For most visitors the best pick is the **same-day Amritsar tour by flight** — it covers the Golden Temple and the Wagah border ceremony without the overnight commitment of a train trip. Every option below is a live listing you can message about before you pay: WhatsApp +91 84495 38716 or email, and a person answers.",
+            tourCard: { slug: "same-day-tour-of-amritsar-from-delhi-with-flight", title: "Same Day Tour of Amritsar from Delhi with Flight Tickets", description: "A same-day Amritsar tour from Delhi including flight tickets.", price: "From $210", duration: "1 day", image: "https://images.asiabylocals.com/asiabylocals/tours/amritsar-2-days-tour-from-delhi-for-immersive/img0/1600.webp" },
+          },
+          {
+            title: "If you want the slower, scenic version",
+            content: "Travelling by train instead of flight turns the trip into a 2-day overnight experience, giving genuine time at the Golden Temple for its evening ceremony rather than rushing in and out on a single day.",
+            tourCard: { slug: "amritsar-golden-temple-tour-from-delhi-by-train", title: "Amritsar & Golden Temple Tour From Delhi By Train", description: "A 2-day, 1-night Amritsar and Golden Temple tour from Delhi by train.", price: "From $234", duration: "2 days", image: "https://images.asiabylocals.com/asiabylocals/tours/amritsar-2-days-tour-from-delhi-for-immersive/img0/1600.webp" },
+          },
+          {
+            title: "If you want it bundled into the Golden Triangle",
+            content: "Adding Amritsar onto a 7-day Golden Triangle itinerary with Agra and Jaipur is efficient for travellers who want to cover India's biggest highlights and the Golden Temple in a single longer trip.",
+            tourCard: { slug: "from-delhi-7-day-golden-triangle-tour-with-amritsa", title: "From Delhi: 7-Day Golden Triangle Tour with Amritsar", description: "A 7-day Golden Triangle tour from Delhi that adds Amritsar.", price: "From $334", duration: "7 days", image: "https://images.asiabylocals.com/asiabylocals/tours/amritsar-2-days-tour-from-delhi-for-immersive/img0/1600.webp" },
+          },
+          {
+            title: "If you want Shimla and Dharamshala too",
+            content: "This longer 10-day version adds the hill stations of Shimla and Dharamshala alongside Amritsar and the Golden Triangle, for travellers with enough time for a much fuller tour of northern India.",
+            tourCard: { slug: "golden-triangle-tour-w-amritsar-shimla", title: "Golden Triangle Tour w/ Amritsar Shimla & Dharamshala", description: "A 10-day tour combining the Golden Triangle with Amritsar, Shimla and Dharamshala.", price: "From $646", duration: "10 days", image: "https://images.asiabylocals.com/asiabylocals/tours/amritsar-2-days-tour-from-delhi-for-immersive/img0/1600.webp" },
+          },
+          {
+            title: "Practical Tips",
+            content: "Visit the Golden Temple in the evening if your itinerary allows it — the illuminated temple and the Palki Sahib ceremony are genuinely special at that hour. Time the Wagah border ceremony in advance, since it only runs once daily before sunset. On AsiaByLocals, every option above can be questioned on WhatsApp or email before you pay, and we confirm with the operator and refund in full if they can't take your date.",
+          },
+        ],
+        faqs: [
+          { q: "What is the best Amritsar tour from Delhi?", a: "A same-day tour by flight suits most visitors wanting a quick trip, or the train version if you'd rather have a genuine 2-day, overnight experience." },
+          { q: "Should I fly or take the train to Amritsar from Delhi?", a: "Flying keeps it to a single long day; the train turns it into a slower 2-day trip with more time at the Golden Temple." },
+          { q: "Can I combine Amritsar with the Golden Triangle?", a: "Yes, several multi-day tours bundle Amritsar with Agra and Jaipur, and longer versions add Shimla and Dharamshala too." },
+        ],
+        jsonLd: {
+          "@context": "https://schema.org",
+          "@type": "FAQPage",
+          "mainEntity": [
+            { "@type": "Question", "name": "What is the best Amritsar tour from Delhi?", "acceptedAnswer": { "@type": "Answer", "text": "A same-day tour by flight suits most visitors; the train version gives more time at the Golden Temple." } },
+            { "@type": "Question", "name": "Should I fly or take the train to Amritsar from Delhi?", "acceptedAnswer": { "@type": "Answer", "text": "Flying keeps it to one day; the train makes it a slower 2-day trip." } },
+            { "@type": "Question", "name": "Can I combine Amritsar with the Golden Triangle?", "acceptedAnswer": { "@type": "Answer", "text": "Yes, several multi-day tours bundle Amritsar with Agra and Jaipur." } },
+          ],
+        },
+      };
+
     case "best-old-delhi-tour":
       return {
         title: "Which Is the Best Old Delhi Tour?",
