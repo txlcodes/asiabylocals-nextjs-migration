@@ -644,6 +644,30 @@ export function getChiangMaiInfoContent(slug: string): CityInfoData | null {
                 ] },
             };
 
+        case "best-elephant-sanctuary-chiang-mai":
+            return {
+                title: "Which Is the Best Elephant Sanctuary in Chiang Mai?",
+                seoTitle: "Best Elephant Sanctuary Chiang Mai 2026: 4 Real Options",
+                description: "Budget half-day feeding program, full nature-walk visit, combo day with cooking or rafting: an honest comparison of Chiang Mai's ethical elephant sanctuary options.",
+                heroImage: "https://res.cloudinary.com/dx2fxyaft/image/upload/v1784887315/tours/chiang-mai-elephant-sanctuary-feeding-program-half-day-tour/img_1.jpg",
+                sections: [
+                    { title: "The Short Answer", content: "For most travelers the best elephant sanctuary in Chiang Mai is a half-day feeding program visit, the cheapest and most widely run format. Nearly every reputable sanctuary around Chiang Mai today runs on the same ethical, no-riding model, feeding and observing elephants rather than riding them, so the real choice between operators is about length of visit, price, and what else gets added to the day.", tourCard: { slug: "pon-elephant-sanctuary-half-day-tour", title: "Chiang Mai: Elephant Sanctuary Feeding Program Half-Day Tour", description: "A budget half-day ethical elephant sanctuary visit with a feeding program.", price: "From $30", duration: "5.5 hours", image: "https://res.cloudinary.com/dx2fxyaft/image/upload/v1784887315/tours/chiang-mai-elephant-sanctuary-feeding-program-half-day-tour/img_1.jpg" } },
+                    { title: "If you want a shorter visit with a nature walk", content: "This option trims the visit to three hours and adds a short nature walk around the sanctuary grounds, worth it for travelers with limited time who still want the feeding experience plus a bit of walking.", tourCard: { slug: "love-elephant-sanctuary-visit-and-nature-walk-in-chiang-mai", title: "Love Elephant Sanctuary Visit and Nature Walk", description: "A shorter elephant sanctuary visit with a nature walk included.", price: "From $43", duration: "3 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/love-elephant-sanctuary-visit-and-nature-walk-in-chiang-mai/img0/1600.webp" } },
+                    { title: "If you want the sanctuary combined with cooking", content: "This full-day version pairs the elephant visit with bamboo rafting and a Pad Thai cooking class, worth it for travelers who want to turn the sanctuary into a complete day rather than a single half-day activity.", tourCard: { slug: "elephant-sanctuary-bamboo-raft-and-pad-thai-cooking-in-chiang-mai", title: "Elephant Sanctuary, Bamboo Raft and Pad Thai Cooking", description: "A full-day combo of an elephant sanctuary visit, bamboo rafting, and a Pad Thai cooking class.", price: "From $66", duration: "10 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/elephant-sanctuary-bamboo-raft-and-pad-thai-cooking-in-chiang-mai/img0/1600.webp" } },
+                    { title: "If you want a full day with a specific named project", content: "Some sanctuaries, like the Elephant Dream Project, run a full eight-hour program rather than a half-day visit, worth it for travelers who want significantly more time with the elephants over a rushed few hours.", tourCard: { slug: "elephant-dream-project-sanctuary-full-day-in-chiang-mai", title: "Elephant Dream Project Sanctuary - Full Day", description: "A full-day visit to the Elephant Dream Project sanctuary.", price: "From $89", duration: "8 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/elephant-dream-project-sanctuary-full-day-in-chiang-mai/img0/1600.webp" } },
+                    { title: "Practical Tips", content: "Confirm before booking that the sanctuary operates a no-riding, observation-and-feeding model; this has become the standard ethical approach around Chiang Mai, but it's still worth asking directly rather than assuming. Wear clothes you don't mind getting dirty or wet, feeding and bathing elephants is a genuinely hands-on, messy activity." }
+                ],
+                faqs: [
+                    { q: "Are Chiang Mai elephant sanctuaries ethical?", a: "The reputable ones today operate on a no-riding, feeding-and-observation model. Confirm this directly with the specific sanctuary before booking rather than assuming every operator follows the same standard." },
+                    { q: "How long should an elephant sanctuary visit be?", a: "A half day (around 5 hours) is standard and sufficient for feeding and observation. Full-day options add more time with the elephants or combine the visit with another activity like cooking or rafting." },
+                    { q: "Can I ride the elephants at an ethical sanctuary?", a: "No, ethical sanctuaries around Chiang Mai focus on feeding and observation rather than riding, which has become the standard responsible approach in the region." }
+                ],
+                jsonLd: { "@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
+                    { "@type": "Question", "name": "Are Chiang Mai elephant sanctuaries ethical?", "acceptedAnswer": { "@type": "Answer", "text": "The reputable ones operate on a no-riding, feeding-and-observation model." } },
+                    { "@type": "Question", "name": "Can I ride the elephants at an ethical sanctuary?", "acceptedAnswer": { "@type": "Answer", "text": "No, ethical sanctuaries focus on feeding and observation rather than riding." } }
+                ] },
+            };
+
         case "is-white-water-rafting-worth-it-chiang-mai":
             return {
                 title: "Is White Water Rafting Worth It in Chiang Mai?",
