@@ -630,6 +630,45 @@ export function getThailandInfoContent(slug: string): CityInfoData | null {
                 }
             };
 
+        case "best-big-buddha-tour-phuket":
+            return {
+                title: "Which Is the Best Big Buddha Tour in Phuket?",
+                seoTitle: "Best Big Buddha Tour Phuket 2026: 4 Real Options",
+                description: "A budget combo with Old Town and the Discovery city tour, a full-day version with Wat Chalong, a canal longtail boat combo, or an ATV adventure: an honest comparison of Big Buddha tours in Phuket.",
+                heroImage: "https://images.asiabylocals.com/asiabylocals/tours/big-buddha-old-town-and-discovery-city-tour-in-phuket/img0/1600.webp",
+                sections: [
+                    {
+                        title: "The Short Answer",
+                        content: "For most travelers the best Big Buddha tour pairs the hilltop statue with Phuket Old Town and a wider city discovery route, since it covers the island's two most popular cultural landmarks in one affordable half-day booking.",
+                        tourCard: { slug: "big-buddha-old-town-and-discovery-city-tour-in-phuket", title: "Big Buddha, Old Town and Discovery City Tour in Phuket", description: "A tour combining the Big Buddha with Phuket Old Town and a city discovery route.", price: "From $33", duration: "7 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/big-buddha-old-town-and-discovery-city-tour-in-phuket/img0/1600.webp" },
+                    },
+                    {
+                        title: "If you want a fuller day",
+                        content: "This version extends into a full-day city tour adding Wat Chalong, Phuket's most important Buddhist temple, alongside Old Town and the Big Buddha, worth it for travelers who want more cultural stops in the same trip.",
+                        tourCard: { slug: "phuket-old-town-full-day-tour", title: "Phuket Full Day City Tour with Big Buddha, Wat Chalong & Old Town", description: "A full-day city tour covering the Big Buddha, Wat Chalong, and Old Town.", price: "From $37", duration: "9 hours", image: "https://res.cloudinary.com/dx2fxyaft/image/upload/v1774346594/tours/phuket-city-tour/otr7lkk1puhugfwroyli.jpg" },
+                    },
+                    {
+                        title: "If you want a canal boat added",
+                        content: "This version pairs the Big Buddha with a longtail boat ride through the canals, worth it for travelers who want a different vantage point and a slower-paced activity alongside the hilltop viewpoint.",
+                        tourCard: { slug: "big-buddha-and-canal-longtail-boat-sightseeing-tour-in-phuket", title: "Big Buddha and Canal Longtail Boat Sightseeing Tour", description: "A tour combining the Big Buddha with a canal longtail boat ride.", price: "From $52", duration: "3 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/big-buddha-and-canal-longtail-boat-sightseeing-tour-in-phuket/img0/1600.webp" },
+                    },
+                    {
+                        title: "If you want an ATV adventure added",
+                        content: "This version combines the Big Buddha visit with ATV riding, worth it for travelers who want an adrenaline activity built into the sightseeing day rather than just a viewpoint stop.",
+                        tourCard: { slug: "atv-adventure-and-big-buddha-in-phuket", title: "ATV Adventure and Big Buddha in Phuket", description: "A tour combining ATV riding with a visit to the Big Buddha.", price: "From $70", duration: "1 hour", image: "https://images.asiabylocals.com/asiabylocals/tours/atv-adventure-and-big-buddha-in-phuket/img0/1600.webp" },
+                    },
+                    {
+                        title: "Practical Tips",
+                        content: "The Big Buddha sits on Phuket's highest viewpoint, so clear mornings give the best views over the island before afternoon haze sets in. Dress modestly, shoulders and knees covered, since it's an active religious site."
+                    }
+                ],
+                faqs: [
+                    { q: "What is the best Big Buddha tour in Phuket?", a: "A combo with Old Town and a city discovery route suits most visitors; go full-day for Wat Chalong, or add a canal boat or ATV ride for more activity." },
+                    { q: "Is there a dress code for the Big Buddha in Phuket?", a: "Yes, shoulders and knees should be covered since it's an active religious site." },
+                    { q: "What is the best time to visit the Big Buddha?", a: "Clear mornings give the best views over the island before afternoon haze typically sets in." }
+                ],
+            };
+
         case "best-racha-island-tour-phuket":
             return {
                 title: "Which Is the Best Racha Island Tour from Phuket?",
