@@ -1307,6 +1307,42 @@ export function getTurkeyInfoContent(slug: string): CityInfoData | null {
         ],
       };
 
+    case "best-topkapi-palace-tour-istanbul":
+      return {
+        title: "Which Is the Best Topkapi Palace Tour in Istanbul?",
+        seoTitle: "Best Topkapi Palace Tour Istanbul 2026: Honest Comparison",
+        description: "A budget skip-the-line ticket with audio guide, a guided tour with the Harem included, a small-group fast-track entry, or a Grand Bazaar combo: an honest comparison of Topkapi Palace tours.",
+        heroImage: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/2c2b331476f466dffba50dae8081b59b593b8efaf8d721f58d68d863086ecac6.png",
+        sections: [
+          {
+            title: "The Short Answer",
+            content: "For most travelers the best Topkapi Palace tour is a skip-the-line ticket with an audio guide, since it avoids the entrance queue at an affordable price while still giving self-paced context through the palace's courtyards and exhibits.",
+            tourCard: { slug: "istanbul-topkapi-palace-skip-the-line-ticket", title: "Istanbul: Topkapi Palace Skip-the-Line Ticket & Guided Tour", description: "A skip-the-line ticket to Topkapi Palace with an audio guide.", price: "From $98", duration: "1 hour", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/2c2b331476f466dffba50dae8081b59b593b8efaf8d721f58d68d863086ecac6.png" },
+          },
+          {
+            title: "If you want the Harem included",
+            content: "This version adds entry to the Harem, the palace's private residential quarters, worth it for travelers who want the full extent of the Ottoman sultans' living spaces rather than just the public courtyards.",
+            tourCard: { slug: "topkapi-palace-guided-tour-with-harem-ticket", title: "Topkapi Palace Guided Tour with Harem Ticket & Audio Guide", description: "A guided tour of Topkapi Palace including a Harem ticket.", price: "From $107", duration: "1.5 hours", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/2c2b331476f466dffba50dae8081b59b593b8efaf8d721f58d68d863086ecac6.png" },
+          },
+          {
+            title: "If you want a small group with fast access",
+            content: "This version keeps the group small with fast-track skip-the-line access, worth it for travelers who want a more personal pace than a large tour bus group moving through the palace.",
+            tourCard: { slug: "topkapi-palace-entrance-skip-the-line-small-group", title: "Topkapi Palace Entrance, Skip-the-Line Small Group", description: "A small-group skip-the-line visit to Topkapi Palace.", price: "From $99", duration: "20 minutes", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/2c2b331476f466dffba50dae8081b59b593b8efaf8d721f58d68d863086ecac6.png" },
+          },
+          {
+            title: "If you want it with the Grand Bazaar",
+            content: "This version pairs a morning visit to Topkapi Palace with the Grand Bazaar, worth it for travelers who want to combine the palace with shopping in a single half-day outing.",
+            tourCard: { slug: "istanbul-morning-topkapi-palace-grand-bazaar-tour", title: "Istanbul: Morning Topkapi Palace & Grand Bazaar Tour", description: "A morning tour combining Topkapi Palace and the Grand Bazaar.", price: "From $59", duration: "5 hours", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/7069bc7663489550890d101c9e4f33864799fee64cbbb31c5fa4afd3a01d951e.jpg" },
+          },
+          { title: "Practical Tips", content: "The Harem ticket is separate from general palace admission, so confirm it's included if you want to see the sultans' private quarters rather than just the public courtyards and treasury. Topkapi Palace was the primary residence of Ottoman sultans for roughly 400 years, and its treasury room holds one of the world's largest collections of uncut emeralds, worth budgeting real time for rather than rushing through." },
+        ],
+        faqs: [
+          { q: "What is the best Topkapi Palace tour in Istanbul?", a: "A skip-the-line ticket with audio guide suits most visitors; add the Harem ticket to see the private residential quarters, or pair it with the Grand Bazaar for a fuller morning." },
+          { q: "Is the Harem included in Topkapi Palace admission?", a: "No, it requires a separate ticket, so confirm it's included if you want to see the sultans' private quarters." },
+          { q: "How long was Topkapi Palace the Ottoman sultans' residence?", a: "Roughly 400 years, serving as the primary residence and administrative center of the Ottoman Empire." },
+        ],
+      };
+
     case "best-hagia-sophia-blue-mosque-tour":
       return {
         title: "Which Is the Best Hagia Sophia & Blue Mosque Tour?",
