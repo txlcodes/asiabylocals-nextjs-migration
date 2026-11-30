@@ -2403,7 +2403,7 @@ async function buildAllEntries(): Promise<MetadataRoute.Sitemap> {
     'dubai-water-sports-guide',
     'best-tours-in-dubai', 'should-i-book-dubai-tour-direct-or-through-app',
     'how-much-should-a-private-tour-guide-cost-in-dubai',
-    'best-desert-safari-dubai', 'best-burj-khalifa-tour-dubai', 'best-dhow-cruise-tour-dubai',
+    'best-desert-safari-dubai', 'best-burj-khalifa-tour-dubai', 'best-dhow-cruise-tour-dubai', 'best-city-tour-dubai',
     'atlantis-aquaventure-waterpark-guide', 'dubai-aquarium-underwater-zoo-guide',
     'museum-of-the-future-dubai-frame-guide', 'global-village-dubai-guide',
     'img-worlds-of-adventure-guide', 'dubai-jet-ski-burj-al-arab-guide',

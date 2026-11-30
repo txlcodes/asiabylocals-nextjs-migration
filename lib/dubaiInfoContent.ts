@@ -1126,6 +1126,42 @@ export function getDubaiInfoContent(slug: string): CityInfoData | null {
         ],
       };
 
+    case "best-city-tour-dubai":
+      return {
+        title: "Which Is the Best City Tour in Dubai?",
+        seoTitle: "Best City Tour Dubai 2026: Honest Comparison",
+        description: "A standard half-day city tour with an abra ride, an old-and-new Dubai version, a souks-and-photo-stops combo, or a multilingual guide option: an honest comparison of Dubai city tours.",
+        heroImage: "https://images.asiabylocals.com/asiabylocals/tours/360adv-dubai-city-half-day/img0/1600.webp",
+        sections: [
+          {
+            title: "The Short Answer",
+            content: "For most travelers the best city tour is a standard half-day tour with an abra boat ride, since it covers Dubai's main old and new landmarks along with the traditional wooden water taxi across the Creek at an affordable price.",
+            tourCard: { slug: "dubai-half-day-city-tour-with-abra-boat-ride", title: "Dubai Half-Day City Tour with Abra Boat Ride", description: "A standard half-day city tour with an abra boat ride across the Creek.", price: "From $43", duration: "6 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/360adv-dubai-city-half-day/img0/1600.webp" },
+          },
+          {
+            title: "If you want it framed as old vs. new Dubai",
+            content: "This version is specifically structured around contrasting old and new Dubai, worth it for travelers who want a clearer narrative of how the city transformed rather than just a list of stops.",
+            tourCard: { slug: "dubai-half-day-city-tour-of-old-new-dubai", title: "Dubai: Half-Day City Tour of Old & New Dubai with Abra Ride", description: "A half-day city tour contrasting old and new Dubai with an abra ride.", price: "From $58", duration: "4 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/uae-1427783/img0/1600.webp" },
+          },
+          {
+            title: "If you want the souks included",
+            content: "This version adds a stop at Dubai's traditional souks alongside the abra ride and photo stops, worth it for travelers who want a market-shopping element built into the sightseeing.",
+            tourCard: { slug: "dubai-city-tour-with-souks-abra-ride-photo-stops", title: "Dubai: City Tour with Souks, Abra Ride & Photo Stops", description: "A city tour combining the traditional souks with an abra ride and photo stops.", price: "From $76", duration: "6 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/uae-1450277/img0/1600.webp" },
+          },
+          {
+            title: "If you want a more in-depth guided version",
+            content: "This version runs as a more thorough old-and-modern guided tour, worth it for travelers who want more context and explanation from their guide rather than a quick photo-stop circuit.",
+            tourCard: { slug: "dubai-old-modern-guided-half-day-city-tour", title: "Dubai: Old & Modern Guided Half-Day City Tour", description: "A more in-depth guided half-day tour covering old and modern Dubai.", price: "From $111", duration: "5 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/uae-204109/img0/1600.webp" },
+          },
+          { title: "Practical Tips", content: "Morning tours beat the midday heat, especially for the outdoor abra ride and souk stops. If you're also doing a desert safari or Burj Khalifa visit, a half-day city tour pairs well as a separate morning activity rather than trying to combine everything in one day." },
+        ],
+        faqs: [
+          { q: "What is the best city tour in Dubai?", a: "A standard half-day tour with an abra ride suits most visitors; add souks or a deeper guided version depending on your interests." },
+          { q: "What is an abra ride?", a: "A traditional wooden water taxi crossing Dubai Creek, a classic way to see the contrast between the old city and the modern skyline." },
+          { q: "How long does a Dubai city tour take?", a: "Most run 4-6 hours as a half-day activity, leaving the rest of the day free for other tours." },
+        ],
+      };
+
     case "is-dhow-cruise-worth-it-dubai":
       return {
         title: "Is the Dubai Marina Dhow Cruise Worth It?",
