@@ -289,6 +289,42 @@ export function getAbuDhabiInfoContent(slug: string): CityInfoData | null {
         ],
       };
 
+    case "best-grand-mosque-tour-abu-dhabi":
+      return {
+        title: "Which Is the Best Sheikh Zayed Grand Mosque Tour in Abu Dhabi?",
+        seoTitle: "Best Grand Mosque Tour Abu Dhabi 2026: Honest Comparison",
+        description: "A guided walking tour, a full-day trip from Dubai, a combo with Qasr Al Watan and Etihad Towers, or a half-day city tour: an honest comparison of Sheikh Zayed Grand Mosque tours.",
+        heroImage: "https://res.cloudinary.com/dx2fxyaft/image/upload/v1788400000/asiabylocals/tours/abu-dhabi-grand-mosque-qasr-al-watan-and-etihad-towers-tour/img0.jpg",
+        sections: [
+          {
+            title: "The Short Answer",
+            content: "For most travelers the best way to see the Grand Mosque is a dedicated guided walking tour, since it focuses on the mosque itself with a knowledgeable guide explaining the architecture and significance, rather than squeezing it into a rushed multi-stop day.",
+            tourCard: { slug: "abu-dhabi-guided-walking-tour-at-sheikh-zayed-gran", title: "Abu Dhabi: Guided Walking Tour at Sheikh Zayed Grand Mosque", description: "A dedicated guided walking tour focused on the Grand Mosque.", price: "From $33", duration: "2 hours", image: "https://res.cloudinary.com/dx2fxyaft/image/upload/v1788902378/asiabylocals/tours/abu-dhabi-guided-walking-tour-at-sheikh-zayed-gran/img0.jpg" },
+          },
+          {
+            title: "If you're coming from Dubai",
+            content: "This full-day tour includes transport from Dubai, the Grand Mosque, and a stop at the Corniche, worth it for Dubai-based travelers who don't want to arrange their own transfer to Abu Dhabi.",
+            tourCard: { slug: "abu-dhabi-full-day-tour-from-dubai-with-grand-mosque-and-corniche", title: "Abu Dhabi Full-Day Tour from Dubai with the Grand Mosque and Corniche", description: "A full-day tour from Dubai covering the Grand Mosque and the Corniche.", price: "From $51", duration: "Flexible", image: "https://res.cloudinary.com/dx2fxyaft/image/upload/v1788902378/asiabylocals/tours/abu-dhabi-full-day-tour-from-dubai-with-grand-mosque-and-corniche/img0.jpg" },
+          },
+          {
+            title: "If you want more landmarks added",
+            content: "This version pairs the mosque with Qasr Al Watan presidential palace and the Etihad Towers viewpoint, worth it for travelers who want Abu Dhabi's three signature landmarks in one booking.",
+            tourCard: { slug: "abu-dhabi-grand-mosque-qasr-al-watan-and-etihad-towers-tour", title: "Abu Dhabi Grand Mosque, Qasr Al Watan and Etihad Towers Tour", description: "A tour combining the Grand Mosque, Qasr Al Watan, and Etihad Towers.", price: "From $88", duration: "Flexible", image: "https://res.cloudinary.com/dx2fxyaft/image/upload/v1788400000/asiabylocals/tours/abu-dhabi-grand-mosque-qasr-al-watan-and-etihad-towers-tour/img0.jpg" },
+          },
+          {
+            title: "If you want a broader city tour",
+            content: "This half-day tour adds the Grand Mosque and Heritage Village to a general city overview, worth it for first-time visitors who want context on Abu Dhabi beyond just the mosque.",
+            tourCard: { slug: "abu-dhabi-half-day-city-tour-with-grand-mosque-and-heritage-village", title: "Abu Dhabi Half-Day City Tour with the Grand Mosque and Heritage Village", description: "A half-day city tour covering the Grand Mosque and Heritage Village.", price: "From $98", duration: "Flexible", image: "https://res.cloudinary.com/dx2fxyaft/image/upload/v1788902378/asiabylocals/tours/abu-dhabi-half-day-city-tour-with-grand-mosque-and-heritage-village/img0.jpg" },
+          },
+          { title: "Practical Tips", content: "Dress code is strict: women need a full-length abaya and headscarf (usually loaned free at the entrance), and men need long trousers, not shorts. Friday mornings are closed to non-worshippers until after midday prayers, so plan around that if visiting independently." },
+        ],
+        faqs: [
+          { q: "What is the best Grand Mosque tour in Abu Dhabi?", a: "A dedicated guided walking tour suits most visitors; add Qasr Al Watan or a full city tour if you want more of Abu Dhabi in the same day." },
+          { q: "Is the Grand Mosque free to visit?", a: "Entry itself is free, but a guided tour adds context and skips the uncertainty of navigating the dress code and layout alone." },
+          { q: "Can I visit the Grand Mosque on a day trip from Dubai?", a: "Yes, several tours include round-trip transport from Dubai, usually paired with the Corniche or other Abu Dhabi landmarks." },
+        ],
+      };
+
     case "abu-dhabi-desert-safari-guide":
       return {
         title: "Abu Dhabi Desert Safari: Emptier Dunes, and How It Differs from Dubai's",

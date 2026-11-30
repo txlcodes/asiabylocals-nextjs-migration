@@ -2451,6 +2451,7 @@ async function buildAllEntries(): Promise<MetadataRoute.Sitemap> {
     'yas-island-parks-guide',
     'abu-dhabi-day-trip-from-dubai',
     'best-time-to-visit-abu-dhabi',
+    'best-grand-mosque-tour-abu-dhabi',
     'abu-dhabi-desert-safari-guide',
     'abu-dhabi-city-guide',
     'saadiyat-island-museums-guide',
