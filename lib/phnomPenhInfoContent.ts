@@ -1242,6 +1242,45 @@ export function getPhnomPenhInfoContent(slug: string): CityInfoData | null {
                 ] },
             };
 
+        case "best-royal-palace-tour-phnom-penh":
+            return {
+                title: "Which Is the Best Royal Palace Tour in Phnom Penh?",
+                seoTitle: "Best Royal Palace Tour Phnom Penh 2026",
+                description: "A standard combo with the National Museum and Wat Phnom, a version with Silk Islands, an evening tuk-tuk tour, or a Silver Pagoda half-day: an honest comparison of Royal Palace tours in Phnom Penh.",
+                heroImage: "https://images.asiabylocals.com/asiabylocals/tours/royal-palace-museum-wat-phnom-and-central-market-in-phnom-penh/img0/1600.webp",
+                sections: [
+                    {
+                        title: "The Short Answer",
+                        content: "For most travelers the best Royal Palace tour bundles it with the National Museum, Wat Phnom, and Central Market, since it covers Phnom Penh's core cultural sights efficiently in one booking, a useful counterbalance to the city's many genocide-history-focused tours.",
+                        tourCard: { slug: "royal-palace-museum-wat-phnom-and-central-market-i", title: "Royal Palace, Museum, Wat Phnom and Central Market in Phnom Penh", description: "A guided tour of the Royal Palace, National Museum, Wat Phnom, and Central Market.", price: "From $39", duration: "4 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/royal-palace-museum-wat-phnom-and-central-market-in-phnom-penh/img0/1600.webp" }
+                    },
+                    {
+                        title: "If you want the Silk Islands added",
+                        content: "This half-or-full-day version adds the Silk Islands to the city sights, worth it for travelers who want a quieter, more rural stop alongside the palace visit.",
+                        tourCard: { slug: "royal-palace-city-and-silk-islands-halffull-day-in", title: "Royal Palace, City and Silk Islands - Half/Full Day", description: "A tour combining the Royal Palace, city sights, and the Silk Islands.", price: "From $45", duration: "Flexible", image: "https://images.asiabylocals.com/asiabylocals/tours/royal-palace-city-and-silk-islands-half-full-day-in-phnom-penh/img0/1600.webp" }
+                    },
+                    {
+                        title: "If you want it in the evening with a tuk-tuk",
+                        content: "This version is an evening tour with a tuk-tuk ride, worth it for travelers who want to see the palace grounds lit up after dark rather than during the heat of the day.",
+                        tourCard: { slug: "royal-palace-evening-tour-with-tuk-tuk-ride-1790425925572-p84ru1", title: "Royal Palace Evening Tour with Tuk-Tuk Ride", description: "An evening tour of the Royal Palace with a tuk-tuk ride.", price: "From $129", duration: "Flexible", image: "https://images.asiabylocals.com/asiabylocals/tours/royal-palace-evening-tour-with-tuk-tuk-ride/img0/1600.webp" }
+                    },
+                    {
+                        title: "If you want the Silver Pagoda included",
+                        content: "This half-day version specifically adds the Silver Pagoda alongside the Royal Palace and Wat Phnom, worth it for travelers who want the pagoda's silver-tiled floor and emerald Buddha statue included.",
+                        tourCard: { slug: "half-day-to-royal-palace-silver-pagoda-and-wat", title: "Half Day To Royal Palace, Silver Pagoda, and Wat Phnom Tour", description: "A half-day tour of the Royal Palace, Silver Pagoda, and Wat Phnom.", price: "From $169", duration: "Flexible", image: "https://images.asiabylocals.com/asiabylocals/tours/half-day-to-royal-palace-silver-pagoda-and-wat-phnom-tour/img0/1600.webp" }
+                    },
+                    {
+                        title: "Practical Tips",
+                        content: "Dress modestly for the Royal Palace grounds, shoulders and knees covered, or you may be denied entry or asked to cover up at the gate."
+                    }
+                ],
+                faqs: [
+                    { q: "What is the best Royal Palace tour in Phnom Penh?", a: "A standard combo with the National Museum and Wat Phnom suits most visitors; add the Silk Islands, an evening timing, or the Silver Pagoda depending on your interests." },
+                    { q: "Is there a dress code for the Royal Palace?", a: "Yes, shoulders and knees must be covered, or you may be denied entry at the gate." },
+                    { q: "What is the Silver Pagoda?", a: "A temple within the Royal Palace grounds known for its silver-tiled floor and an emerald Buddha statue." }
+                ],
+            };
+
         case "is-royal-palace-wat-phnom-tour-worth-it-phnom-penh":
             return {
                 title: "Is the Royal Palace, Wat Phnom and Central Market Tour Worth It in Phnom Penh?",
