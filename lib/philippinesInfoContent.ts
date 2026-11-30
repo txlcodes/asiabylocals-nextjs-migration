@@ -2320,6 +2320,49 @@ export function getPhilippinesInfoContent(slug: string): CityInfoData | null {
         ] },
       };
 
+    case "best-kawasan-falls-canyoneering-tour-cebu":
+      return {
+        title: "Which Is the Best Kawasan Falls Canyoneering Tour in Cebu?",
+        seoTitle: "Best Kawasan Falls Canyoneering Tour Cebu 2026: 4 Real Options",
+        description: "Standard half-day with lunch, a zipline add-on, a Moalboal sardine run combo, or the full-course route from pickup: an honest comparison of Kawasan Falls canyoneering tours.",
+        heroImage: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/cd8e3140114f49fa86e699f37cb201537ea8fc6fa906e1e35965e406cec2c41e.png",
+        sections: [
+          {
+            title: "The Short Answer",
+            content: "For most travelers the best Kawasan Falls canyoneering tour is a standard half-day trip with lunch included, since the core route, cliff jumps, rock slides, and a swim at the main falls, is the same across nearly every operator. With over 30 similar listings, the real decision is whether you want a zipline added, another activity bundled in, or the full extended course rather than the standard route.",
+            tourCard: { slug: "cebu-half-day-kawasan-falls-canyoneering", title: "Cebu: Half-Day Kawasan Falls Canyoneering & Exclusive Lunch", description: "The standard half-day canyoneering route down to Kawasan Falls with lunch.", price: "From $78", duration: "4 hours", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/cd8e3140114f49fa86e699f37cb201537ea8fc6fa906e1e35965e406cec2c41e.png" },
+          },
+          {
+            title: "If you want more adrenaline",
+            content: "Adding ziplining to the canyoneering route gives a second kind of adrenaline activity in the same trip, worth it for travelers who want to fly across the canyon as well as jump and slide through it.",
+            tourCard: { slug: "cebu-kawasan-canyoneering-with-ziplining-adventure", title: "Cebu: Kawasan Canyoneering with Ziplining Adventure", description: "Kawasan Falls canyoneering combined with ziplining.", price: "From $84", duration: "3 hours", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/23e9301f6dbcb58036f6b45d94996ebf12c7cc556aff658ba28f30fe7cd92de3.jpeg" },
+          },
+          {
+            title: "If you want it paired with the sardine run",
+            content: "This version pairs canyoneering with the Moalboal sardine run snorkel, worth it for travelers who want to combine the canyon's adrenaline with a calmer underwater wildlife encounter in the same day.",
+            tourCard: { slug: "cebu-moalboal-sardines-run-kawasan-falls", title: "Cebu: Moalboal Sardines Run & Kawasan Falls Canyoneering", description: "Kawasan Falls canyoneering combined with the Moalboal sardine run.", price: "From $87", duration: "5 hours", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/e334442023807ef424306850c45e3c1871119729fc8c6fd950d41467f9e7ce5b.png" },
+          },
+          {
+            title: "If you want the full extended course",
+            content: "A full-course version with hotel pickup covers more of the canyon's jumps and slides over a longer day, worth it for travelers who've done canyoneering before and want the complete route rather than the standard shortened version most tours run.",
+            tourCard: { slug: "cebu-pick-up-full-course-kawasan-canyoneering", title: "Cebu Pick-up: Full Course Kawasan Canyoneering with Lunch", description: "The full extended canyoneering course at Kawasan Falls with hotel pickup.", price: "From $212", duration: "10 hours", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/724c61d12c6c236918224e6fd399246aeb94ad8fa01849ee2a75236ac31a5cea.jpg" },
+          },
+          {
+            title: "Practical Tips",
+            content: "Canyoneering involves genuine cliff jumps of varying heights, so tell your guide upfront if you're not comfortable with the tallest ones, there's almost always an easier route down. Wear quick-dry clothes and proper water shoes, not sandals, since the rocks are slippery and your shoes need to stay on through the jumps and swims."
+          }
+        ],
+        faqs: [
+          { q: "What is the best Kawasan Falls canyoneering tour in Cebu?", a: "A standard half-day tour with lunch suits most visitors, since the core canyoneering route is the same across operators; add a zipline or the sardine run for more variety." },
+          { q: "Is Kawasan Falls canyoneering safe for beginners?", a: "Yes, guides lead every jump and can point out easier alternatives to the tallest cliffs for less confident participants." },
+          { q: "What should I wear for Kawasan Falls canyoneering?", a: "Quick-dry clothes and proper water shoes rather than sandals, since the rocks are slippery and shoes need to stay secure through jumps and swims." }
+        ],
+        jsonLd: { "@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
+          { "@type": "Question", "name": "What is the best Kawasan Falls canyoneering tour in Cebu?", "acceptedAnswer": { "@type": "Answer", "text": "A standard half-day tour with lunch suits most visitors." } },
+          { "@type": "Question", "name": "Is Kawasan Falls canyoneering safe for beginners?", "acceptedAnswer": { "@type": "Answer", "text": "Yes, guides lead every jump and can point out easier alternatives." } }
+        ] },
+      };
+
     case "best-tours-in-cebu":
       return {
         title: "Best Tours in Cebu — 2026, Honestly Compared",
