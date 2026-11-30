@@ -1897,6 +1897,53 @@ export function getUbudInfoContent(slug: string): CityInfoData | null {
         },
       };
 
+    case "best-tirta-empul-tour-ubud":
+      return {
+        title: "Which Is the Best Tirta Empul Tour in Ubud?",
+        seoTitle: "Best Tirta Empul Tour Ubud 2026: 4 Real Options",
+        description: "Budget purification ritual, a coffee tasting combo, a Gunung Kawi temple pairing, or a full-day waterfalls-and-swing version: an honest comparison of Tirta Empul holy spring tours in Ubud.",
+        heroImage: "https://images.asiabylocals.com/asiabylocals/tours/tirta-empul-purification-ritual-and-temple-tour-in-ubud/img0/1600.webp",
+        sections: [
+          {
+            title: "The Short Answer",
+            content: "For most travelers the best way to experience Tirta Empul is a straightforward purification ritual and temple tour, since the holy spring's sacred bathing pools, where locals and visitors alike perform the melukat purification ritual, are the main draw and don't need a half-day commitment to appreciate properly.",
+            tourCard: { slug: "tirta-empul-purification-ritual-and-temple-tour-in-ubud", title: "Tirta Empul: Purification Ritual and Temple Tour in Ubud", description: "A straightforward purification ritual and temple tour at Tirta Empul.", price: "From $19", duration: "2 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/tirta-empul-purification-ritual-and-temple-tour-in-ubud/img0/1600.webp" },
+          },
+          {
+            title: "If you want coffee added",
+            content: "This version pairs the purification ritual with a Balinese coffee tasting stop, worth it for travelers who want a short cultural add-on without extending the day too far.",
+            tourCard: { slug: "tirta-empul-purification-and-coffee-tour-in-ubud", title: "Tirta Empul Purification and Coffee Tour in Ubud", description: "The Tirta Empul purification ritual paired with a coffee tasting.", price: "From $54", duration: "4 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/tirta-empul-purification-and-coffee-tour-in-ubud/img0/1600.webp" },
+          },
+          {
+            title: "If you want another ancient temple added",
+            content: "This half-day version pairs Tirta Empul with Gunung Kawi, an 11th-century temple complex carved directly into a river valley cliff face, worth it for travelers who want a deeper historical and architectural dimension to the day.",
+            tourCard: { slug: "half-day-tirta-empul-purification-and-gunung-kawi-temple-in-ubud", title: "Half-Day Tirta Empul Purification and Gunung Kawi Temple in Ubud", description: "Tirta Empul paired with the ancient Gunung Kawi temple complex.", price: "From $57", duration: "6.5 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/half-day-tirta-empul-purification-and-gunung-kawi-temple-in-ubud/img0/1600.webp" },
+          },
+          {
+            title: "If you want a full day of activities",
+            content: "This version combines Tirta Empul with the Kanto Lampo Waterfall, rice terraces, and a jungle swing, worth it for travelers who want the holy spring as one stop within a complete day of Ubud's main attractions.",
+            tourCard: { slug: "tirta-empul-kanto-lampo-waterfall-rice-terraces-and-swing-in-ubud", title: "Tirta Empul, Kanto Lampo Waterfall, Rice Terraces and Swing in Ubud", description: "A full-day tour combining Tirta Empul with a waterfall, rice terraces, and a swing.", price: "From $90", duration: "8 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/tirta-empul-kanto-lampo-waterfall-rice-terraces-and-swing-in-ubud/img0/1600.webp" },
+          },
+          {
+            title: "Practical Tips",
+            content: "Bring a sarong and a change of clothes if you plan to actually enter the purification pools, you'll get genuinely wet, and a sarong is required for entry to the temple grounds regardless. The purification ritual follows a specific order of spouts, so if you want to participate properly rather than just observe, ask a guide to walk you through the sequence."
+          }
+        ],
+        faqs: [
+          { q: "What is the best Tirta Empul tour in Ubud?", a: "A straightforward purification ritual and temple tour suits most visitors, since the holy spring's bathing pools are the main draw and don't need a half-day commitment." },
+          { q: "Do I need to bring anything to Tirta Empul?", a: "A sarong is required for temple entry, and bring a change of clothes if you plan to actually enter the purification pools, since you'll get genuinely wet." },
+          { q: "Can Tirta Empul be combined with other temples?", a: "Yes, it's commonly paired with Gunung Kawi, an 11th-century temple carved into a cliff face, or combined with waterfalls and rice terraces in full-day tours." }
+        ],
+        jsonLd: {
+          "@context": "https://schema.org",
+          "@type": "FAQPage",
+          "mainEntity": [
+            { "@type": "Question", "name": "What is the best Tirta Empul tour in Ubud?", "acceptedAnswer": { "@type": "Answer", "text": "A straightforward purification ritual and temple tour suits most visitors." } },
+            { "@type": "Question", "name": "Do I need to bring anything to Tirta Empul?", "acceptedAnswer": { "@type": "Answer", "text": "A sarong is required for entry, and a change of clothes if entering the purification pools." } }
+          ]
+        },
+      };
+
     case "best-mount-batur-sunrise-tour":
       return {
         title: "Which Is the Best Mount Batur Sunrise Tour?",
