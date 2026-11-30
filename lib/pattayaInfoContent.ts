@@ -736,6 +736,26 @@ export function getPattayaInfoContent(slug: string): CityInfoData | null {
                 ] },
             };
 
+        case "best-coral-island-tour-pattaya":
+            return {
+                title: "Which Is the Best Coral Island Tour from Pattaya?",
+                seoTitle: "Best Coral Island Tour Pattaya 2026: Honest Comparison",
+                description: "A cheap speedboat tour with lunch, a budget half-day with Indian lunch, a sunset coffee version, or a parasailing combo: an honest comparison of Coral Island (Koh Larn) tours from Pattaya.",
+                heroImage: "https://images.asiabylocals.com/asiabylocals/tours/coral-island-half-day-trip-with-indian-lunch/img0/1600.webp",
+                sections: [
+                    { title: "The Short Answer", content: "For most travelers the best Coral Island tour is the standard speedboat tour with lunch, since it covers the round-trip transfer, beach time, and a meal at a low price without extra add-ons you may not want.", tourCard: { slug: "koh-larn-coral-island-full-day-tour", title: "Coral Island Day Trip by Speedboat with Lunch from Pattaya", description: "A standard speedboat day trip to Coral Island with lunch included.", price: "From $11", duration: "6 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/koh-larn-coral-island-full-day-tour/img0/1600.webp" } },
+                    { title: "Cheapest: Half-Day with Indian Lunch", content: "A shorter half-day version, good for travelers who want the beach and clearer water without committing to a full day away from Pattaya.", tourCard: { slug: "coral-island-half-day-trip-with-indian-lunch", title: "Coral Island Half-Day Trip with Indian Lunch", description: "A half-day trip to Coral Island with lunch included.", price: "From $12", duration: "5 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/coral-island-half-day-trip-with-indian-lunch/img0/1600.webp" } },
+                    { title: "If you want a sunset coffee experience", content: "This version times the trip for sunset and includes a coffee experience, worth it for travelers who want a more relaxed, scenic version of the day rather than the standard midday beach trip.", tourCard: { slug: "koh-larn-day-trip-with-sunset-coffee-experience", title: "Koh Larn Day Trip with Sunset Coffee Experience", description: "A Koh Larn day trip timed for sunset with a coffee experience.", price: "From $47", duration: "6 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/koh-larn-day-trip-with-sunset-coffee-experience/img0/1600.webp" } },
+                    { title: "If you want parasailing included", content: "This version adds parasailing to the beach day, worth it for travelers who want an adrenaline activity built into the trip rather than paying extra for it on the island.", tourCard: { slug: "koh-larn-beach-day-trip-with-parasailing-and-lunch", title: "Koh Larn Beach Day Trip with Parasailing and Lunch", description: "A Koh Larn beach day trip with parasailing and lunch included.", price: "From $89", duration: "7 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/koh-larn-beach-day-trip-with-parasailing-and-lunch/img0/1600.webp" } },
+                    { title: "Practical Tips", content: "Water sport add-ons like parasailing and jet skis are usually available on the island itself but cost extra beyond the base tour price unless your tour already includes them. Morning departures beat the midday heat and the busiest boat crowds." }
+                ],
+                faqs: [
+                    { q: "What is the best Coral Island tour from Pattaya?", a: "A standard speedboat tour with lunch suits most visitors; go half-day for a shorter trip, or add parasailing for more activity." },
+                    { q: "Is Coral Island worth visiting from Pattaya?", a: "Yes, it's one of the area's single most popular day trips, with genuinely clearer water and better beaches than Pattaya's own main beach." },
+                    { q: "How long does a Coral Island tour take?", a: "Most run 5-7 hours including the speedboat transfer; standalone speedboat tickets take about 20 minutes each way." },
+                ],
+            };
+
         case "is-coral-island-tour-worth-it-pattaya":
             return {
                 title: "Is the Coral Island Tour Worth It from Pattaya?",
