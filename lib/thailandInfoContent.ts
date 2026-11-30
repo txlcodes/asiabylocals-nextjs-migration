@@ -583,6 +583,45 @@ export function getThailandInfoContent(slug: string): CityInfoData | null {
                 }
             };
 
+        case "best-similan-islands-tour-phuket":
+            return {
+                title: "Which Is the Best Similan Islands Tour from Phuket?",
+                seoTitle: "Best Similan Islands Tour from Phuket 2026",
+                description: "A budget full-day speedboat trip, a speed catamaran version with lunch, an early-bird tour, or a 2-day scuba diving liveaboard: an honest comparison of Similan Islands tours from Phuket.",
+                heroImage: "https://images.asiabylocals.com/asiabylocals/tours/similan-full-day-trip-by-speedboat/img0/1600.webp",
+                sections: [
+                    {
+                        title: "The Short Answer",
+                        content: "For most travelers the best Similan Islands tour is a full-day speedboat trip, since it covers the island group's famously clear water and granite boulder beaches at the lowest price among the real options.",
+                        tourCard: { slug: "similan-full-day-trip-by-speedboat", title: "Similan Full-Day Trip by Speedboat", description: "A full-day speedboat trip to the Similan Islands.", price: "From $97", duration: "9 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/similan-full-day-trip-by-speedboat/img0/1600.webp" },
+                    },
+                    {
+                        title: "If you want a steadier ride with lunch",
+                        content: "This version runs on a speed catamaran rather than an open speedboat and includes lunch, worth it for travelers who want a smoother crossing on the longer journey out to the islands.",
+                        tourCard: { slug: "similan-islands-speed-catamaran-tour-with-lunch", title: "Similan Islands Speed Catamaran Tour with Lunch", description: "A speed catamaran tour to the Similan Islands with lunch included.", price: "From $128", duration: "8 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/similan-islands-speed-catamaran-tour-with-lunch/img0/1600.webp" },
+                    },
+                    {
+                        title: "If you want the earliest start",
+                        content: "This version departs as an early-bird tour from Phuket or Khao Lak, worth it for travelers who want calmer water and more time on the islands before day-trip crowds build up.",
+                        tourCard: { slug: "similan-islands-early-bird-tour-from-phuket-and-khao-lak-by-local-operator", title: "Similan Islands Early-Bird Tour from Phuket and Khao Lak", description: "An early-departure tour to the Similan Islands from Phuket or Khao Lak.", price: "From $159", duration: "10 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/similan-islands-early-bird-tour-from-phuket-and-khao-lak-by-local-operator/img0/1600.webp" },
+                    },
+                    {
+                        title: "If you want to dive overnight",
+                        content: "This version is a 2-day, 1-night liveaboard with scuba diving or non-diving options aboard a dedicated boat, worth it for travelers who want multiple dives and time in the islands beyond a single rushed day.",
+                        tourCard: { slug: "similan-2-day-1-night-scuba-diving-or-non-diving-aboard-mv-koon-phuket", title: "Similan 2-Day, 1-Night Scuba Diving or Non-Diving Aboard MV Koon", description: "A 2-day, 1-night liveaboard trip to the Similan Islands with scuba diving or non-diving options.", price: "From $524", duration: "2 days", image: "https://images.asiabylocals.com/asiabylocals/tours/similan-2-day-1-night-scuba-diving-or-non-diving-aboard-mv-koon-phuket/img0/1600.webp" },
+                    },
+                    {
+                        title: "Practical Tips",
+                        content: "The Similan Islands are considerably further from Phuket than Phi Phi or James Bond Island, so day trips run long, often 9-13 hours door to door, with real open-water crossing time each way. The park closes seasonally, typically mid-May to mid-October, so confirm it's open for your travel dates before booking."
+                    }
+                ],
+                faqs: [
+                    { q: "What is the best Similan Islands tour from Phuket?", a: "A full-day speedboat trip suits most visitors at the lowest price; go catamaran for a smoother ride, early-bird for calmer water, or a liveaboard for proper diving time." },
+                    { q: "Are the Similan Islands open year-round?", a: "No, the park closes seasonally, typically mid-May to mid-October, so confirm it's open for your travel dates before booking." },
+                    { q: "How long is the trip to the Similan Islands from Phuket?", a: "Day trips often run 9-13 hours door to door given the longer open-water crossing compared to closer destinations like Phi Phi or James Bond Island." },
+                ],
+            };
+
         case "best-phi-phi-tour-phuket":
             return {
                 title: "Which Is the Best Phi Phi Islands Tour from Phuket?",
