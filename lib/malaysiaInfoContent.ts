@@ -3514,6 +3514,45 @@ export function getMalaysiaInfoContent(slug: string): CityInfoData | null {
                 ] },
             };
 
+        case "best-taman-negara-tour-kuala-lumpur":
+            return {
+                title: "Which Is the Best Taman Negara Tour from Kuala Lumpur?",
+                seoTitle: "Best Taman Negara Tour from Kuala Lumpur 2026",
+                description: "A budget rainforest exploration tour, a trek and boat ride combo, an elephant conservation visit, or a 3-day adventure: an honest comparison of Taman Negara tours from Kuala Lumpur.",
+                heroImage: "https://images.asiabylocals.com/asiabylocals/tours/taman-negara-explore-malaysias-ancient-rainforest/img0/1600.webp",
+                sections: [
+                    {
+                        title: "The Short Answer",
+                        content: "For most travelers the best Taman Negara tour is a day trip exploring Malaysia's ancient rainforest, since it covers the world's oldest tropical rainforest at the lowest price among the real options.",
+                        tourCard: { slug: "taman-negara-explore-malaysias-ancient-rainforest", title: "Taman Negara: Explore Malaysia's Ancient Rainforest", description: "A day tour exploring Taman Negara's ancient rainforest.", price: "From $280", duration: "Flexible", image: "https://images.asiabylocals.com/asiabylocals/tours/taman-negara-explore-malaysias-ancient-rainforest/img0/1600.webp" },
+                    },
+                    {
+                        title: "If you want trekking and a boat ride",
+                        content: "This version combines a jungle trek with a river boat ride, worth it for travelers who want both activities built into the day rather than just a walking tour.",
+                        tourCard: { slug: "kuala-lumpur-taman-negara-national-park-trek-boat", title: "Kuala Lumpur: Taman Negara National Park Trek & Boat Ride", description: "A Taman Negara day trip combining a jungle trek and a boat ride.", price: "From $328", duration: "Flexible", image: "https://images.asiabylocals.com/asiabylocals/tours/kuala-lumpur-taman-negara-national-park-trek-boat/img0/1600.webp" },
+                    },
+                    {
+                        title: "If you want an elephant conservation stop",
+                        content: "This version is a 2-day trip including a visit to an elephant conservation centre, worth it for travelers who want a wildlife conservation element alongside the rainforest trekking.",
+                        tourCard: { slug: "taman-negara-elephant-conservation-centre-visit-2", title: "Taman Negara & Elephant Conservation Centre Visit: 2-Day Trip", description: "A 2-day Taman Negara trip including an elephant conservation centre visit.", price: "From $604", duration: "2 days", image: "https://images.asiabylocals.com/asiabylocals/tours/taman-negara-elephant-conservation-centre-visit-2/img0/1600.webp" },
+                    },
+                    {
+                        title: "If you want a fuller adventure",
+                        content: "This version is a 3-day adventure through Taman Negara, worth it for travelers who want real time in the rainforest rather than a rushed single day.",
+                        tourCard: { slug: "kuala-lumpur-3-day-taman-negara-national-park", title: "Kuala Lumpur: 3-Day Taman Negara National Park Adventure", description: "A 3-day Taman Negara National Park adventure from Kuala Lumpur.", price: "From $641", duration: "3 days", image: "https://images.asiabylocals.com/asiabylocals/tours/kuala-lumpur-3-day-taman-negara-national-park/img0/1600.webp" },
+                    },
+                    {
+                        title: "Practical Tips",
+                        content: "Taman Negara is believed to be one of the world's oldest tropical rainforests, estimated at over 130 million years, so a guide genuinely adds context on the ancient ecosystem you're walking through. The canopy walkway and jungle trails can be slippery after rain, so proper hiking shoes matter more here than at most day-trip destinations from KL."
+                    }
+                ],
+                faqs: [
+                    { q: "What is the best Taman Negara tour from Kuala Lumpur?", a: "A day trip exploring the rainforest suits most visitors at the lowest price; add a trek and boat combo for more activities, or go 2-3 days for real time in the jungle." },
+                    { q: "How old is Taman Negara's rainforest?", a: "It's believed to be one of the world's oldest tropical rainforests, estimated at over 130 million years old." },
+                    { q: "How far is Taman Negara from Kuala Lumpur?", a: "Far enough that most tours run as a genuine day trip or longer, so check the specific travel time with your operator before booking a single-day option." },
+                ],
+            };
+
         case "best-genting-highlands-tour-kuala-lumpur":
             return {
                 title: "Which Is the Best Genting Highlands Day Tour from Kuala Lumpur?",
