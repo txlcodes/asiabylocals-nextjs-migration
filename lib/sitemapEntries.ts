@@ -845,7 +845,7 @@ async function buildAllEntries(): Promise<MetadataRoute.Sitemap> {
     }));
 
   const yerevanInfoPages = mapInfoSlugs([
-    'best-garni-geghard-tour-yerevan', 'best-lake-sevan-tour-yerevan',
+    'best-garni-geghard-tour-yerevan', 'best-etchmiadzin-tour-yerevan', 'best-lake-sevan-tour-yerevan',
     'best-khor-virap-tour-yerevan', 'best-wine-tasting-tour-yerevan',
     'best-tatev-monastery-tour-yerevan', 'best-noravank-tour-yerevan',
     'is-yerevan-old-town-tour-worth-it', 'best-brandy-tasting-tour-yerevan',

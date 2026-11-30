@@ -583,7 +583,7 @@ export const MUSCAT_INFO_SLUGS = [
 
 // Armenia launched 2026-11-19 with 547 live tours and zero authority pages.
 export const YEREVAN_INFO_SLUGS: string[] = [
-  'best-garni-geghard-tour-yerevan', 'best-lake-sevan-tour-yerevan',
+  'best-garni-geghard-tour-yerevan', 'best-etchmiadzin-tour-yerevan', 'best-lake-sevan-tour-yerevan',
   'best-khor-virap-tour-yerevan', 'best-wine-tasting-tour-yerevan',
   'best-tatev-monastery-tour-yerevan', 'best-noravank-tour-yerevan',
   'is-yerevan-old-town-tour-worth-it', 'best-brandy-tasting-tour-yerevan',

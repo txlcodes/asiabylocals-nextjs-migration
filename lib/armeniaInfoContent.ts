@@ -26,6 +26,30 @@ export function getArmeniaInfoContent(slug: string): CityInfoData | null {
                 ] },
             };
 
+        case "best-etchmiadzin-tour-yerevan":
+            return {
+                title: "Which Is the Best Etchmiadzin Tour from Yerevan?",
+                seoTitle: "Best Etchmiadzin Tour Yerevan 2026 | Honest Comparison",
+                description: "Compare real Etchmiadzin day trips from Yerevan — from a $29 budget tour with Hripsime and Gayane churches to private SUV tours and combos with Khor Virap.",
+                heroImage: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/07b57903343b084dab655870f163afc68e7f824053f5c5863b5f445955d6d6ef.png",
+                sections: [
+                    { title: "The Short Answer", content: "Etchmiadzin, the seat of the Armenian Apostolic Church and one of Christianity's oldest cathedrals, is almost always visited alongside the nearby Zvartnots ruins and the churches of Hripsime and Gayane, since all four sit within a short drive of each other west of Yerevan. A standard group tour covering Etchmiadzin, Hripsime, Gayane, and Zvartnots is the most common, affordable option.", tourCard: { slug: "from-yerevan-echmiadzin-hripsime-gayane-zvartnots", title: "From Yerevan: Echmiadzin, Hripsime, Gayane & Zvartnots Tour", description: "A standard group tour covering Etchmiadzin Cathedral, Hripsime, Gayane, and Zvartnots.", price: "From $29", duration: "7 hours", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/07b57903343b084dab655870f163afc68e7f824053f5c5863b5f445955d6d6ef.png" } },
+                    { title: "Cheapest: Echmiadzin, Hripsime, Gayane & Zvartnots", content: "At $29, this is the lowest-priced way to cover the full four-site religious circuit in one day.", tourCard: { slug: "from-yerevan-echmiadzin-hripsime-gayane-zvartnots", title: "From Yerevan: Echmiadzin, Hripsime, Gayane & Zvartnots Tour", description: "The budget-friendly version of the classic Etchmiadzin circuit.", price: "From $29", duration: "7 hours", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/07b57903343b084dab655870f163afc68e7f824053f5c5863b5f445955d6d6ef.png" } },
+                    { title: "If you want Khor Virap added", content: "This version extends the Etchmiadzin and Zvartnots stop with a visit to Khor Virap monastery, famous for its Mount Ararat views, worth it for travelers who want a fuller day covering both the church seat and the mountain viewpoint.", tourCard: { slug: "tour-to-etchmiadzin-zvartnots-and-khor-virap", title: "Tour to Etchmiadzin, Zvartnots, and Khor Virap", description: "The Etchmiadzin and Zvartnots stop extended with Khor Virap monastery.", price: "From $144", duration: "6 hours", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/c5deebf1d9740fe8c08fa03749e84d2368e1798ff2b9f1aa1f3a7b3e4dd5337b.jpg" } },
+                    { title: "If you want it private, in a comfortable vehicle", content: "A private SUV tour skips the shared group schedule and gives you your own pace between Etchmiadzin and Zvartnots, worth it for travelers who'd rather not share the day with a full group.", tourCard: { slug: "from-yerevan-echmiadzin-zvartnots-private-suv-tour", title: "From Yerevan: Echmiadzin, Zvartnots Private SUV Tour", description: "A private SUV tour of Etchmiadzin and Zvartnots.", price: "From $156", duration: "5.5 hours", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/56e5d9bba32e21ad7230918b43b2a7f909a7de7ca6f89d089a3a91b6b6a345a0.jpg" } },
+                    { title: "Practical Tips", content: "Etchmiadzin Cathedral is an active religious site, so dress modestly, covering shoulders and knees, as you would at any working church in Armenia. Zvartnots is a short, striking ruin rather than a lengthy stop, so most tours treat it as a brief add-on rather than the focus of the day." }
+                ],
+                faqs: [
+                    { q: "What is the best Etchmiadzin tour from Yerevan?", a: "A standard group tour covering Etchmiadzin Cathedral, Hripsime, Gayane, and Zvartnots suits most visitors; add Khor Virap for a fuller day." },
+                    { q: "Why is Etchmiadzin important?", a: "It's the seat of the Armenian Apostolic Church and home to one of Christianity's oldest cathedrals, making it Armenia's most significant religious site." },
+                    { q: "What's included in a typical Etchmiadzin tour?", a: "Etchmiadzin Cathedral itself, usually paired with the nearby churches of Hripsime and Gayane, and the Zvartnots ruins, all within a short drive of each other." }
+                ],
+                jsonLd: { "@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
+                    { "@type": "Question", "name": "What is the best Etchmiadzin tour from Yerevan?", "acceptedAnswer": { "@type": "Answer", "text": "A standard group tour covering Etchmiadzin Cathedral, Hripsime, Gayane, and Zvartnots." } },
+                    { "@type": "Question", "name": "Why is Etchmiadzin important?", "acceptedAnswer": { "@type": "Answer", "text": "It's the seat of the Armenian Apostolic Church and home to one of Christianity's oldest cathedrals." } }
+                ] },
+            };
+
         case "best-lake-sevan-tour-yerevan":
             return {
                 title: "Which Is the Best Lake Sevan Tour from Yerevan?",
