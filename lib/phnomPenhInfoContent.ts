@@ -1242,6 +1242,45 @@ export function getPhnomPenhInfoContent(slug: string): CityInfoData | null {
                 ] },
             };
 
+        case "best-silk-island-tour-phnom-penh":
+            return {
+                title: "Which Is the Best Silk Island Tour from Phnom Penh?",
+                seoTitle: "Best Silk Island Tour Phnom Penh 2026",
+                description: "A budget private city and Silk Island combo, a version by tuk-tuk with a local expert, a sunset tuk-tuk tour with food, or a bike tour by e-bike or tuk-tuk: an honest comparison of Koh Dach Silk Island tours.",
+                heroImage: "https://images.asiabylocals.com/asiabylocals/tours/private-city-and-silk-island-full-or-half-day-tour-in-phnom-penh/img0/1600.webp",
+                sections: [
+                    {
+                        title: "The Short Answer",
+                        content: "For most travelers the best Silk Island tour pairs it with the city in a private half-or-full-day format, since Koh Dach's flat, green landscape of silk weavers and handlooms makes for a genuinely relaxed contrast to the city's heavier history-focused sightseeing.",
+                        tourCard: { slug: "private-city-and-silk-island-full-or-half-day", title: "Private City and Silk Island Full- or Half-Day Tour", description: "A private tour combining the city and Silk Island, full or half day.", price: "From $23", duration: "4 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/private-city-and-silk-island-full-or-half-day-tour-in-phnom-penh/img0/1600.webp" }
+                    },
+                    {
+                        title: "If you want a local expert guide",
+                        content: "This version is by tuk-tuk with a local expert guide, worth it for travelers who want genuine context on the silk weaving process and island life from someone who knows it well.",
+                        tourCard: { slug: "phnom-penh-to-silk-island-by-tuk-tuk-with", title: "Phnom Penh to Silk Island by Tuk-Tuk with a Local Expert", description: "A tuk-tuk tour to Silk Island with a local expert guide.", price: "From $38", duration: "4 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/phnom-penh-to-silk-island-by-tuk-tuk-with-a-local-expert-phnom-penh/img0/1600.webp" }
+                    },
+                    {
+                        title: "If you want it at sunset with food",
+                        content: "This version times the visit for sunset and includes food and drinks, worth it for travelers who want the golden-hour light over the island's sandbanks and river.",
+                        tourCard: { slug: "silk-island-sunset-by-tuk-tuk-with-food-and", title: "Silk Island Sunset by Tuk Tuk with Food and Drinks", description: "A sunset tuk-tuk tour to Silk Island with food and drinks.", price: "From $46", duration: "4 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/silk-island-sunset-by-tuk-tuk-with-food-and-drinks-in-phnom-penh/img0/1600.webp" }
+                    },
+                    {
+                        title: "If you want to explore by bike",
+                        content: "This version lets you choose between an e-bike or tuk-tuk to explore the island, worth it for travelers who want a more active, flexible way to cover the flat, nearly traffic-free terrain.",
+                        tourCard: { slug: "silk-island-bike-tour-e-bike-or-tuk-tuk", title: "Silk Island Bike Tour / E-Bike or Tuk Tuk", description: "A Silk Island tour with a choice of e-bike or tuk-tuk.", price: "From $46", duration: "4 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/silk-island-bike-tour-e-bike-or-tuk-tuk-in-phnom-penh/img0/1600.webp" }
+                    },
+                    {
+                        title: "Practical Tips",
+                        content: "Koh Dach is reached by a short ferry upstream from the city, flat and nearly traffic-free, making it a genuinely relaxed half-day escape. In the dry season, sandbanks along the river's edge are worth a stop if your tour allows it."
+                    }
+                ],
+                faqs: [
+                    { q: "What is the best Silk Island tour from Phnom Penh?", a: "A private city-and-island combo suits most visitors; add a local expert guide, sunset timing, or a bike option depending on your preference." },
+                    { q: "What is Koh Dach Silk Island known for?", a: "Traditional handloom silk weaving, with weavers working under stilted houses in a flat, green, nearly traffic-free landscape." },
+                    { q: "How do I get to Silk Island?", a: "By a short ferry crossing upstream from Phnom Penh, usually arranged as part of the tour." }
+                ],
+            };
+
         case "best-cooking-class-phnom-penh":
             return {
                 title: "Which Is the Best Cooking Class in Phnom Penh?",
