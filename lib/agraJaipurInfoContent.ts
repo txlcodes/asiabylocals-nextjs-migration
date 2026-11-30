@@ -1390,6 +1390,53 @@ export function getAgraJaipurInfoContent(slug: string): CityInfoData | null {
         },
       };
 
+    case "best-pushkar-ajmer-tour-jaipur":
+      return {
+        title: "Which Is the Best Pushkar and Ajmer Tour from Jaipur?",
+        seoTitle: "Best Pushkar Ajmer Tour Jaipur 2026: 4 Real Options",
+        description: "A budget full-day trip, an Ajmer Sharif combo, a camel safari add-on, or a private cab tour: an honest comparison of Pushkar and Ajmer tours from Jaipur.",
+        heroImage: "https://images.asiabylocals.com/asiabylocals/tours/pushkar-full-day-tour-from-jaipur/img0/1600.webp",
+        sections: [
+          {
+            title: "The Short Answer",
+            content: "For most travelers the best option is a straightforward full-day trip to Pushkar, the holy lake town known for its temples and camel fairs, since the core sights are the same across operators and a dedicated day avoids rushing.",
+            tourCard: { slug: "pushkar-full-day-tour-from-jaipur", title: "Pushkar Full-Day Tour from Jaipur", description: "A full-day trip to Pushkar from Jaipur.", price: "From $42", duration: "10 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/pushkar-full-day-tour-from-jaipur/img0/1600.webp" },
+          },
+          {
+            title: "If you want Ajmer Sharif added",
+            content: "This version pairs Pushkar with Ajmer Sharif Dargah, a major Sufi shrine, worth it for travelers who want the religious and cultural contrast of both a Hindu pilgrimage town and an Islamic shrine in one day.",
+            tourCard: { slug: "jaipur-ajmer-pushkar-day-trip-with-lunch-and", title: "Jaipur: Ajmer & Pushkar Day Trip with Lunch and Camel Ride", description: "A combo day covering Ajmer Sharif Dargah and Pushkar with lunch and a camel ride.", price: "From $30", duration: "12 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/jaipur-ajmer-pushkar-day-trip-with-lunch-and/img0/1600.webp" },
+          },
+          {
+            title: "If you want a camel safari option",
+            content: "This version builds in an optional camel safari alongside the standard Pushkar sightseeing, worth it for travelers who want the classic desert camel experience without booking it separately.",
+            tourCard: { slug: "jaipur-pushkar-day-trip-with-optional-camel-safari", title: "Jaipur: Pushkar Day Trip with Optional Camel Safari", description: "A Pushkar day trip with an optional camel safari.", price: "From $45", duration: "8 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/jaipur-pushkar-day-trip-with-optional-camel-safari/img0/1600.webp" },
+          },
+          {
+            title: "If you want it private, by cab",
+            content: "A private cab tour with a guide covering both Ajmer and Pushkar gives you your own schedule rather than a shared group's, worth it for travelers who want more flexibility over timing at each stop.",
+            tourCard: { slug: "from-jaipur-ajmer-pushkar-private-tour-by-cab", title: "From Jaipur: Ajmer Pushkar Private Tour by Cab with Guide", description: "A private cab tour of Ajmer and Pushkar with a guide.", price: "From $52", duration: "Flexible", image: "https://images.asiabylocals.com/asiabylocals/tours/from-jaipur-ajmer-pushkar-private-tour-by-cab/img0/1600.webp" },
+          },
+          {
+            title: "Practical Tips",
+            content: "Pushkar is a holy town where alcohol, meat, and eggs are banned, so don't expect the usual range of food options and dress modestly around the lake's ghats. If visiting Ajmer Sharif Dargah, cover your head and remove shoes before entering, as you would at any active religious shrine."
+          }
+        ],
+        faqs: [
+          { q: "What is the best Pushkar and Ajmer tour from Jaipur?", a: "A straightforward full-day Pushkar trip suits most visitors; add Ajmer Sharif for religious contrast or a camel safari for the classic desert experience." },
+          { q: "Can Pushkar and Ajmer be visited in one day from Jaipur?", a: "Yes, they're a short drive apart and commonly combined into a single long day trip from Jaipur." },
+          { q: "What should I know before visiting Pushkar?", a: "It's a holy town where alcohol, meat, and eggs are banned, and modest dress is expected around the lake's ghats." }
+        ],
+        jsonLd: {
+          "@context": "https://schema.org",
+          "@type": "FAQPage",
+          "mainEntity": [
+            { "@type": "Question", "name": "What is the best Pushkar and Ajmer tour from Jaipur?", "acceptedAnswer": { "@type": "Answer", "text": "A straightforward full-day Pushkar trip suits most visitors." } },
+            { "@type": "Question", "name": "Can Pushkar and Ajmer be visited in one day from Jaipur?", "acceptedAnswer": { "@type": "Answer", "text": "Yes, they're a short drive apart and commonly combined." } },
+          ],
+        },
+      };
+
     case "best-hawa-mahal-tour-jaipur":
       return {
         title: "Which Is the Best Hawa Mahal Tour in Jaipur?",
