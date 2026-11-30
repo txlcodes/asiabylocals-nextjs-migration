@@ -1646,6 +1646,54 @@ export function getSiemReapInfoContent(slug: string): CityInfoData | null {
                 },
             };
 
+        case "best-food-tour-siem-reap":
+            return {
+                title: "Which Is the Best Food Tour in Siem Reap?",
+                seoTitle: "Best Food Tour Siem Reap 2026: Real Options",
+                description: "A budget tuk-tuk tasting tour, a street food and bar-hopping version, an evening market tour with dinner, or a 15+ tastings deep dive — which Siem Reap food tour to pick, with real prices.",
+                heroImage: "https://images.asiabylocals.com/asiabylocals/tours/siem-reap-khmer-food-tour-and-progressive-dinne/img0/1600.webp",
+                sections: [
+                    {
+                        title: "The Short Answer",
+                        content: "For most visitors the best pick is the **Siem Reap food tour by tuk-tuk with 10 local food tastings** — it covers a solid sampling of Khmer cuisine with convenient tuk-tuk transport between stops. Every option below is a live listing you can message about before you pay: WhatsApp +91 84495 38716 or email, and a person answers.",
+                        tourCard: { slug: "siem-reap-food-tour-by-tuk-tuk-with-10", title: "Siem Reap Food Tour by Tuk-Tuk with 10 Local Food Tastings", description: "A tuk-tuk food tour in Siem Reap with 10 local tastings.", price: "From $46", duration: "3 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/siem-reap-khmer-food-tour-and-progressive-dinne/img0/1600.webp" },
+                    },
+                    {
+                        title: "Cheapest: street food and bar-hopping",
+                        content: "A lower-priced version pairing street food tastings with some bar-hopping, worth it for travelers who want a livelier, more social evening alongside the food.",
+                        tourCard: { slug: "street-food-walking-tour-and-bar-hopping", title: "Street Food Walking Tour and Bar Hopping", description: "A street food walking tour combined with bar-hopping in Siem Reap.", price: "From $24", duration: "2 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/siem-reap-khmer-food-tour-and-progressive-dinne/img0/1600.webp" },
+                    },
+                    {
+                        title: "If you want a night market and dinner included",
+                        content: "This version pairs the street food tastings with a night market visit and a full dinner, worth it for travelers who want a longer evening that doubles as their main meal.",
+                        tourCard: { slug: "night-market-street-food-tour-with-dinner", title: "Night Market Street Food Tour with Dinner", description: "A night market tour with street food tastings and dinner in Siem Reap.", price: "From $65", duration: "10 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/siem-reap-khmer-food-tour-and-progressive-dinne/img0/1600.webp" },
+                    },
+                    {
+                        title: "If you want the deepest tasting experience",
+                        content: "This version covers 15 or more tastings across multiple local kitchens, worth it for travelers who want to eat their way through a genuinely large sampling of Khmer cuisine rather than a quick taste at each stop.",
+                        tourCard: { slug: "khmer-kitchens-food-tour-with-15-tastings", title: "Khmer Kitchens Food Tour with 15+ Tastings", description: "A deep-dive food tour in Siem Reap with 15 or more tastings.", price: "From $62", duration: "4 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/siem-reap-khmer-food-tour-and-progressive-dinne/img0/1600.webp" },
+                    },
+                    {
+                        title: "Practical Tips",
+                        content: "Come hungry and pace yourself; most food tours involve 10 to 20+ small tastings over 2 to 4 hours, which adds up to a full meal by the end. Evening tours tend to have a livelier atmosphere than daytime ones, with night markets and street stalls at their busiest after dark. On AsiaByLocals, every option above can be questioned on WhatsApp or email before you pay, and we confirm with the operator and refund in full if they can't take your date.",
+                    },
+                ],
+                faqs: [
+                    { q: "What is the best food tour in Siem Reap?", a: "The tuk-tuk food tour with 10 tastings suits most visitors, covering a solid sampling of Khmer cuisine with convenient transport." },
+                    { q: "How many dishes are included in a Siem Reap food tour?", a: "Most tours include 10 to 20+ small tastings across multiple stops, enough to count as a full meal." },
+                    { q: "Should I do a food tour in Siem Reap during the day or at night?", a: "Evening tours tend to have a livelier atmosphere, since night markets and street stalls are at their busiest after dark." },
+                ],
+                jsonLd: {
+                    '@context': 'https://schema.org',
+                    '@type': 'FAQPage',
+                    mainEntity: [
+                        { '@type': 'Question', name: 'What is the best food tour in Siem Reap?', acceptedAnswer: { '@type': 'Answer', text: 'The tuk-tuk food tour with 10 tastings suits most visitors.' } },
+                        { '@type': 'Question', name: 'How many dishes are included in a Siem Reap food tour?', acceptedAnswer: { '@type': 'Answer', text: 'Most tours include 10 to 20+ small tastings.' } },
+                        { '@type': 'Question', name: 'Should I do a food tour in Siem Reap during the day or at night?', acceptedAnswer: { '@type': 'Answer', text: 'Evening tours tend to have a livelier atmosphere.' } },
+                    ],
+                },
+            };
+
         case "best-kampot-kep-day-trip-tour-siem-reap":
             return {
                 title: "Which Is the Best Kampot and Kep Day Trip from Siem Reap?",
