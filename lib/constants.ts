@@ -3433,6 +3433,7 @@ export const DA_NANG_INFO_SLUGS = [
 
 export const HO_CHI_MINH_CITY_INFO_SLUGS = [
   'cu-chi-tunnels-guide',
+  'best-cu-chi-tunnels-tour-ho-chi-minh-city',
   'mekong-delta-day-trip-guide',
   'saigon-street-food-guide',
   'best-time-to-visit-ho-chi-minh-city',

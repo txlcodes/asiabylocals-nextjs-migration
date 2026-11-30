@@ -3242,6 +3242,7 @@ async function buildAllEntries(): Promise<MetadataRoute.Sitemap> {
 
   const hoChiMinhCityInfoPages = [
     'cu-chi-tunnels-guide',
+    'best-cu-chi-tunnels-tour-ho-chi-minh-city',
     'mekong-delta-day-trip-guide',
     'saigon-street-food-guide',
     'best-time-to-visit-ho-chi-minh-city',

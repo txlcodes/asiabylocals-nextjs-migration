@@ -842,6 +842,42 @@ export function getHoChiMinhCityInfoContent(slug: string): CityInfoData | null {
         ],
       };
 
+    case "best-cu-chi-tunnels-tour-ho-chi-minh-city":
+      return {
+        title: "Which Is the Best Cu Chi Tunnels Tour from Ho Chi Minh City?",
+        seoTitle: "Best Cu Chi Tunnels Tour Ho Chi Minh City 2026",
+        description: "A standard guided tour, a cheaper flexible AM/PM departure, a shooting range add-on, or a signature history-and-local-life version: an honest comparison of Cu Chi Tunnels tours.",
+        heroImage: "https://images.asiabylocals.com/asiabylocals/tours/cu-chi-tunnels-guided-tour/img0/1600.webp",
+        sections: [
+          {
+            title: "The Short Answer",
+            content: "For most travelers the best Cu Chi Tunnels tour is a standard guided half-day trip, since it covers the tunnel network, the war history, and a crawl through a widened tunnel section without paying extra for add-ons you may not want.",
+            tourCard: { slug: "cu-chi-tunnels-tunnels-guided-tour", title: "Cu Chi Tunnels Guided Tour", description: "A standard guided half-day tour of the Cu Chi Tunnels.", price: "From $20", duration: "7 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/cu-chi-tunnels-guided-tour/img0/1600.webp" },
+          },
+          {
+            title: "Cheapest: with Flexible AM/PM Departure",
+            content: "A low-cost option with flexible morning or afternoon departure, good for travelers who want to fit the tour around the rest of their day without paying a premium for timing.",
+            tourCard: { slug: "cu-chi-tunnels-tour-with-optional-shooting-range-in-ho-chi-minh-city", title: "Cu Chi Tunnels Tour with Optional Shooting Range", description: "A budget Cu Chi Tunnels tour with an optional shooting range add-on.", price: "From $19", duration: "7 hours", image: "https://res.cloudinary.com/dx2fxyaft/image/upload/v1789200424/asiabylocals/tours/cu-chi-tunnels-tour-with-optional-shooting-range-in-ho-chi-minh-city/img0.jpg" },
+          },
+          {
+            title: "If you want the shooting range included",
+            content: "This version bundles time at a shooting range firing the same model rifles used in the war, worth it for travelers who want a more active, hands-on add-on to the history.",
+            tourCard: { slug: "cu-chi-tunnels-history-shooting-and-crawl", title: "Cu Chi Tunnels History, Shooting and Crawl", description: "A Cu Chi Tunnels tour combining history, a shooting range, and a tunnel crawl.", price: "From $26", duration: "6.5 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/cu-chi-tunnels-history-shooting-and-crawl/img0/1600.webp" },
+          },
+          {
+            title: "If you want more context on local life",
+            content: "This signature version pairs the tunnels with a look at local life in the surrounding area, worth it for travelers who want more than just the war history, a broader picture of the region.",
+            tourCard: { slug: "cu-chi-tunnels-signature-tour-history-tunnels-and-local-life-ho-chi-minh-city", title: "Cu Chi Tunnels Signature Tour: History, Tunnels and Local Life", description: "A Cu Chi Tunnels tour combining war history with a look at local life.", price: "From $23", duration: "6 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/cu-chi-tunnels-signature-tour-history-tunnels-and-local-life-ho-chi-minh-city/img0/1600.webp" },
+          },
+          { title: "Practical Tips", content: "Morning departures beat the midday heat in the tunnels, which get hot and humid by afternoon. The widened tourist-section tunnels are still tight and low; if you're claustrophobic, ask your guide which stretches are optional before entering." },
+        ],
+        faqs: [
+          { q: "What is the best Cu Chi Tunnels tour from Ho Chi Minh City?", a: "A standard guided half-day tour suits most visitors; add a shooting range or local-life focus depending on what interests you." },
+          { q: "Is the shooting range at Cu Chi Tunnels worth it?", a: "Yes, for travelers who want a more active add-on; it fires the same rifle models used during the war." },
+          { q: "How long does a Cu Chi Tunnels tour take?", a: "Most run 6-7 hours including round-trip transport from Ho Chi Minh City." },
+        ],
+      };
+
     case "is-mekong-delta-day-trip-worth-it-ho-chi-minh-city":
       return {
         title: "Is the Mekong Delta Day Trip Worth It from Ho Chi Minh City?",
