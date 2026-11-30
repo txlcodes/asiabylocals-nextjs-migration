@@ -466,7 +466,7 @@ async function buildAllEntries(): Promise<MetadataRoute.Sitemap> {
     'istanbul-whirling-dervishes-guide', 'istanbul-turkish-coffee-culture-guide', 'istanbul-weekend-guide',
     'best-tours-in-istanbul', 'best-cappadocia-tour-istanbul', 'should-i-book-istanbul-tour-direct-or-through-app',
     'how-much-should-a-private-tour-guide-cost-in-istanbul',
-    'best-hagia-sophia-blue-mosque-tour', 'best-grand-bazaar-tour-istanbul', 'best-topkapi-palace-tour-istanbul', 'best-basilica-cistern-tour-istanbul', 'best-food-tour-istanbul', 'best-galata-tower-tour-istanbul', 'best-turkish-hammam-tour-istanbul', 'best-whirling-dervish-show-istanbul', 'best-bosphorus-cruise-istanbul',
+    'best-hagia-sophia-blue-mosque-tour', 'best-grand-bazaar-tour-istanbul', 'best-topkapi-palace-tour-istanbul', 'best-basilica-cistern-tour-istanbul', 'best-food-tour-istanbul', 'best-galata-tower-tour-istanbul', 'best-turkish-hammam-tour-istanbul', 'best-bursa-day-trip-tour-istanbul', 'best-whirling-dervish-show-istanbul', 'best-bosphorus-cruise-istanbul',
     'best-ephesus-pamukkale-fly-tour-istanbul',
     'is-pub-crawl-worth-it-istanbul', 'is-card-game-tea-experience-worth-it-istanbul',
     'is-bursa-day-trip-worth-it-istanbul', 'is-camlica-asian-side-tour-worth-it-istanbul',

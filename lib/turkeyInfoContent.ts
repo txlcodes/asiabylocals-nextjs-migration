@@ -1418,6 +1418,42 @@ export function getTurkeyInfoContent(slug: string): CityInfoData | null {
         ],
       };
 
+    case "best-bursa-day-trip-tour-istanbul":
+      return {
+        title: "Which Is the Best Bursa Day Trip from Istanbul?",
+        seoTitle: "Best Bursa Day Trip from Istanbul 2026",
+        description: "A budget top attractions tour with cable car, a version with lunch and cable car option, an Ottoman tombs combo, or a private day trip: an honest comparison of Bursa day trips from Istanbul.",
+        heroImage: "https://images.asiabylocals.com/asiabylocals/tours/istanbul-bursa-top-attractions-places-with-cable/img0/1600.webp",
+        sections: [
+          {
+            title: "The Short Answer",
+            content: "For most travelers the best Bursa day trip is a top attractions tour with cable car included, since it covers the city's Ottoman-era sights and the Uludağ cable car ride at the lowest price among the real options.",
+            tourCard: { slug: "istanbul-bursa-top-attractions-places-with-cable", title: "Istanbul: Bursa Top Attractions Places with Cable Car", description: "A Bursa day trip from Istanbul covering top attractions with a cable car ride.", price: "From $18", duration: "Flexible", image: "https://images.asiabylocals.com/asiabylocals/tours/istanbul-bursa-top-attractions-places-with-cable/img0/1600.webp" },
+          },
+          {
+            title: "If you want lunch included",
+            content: "This version adds lunch to the day trip alongside an optional cable car ride, worth it for travelers who want a meal handled as part of the booking.",
+            tourCard: { slug: "istanbul-bursa-day-trip-with-lunch-cable-car-ride", title: "Istanbul: Bursa Day Trip with Lunch & Cable Car Ride Option", description: "A Bursa day trip from Istanbul with lunch and an optional cable car ride.", price: "From $33", duration: "Flexible", image: "https://images.asiabylocals.com/asiabylocals/tours/istanbul-bursa-day-trip-with-lunch-cable-car-ride/img0/1600.webp" },
+          },
+          {
+            title: "If you want Ottoman history",
+            content: "This version visits the tombs of Orhan Gazi and Osman Gazi, founders of the Ottoman dynasty, alongside the cable car, worth it for travelers who want real historical depth on Bursa's role as the empire's first capital.",
+            tourCard: { slug: "istanbul-bursa-trip-wth-orhanosman-gazi-tomb-wth", title: "Istanbul: Bursa Trip with Orhan & Osman Gazi Tomb with Cable Car", description: "A Bursa day trip from Istanbul visiting the Orhan and Osman Gazi tombs with a cable car ride.", price: "From $41", duration: "Flexible", image: "https://images.asiabylocals.com/asiabylocals/tours/istanbul-bursa-trip-wth-orhanosman-gazi-tomb-wth/img0/1600.webp" },
+          },
+          {
+            title: "If you want it private",
+            content: "This version is a private day trip to Bursa, worth it for travelers who want their own vehicle and pace rather than joining a shared group.",
+            tourCard: { slug: "istanbul-private-day-trip-to-bursa", title: "Istanbul: Private Day Trip to Bursa", description: "A private day trip to Bursa from Istanbul.", price: "From $573", duration: "Flexible", image: "https://images.asiabylocals.com/asiabylocals/tours/istanbul-private-day-trip-to-bursa/img0/1600.webp" },
+          },
+          { title: "Practical Tips", content: "Bursa was the first capital of the Ottoman Empire, so its mosques, tombs, and old quarter carry real historical weight beyond being just a scenic day trip. The Uludağ cable car ride is one of the longest in the world and gives genuine mountain views, so confirm it's included rather than optional if that's a priority for your booking." },
+        ],
+        faqs: [
+          { q: "What is the best Bursa day trip from Istanbul?", a: "A top attractions tour with cable car included suits most visitors at the lowest price; add lunch for convenience, or go for the Ottoman tombs version for more historical depth." },
+          { q: "Why is Bursa historically significant?", a: "It was the first capital of the Ottoman Empire, giving its mosques, tombs, and old quarter real historical weight." },
+          { q: "Is the Uludağ cable car worth it?", a: "Yes, it's one of the longest cable car rides in the world with genuine mountain views, so confirm whether it's included in your specific tour." },
+        ],
+      };
+
     case "best-turkish-hammam-tour-istanbul":
       return {
         title: "Which Is the Best Turkish Hammam in Istanbul?",
