@@ -1500,6 +1500,53 @@ export function getSiemReapInfoContent(slug: string): CityInfoData | null {
                 },
             };
 
+        case "best-phnom-kulen-tour-siem-reap":
+            return {
+                title: "Which Is the Best Phnom Kulen Tour from Siem Reap?",
+                seoTitle: "Best Phnom Kulen Tour from Siem Reap 2026: 4 Real Options",
+                description: "Budget combo with Beng Mealea, small-group picnic, waterfall-focused day, or paired with a floating village sunset: an honest comparison of Phnom Kulen tour options.",
+                heroImage: "https://images.asiabylocals.com/asiabylocals/tours/siem-reap-to-phnom-kulen-national-park-and-beng-mealea-tour/img0/1600.webp",
+                sections: [
+                    {
+                        title: "The Short Answer",
+                        content: "For most travelers the best Phnom Kulen tour is a full-day combo pairing the mountain's waterfall and the Sacred 1,000 Lingas riverbed carvings with the remote jungle temple of Beng Mealea, since both sit in the same direction from Siem Reap and are impractical to visit separately in half a day each. Every version of this tour covers roughly the same waterfall and carved riverbed; the real choice is what else gets paired with it and how big the group is.",
+                        tourCard: { slug: "siem-reap-to-phnom-kulen-national-park-and-beng", title: "Siem Reap to Phnom Kulen National Park and Beng Mealea Tour", description: "A full-day combo tour covering Phnom Kulen and the remote Beng Mealea temple.", price: "From $39", duration: "10 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/siem-reap-to-phnom-kulen-national-park-and-beng-mealea-tour/img0/1600.webp" },
+                    },
+                    {
+                        title: "If you want a smaller group",
+                        content: "A small-group version with a picnic lunch keeps numbers down at the waterfall and the 1,000 Lingas riverbed, worth it for travelers who'd rather not share the day with a full busload of other visitors.",
+                        tourCard: { slug: "kulen-mountain-small-group-tour-and-picnic-lunch-s", title: "Kulen Mountain: Small-Group Tour and Picnic Lunch", description: "A small-group Phnom Kulen tour with a picnic lunch.", price: "From $63", duration: "8 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/kulen-mountain-small-group-tour-and-picnic-lunch-siem-reap/img0/1600.webp" },
+                    },
+                    {
+                        title: "If the waterfall is the real reason you're going",
+                        content: "This version keeps the focus squarely on the Kulen waterfall itself with a guide and lunch, rather than splitting the day across multiple temple stops, worth it if swimming at the waterfall matters more to you than ticking off extra sites.",
+                        tourCard: { slug: "from-siem-reap-kulen-waterfall-day-trip-with", title: "From Siem Reap: Kulen Waterfall Day Trip with Guide and Lunch", description: "A Phnom Kulen tour focused on the waterfall, with a guide and lunch.", price: "From $63", duration: "8 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/from-siem-reap-kulen-waterfall-day-trip-with-guide-and-lunch/hq_tour_img_0/1600.webp" },
+                    },
+                    {
+                        title: "If you want to end the day on the water",
+                        content: "This version pairs Kulen Mountain with a picnic and a floating village sunset, trading a second temple stop for an evening on Tonle Sap Lake instead, worth it for travelers who want the day to end on the water rather than back on a bus.",
+                        tourCard: { slug: "kulen-mountain-tour-with-picnic-and-floating-villa", title: "Kulen Mountain Tour with Picnic and Floating Village Sunset", description: "A Phnom Kulen tour paired with a picnic and a floating village sunset on Tonle Sap Lake.", price: "From $64", duration: "10 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/kulen-mountain-tour-with-picnic-and-floating-village-sunset-siem-reap/img0/1600.webp" },
+                    },
+                    {
+                        title: "Practical Tips",
+                        content: "Phnom Kulen is considered Cambodia's most sacred mountain, the birthplace site of the ancient Khmer empire, and entry requires a separate park ticket in addition to the tour price on most bookings, so check whether it's included. Bring swimwear if the waterfall stop is part of your itinerary, and note the mountain road only opens to visitors during set daytime hours, which is why every version of this tour runs as a single long day rather than a flexible half-day.",
+                    },
+                ],
+                faqs: [
+                    { q: "What is Phnom Kulen known for?", a: "It's considered Cambodia's most sacred mountain and the birthplace site of the ancient Khmer empire, home to a waterfall and the Sacred 1,000 Lingas, carvings in the riverbed upstream of the falls." },
+                    { q: "Is the Phnom Kulen park ticket included in the tour price?", a: "Not always, check the specific listing, since entry to the national park requires a separate ticket in addition to the tour cost on many bookings." },
+                    { q: "Can Phnom Kulen be combined with other temples in one day?", a: "Yes, it's commonly paired with the remote jungle temple of Beng Mealea or with Banteay Srei, since all three sit in a similar direction from Siem Reap." },
+                ],
+                jsonLd: {
+                    '@context': 'https://schema.org',
+                    '@type': 'FAQPage',
+                    mainEntity: [
+                        { '@type': 'Question', name: 'What is Phnom Kulen known for?', acceptedAnswer: { '@type': 'Answer', text: "Cambodia's most sacred mountain, home to a waterfall and the Sacred 1,000 Lingas riverbed carvings." } },
+                        { '@type': 'Question', name: 'Is the Phnom Kulen park ticket included in the tour price?', acceptedAnswer: { '@type': 'Answer', text: 'Not always, check the specific listing since a separate park ticket is often required.' } },
+                    ],
+                },
+            };
+
         case "best-floating-village-tour-siem-reap":
             return {
                 title: "Which Is the Best Floating Village Tour from Siem Reap?",
