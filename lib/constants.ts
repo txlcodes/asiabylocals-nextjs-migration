@@ -2261,7 +2261,7 @@ export const NAGOYA_INFO_SLUGS = [
   'where-to-stay-in-nagoya',
   'takayama-shirakawago-day-trip-from-nagoya',
   'nagoya-samurai-experiences',
-  'best-tours-in-nagoya',
+  'best-tours-in-nagoya', 'best-shirakawago-takayama-tour-nagoya',
   'should-i-book-nagoya-tour-direct-or-through-app',
   'how-much-should-a-private-tour-guide-cost-in-nagoya',
   'is-miso-brewery-tour-worth-it-nagoya', 'is-inuyama-castle-day-trip-worth-it-nagoya',

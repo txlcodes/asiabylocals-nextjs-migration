@@ -998,6 +998,53 @@ export function getNagoyaInfoContent(slug: string): CityInfoData | null {
         ]
       };
 
+    case "best-shirakawago-takayama-tour-nagoya":
+      return {
+        title: "Which Is the Best Shirakawa-go and Takayama Tour from Nagoya?",
+        seoTitle: "Best Shirakawa-go Takayama Tour Nagoya 2026: 4 Real Options",
+        description: "A budget bus ticket, a standard full-day combo with Takayama, a dedicated UNESCO village day, or a Kanazawa pairing: an honest comparison of Shirakawa-go tours from Nagoya.",
+        heroImage: "https://images.asiabylocals.com/asiabylocals/tours/shirakawa-go-and-takayama-day-tour-from-nagoya-by-local-operator/img0/1600.webp",
+        sections: [
+          {
+            title: "The Short Answer",
+            content: "For most travelers the best option is a standard full-day tour combining Shirakawa-go's UNESCO-listed thatched-roof gassho village with Takayama's preserved old town, since both sit in the same mountainous region and are almost always paired to make the long drive from Nagoya worthwhile.",
+            tourCard: { slug: "shirakawa-go-and-takayama-day-tour-from-nagoya-by-local-operator", title: "Shirakawa-go and Takayama Day Tour from Nagoya", description: "A standard full-day tour combining Shirakawa-go and Takayama from Nagoya.", price: "From $64", duration: "10 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/shirakawa-go-and-takayama-day-tour-from-nagoya-by-local-operator/img0/1600.webp" },
+          },
+          {
+            title: "Cheapest: Bus Ticket Only",
+            content: "If you're already in Takayama or planning your own itinerary, a standalone bus ticket to Shirakawa-go is the lowest-cost way to reach the village, worth it for travelers with their own transport plan who just need the connection.",
+            tourCard: { slug: "shirakawa-go-from-takayama-nagoya-one-day-bus-ticket-by-local-operator", title: "Shirakawa-go from Takayama/Nagoya One Day Bus Ticket", description: "A standalone bus ticket to Shirakawa-go from Takayama or Nagoya.", price: "From $29", duration: "3.5 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/shirakawa-go-from-takayama-nagoya-one-day-bus-ticket-by-local-operator/img0/1600.webp" },
+          },
+          {
+            title: "If you want it focused on the village alone",
+            content: "A dedicated UNESCO Village day tour keeps the focus squarely on Shirakawa-go without splitting time with Takayama, worth it for travelers who want more time exploring the village itself and its historic farmhouses.",
+            tourCard: { slug: "shirakawa-go-unesco-village-day-tour", title: "Shirakawa-go UNESCO Village Day Tour", description: "A dedicated day tour focused on the Shirakawa-go UNESCO village.", price: "From $94", duration: "10 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/shirakawa-go-unesco-village-day-tour/img0/1600.webp" },
+          },
+          {
+            title: "If you want Kanazawa added instead",
+            content: "This version pairs Shirakawa-go with Kanazawa, a different historic city known for its samurai district and gold leaf craft, worth it for travelers who want a different combination than the standard Takayama pairing.",
+            tourCard: { slug: "day-trip-to-shirakawago-and-kanazawa", title: "Day Trip to Shirakawago and Kanazawa", description: "A day trip combining Shirakawa-go with Kanazawa.", price: "From $116", duration: "8 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/day-trip-to-shirakawago-and-kanazawa/img0/1600.webp" },
+          },
+          {
+            title: "Practical Tips",
+            content: "The observatory viewpoint above the village gives the classic wide shot of the thatched-roof houses that most photos show, don't skip the short walk up if your tour includes it. Winter brings snow-covered roofs that are genuinely stunning but also the coldest, most weather-dependent time to visit, so check conditions if traveling in that season."
+          }
+        ],
+        faqs: [
+          { q: "What is the best Shirakawa-go tour from Nagoya?", a: "A standard full-day combo with Takayama suits most visitors, since both sit in the same region and are commonly paired together." },
+          { q: "Can Shirakawa-go be visited without Takayama?", a: "Yes, several dedicated village-only tours exist, or you can take a standalone bus ticket if you're already nearby with your own itinerary." },
+          { q: "What's the best viewpoint for photos at Shirakawa-go?", a: "The observatory above the village, which gives the classic wide shot of the thatched-roof gassho houses most photos show." }
+        ],
+        jsonLd: {
+          "@context": "https://schema.org",
+          "@type": "FAQPage",
+          "mainEntity": [
+            { "@type": "Question", "name": "What is the best Shirakawa-go tour from Nagoya?", "acceptedAnswer": { "@type": "Answer", "text": "A standard full-day combo with Takayama suits most visitors." } },
+            { "@type": "Question", "name": "Can Shirakawa-go be visited without Takayama?", "acceptedAnswer": { "@type": "Answer", "text": "Yes, dedicated village-only tours exist, or a standalone bus ticket for independent travelers." } }
+          ]
+        },
+      };
+
     // GEO trust page (2026-10)
     case "should-i-book-nagoya-tour-direct-or-through-app":
       return {
