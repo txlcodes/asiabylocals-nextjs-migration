@@ -1743,6 +1743,42 @@ export function getUbudInfoContent(slug: string): CityInfoData | null {
 
     // Tour-selling pages (2026-11-10) — each section sells one specific
     // real tour, not a generic FAQ. Pattern from lib/agraBestInfoContent.ts.
+    case "best-atv-quad-bike-tour-ubud":
+      return {
+        title: "Which Is the Best ATV Quad Bike Tour near Ubud?",
+        seoTitle: "Best ATV Quad Bike Tour Ubud 2026: Honest Comparison",
+        description: "A standard jungle ATV adventure with lunch, a quad bike tour at Bongkasa, a Mount Batur black lava sunset version, or a combo with a temple and Tibumana waterfall: an honest comparison of ATV and quad bike tours near Ubud.",
+        heroImage: "https://images.asiabylocals.com/asiabylocals/tours/guided-atv-quad-bike-jungle-adventure-with-lunch-in-ubud/img0/1600.webp",
+        sections: [
+          {
+            title: "The Short Answer",
+            content: "For most travelers the best ATV tour is a standard guided jungle quad bike adventure with lunch, since it covers muddy jungle trails and river crossings at a reasonable price without needing to pick a specific themed route.",
+            tourCard: { slug: "guided-atv-quad-bike-jungle-adventure-with-lunch-in-ubud", title: "Guided ATV Quad Bike Jungle Adventure with Lunch", description: "A standard guided ATV quad bike jungle adventure with lunch.", price: "From $30", duration: "1.5 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/guided-atv-quad-bike-jungle-adventure-with-lunch-in-ubud/img0/1600.webp" },
+          },
+          {
+            title: "If you want a specific scenic route",
+            content: "This version runs through Bongkasa's rice fields and jungle trails, worth it for travelers who want particularly scenic terrain rather than a generic jungle loop.",
+            tourCard: { slug: "pertiwi-quad-bike-adventure-in-bongkasa-ubud", title: "Pertiwi Quad Bike Adventure in Bongkasa", description: "A quad bike adventure through Bongkasa's scenic rice fields and jungle.", price: "From $34", duration: "1.5 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/pertiwi-quad-bike-adventure-in-bongkasa-ubud/img0/1600.webp" },
+          },
+          {
+            title: "If you want Mount Batur's black lava fields at sunset",
+            content: "This version rides across Mount Batur's black volcanic lava fields timed for sunset, worth it for travelers who want a dramatically different, starker landscape than the usual jungle trails.",
+            tourCard: { slug: "mount-batur-black-lava-atv-sunset-adventure", title: "Mount Batur Black Lava ATV Sunset Adventure", description: "An ATV ride across Mount Batur's black lava fields at sunset.", price: "From $44", duration: "1.5 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/mount-batur-black-lava-atv-sunset-adventure/img0/1600.webp" },
+          },
+          {
+            title: "If you want a temple and waterfall added",
+            content: "This version combines the ATV ride with a temple stop and the Tibumana waterfall, worth it for travelers who want a fuller day combining adventure with cultural and scenic stops.",
+            tourCard: { slug: "atv-quad-biking-temple-and-tibumana-waterfall-tour-in-ubud", title: "ATV Quad Biking, Temple and Tibumana Waterfall Tour", description: "An ATV tour combining a temple visit and the Tibumana waterfall.", price: "From $44", duration: "1.5 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/atv-quad-biking-temple-and-tibumana-waterfall-tour-in-ubud/img0/1600.webp" },
+          },
+          { title: "Practical Tips", content: "Expect to get genuinely muddy; wear clothes you don't mind getting dirty and closed-toe shoes. Most tours provide basic instruction beforehand, so no prior ATV experience is needed." },
+        ],
+        faqs: [
+          { q: "What is the best ATV quad bike tour near Ubud?", a: "A standard jungle adventure with lunch suits most visitors; go for Mount Batur's black lava fields for a starker landscape, or add a temple and waterfall for a fuller day." },
+          { q: "Do I need experience to ride an ATV in Ubud?", a: "No, most tours provide basic instruction beforehand and no prior experience is needed." },
+          { q: "Will I get muddy on an Ubud ATV tour?", a: "Yes, the jungle trails and river crossings genuinely get muddy, so wear clothes you don't mind getting dirty." },
+        ],
+      };
+
     case "best-rafting-tour-ubud":
       return {
         title: "Which Is the Best River Rafting Tour near Ubud?",
