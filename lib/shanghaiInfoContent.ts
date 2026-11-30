@@ -827,6 +827,42 @@ export function getShanghaiInfoContent(slug: string): CityInfoData | null {
         ]
       };
 
+    case "best-yu-garden-tour-shanghai":
+      return {
+        title: "Which Is the Best Yu Garden Tour in Shanghai?",
+        seoTitle: "Best Yu Garden Tour Shanghai 2026: Honest Comparison",
+        description: "A cheap admission ticket, a walking tour combined with the Bund and Lujiazui, a City God Temple culture combo, or a private tour with a tea ceremony: an honest comparison of Yu Garden tours.",
+        heroImage: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/20d991868e14aa402850f756fb8246be19b1143540bea7b1f94e88bd6ba00c4a.jpg",
+        sections: [
+          {
+            title: "The Short Answer",
+            content: "For most travelers the best way to see Yu Garden is a simple admission ticket, since the Ming dynasty garden is compact enough to explore on your own, with pavilions, rockeries, and ponds you can wander at your own pace without needing a guide.",
+            tourCard: { slug: "yu-garden-addmission-reservation-and-options", title: "Yu Garden Admission Reservation And Options", description: "An admission ticket to Yu Garden with reservation.", price: "From $19", duration: "2 hours", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/20d991868e14aa402850f756fb8246be19b1143540bea7b1f94e88bd6ba00c4a.jpg" },
+          },
+          {
+            title: "If you want it combined with the Bund",
+            content: "This version pairs Yu Garden with a walking tour through the Bund and Lujiazui, worth it for travelers who want to cover Shanghai's old and new sides, the classical garden and the modern skyline, in one outing.",
+            tourCard: { slug: "shanghai-yu-garden-bund-and-lujiazui-walking-tour", title: "Shanghai: Yu Garden, Bund, and Lujiazui Walking Tour", description: "A walking tour combining Yu Garden, the Bund, and Lujiazui.", price: "From $101", duration: "5 hours", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/77575772379ec78115fd73f80b04e4339b9f0b648afaacdbe7ef6d6c62611b57.jpg" },
+          },
+          {
+            title: "If you want the City God Temple added",
+            content: "This version pairs the garden with the nearby City God Temple, worth it for travelers who want a fuller cultural and religious context alongside the garden visit.",
+            tourCard: { slug: "shanghai-yu-garden-and-city-god-temple-culture", title: "Shanghai: Yu Garden and City God Temple Culture Tour", description: "A culture tour combining Yu Garden and the City God Temple.", price: "From $102", duration: "2 hours", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/59e546ad1051c7a4eb6ea93ebd859813854bfa0cc37cdfecbdeacaa8e984451c.png" },
+          },
+          {
+            title: "If you want a tea ceremony added",
+            content: "This private version adds a traditional tea ceremony experience to the garden visit, worth it for travelers who want a slower, more immersive cultural activity alongside the sightseeing.",
+            tourCard: { slug: "shanghai-private-yu-garden-and-tea-ceremony", title: "Shanghai Private Yu Garden and Tea Ceremony Experience Tour", description: "A private tour combining Yu Garden with a tea ceremony experience.", price: "From $130", duration: "3 hours", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/cab14373fcd35ddbbc5f26fb1fe234de56ff608749d7dc0d122e952cc7ce9117.jpeg" },
+          },
+          { title: "Practical Tips", content: "Yu Garden gets very crowded on weekends and holidays, so a weekday morning visit gives a noticeably calmer experience. The surrounding Yu Garden Bazaar, with its shops and snack stalls, is worth extra time beyond the garden itself." },
+        ],
+        faqs: [
+          { q: "What is the best Yu Garden tour in Shanghai?", a: "A simple admission ticket suits most visitors since the garden is easy to explore independently; add the Bund, City God Temple, or a tea ceremony for a fuller day." },
+          { q: "How long does a Yu Garden visit take?", a: "The garden itself takes about 1-2 hours; add time for the surrounding Yu Garden Bazaar's shops and food stalls." },
+          { q: "Is Yu Garden crowded?", a: "Yes, especially on weekends and holidays; a weekday morning visit is noticeably calmer." },
+        ],
+      };
+
     case "best-bund-cruise-tour-shanghai":
       return {
         title: "Which Is the Best Bund and Huangpu River Cruise Tour in Shanghai?",
