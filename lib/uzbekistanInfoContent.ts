@@ -1895,6 +1895,45 @@ export function getUzbekistanInfoContent(slug: string): CityInfoData | null {
                 ],
             };
 
+        case "best-aydarkul-lake-yurt-camp-tour-bukhara":
+            return {
+                title: "Which Is the Best Aydarkul Lake Yurt Camp Tour from Bukhara?",
+                seoTitle: "Best Aydarkul Lake Yurt Camp Tour 2026",
+                description: "A budget 2-day yurt camp adventure between Samarkand and Bukhara, a Nurata and desert day trip, a camel safari combo, or a guided Nurata Mountain and desert tour: an honest comparison of Aydarkul Lake yurt camp tours.",
+                heroImage: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/b637b02b1c591c3c4619813680cf5c6dd4a8ccbae2aede201701fd77eb69f7e5.jpeg",
+                sections: [
+                    {
+                        title: "The Short Answer",
+                        content: "For most travelers the best Aydarkul Lake yurt camp tour is a 2-day adventure between Samarkand and Bukhara, since it covers a night sleeping in a traditional yurt by the lake at the lowest price among the real options.",
+                        tourCard: { slug: "2-day-yurt-camp-adventure-from-samarkand-bukhara", title: "2-Day Yurt Camp Adventure from Samarkand & Bukhara", description: "A 2-day yurt camp adventure at Aydarkul Lake between Samarkand and Bukhara.", price: "From $215", duration: "2 days", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/b637b02b1c591c3c4619813680cf5c6dd4a8ccbae2aede201701fd77eb69f7e5.jpeg" },
+                    },
+                    {
+                        title: "If you want it as a single day",
+                        content: "This version covers Nurata, Aydarkul Lake, and the desert as a single day trip rather than an overnight, worth it for travelers who want a taste of the desert without committing to a full yurt stay.",
+                        tourCard: { slug: "bukharasamarkand-nurata-aydarkul-lake-desert-day", title: "Bukhara/Samarkand: Nurata, Aydarkul Lake & Desert Day Trip", description: "A day trip covering Nurata, Aydarkul Lake, and the surrounding desert.", price: "From $298", duration: "1 day", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/b637b02b1c591c3c4619813680cf5c6dd4a8ccbae2aede201701fd77eb69f7e5.jpeg" },
+                    },
+                    {
+                        title: "If you want a camel safari added",
+                        content: "This version pairs the 2-day yurt camp with a camel safari across the dunes, worth it for travelers who want the classic Central Asian desert-crossing experience alongside the lake and overnight stay.",
+                        tourCard: { slug: "bukharasamarkand-2-day-aydarkul-lake-yurt-camp", title: "Bukhara~Samarkand: 2-Day Aydarkul Lake, Yurt Camp & Camel Safari", description: "A 2-day tour combining Aydarkul Lake, a yurt camp, and a camel safari.", price: "From $337", duration: "2 days", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/b637b02b1c591c3c4619813680cf5c6dd4a8ccbae2aede201701fd77eb69f7e5.jpeg" },
+                    },
+                    {
+                        title: "If you want a dedicated mountain guide",
+                        content: "This version is a guided 2-day tour specifically covering Nurata Mountain and the desert, worth it for travelers who want more structured context on the region's geography and history rather than a general lake-and-camp trip.",
+                        tourCard: { slug: "bukharasamarkand-2-day-guided-nurata-mount-desert", title: "Bukhara/Samarkand: 2-Day Guided Nurata Mount & Desert Tour", description: "A guided 2-day tour of Nurata Mountain and the surrounding desert.", price: "From $364", duration: "2 days", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/b637b02b1c591c3c4619813680cf5c6dd4a8ccbae2aede201701fd77eb69f7e5.jpeg" },
+                    },
+                    {
+                        title: "Practical Tips",
+                        content: "Aydarkul Lake is an artificial lake that formed accidentally in the 1960s when floodwaters overflowed into the Kyzylkum Desert basin, and yurt camps on its shore give a genuine nomadic-style overnight without needing to travel deep into Mongolia or Kazakhstan for the experience. Nights in the desert get noticeably cold even when daytime temperatures are warm, so pack layers regardless of the season."
+                    }
+                ],
+                faqs: [
+                    { q: "What is the best Aydarkul Lake yurt camp tour?", a: "A 2-day adventure between Samarkand and Bukhara suits most travelers at the lowest price; go for a day trip if you just want a taste of the desert, or add a camel safari for the classic dune-crossing experience." },
+                    { q: "How was Aydarkul Lake formed?", a: "It formed accidentally in the 1960s when floodwaters overflowed into the Kyzylkum Desert basin, and it's now a popular yurt camp destination." },
+                    { q: "Is it cold at the yurt camp at night?", a: "Yes, desert nights get noticeably cold even when the daytime is warm, so pack layers regardless of the season." },
+                ],
+            };
+
         case "is-private-tennis-experience-worth-it-bukhara":
             return {
                 title: "Is the Private Tennis Experience with a Coach Worth It in Bukhara?",

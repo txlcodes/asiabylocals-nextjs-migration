@@ -652,7 +652,7 @@ async function buildAllEntries(): Promise<MetadataRoute.Sitemap> {
   }));
 
   const bukharaInfoPages = [
-    'best-tours-in-bukhara', 'best-old-town-walking-tour-bukhara',
+    'best-tours-in-bukhara', 'best-old-town-walking-tour-bukhara', 'best-aydarkul-lake-yurt-camp-tour-bukhara',
     'is-plov-workshop-worth-it-bukhara', 'is-folklore-fashion-show-worth-it-bukhara',
     'is-puppet-making-workshop-worth-it-bukhara', 'is-gold-embroidery-workshop-worth-it-bukhara',
     'is-chor-bakr-countryside-tour-worth-it-bukhara', 'is-hammam-bath-worth-it-bukhara',
