@@ -334,6 +334,42 @@ export function getShanghaiInfoContent(slug: string): CityInfoData | null {
         ],
       };
 
+    case "best-cooking-class-shanghai":
+      return {
+        title: "Which Is the Best Cooking Class in Shanghai?",
+        seoTitle: "Best Cooking Class Shanghai 2026",
+        description: "A dumpling-making hands-on class, a Dan Dan noodles and cold dish class, a home cooking class with a ceramic artist, or a pan-fried bun class with a chef: an honest comparison of Shanghai cooking classes.",
+        heroImage: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/2e7dc6be54306398b19cc15960cb99caaaafb87f5544d033a7f291c944f0a99c.jpg",
+        sections: [
+          {
+            title: "The Short Answer",
+            content: "For most travelers the best cooking class is a hands-on dumpling-making session, since dumplings are one of Shanghai's most iconic foods and learning to fold and cook them yourself is a genuinely memorable, practical souvenir skill.",
+            tourCard: { slug: "shanghai-dumpling-cooking-class-hands-on", title: "Shanghai: Dumpling Cooking Class - Hands-on experience", description: "A hands-on dumpling cooking class in Shanghai.", price: "From $90", duration: "2 hours", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/2e7dc6be54306398b19cc15960cb99caaaafb87f5544d033a7f291c944f0a99c.jpg" },
+          },
+          {
+            title: "If you want noodles instead",
+            content: "This version focuses on Dan Dan noodles and a cold dish, worth it for travelers who want to learn a different Shanghai specialty beyond dumplings.",
+            tourCard: { slug: "shanghai-dan-dan-noodles-cold-dish-cooking-class", title: "Shanghai: Dan Dan Noodles & Cold Dish Cooking Class", description: "A cooking class focused on Dan Dan noodles and a cold dish.", price: "From $90", duration: "2 hours", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/8df258bf6b1e6fd97cef85c5e25c502922325b59f22ac7335c9bd30766d50388.jpg" },
+          },
+          {
+            title: "If you want a fuller cultural experience",
+            content: "This version pairs a home cooking class with a ceramic artist and a full meal, worth it for travelers who want to combine cooking with another craft and a complete sit-down meal.",
+            tourCard: { slug: "shanghai-home-cooking-class-with-a-ceramic-artist", title: "Shanghai: Home Cooking Class with a Ceramic Artist & Meal", description: "A home cooking class combined with a ceramic artist and a meal.", price: "From $98", duration: "4 hours", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/f739b1a09c73229d187f096a0a3b3e9c40e0fb92e41e8133151e720e96cfad47.jpg" },
+          },
+          {
+            title: "If you want pan-fried buns with a chef",
+            content: "This version is led by a professional chef focused on pan-fried buns, worth it for travelers who want a more technique-focused class with expert guidance.",
+            tourCard: { slug: "shanghai-pan-fried-bun-cooking-class-with-chef", title: "Shanghai: Pan-Fried Bun Cooking Class with Chef", description: "A pan-fried bun cooking class led by a professional chef.", price: "From $220", duration: "2 hours", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/0125c0ca0ed578036edc7bd3e8548e83190e5ca41795900c89924cd340eafd5d.jpg" },
+          },
+          { title: "Practical Tips", content: "No prior cooking experience is needed for any of these classes; instructors guide you through each step. You typically eat what you make, so come hungry and skip a big meal beforehand." },
+        ],
+        faqs: [
+          { q: "What is the best cooking class in Shanghai?", a: "A hands-on dumpling class suits most visitors; try noodles, pan-fried buns, or a ceramic-artist combo depending on what you want to learn." },
+          { q: "Do I eat what I cook in a Shanghai cooking class?", a: "Yes, most classes end with eating the dish you made, so come hungry." },
+          { q: "Is prior cooking experience needed?", a: "No, instructors guide beginners through each step of the process." },
+        ],
+      };
+
     case "best-tea-ceremony-shanghai":
       return {
         title: "Which Is the Best Tea Ceremony Experience in Shanghai?",
