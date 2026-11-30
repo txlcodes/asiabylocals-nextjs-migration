@@ -1324,6 +1324,42 @@ export function getColomboInfoContent(slug: string): CityInfoData | null {
         ],
       };
 
+    case "best-wilpattu-safari-tour-colombo":
+      return {
+        title: "Which Is the Best Wilpattu National Park Safari Tour from Colombo?",
+        seoTitle: "Best Wilpattu Safari Tour Colombo 2026",
+        description: "A budget jeep safari with sunrise or sunset game drive, a leopard safari with pickup, a private jeep safari with lunch, or a 4x4 safari tour: an honest comparison of Wilpattu National Park safari tours from Colombo.",
+        heroImage: "https://images.asiabylocals.com/asiabylocals/tours/wilpattu-national-park-leopard-safari-colombo-pickup/img0/1600.webp",
+        sections: [
+          {
+            title: "The Short Answer",
+            content: "For most travelers the best Wilpattu safari is a leopard safari with Colombo pickup, since it covers the park's famous leopard population and natural lake system at the lowest price among the real options.",
+            tourCard: { slug: "wilpattu-national-park-leopard-safari-colombo-pickup", title: "Wilpattu National Park Leopard Safari with Colombo Pickup", description: "A leopard safari at Wilpattu National Park with Colombo pickup.", price: "From $103", duration: "Flexible", image: "https://images.asiabylocals.com/asiabylocals/tours/wilpattu-national-park-leopard-safari-colombo-pickup/img0/1600.webp" },
+          },
+          {
+            title: "If you want heritage added",
+            content: "This version pairs the Wilpattu safari with a visit to Tantirimale, an ancient Buddhist heritage site, worth it for travelers who want cultural sightseeing alongside the wildlife.",
+            tourCard: { slug: "colombo-wilpattu-safari-tantirimale-heritage-tour", title: "Colombo: Wilpattu Safari & Tantirimale Heritage Tour", description: "A Wilpattu safari combined with a Tantirimale heritage visit.", price: "From $179", duration: "Flexible", image: "https://images.asiabylocals.com/asiabylocals/tours/colombo-wilpattu-safari-tantirimale-heritage-tour/img0/1600.webp" },
+          },
+          {
+            title: "If you want it private with lunch",
+            content: "This version is a private jeep safari day trip with lunch included, worth it for travelers who want their own vehicle and a meal handled as part of the booking.",
+            tourCard: { slug: "wilpattu-national-park-private-jeep-safari-day-trip-lunch", title: "Wilpattu National Park Private Jeep Safari Day Trip with Lunch", description: "A private jeep safari day trip at Wilpattu National Park with lunch included.", price: "From $273", duration: "Flexible", image: "https://images.asiabylocals.com/asiabylocals/tours/wilpattu-national-park-private-jeep-safari-day-trip-lunch/img0/1600.webp" },
+          },
+          {
+            title: "If you want a dedicated 4x4 tour",
+            content: "This version is a 4x4 safari tour specifically from Colombo or Negombo, worth it for travelers who want a genuine off-road vehicle experience through the park's varied terrain.",
+            tourCard: { slug: "from-colombonegombo-wilpattu-national-park-4x4", title: "From Colombo/Negombo: Wilpattu National Park 4x4 Safari Tour", description: "A 4x4 safari tour of Wilpattu National Park from Colombo or Negombo.", price: "From $358", duration: "Flexible", image: "https://images.asiabylocals.com/asiabylocals/tours/from-colombonegombo-wilpattu-national-park-4x4/img0/1600.webp" },
+          },
+          { title: "Practical Tips", content: "Wilpattu is Sri Lanka's largest national park and known for its natural lakes (villus) and a healthy leopard population, offering a quieter alternative to the more crowded Yala National Park further south. It's a genuine multi-hour drive from Colombo, so most tours run as a full day with an early departure to maximize time in the park during peak animal activity." },
+        ],
+        faqs: [
+          { q: "What is the best Wilpattu safari tour from Colombo?", a: "A leopard safari with pickup suits most visitors at the lowest price; add Tantirimale for heritage sightseeing, or go private with lunch for a more comfortable, personalized day." },
+          { q: "Is Wilpattu better than Yala for leopards?", a: "Wilpattu offers a quieter alternative with a healthy leopard population and fewer crowds than the more famous Yala National Park." },
+          { q: "How far is Wilpattu from Colombo?", a: "A genuine multi-hour drive, so most tours run as a full day with an early departure to maximize time in the park." },
+        ],
+      };
+
     case "best-food-tour-colombo":
       return {
         title: "Which Is the Best Food Tour in Colombo?",
