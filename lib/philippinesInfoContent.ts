@@ -2730,6 +2730,42 @@ export function getPhilippinesInfoContent(slug: string): CityInfoData | null {
         ],
       };
 
+    case "best-el-nido-island-hopping-tour":
+      return {
+        title: "Which Is the Best El Nido Island Hopping Tour?",
+        seoTitle: "Best El Nido Island Hopping Tour 2026: A, B, C or D?",
+        description: "A budget Tour A to the Big and Small Lagoons, a Tour B to Snake Island and Entalula, a combo booking both A and C, or a private exclusive tour: an honest comparison of El Nido's famous lettered island hopping tours.",
+        heroImage: "https://images.asiabylocals.com/asiabylocals/tours/el-nido-tour-a/img0/1600.webp",
+        sections: [
+          {
+            title: "The Short Answer",
+            content: "For most travelers the best El Nido island hopping tour is Tour A, since it covers the famous Big and Small Lagoons and Secret Lagoon at the lowest price among the real options, the combination most visitors picture when they think of El Nido.",
+            tourCard: { slug: "el-nido-tour-a", title: "El Nido Tour A", description: "El Nido's classic Tour A covering the Big and Small Lagoons.", price: "From $33", duration: "Flexible", image: "https://images.asiabylocals.com/asiabylocals/tours/el-nido-tour-a/img0/1600.webp" },
+          },
+          {
+            title: "If you want Tour B's islands",
+            content: "This version is Tour B, covering Snake Island, Entalula, and Cathedral Cave, worth it for travelers who want El Nido's second classic route with different islands and a cave stop.",
+            tourCard: { slug: "el-nido-tour-b-snake-island-entalula-caves-escape", title: "El Nido Tour B: Snake Island, Entalula & Caves Escape", description: "El Nido's Tour B covering Snake Island, Entalula, and a caves stop.", price: "From $37", duration: "Flexible", image: "https://images.asiabylocals.com/asiabylocals/tours/el-nido-tour-b-snake-island-entalula-caves-escape/img0/1600.webp" },
+          },
+          {
+            title: "If you want two tours in one day",
+            content: "This version combines Tour A and Tour C by speedboat in a single day, worth it for travelers on a tight schedule who want to cover two of El Nido's iconic routes without using two separate days.",
+            tourCard: { slug: "el-nido-tour-a-c-two-iconic-tours-in", title: "El Nido Tour A & C: Two Iconic Tours in One Day by Speedboat", description: "A combined Tour A and Tour C route in El Nido in a single day by speedboat.", price: "From $104", duration: "Flexible", image: "https://images.asiabylocals.com/asiabylocals/tours/el-nido-tour-a-c-two-iconic-tours-in/img0/1600.webp" },
+          },
+          {
+            title: "If you want it private",
+            content: "This version is a private, exclusive version of Tour B, worth it for travelers who want their own boat rather than sharing with a group of strangers.",
+            tourCard: { slug: "el-nido-privateexclusive-island-hopping-tour-b", title: "El Nido: Private/Exclusive Island Hopping Tour B", description: "A private, exclusive version of El Nido's Tour B.", price: "From $302", duration: "Flexible", image: "https://images.asiabylocals.com/asiabylocals/tours/el-nido-privateexclusive-island-hopping-tour-b/img0/1600.webp" },
+          },
+          { title: "Practical Tips", content: "El Nido's island hopping is organized into standardized lettered tours (A, B, C, and D), each covering a fixed set of islands and lagoons, so the real choice is which letter matches what you want to see rather than comparing random itineraries. The Small Lagoon on Tour A often requires kayaking or swimming in through a narrow opening, so be prepared to get wet regardless of which boat you book." },
+        ],
+        faqs: [
+          { q: "What is the best El Nido island hopping tour?", a: "Tour A suits most visitors at the lowest price, covering the famous Big and Small Lagoons; Tour B offers a different route with Snake Island and a cave, and combining A and C in one day suits a tight schedule." },
+          { q: "What is the difference between El Nido's Tour A, B, C, and D?", a: "Each letter covers a different fixed set of islands and lagoons; Tour A includes the Big and Small Lagoons, Tour B covers Snake Island and Entalula, and C and D cover other combinations further from town." },
+          { q: "Do I need to swim for El Nido's lagoon tours?", a: "Often yes, since the Small Lagoon on Tour A requires kayaking or swimming through a narrow opening, so be prepared to get wet." },
+        ],
+      };
+
     case "best-coron-island-hopping-tour":
       return {
         title: "Which Is the Best Coron Island Hopping Tour?",
