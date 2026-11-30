@@ -2184,7 +2184,7 @@ export const KYOTO_INFO_SLUGS = [
   'nijo-castle-guide',
   'kyoto-sake-guide',
   // GEO listicle page (2026-10)
-  'best-tours-in-kyoto',
+  'best-tours-in-kyoto', 'best-fushimi-inari-tour-kyoto',
   'should-i-book-kyoto-tour-direct-or-through-app',
   'how-much-should-a-private-tour-guide-cost-in-kyoto',
   'is-amanohashidate-ine-tour-worth-it-kyoto', 'is-sound-bath-worth-it-kyoto',

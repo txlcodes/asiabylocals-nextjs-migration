@@ -2415,6 +2415,53 @@ export function getKyotoInfoContent(slug: string): CityInfoData | null {
         ],
       };
 
+    case "best-fushimi-inari-tour-kyoto":
+      return {
+        title: "Which Is the Best Fushimi Inari Tour in Kyoto?",
+        seoTitle: "Best Fushimi Inari Tour Kyoto 2026: 4 Real Options",
+        description: "A standard guided shrine tour, an early-morning crowd-free visit, a lantern-lit night walk, or an e-bike version with hidden gems: an honest comparison of Fushimi Inari tours in Kyoto.",
+        heroImage: "https://images.asiabylocals.com/asiabylocals/tours/fushimi-inari-shrine-and-torii-gates-guided-tour/img0/1600.webp",
+        sections: [
+          {
+            title: "The Short Answer",
+            content: "For most visitors the best Fushimi Inari experience is a standard guided tour of the shrine and its thousands of vermillion torii gates, since the gates themselves, the single most photographed sight in Kyoto, are the same regardless of operator, and a guide adds genuine context on the shrine's history and symbolism.",
+            tourCard: { slug: "fushimi-inari-shrine-and-torii-gates-guided-tour", title: "Fushimi Inari Shrine and Torii Gates Guided Tour", description: "A standard guided tour of Fushimi Inari's torii gates.", price: "From $78", duration: "1.5 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/fushimi-inari-shrine-and-torii-gates-guided-tour/img0/1600.webp" },
+          },
+          {
+            title: "If you want it without the crowds",
+            content: "An early-morning visit timed before the main tour groups arrive, worth it for travelers who've seen photos of the gates packed with people and want the genuinely quieter, more atmospheric version of the walk.",
+            tourCard: { slug: "early-morning-fushimi-inari-shrine-beat-the-crowds", title: "Early Morning Fushimi Inari Shrine - Beat the Crowds", description: "An early-morning visit to Fushimi Inari timed to avoid the crowds.", price: "From $150", duration: "2.5 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/early-morning-fushimi-inari-shrine-beat-the-crowds/img0/1600.webp" },
+          },
+          {
+            title: "If you want the gates lit by lantern",
+            content: "A night walk through the lantern-lit torii gates gives a completely different, more mysterious atmosphere than the daytime version, worth it for travelers who want to see the shrine in a way most day-trippers never do.",
+            tourCard: { slug: "kyoto-night-walk-fushimi-inari-s-lantern-lit-torii-by-local-operator", title: "Kyoto Night Walk: Fushimi Inari's Lantern-Lit Torii", description: "A night walk through Fushimi Inari's lantern-lit torii gates.", price: "From $70", duration: "2 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/kyoto-night-walk-fushimi-inari-s-lantern-lit-torii-by-local-operator/img0/1600.webp" },
+          },
+          {
+            title: "If you want to cover more ground",
+            content: "An e-bike tour reaches hidden gems and temples beyond the main shrine path that walking tours don't cover, worth it for travelers who want a more active way to explore the area beyond just the gates themselves.",
+            tourCard: { slug: "e-bike-tour-fushimi-inari-shrine-and-hidden-gems", title: "E-Bike Tour Fushimi Inari Shrine and Hidden Gems", description: "An e-bike tour of Fushimi Inari and nearby hidden gems.", price: "From $59", duration: "3 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/e-bike-tour-fushimi-inari-shrine-and-hidden-gems/img0/1600.webp" },
+          },
+          {
+            title: "Practical Tips",
+            content: "The famous dense cluster of gates near the entrance gets photographed by everyone, but the trail continues much further up Mount Inari with far fewer people the higher you climb, so keep walking past the first photo stop if you want quieter shots. Entry to the shrine grounds themselves is free and open 24 hours, which is what makes the early-morning and night-walk versions genuinely possible."
+          }
+        ],
+        faqs: [
+          { q: "What is the best Fushimi Inari tour in Kyoto?", a: "A standard guided tour suits most visitors, since the torii gates are the same regardless of operator and a guide adds real context on the shrine's history." },
+          { q: "Is Fushimi Inari crowded?", a: "Yes, especially near the entrance during the day; an early-morning or night visit genuinely avoids most of the crowds." },
+          { q: "Is Fushimi Inari Shrine free to visit?", a: "Yes, the shrine grounds are free and open 24 hours, which makes both early-morning and lantern-lit night visits possible without a ticketed time slot." }
+        ],
+        jsonLd: {
+          "@context": "https://schema.org",
+          "@type": "FAQPage",
+          "mainEntity": [
+            { "@type": "Question", "name": "What is the best Fushimi Inari tour in Kyoto?", "acceptedAnswer": { "@type": "Answer", "text": "A standard guided tour suits most visitors." } },
+            { "@type": "Question", "name": "Is Fushimi Inari Shrine free to visit?", "acceptedAnswer": { "@type": "Answer", "text": "Yes, the shrine grounds are free and open 24 hours." } }
+          ]
+        },
+      };
+
     // GEO trust page (2026-10)
     case "should-i-book-kyoto-tour-direct-or-through-app":
       return {
