@@ -232,6 +232,45 @@ export function getUzbekistanInfoContent(slug: string): CityInfoData | null {
                 },
             };
 
+        case "best-samarkand-day-trip-tashkent":
+            return {
+                title: "Which Is the Best Samarkand Day Trip from Tashkent?",
+                seoTitle: "Best Samarkand Day Trip from Tashkent 2026",
+                description: "A budget high-speed train ticket, a private guided day trip to Registan, a premium version with train or car plus plov, or a complete UNESCO landmarks day: an honest comparison of Samarkand day trips from Tashkent.",
+                heroImage: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/45cee0072220499fdac7dfee90264e775b4db16aaaf47a5fa34785c37d04d0ac.jpg",
+                sections: [
+                    {
+                        title: "The Short Answer",
+                        content: "For most travelers the best way to see Samarkand from Tashkent is the high-speed train between city centers, since it covers the roughly 2-hour journey at the lowest price, leaving you free to explore Registan Square and the rest of Samarkand independently once you arrive.",
+                        tourCard: { slug: "tashkent-samarkand-high-speed-train-between-city", title: "Tashkent-Samarkand: High-Speed Train Between City Centers", description: "A high-speed train ticket between Tashkent and Samarkand city centers.", price: "From $77", duration: "2 hours", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/45cee0072220499fdac7dfee90264e775b4db16aaaf47a5fa34785c37d04d0ac.jpg" },
+                    },
+                    {
+                        title: "If you want a guide once you're there",
+                        content: "This version pairs the train or private transport with a dedicated guide to Registan Square, worth it for travelers who want real context on Samarkand's Silk Road landmarks rather than exploring on their own.",
+                        tourCard: { slug: "from-tashkent-private-guided-samarkand-day-trip", title: "From Tashkent: Private Guided Samarkand Day Trip to Registan", description: "A private guided day trip from Tashkent to Samarkand, focused on Registan Square.", price: "From $186", duration: "14 hours", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/45cee0072220499fdac7dfee90264e775b4db16aaaf47a5fa34785c37d04d0ac.jpg" },
+                    },
+                    {
+                        title: "If you want it with plov included",
+                        content: "This premium version lets you choose train or car and bundles in a plov meal, worth it for travelers who want the transport decision and lunch both handled for them.",
+                        tourCard: { slug: "from-tashkent-premium-samarkand-tour-by-train-or", title: "From Tashkent: Premium Samarkand Tour by Train or Car & Plov", description: "A premium Samarkand day trip from Tashkent with a choice of train or car and a plov meal.", price: "From $257", duration: "1 day", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/45cee0072220499fdac7dfee90264e775b4db16aaaf47a5fa34785c37d04d0ac.jpg" },
+                    },
+                    {
+                        title: "If you want all the UNESCO landmarks",
+                        content: "This version is specifically framed around Samarkand's UNESCO-listed sites and runs by train, worth it for travelers who want to make sure every major landmark is covered rather than just Registan Square.",
+                        tourCard: { slug: "from-tashkent-samarkand-unesco-landmarks-day-trip", title: "From Tashkent: Samarkand UNESCO Landmarks Day Trip by Train", description: "A day trip from Tashkent covering Samarkand's UNESCO-listed landmarks by train.", price: "From $260", duration: "14 hours", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/45cee0072220499fdac7dfee90264e775b4db16aaaf47a5fa34785c37d04d0ac.jpg" },
+                    },
+                    {
+                        title: "Practical Tips",
+                        content: "The high-speed Afrosiyob train is the most comfortable way to cover the roughly 300km between Tashkent and Samarkand, so book tickets a few days ahead in peak season since seats do sell out. A day trip is doable but tight: Samarkand's major sites, Registan Square, Gur-e-Amir, and Shah-i-Zinda, genuinely reward more than a few rushed hours, so consider an overnight if your schedule allows it."
+                    }
+                ],
+                faqs: [
+                    { q: "What is the best Samarkand day trip from Tashkent?", a: "A high-speed train ticket suits independent travelers at the lowest price; add a private guide for context on Registan Square, or go premium for transport and a plov meal handled together." },
+                    { q: "How long is the train ride from Tashkent to Samarkand?", a: "Roughly 2 hours on the high-speed Afrosiyob train, the most comfortable way to cover the journey." },
+                    { q: "Is a day trip enough to see Samarkand properly?", a: "It's doable but tight, since major sites like Registan Square, Gur-e-Amir, and Shah-i-Zinda reward more than a few rushed hours, so consider an overnight if your schedule allows it." },
+                ],
+            };
+
         case "best-tours-in-bukhara":
             return {
                 title: "Best Tours in Bukhara — 2026, Honestly Compared",
