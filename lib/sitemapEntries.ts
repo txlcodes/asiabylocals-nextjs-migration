@@ -2009,6 +2009,8 @@ async function buildAllEntries(): Promise<MetadataRoute.Sitemap> {
     'is-chisor-mountain-temple-worth-it-phnom-penh', 'is-udong-long-vek-phnom-reap-worth-it-phnom-penh',
     'is-kampot-pepper-farm-temple-salt-field-worth-it-phnom-penh', 'is-mekong-river-sunset-cruise-city-tour-worth-it-phnom-penh',
     'is-oudong-koh-chen-buddhist-center-worth-it-phnom-penh',
+    'is-sunset-river-boat-dinner-worth-it-phnom-penh', 'is-market-tour-khmer-cooking-class-lunch-worth-it-phnom-penh',
+    'is-evening-city-tour-tuk-tuk-dinner-worth-it-phnom-penh',
   ].map(slug => ({
     url: `${BASE_URL}/cambodia/phnom-penh/${slug}`,
     lastModified: new Date(),

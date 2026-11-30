@@ -1627,6 +1627,51 @@ export function getPhnomPenhInfoContent(slug: string): CityInfoData | null {
                 ],
             };
 
+        case "is-sunset-river-boat-dinner-worth-it-phnom-penh":
+            return {
+                title: "Is the Phnom Penh Sunset River Boat Tour with Dinner Worth It?",
+                description: "An honest look at this sunset river boat tour on the Tonle Sap and Mekong rivers, with dinner included on board.",
+                heroImage: "https://images.asiabylocals.com/asiabylocals/tours/phnom-penh-tour-sunset-river-boat-with-dinner/img0/1600.webp",
+                sections: [
+                    { title: "The Short Answer", content: "Watching the sun go down over the confluence of the Tonle Sap and Mekong rivers while having dinner handled on board turns a simple boat ride into a relaxed evening out, worth it for travelers who want a scenic, low-effort way to end a day of sightseeing.",
+                    tourCard: { slug: "phnom-penh-tour-sunset-river-boat-with-dinner", title: "Phnom Penh Tour: Sunset River Boat with Dinner", description: "A sunset river boat tour on the Tonle Sap and Mekong with dinner included.", price: "From $52", duration: "5 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/phnom-penh-tour-sunset-river-boat-with-dinner/img0/1600.webp" } },
+                    { title: "Practical Tips", content: "Get there in time to be on the water before the sun actually sets, the light over the rivers is the main reason to book this." }
+                ],
+                faqs: [
+                    { q: "Is the Phnom Penh sunset river boat tour with dinner worth it?", a: "Yes, for travelers who want a relaxed, scenic evening on the water rather than another dry-land sightseeing stop." }
+                ],
+            };
+
+        case "is-market-tour-khmer-cooking-class-lunch-worth-it-phnom-penh":
+            return {
+                title: "Is the Market Tour and Khmer Cooking Class with Lunch Worth It?",
+                description: "An honest look at this market-to-kitchen cooking class, starting with shopping for ingredients before cooking them into lunch.",
+                heroImage: "https://images.asiabylocals.com/asiabylocals/tours/market-tour-and-khmer-cooking-class-with-lunch/img0/1600.webp",
+                sections: [
+                    { title: "The Short Answer", content: "Shopping the market for your own ingredients before cooking gives real insight into how Khmer home cooks actually source their food, not just how to follow a recipe, worth it for travelers who want the full process rather than a kitchen-only cooking class.",
+                    tourCard: { slug: "market-tour-and-khmer-cooking-class-with-lunch", title: "Market Tour and Khmer Cooking Class with Lunch", description: "A market tour followed by a Khmer cooking class and lunch in Phnom Penh.", price: "From $55", duration: "3 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/market-tour-and-khmer-cooking-class-with-lunch/img0/1600.webp" } },
+                    { title: "Practical Tips", content: "Wear closed shoes for the market portion, the floors can be wet and crowded between the fresh produce stalls." }
+                ],
+                faqs: [
+                    { q: "Is the market tour and Khmer cooking class with lunch worth it in Phnom Penh?", a: "Yes, for travelers who want the full ingredient-shopping-to-table process rather than a kitchen-only class." }
+                ],
+            };
+
+        case "is-evening-city-tour-tuk-tuk-dinner-worth-it-phnom-penh":
+            return {
+                title: "Is the Evening City Tour by Tuk-Tuk with Dinner Worth It in Phnom Penh?",
+                description: "An honest look at this evening tuk-tuk tour covering the Post Office and Wat Phnom with dinner included.",
+                heroImage: "https://images.asiabylocals.com/asiabylocals/tours/evening-city-tour-by-tuk-tuk-with-1-dinner-in-phnom-penh/img0/1600.webp",
+                sections: [
+                    { title: "The Short Answer", content: "Seeing colonial-era landmarks like the Post Office lit up at night, with Wat Phnom and dinner built into the same ride, gives a genuinely different feel from a daytime sightseeing loop, worth it for travelers who want an easy, low-effort evening out by tuk-tuk.",
+                    tourCard: { slug: "evening-city-tour-by-tuk-tuk-with-1-dinner", title: "Evening City Tour by Tuk Tuk with Dinner in Phnom Penh", description: "An evening tuk-tuk city tour covering the Post Office and Wat Phnom with dinner included.", price: "From $51", duration: "5 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/evening-city-tour-by-tuk-tuk-with-1-dinner-in-phnom-penh/img0/1600.webp" } },
+                    { title: "Practical Tips", content: "Bring a light jacket for the tuk-tuk ride, evening air moving past an open-sided vehicle feels cooler than it looks." }
+                ],
+                faqs: [
+                    { q: "Is the evening city tour by tuk-tuk with dinner worth it in Phnom Penh?", a: "Yes, for travelers wanting an easy, low-effort evening combining nighttime landmarks with dinner in one booking." }
+                ],
+            };
+
         default:
             return null;
     }
