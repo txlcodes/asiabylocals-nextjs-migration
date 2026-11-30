@@ -684,6 +684,107 @@ const PAGES: Record<string, CityInfoData> = {
       ]
     }
   },
+  "best-taj-mahal-tour-from-mumbai": {
+    "title": "Which Is the Best Taj Mahal Tour from Mumbai?",
+    "seoTitle": "Best Taj Mahal Tour from Mumbai 2026: Real Options",
+    "description": "Same-day by flight, private, or an overnight version — which Taj Mahal tour from Mumbai to pick, with real prices.",
+    "heroImage": "https://images.asiabylocals.com/asiabylocals/tours/from-mumbai-taj-mahal-private-day-tour-by-return/img0/1600.webp",
+    "sections": [
+      {
+        "title": "The Short Answer",
+        "icon": "plane",
+        "content": "Mumbai is far from Agra, so every real option here flies in and out the same day. For most visitors the best pick is a **private day tour with a return flight** — it keeps the flexibility of a private guide without the extra cost of a standalone flight booking. Every tour below is a real listing you can message about before you pay: WhatsApp +91 84495 38716 or email, and a person answers.",
+        "tourCard": {
+          "slug": "from-mumbai-taj-mahal-private-day-tour-by-return",
+          "title": "From Mumbai: Taj Mahal Private Day Tour by Return Flight",
+          "description": "A private same-day Taj Mahal tour from Mumbai with return flight.",
+          "price": "From $170",
+          "duration": "1 day",
+          "image": "https://images.asiabylocals.com/asiabylocals/tours/from-mumbai-taj-mahal-private-day-tour-by-return/img0/1600.webp"
+        }
+      },
+      {
+        "title": "Cheapest: a budget same-day trip",
+        "icon": "wallet",
+        "content": "The lowest-priced way to see the Taj Mahal from Mumbai in a single day, for travellers who just want the monument without extra add-ons.",
+        "tourCard": {
+          "slug": "from-mumbaisame-day-agra-taj-mahal-tour",
+          "title": "From Mumbai: Same Day Agra Taj Mahal Tour",
+          "description": "A budget same-day Taj Mahal tour from Mumbai.",
+          "price": "From $38",
+          "duration": "1 day",
+          "image": "https://images.asiabylocals.com/asiabylocals/tours/from-mumbaisame-day-agra-taj-mahal-tour/img0/1600.webp"
+        }
+      },
+      {
+        "title": "If you want the Agra Fort included too",
+        "icon": "landmark",
+        "content": "This version adds a stop at Agra Fort alongside the Taj Mahal, giving a fuller picture of Agra's Mughal history in the same single day.",
+        "tourCard": {
+          "slug": "mumbai-to-agra-2-day-taj-mahal-agra-fort",
+          "title": "Mumbai to Agra: 2-Day Taj Mahal & Agra Fort Tour by Flight",
+          "description": "A Taj Mahal and Agra Fort tour from Mumbai by flight.",
+          "price": "From $363",
+          "duration": "2 days",
+          "image": "https://images.asiabylocals.com/asiabylocals/tours/mumbai-to-agra-2-day-taj-mahal-agra-fort/img0/1600.webp"
+        }
+      },
+      {
+        "title": "If you want to stay overnight",
+        "icon": "moon",
+        "content": "Staying overnight in Agra rather than flying back the same evening gives a calmer trip and the option to see the Taj Mahal at a quieter hour, at the cost of a second night away.",
+        "tourCard": {
+          "slug": "overnight-taj-mahalagra-tour-from-mumbai-with-retu",
+          "title": "Overnight Taj Mahal/Agra Tour From Mumbai with Return Flight",
+          "description": "An overnight Taj Mahal and Agra tour from Mumbai with return flight.",
+          "price": "From $407",
+          "duration": "2 days",
+          "image": "https://images.asiabylocals.com/asiabylocals/tours/overnight-taj-mahalagra-tour-from-mumbai-with-retu/img0/1600.webp"
+        }
+      },
+      {
+        "title": "Practical Tips",
+        "icon": "info",
+        "content": "- Flights to Agra are limited, so same-day trips usually mean a very early start and a late return.\n- The Taj Mahal is closed on Fridays, so plan your date accordingly.\n- If you'd rather not fly, see the [day-trip guide from Delhi](/india/agra/best-taj-mahal-tour-from-delhi) for travellers routing through Delhi first."
+      }
+    ],
+    "faqs": [
+      {
+        "q": "What is the best Taj Mahal tour from Mumbai?",
+        "a": "A private same-day tour by return flight suits most visitors, balancing flexibility with cost."
+      },
+      {
+        "q": "Can I visit the Taj Mahal from Mumbai in a single day?",
+        "a": "Yes, several tours fly in and out the same day, though it means a very early start and late return."
+      },
+      {
+        "q": "Should I stay overnight in Agra on a trip from Mumbai?",
+        "a": "It's worth it if you want a calmer pace or to see the Taj at a quieter hour, but it adds a second night away."
+      }
+    ],
+    "jsonLd": {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What is the best Taj Mahal tour from Mumbai?",
+          "acceptedAnswer": { "@type": "Answer", "text": "A private same-day tour by return flight suits most visitors." }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I visit the Taj Mahal from Mumbai in a single day?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Yes, several tours fly in and out the same day." }
+        },
+        {
+          "@type": "Question",
+          "name": "Should I stay overnight in Agra on a trip from Mumbai?",
+          "acceptedAnswer": { "@type": "Answer", "text": "It's worth it for a calmer pace, but adds a second night away." }
+        }
+      ]
+    }
+  },
+
   "best-overnight-taj-mahal-tour-from-delhi": {
     "title": "Is an Overnight Taj Mahal Trip from Delhi Better Than a Day Trip?",
     "seoTitle": "Best Overnight Taj Mahal Tour from Delhi 2026",
