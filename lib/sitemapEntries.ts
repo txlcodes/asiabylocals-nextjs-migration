@@ -795,7 +795,7 @@ async function buildAllEntries(): Promise<MetadataRoute.Sitemap> {
   }));
 
   const muscatInfoPages = [
-    'best-wahiba-sands-desert-tour-muscat', 'best-dolphin-watching-tour-muscat',
+    'best-wahiba-sands-desert-tour-muscat', 'best-dolphin-watching-tour-muscat', 'best-turtle-watching-tour-muscat',
     'best-sultan-qaboos-grand-mosque-tour-muscat', 'best-nizwa-jebel-akhdar-day-trip-muscat',
     'best-jebel-akhdar-overnight-tour-muscat', 'best-jebel-shams-grand-canyon-tour-muscat',
     'best-wadi-shab-tour-muscat', 'best-daymaniyat-islands-snorkeling-tour-muscat',

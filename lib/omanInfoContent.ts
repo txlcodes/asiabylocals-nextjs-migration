@@ -122,6 +122,53 @@ export function getOmanInfoContent(slug: string): CityInfoData | null {
                 },
             };
 
+        case "best-turtle-watching-tour-muscat":
+            return {
+                title: "Which Is the Best Turtle Watching Tour from Muscat?",
+                seoTitle: "Best Turtle Watching Tour Muscat 2026: 4 Real Options",
+                description: "Daymaniyat Islands snorkeling with turtles, a dedicated Ras Al Jinz reserve day, or a dolphin-and-turtle coastal safari: an honest comparison of Muscat turtle watching tours.",
+                heroImage: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/1252e851801a49c78c0eee9954dca3e1663e0ebe081e8ba68fea1babc81bfeab.jpeg",
+                sections: [
+                    {
+                        title: "The Short Answer",
+                        content: "For most travelers the best turtle watching option is a Daymaniyat Islands snorkeling trip, swimming alongside sea turtles in their natural reef habitat near Muscat, since it's the most accessible and affordable way to see them up close. For a genuinely different experience, a dedicated day trip to Ras Al Jinz near Sur watches nesting turtles on the beach itself rather than snorkeling with them in the water.",
+                        tourCard: { slug: "daymaniyat-islands-snorkeling-trip-with-sea", title: "Daymaniyat Islands: Snorkeling Trip with Sea Turtles from Muscat", description: "A snorkeling trip to the Daymaniyat Islands to swim with sea turtles.", price: "From $182", duration: "4 hours", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/1252e851801a49c78c0eee9954dca3e1663e0ebe081e8ba68fea1babc81bfeab.jpeg" },
+                    },
+                    {
+                        title: "Cheapest: Daymaniyat Turtle Snorkeling & Boat Trip",
+                        content: "A lower-priced version of the Daymaniyat snorkeling trip, still covering turtle sightings and the boat ride out to the islands, worth it for budget-conscious travelers who don't need the premium version's extras.",
+                        tourCard: { slug: "daymaniyat-islands-turtle-snorkeling-boat-trip", title: "Daymaniyat Islands: Turtle Snorkeling & Boat Trip", description: "A budget-friendly Daymaniyat Islands turtle snorkeling and boat trip.", price: "From $112", duration: "4 hours", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/a772941bac67a1c3539bf32b99cb7f725c096977a7c2be75cbeb7a8db3a20dd7.jpg" },
+                    },
+                    {
+                        title: "Best for Quick, Low-Cost Sightings: Dolphin & Turtle Coast Safari",
+                        content: "This short coastal boat safari combines dolphin watching with a chance at turtle sightings along the coast, a lower-commitment option than a full snorkeling trip if you just want a quick look from the boat.",
+                        tourCard: { slug: "muscat-wild-dolphin-turtle-coast-safari", title: "Muscat: Wild Dolphin & Turtle Coast Safari", description: "A short coastal boat safari combining dolphin and turtle sightings.", price: "From $46", duration: "2 hours", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/033b67e6a312e2762314f63e1cc027d2ffc7a2cd6bf7c1df888438d98b6b0e7e.jpg" },
+                    },
+                    {
+                        title: "Best for a Dedicated Reserve Visit: Ras Al Jinz Turtle-Watching Day Trip",
+                        content: "This full-day trip to Fins Beach, Sur, and the Ras Al Jinz Scientific Reserve watches turtles nesting on the beach itself, a genuinely different and more immersive experience than snorkeling near them in the water, at the cost of a much longer day and higher price.",
+                        tourCard: { slug: "oman-fins-beach-sur-ras-al-jinz-turtle-watching", title: "Oman: Fins Beach, Sur & Ras Al Jinz Turtle-Watching Tour", description: "A full-day trip to the Ras Al Jinz Scientific Reserve to watch nesting turtles.", price: "From $338", duration: "1 day", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/8ec0e37c7f9bb67d9c1751b23cf76679b227c57ddd3e8e847463686529fdaf1e.jpg" },
+                    },
+                    {
+                        title: "Practical Tips",
+                        content: "Daymaniyat Islands trips are typically only permitted during the dive-and-snorkel season (roughly October to May), when the park is open to visitors, so confirm availability if traveling outside that window. Ras Al Jinz nesting visits are usually scheduled around dusk and dawn with a licensed ranger guide, since the reserve controls visitor access to protect the turtles."
+                    }
+                ],
+                faqs: [
+                    { q: "What is the best turtle watching tour from Muscat?", a: "A Daymaniyat Islands snorkeling trip suits most visitors wanting to swim with turtles; a dedicated Ras Al Jinz day trip is better for watching turtles nest on the beach." },
+                    { q: "What's the difference between Daymaniyat and Ras Al Jinz turtle tours?", a: "Daymaniyat is snorkeling with turtles in their reef habitat near Muscat; Ras Al Jinz, near Sur, is a dedicated reserve where you watch turtles nesting on the beach, a longer and more structured visit." },
+                    { q: "When is the best time for turtle watching near Muscat?", a: "Daymaniyat Islands trips typically run during the dive-and-snorkel season, roughly October to May, when the marine reserve is open to visitors." }
+                ],
+                jsonLd: {
+                    "@context": "https://schema.org",
+                    "@type": "FAQPage",
+                    "mainEntity": [
+                        { "@type": "Question", "name": "What is the best turtle watching tour from Muscat?", "acceptedAnswer": { "@type": "Answer", "text": "A Daymaniyat Islands snorkeling trip for swimming with turtles, or a Ras Al Jinz day trip for watching them nest on the beach." } },
+                        { "@type": "Question", "name": "What's the difference between Daymaniyat and Ras Al Jinz turtle tours?", "acceptedAnswer": { "@type": "Answer", "text": "Daymaniyat is snorkeling near Muscat; Ras Al Jinz near Sur is a dedicated nesting-beach reserve visit." } }
+                    ]
+                },
+            };
+
         case "best-sultan-qaboos-grand-mosque-tour-muscat":
             return {
                 title: "Which Is the Best Sultan Qaboos Grand Mosque Tour in Muscat?",

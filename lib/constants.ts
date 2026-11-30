@@ -544,7 +544,7 @@ export const TBILISI_INFO_SLUGS = [
 
 // Oman launched 2026-11-16 with 709 live tours and zero authority pages.
 export const MUSCAT_INFO_SLUGS = [
-  'best-wahiba-sands-desert-tour-muscat', 'best-dolphin-watching-tour-muscat',
+  'best-wahiba-sands-desert-tour-muscat', 'best-dolphin-watching-tour-muscat', 'best-turtle-watching-tour-muscat',
   // Batch 2 (2026-11-16): bring Muscat to 20 tour-selling pages
   'best-sultan-qaboos-grand-mosque-tour-muscat', 'best-nizwa-jebel-akhdar-day-trip-muscat',
   'best-jebel-akhdar-overnight-tour-muscat', 'best-jebel-shams-grand-canyon-tour-muscat',
