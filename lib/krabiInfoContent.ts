@@ -986,6 +986,40 @@ export function getKrabiInfoContent(slug: string): CityInfoData | null {
                 ],
             };
 
+        case "best-pub-crawl-tour-ao-nang":
+            return {
+                title: "Which Is the Best Pub Crawl in Ao Nang?",
+                seoTitle: "Best Pub Crawl Ao Nang Krabi 2026",
+                description: "A standard nightlife pub crawl, a budget version, a five-venue bar crawl with free shots, or a nomad-focused crawl: an honest comparison of Ao Nang pub crawls.",
+                heroImage: "https://images.asiabylocals.com/asiabylocals/tours/krabi-pub-crawl-the-best-nightlife-tour-in-ao-nang-by-local-operator/img0/1600.webp",
+                sections: [
+                    {
+                        title: "The Short Answer",
+                        content: "For most travelers the best pub crawl covers Ao Nang's nightlife across several venues in one night, since it's a straightforward way to see the strip's main bars without planning your own route.",
+                        tourCard: { slug: "krabi-pub-crawl-the-best-nightlife-tour-in-ao-nang-by-local-operator", title: "Krabi Pub Crawl - The Best Nightlife Tour in Ao Nang!", description: "A standard nightlife pub crawl through Ao Nang's main bars.", price: "From $19", duration: "Flexible", image: "https://images.asiabylocals.com/asiabylocals/tours/krabi-pub-crawl-the-best-nightlife-tour-in-ao-nang-by-local-operator/img0/1600.webp" }
+                    },
+                    {
+                        title: "If you want free shots at five venues",
+                        content: "This version hits five specific venues with free shots included, finishing at a club, worth it for travelers who want a structured route and some drinks covered in the price.",
+                        tourCard: { slug: "ao-nang-venues-guided-tour", title: "Ao Nang Bar Crawl: Five Venues, Free Shots and a Club Finish", description: "A guided bar crawl through five venues with free shots and a club finish.", price: "From $27", duration: "Flexible", image: "https://res.cloudinary.com/dx2fxyaft/image/upload/v1786364556/asiabylocals/tours/krabi-617-krabi-pub-crawl-join-nomads-for-the-best-night-in-ao-nang/hq_tour_img_1.jpg" }
+                    },
+                    {
+                        title: "If you want a social, nomad-focused crawl",
+                        content: "This version is framed around meeting other travelers, worth it if you're solo or want a more social group atmosphere for the night out.",
+                        tourCard: { slug: "krabi-pub-crawl-join-nomads-for-the-best-night-in-ao-nang-by-local-operator", title: "Krabi Pub Crawl - Join Nomads For The Best Night in Ao Nang!", description: "A social, traveler-focused pub crawl through Ao Nang.", price: "From $35", duration: "Flexible", image: "https://images.asiabylocals.com/asiabylocals/tours/krabi-pub-crawl-join-nomads-for-the-best-night-in-ao-nang-by-local-operator/img0/1600.webp" }
+                    },
+                    {
+                        title: "Practical Tips",
+                        content: "Most pub crawls start in the early evening and run for a few hours across several stops, so pace your drinking given the number of venues involved. Bring a form of ID, since some venues check at the door."
+                    }
+                ],
+                faqs: [
+                    { q: "What is the best pub crawl in Ao Nang?", a: "A standard nightlife tour suits most visitors; add free shots and a club finish, or go for a social, traveler-focused version depending on your preference." },
+                    { q: "Is a pub crawl in Ao Nang good for solo travelers?", a: "Yes, several versions are specifically framed around meeting other travelers in a group setting." },
+                    { q: "How many bars are included in an Ao Nang pub crawl?", a: "Most cover 4-5 venues across the night, often finishing at a club." },
+                ],
+            };
+
         case "best-kayaking-tour-krabi":
             return {
                 title: "Which Is the Best Kayaking Tour in Krabi?",
