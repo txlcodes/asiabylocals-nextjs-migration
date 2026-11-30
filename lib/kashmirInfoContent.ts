@@ -220,6 +220,26 @@ export function getKashmirInfoContent(slug: string): CityInfoData | null {
                 ],
             };
 
+        case "best-gulmarg-tour-kashmir":
+            return {
+                title: "Which Is the Best Gulmarg Tour from Srinagar?",
+                seoTitle: "Best Gulmarg Tour from Srinagar 2026: 4 Real Options",
+                description: "A budget day trip, a private day trip, gondola skiing, or a multi-day snowfall tour: an honest comparison of Gulmarg tours from Srinagar.",
+                heroImage: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/01ce52d03dccd3c50f82bd499b97a36948989c3e4f284349fd045e3a5e824b0c.jpeg",
+                sections: [
+                    { title: "The Short Answer", content: "For most travelers the best Gulmarg tour is a budget day trip with a local guide from Srinagar, since Gulmarg's meadow and mountain views are the main draw in warmer months, and a focused day covers it without a multi-day commitment.", tourCard: { slug: "from-srinagar-day-trip-to-gulmarg-with-local-guide", title: "From Srinagar: Day Trip to Gulmarg with Local Guide", description: "A budget day trip to Gulmarg from Srinagar with a local guide.", price: "From $40", duration: "8 hours", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/01ce52d03dccd3c50f82bd499b97a36948989c3e4f284349fd045e3a5e824b0c.jpeg" } },
+                    { title: "If you want it private", content: "A private day trip with a guide gives you your own vehicle and pace rather than a shared group's schedule, worth it for travelers who want more flexibility and comfort on the drive from Srinagar.", tourCard: { slug: "from-srinagar-gulmarg-private-day-trip-with-guide", title: "From Srinagar: Gulmarg Private Day Trip with Guide", description: "A private day trip to Gulmarg with a guide.", price: "From $254", duration: "8 hours", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/41ca84c72ca1ef276fb1428e877478323ede716b789e7aa65660e0a475254925.jpg" } },
+                    { title: "If you want to ski the gondola", content: "A gondola skiing package with a guide service gives access to one of Asia's highest cable cars and genuine ski terrain, worth it for travelers visiting in winter who want to actually ski rather than just view the snow.", tourCard: { slug: "gulmarg-gondola-skiing-with-gulmarg-snowkings", title: "Gulmarg: Gondola Skiing with Gulmarg Snowkings + Pickup", description: "A gondola skiing package in Gulmarg with pickup included.", price: "From $137", duration: "7 hours", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/09e62805fe466f02c66874af6686d03403f01c44a924638a685d87949ca61274.png" } },
+                    { title: "If you want to stay overnight for the snow", content: "A 3-day, 2-night snowfall tour gives genuine overnight time in Gulmarg rather than a rushed day trip, worth it for travelers who want to properly experience the snow season rather than seeing it for just a few hours.", tourCard: { slug: "gulmarg-3-day-2-night-snowfall-tour", title: "Gulmarg 3-Day, 2-Night Snowfall Tour", description: "A 3-day, 2-night tour in Gulmarg during snowfall season.", price: "From $466", duration: "3 days", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/ca32fbc1541409bd3cbcb4e334f80aff307074085901e8862775bd7b107244e3.jpg" } },
+                    { title: "Practical Tips", content: "Gulmarg is a genuinely different destination depending on season, a green meadow and golf course in summer, a real ski resort in winter, so book the version that matches what you actually want to see. The gondola is one of the highest cable cars in Asia and can close in extreme weather, so build in flexibility if skiing is the main goal." },
+                ],
+                faqs: [
+                    { q: "What is the best Gulmarg tour from Srinagar?", a: "A budget day trip with a local guide suits most visitors in warmer months; book gondola skiing or an overnight snowfall tour specifically for winter." },
+                    { q: "Is Gulmarg good for skiing?", a: "Yes, it becomes a genuine ski destination in winter with one of Asia's highest cable cars, though gondola operations can be affected by extreme weather." },
+                    { q: "Can Gulmarg be visited as a day trip?", a: "Yes, it's a common day trip from Srinagar, though a multi-day stay is worth considering in winter to properly experience the snow season." },
+                ],
+            };
+
         default:
             return null;
     }

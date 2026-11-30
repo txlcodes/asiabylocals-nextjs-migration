@@ -2560,7 +2560,7 @@ async function buildAllEntries(): Promise<MetadataRoute.Sitemap> {
     'mughal-gardens-srinagar', 'kashmir-houseboat-guide',
     'srinagar-travel-guide', 'kashmir-food-guide',
     'kashmir-in-winter', 'kashmir-in-summer',
-    'kashmir-budget-guide', 'best-tours-in-kashmir', 'should-i-book-kashmir-tour-direct-or-through-app',
+    'kashmir-budget-guide', 'best-tours-in-kashmir', 'best-gulmarg-tour-kashmir', 'should-i-book-kashmir-tour-direct-or-through-app',
     'how-much-should-a-private-tour-guide-cost-in-kashmir',
     'is-pashmina-craft-tour-worth-it-kashmir', 'is-gulmarg-gondola-skiing-worth-it-kashmir',
     'is-doodhpathri-day-trip-worth-it-kashmir', 'is-yousmarg-day-trip-worth-it-kashmir',
