@@ -988,6 +988,51 @@ export function getSigiriyaInfoContent(slug: string): CityInfoData | null {
         ],
       };
 
+    case "best-hurulu-eco-park-safari-tour-sigiriya":
+      return {
+        title: "Which Is the Best Hurulu Eco Park Safari from Sigiriya?",
+        seoTitle: "Best Hurulu Eco Park Safari Sigiriya 2026: Real Options",
+        description: "A budget private safari with tickets included, an ethical guided version, or a combo with Ritigala jungle hike — which Hurulu Eco Park safari from Sigiriya to pick, with real prices.",
+        heroImage: "https://images.asiabylocals.com/asiabylocals/tours/sl-668223/img0/1600.webp",
+        sections: [
+          {
+            title: "The Short Answer",
+            content: "For most travelers the best pick is the **private safari with tickets included** — it's the most affordable way to see Hurulu's genuinely quieter, less crowded elephant safari compared to Minneriya or Kaudulla.",
+            tourCard: { slug: "hurulu-eco-park-private-safari-frm-sigiriya", title: "Hurulu Eco Park Private safari Frm Sigiriya tickets included", description: "A private Hurulu Eco Park safari from Sigiriya with tickets included.", price: "From $41", duration: "4 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/sl-668223/img0/1600.webp" },
+          },
+          {
+            title: "If ethical practices are the priority",
+            content: "This version is marketed specifically around ethical safari practices with a dedicated guide, worth it for travelers who want assurance on animal welfare standards during the drive.",
+            tourCard: { slug: "sigiriya-ethical-hurulu-elephant-safari-with-guide", title: "Sigiriya: Ethical Hurulu Elephant Safari With Guide", description: "An ethically-focused Hurulu elephant safari from Sigiriya with a dedicated guide.", price: "From $75", duration: "4 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/sl-668223/img0/1600.webp" },
+          },
+          {
+            title: "If you want all fees bundled in",
+            content: "A private jeep safari with all fees included avoids separate charges at the gate, worth it for travelers who'd rather know the total cost upfront.",
+            tourCard: { slug: "hurulu-eco-park-private-jeep-safari-sigiriya-all", title: "Hurulu Eco Park Private Jeep Safari Sigiriya - All fees", description: "A private jeep safari at Hurulu Eco Park with all fees included.", price: "From $93", duration: "4 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/sl-668223/img0/1600.webp" },
+          },
+          {
+            title: "If you want a jungle hike added",
+            content: "This version pairs the Hurulu safari with a Ritigala jungle hike, worth it for travelers who want an active, off-the-beaten-path addition to the standard jeep drive.",
+            tourCard: { slug: "from-sigiriya-hurulu-eco-park-safari-ritigala", title: "From Sigiriya: Hurulu Eco Park Safari & Ritigala Jungle Hike", description: "A Hurulu Eco Park safari combined with a Ritigala jungle hike.", price: "From $94", duration: "Full day", image: "https://images.asiabylocals.com/asiabylocals/tours/sl-668223/img0/1600.webp" },
+          },
+          { title: "Practical Tips", content: "Hurulu Eco Park sees genuinely fewer tourist jeeps than the more famous Minneriya and Kaudulla parks, giving a quieter safari experience, though sightings can be less concentrated since elephants aren't drawn to a single 'Gathering' spot the way they are at Minneriya." },
+        ],
+        faqs: [
+          { q: "What is the best Hurulu Eco Park safari from Sigiriya?", a: "A private safari with tickets included suits most visitors wanting an affordable, quieter alternative to Minneriya or Kaudulla." },
+          { q: "Is Hurulu Eco Park quieter than Minneriya or Kaudulla?", a: "Yes, it sees genuinely fewer tourist jeeps, giving a calmer safari experience." },
+          { q: "Can I combine Hurulu with a jungle hike?", a: "Yes, some tours pair the safari with a Ritigala jungle hike." },
+        ],
+        jsonLd: {
+          "@context": "https://schema.org",
+          "@type": "FAQPage",
+          "mainEntity": [
+            { "@type": "Question", "name": "What is the best Hurulu Eco Park safari from Sigiriya?", "acceptedAnswer": { "@type": "Answer", "text": "A private safari with tickets included suits most visitors." } },
+            { "@type": "Question", "name": "Is Hurulu Eco Park quieter than Minneriya or Kaudulla?", "acceptedAnswer": { "@type": "Answer", "text": "Yes, it sees genuinely fewer tourist jeeps." } },
+            { "@type": "Question", "name": "Can I combine Hurulu with a jungle hike?", "acceptedAnswer": { "@type": "Answer", "text": "Yes, with a Ritigala jungle hike." } },
+          ],
+        },
+      };
+
     case "best-kaudulla-safari-tour-sigiriya":
       return {
         title: "Which Is the Best Kaudulla National Park Safari from Sigiriya?",
