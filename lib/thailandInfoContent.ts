@@ -536,6 +536,53 @@ export function getThailandInfoContent(slug: string): CityInfoData | null {
                 }
             };
 
+        case "best-james-bond-island-tour-phuket":
+            return {
+                title: "Which Is the Best James Bond Island Tour from Phuket?",
+                seoTitle: "Best James Bond Island Tour from Phuket 2026: 4 Real Options",
+                description: "Big boat or speedboat, budget or premium yacht, canoeing or five-island combo: an honest comparison of James Bond Island tours from Phuket.",
+                heroImage: "https://images.asiabylocals.com/asiabylocals/tours/james-bond-island-and-phang-nga-bay-by-speedboat/img0/1600.webp",
+                sections: [
+                    {
+                        title: "The Short Answer",
+                        content: "For most travelers the best James Bond Island tour from Phuket is a speedboat trip through Phang Nga Bay with sea cave canoeing included, since the sheltered bay keeps running even when open-sea routes to Phi Phi are cancelled in rough weather. The island itself, famous from *The Man with the Golden Gun*, is the same stop on every version of this tour; the real choice is boat type, group size, and what else gets added to the day.",
+                        tourCard: { slug: "james-bond-island-and-phang-nga-bay-by-speedboat", title: "James Bond Island and Phang Nga Bay by Speedboat", description: "A standard speedboat day trip to James Bond Island through Phang Nga Bay.", price: "From $72", duration: "6 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/james-bond-island-and-phang-nga-bay-by-speedboat/img0/1600.webp" }
+                    },
+                    {
+                        title: "If you want the cheapest version",
+                        content: "A big boat rather than a speedboat keeps the price down while still covering the island and sea cave canoeing, worth it for budget-conscious travelers who don't mind a slower, steadier ride over a fast speedboat crossing.",
+                        tourCard: { slug: "james-bond-and-sea-cave-canoeing-by-big-boat", title: "James Bond and Sea Cave Canoeing by Big Boat", description: "A budget big-boat version of the James Bond Island tour with sea cave canoeing.", price: "From $58", duration: "6.5 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/james-bond-and-sea-cave-canoeing-by-big-boat/img0/1600.webp" }
+                    },
+                    {
+                        title: "If you want more islands in one day",
+                        content: "This version adds Panyi, the floating fishing village, and four more islands to the standard James Bond Island stop, worth it if you want to maximize the number of places seen rather than linger longer at any single one.",
+                        tourCard: { slug: "james-bond-panyi-and-5-islands-tour-with-canoeing", title: "James Bond, Panyi and 5 Islands Tour with Canoeing", description: "An extended tour combining James Bond Island, Panyi floating village, and four more islands.", price: "From $101", duration: "9 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/james-bond-panyi-and-5-islands-tour-with-canoeing/img0/1600.webp" }
+                    },
+                    {
+                        title: "If comfort matters more than price",
+                        content: "A premium yacht trades the usual crowded speedboat deck for a far more comfortable ride with fewer passengers aboard, worth it for travelers who want the same sights with real space and service.",
+                        tourCard: { slug: "james-bond-island-phang-nga-bay-premium-yacht-tour", title: "James Bond Island Phang Nga Bay Premium Yacht Tour", description: "A premium yacht version of the James Bond Island tour with more space and comfort.", price: "From $146", duration: "6 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/james-bond-island-phang-nga-bay-premium-yacht-tour/img0/1600.webp" }
+                    },
+                    {
+                        title: "Practical Tips",
+                        content: "Phang Nga Bay stays sheltered and calm even in green season (May to October) when open-sea crossings to Phi Phi often get cancelled, so this is a reliable backup island day if the weather turns. The sea cave canoeing portion on most tours is paddled for you by a guide, so no canoeing experience is needed."
+                    }
+                ],
+                faqs: [
+                    { q: "Is James Bond Island actually from a James Bond film?", a: "Yes, Ko Tapu, the limestone pillar known as James Bond Island, appeared in the 1974 film The Man with the Golden Gun, which is how it got its nickname." },
+                    { q: "Does the James Bond Island tour run in the rainy season?", a: "Usually yes. Phang Nga Bay is sheltered by the mainland, so it stays calmer than open-sea routes like Phi Phi, which get cancelled more often in rough weather." },
+                    { q: "Speedboat, big boat, or yacht for James Bond Island?", a: "A big boat is the cheapest option, a speedboat is the standard middle ground, and a premium yacht costs more but gives real space and comfort with fewer passengers aboard." }
+                ],
+                jsonLd: {
+                    "@context": "https://schema.org",
+                    "@type": "FAQPage",
+                    "mainEntity": [
+                        { "@type": "Question", "name": "Is James Bond Island actually from a James Bond film?", "acceptedAnswer": { "@type": "Answer", "text": "Yes, Ko Tapu appeared in the 1974 film The Man with the Golden Gun." } },
+                        { "@type": "Question", "name": "Does the James Bond Island tour run in the rainy season?", "acceptedAnswer": { "@type": "Answer", "text": "Usually yes, since Phang Nga Bay is sheltered and stays calmer than open-sea routes." } }
+                    ]
+                }
+            };
+
         // ============ BANGKOK ============
 
         case "best-time-to-visit-bangkok":

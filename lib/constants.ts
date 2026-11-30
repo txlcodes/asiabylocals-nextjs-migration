@@ -266,7 +266,7 @@ export const PHUKET_INFO_SLUGS = [
   'maya-bay-phuket', 'phuket-elephant-sanctuary-guide', 'phuket-food-guide',
   'phuket-diving-snorkeling-guide',
   // GEO listicle pages (2026-10)
-  'best-tours-in-phuket',
+  'best-tours-in-phuket', 'best-james-bond-island-tour-phuket',
   'should-i-book-phuket-tour-direct-or-through-app',
   // GEO single-topic page (2026-10/31)
   'how-much-should-a-private-tour-guide-cost-in-phuket',
