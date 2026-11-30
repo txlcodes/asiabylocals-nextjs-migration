@@ -1090,6 +1090,42 @@ export function getDubaiInfoContent(slug: string): CityInfoData | null {
         ],
       };
 
+    case "best-dhow-cruise-tour-dubai":
+      return {
+        title: "Which Is the Best Dhow Cruise in Dubai?",
+        seoTitle: "Best Dhow Cruise Dubai 2026: Honest Comparison",
+        description: "A cheap sea lounge cruise, a buffet-and-live-show version, a Creek cruise with unlimited pizza, or a luxury Marina dinner cruise: an honest comparison of Dubai dhow cruises.",
+        heroImage: "https://images.asiabylocals.com/asiabylocals/tours/uae-756114/img0/1600.webp",
+        sections: [
+          {
+            title: "The Short Answer",
+            content: "For most travelers the best dhow cruise is the standard 5-star sea lounge cruise, since it's the cheapest way onto the water with Marina skyline views at sunset, without paying extra for a full buffet dinner you may not need.",
+            tourCard: { slug: "dubai-best-luxurious-5-star-dhow-cruise-sea-lounge", title: "Dubai Best & Luxurious 5-Star Dhow Cruise Sea Lounge", description: "A budget-friendly dhow cruise with sea lounge seating.", price: "From $23", duration: "1.5 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/uae-756114/img0/1600.webp" },
+          },
+          {
+            title: "If you want dinner and a live show",
+            content: "This version adds a buffet dinner and live entertainment to the cruise, worth it for travelers who want a fuller evening rather than just the boat ride and skyline views.",
+            tourCard: { slug: "dubai-scenic-dhow-cruise-with-buffet-dinner-and-li", title: "Dubai: Scenic Dhow Cruise with Buffet Dinner and Live Shows", description: "A dhow cruise with a buffet dinner and live entertainment.", price: "From $37", duration: "1.5 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/uae-622139/img0/1600.webp" },
+          },
+          {
+            title: "If you want the Creek instead of the Marina",
+            content: "This version runs on Dubai Creek rather than the Marina, worth it for travelers who want the older, more historic side of the city alongside unlimited pizza rather than the modern skyline.",
+            tourCard: { slug: "dubai-creek-dhow-cruise-with-unlimited-freshly", title: "Dubai Creek Dhow Cruise with Unlimited Freshly Baked Pizza", description: "A dhow cruise on Dubai Creek with unlimited pizza.", price: "From $69", duration: "1 hour", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/36648b5ff2113b57f3eed06143a6c1a11f29b790f09b28209cd7ea38bc6a90a2.jpg" },
+          },
+          {
+            title: "If you want it luxury",
+            content: "This version runs as a full luxury dinner cruise, worth it for travelers who want a more premium evening on the water for a special occasion.",
+            tourCard: { slug: "dubai-marina-luxury-dhow-dinner-cruise", title: "Dubai: Marina Luxury Dhow Dinner Cruise", description: "A luxury dhow dinner cruise on Dubai Marina.", price: "From $147", duration: "2 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/uae-199267/img0/1600.webp" },
+          },
+          { title: "Practical Tips", content: "Book a sunset departure specifically for the best skyline photos as the city's lights come on over the water. Marina cruises show the modern skyline; Creek cruises show the older, more traditional side of Dubai." },
+        ],
+        faqs: [
+          { q: "What is the best dhow cruise in Dubai?", a: "A budget sea lounge cruise suits most visitors; add a buffet dinner and show, or go luxury for a special occasion." },
+          { q: "Should I choose a Marina or Creek dhow cruise?", a: "Marina cruises show the modern skyline; Creek cruises show the older, more historic side of the city." },
+          { q: "What is a dhow?", a: "A traditional wooden Gulf sailing boat, now used for scenic dinner cruises along Dubai Marina and Dubai Creek." },
+        ],
+      };
+
     case "is-dhow-cruise-worth-it-dubai":
       return {
         title: "Is the Dubai Marina Dhow Cruise Worth It?",
