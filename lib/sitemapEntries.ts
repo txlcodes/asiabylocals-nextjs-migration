@@ -216,7 +216,7 @@ async function buildAllEntries(): Promise<MetadataRoute.Sitemap> {
     'beijing-1-day-itinerary', 'beijing-3-day-itinerary', 'china-visa-guide-for-tourists',
     'beijing-subway-guide', 'temple-of-heaven', 'summer-palace-beijing',
     'hutong-tours-beijing', 'beijing-food-guide', 'beijing-air-quality-when-to-visit',
-    'best-tours-in-beijing', 'should-i-book-beijing-tour-direct-or-through-app',
+    'best-tours-in-beijing', 'best-great-wall-tour-beijing', 'should-i-book-beijing-tour-direct-or-through-app',
     'how-much-should-a-private-tour-guide-cost-in-beijing',
     'is-acrobatic-show-worth-it-beijing', 'is-panda-house-worth-it-beijing',
     'is-tea-ceremony-worth-it-beijing', 'is-798-art-district-tour-worth-it-beijing',

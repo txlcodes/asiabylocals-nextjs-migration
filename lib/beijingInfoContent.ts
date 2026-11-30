@@ -541,6 +541,53 @@ export function getBeijingInfoContent(slug: string): CityInfoData | null {
         ]
       };
 
+    case "best-great-wall-tour-beijing":
+      return {
+        title: "Which Section of the Great Wall Is Best to Visit from Beijing?",
+        seoTitle: "Best Great Wall Tour Beijing 2026: Mutianyu vs Badaling vs Jinshanling vs Simatai",
+        description: "Mutianyu, Badaling, Jinshanling or Simatai: an honest comparison of the Great Wall's most-visited sections near Beijing, and which tour to pick for each.",
+        heroImage: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/8e22513aa880d5ef6717e0a56de96279d37e1aabef607e1876dbae25002c307a.jpg",
+        sections: [
+          {
+            title: "The Short Answer",
+            content: "For most first-time visitors the best section is Mutianyu, since it has the same cable car, chairlift, and toboggan options as the more crowded Badaling but with noticeably fewer tour buses. All four major sections, Mutianyu, Badaling, Jinshanling, and Simatai, are genuinely the same Great Wall; the real differences are restoration level, crowd density, and how much hiking versus riding you want to do.",
+            tourCard: { slug: "beijing-mutianyu-great-wall-bus-tour-with-guide", title: "Beijing: Mutianyu Great Wall Bus Tour with Guide", description: "A standard bus tour to the Mutianyu section with a guide, cable car option included.", price: "From $16", duration: "8.5 hours", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/8e22513aa880d5ef6717e0a56de96279d37e1aabef607e1876dbae25002c307a.jpg" },
+          },
+          {
+            title: "If you want the closest, most convenient section",
+            content: "Badaling is the closest section to Beijing and the most heavily restored and visited, worth it for travelers on a tight schedule who want the shortest travel time, accepting that it's also the most crowded option.",
+            tourCard: { slug: "beijing-badaling-great-wall-ticket-with-optional", title: "Beijing: Badaling Great Wall Ticket with Optional Cable Car", description: "A ticket to the closest and most visited section, Badaling, with an optional cable car.", price: "From $15", duration: "5 hours", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/172d72b84c54a0be97b367bfe47f86f36c0c0f009a851b3113f2370fcbfd90bf.jpg" },
+          },
+          {
+            title: "If you want it quieter and less restored",
+            content: "Jinshanling sees far fewer visitors than Mutianyu or Badaling and retains a more rugged, less rebuilt feel, worth it for travelers who want a genuinely quieter experience and don't mind a longer drive from the city.",
+            tourCard: { slug: "jinshanling-great-wall-transfer-ticekt-private", title: "Jinshanling Great Wall Transfer, Ticket, Private Guided Tour", description: "A private tour to the quieter, less-restored Jinshanling section.", price: "From $19", duration: "9 hours", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/ef186a50d1302d03644eebc8e2f130ee8f31ef654bc8207016cbb83df894ed7c.jpeg" },
+          },
+          {
+            title: "If you want a genuine hike on the \"wild wall\"",
+            content: "Simatai includes sections of unrestored, steeper \"wild wall\" terrain and a real guided hike rather than a paved walkway, worth it for travelers who want physical challenge and dramatic, crumbling scenery over the smoother restored sections.",
+            tourCard: { slug: "beijing-simatai-great-wall-guided-hiking-tour", title: "Beijing: Simatai Great Wall Guided Hiking Tour", description: "A guided hiking tour of the unrestored, rugged Simatai section.", price: "From $15", duration: "8.5 hours", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/dca67466b5e8211a75179ad924d57e1c55759dacd0fef133ece4122465ebc6c9.jpg" },
+          },
+          {
+            title: "Practical Tips",
+            content: "Go early morning or book a last-entry slot regardless of which section you pick, tour buses from Beijing arrive in waves and timing matters more than the section choice itself for avoiding crowds. Wear proper walking shoes, every section involves genuine stairs and uneven stone steps, and Simatai and Jinshanling require real hiking fitness beyond a casual walk."
+          }
+        ],
+        faqs: [
+          { q: "Which Great Wall section is best for a first visit from Beijing?", a: "Mutianyu, since it offers the same cable car and toboggan options as Badaling with noticeably fewer crowds." },
+          { q: "Is Badaling or Mutianyu better?", a: "Mutianyu is generally preferred for fewer crowds at a similar distance and with the same amenities; Badaling is slightly closer but far more visited." },
+          { q: "Which Great Wall section is least crowded?", a: "Jinshanling and Simatai both see far fewer visitors than Mutianyu or Badaling, with Simatai also offering unrestored \"wild wall\" hiking terrain." }
+        ],
+        jsonLd: {
+          "@context": "https://schema.org",
+          "@type": "FAQPage",
+          "mainEntity": [
+            { "@type": "Question", "name": "Which Great Wall section is best for a first visit from Beijing?", "acceptedAnswer": { "@type": "Answer", "text": "Mutianyu, since it offers the same amenities as Badaling with fewer crowds." } },
+            { "@type": "Question", "name": "Which Great Wall section is least crowded?", "acceptedAnswer": { "@type": "Answer", "text": "Jinshanling and Simatai see far fewer visitors than Mutianyu or Badaling." } }
+          ]
+        },
+      };
+
     // GEO trust page (2026-10)
     case "should-i-book-beijing-tour-direct-or-through-app":
       return {
