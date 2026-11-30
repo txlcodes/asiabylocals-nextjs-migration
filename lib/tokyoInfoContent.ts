@@ -2748,6 +2748,45 @@ export function getTokyoInfoContent(slug: string): CityInfoData | null {
         },
       };
 
+    case "best-shinjuku-tour-tokyo":
+      return {
+        title: "Which Is the Best Shinjuku Tour in Tokyo?",
+        seoTitle: "Best Shinjuku Tour Tokyo 2026: 4 Real Options",
+        description: "A budget nightlife and backstreets walk, a sumo show with ring challenge, a ninja kabuki dinner show, or a Golden Gai bar-hopping crawl: an honest comparison of Shinjuku experiences in Tokyo.",
+        heroImage: "https://images.asiabylocals.com/asiabylocals/tours/shinjuku-nightlife-and-secret-backstreets-walking-tour/img0/1600.webp",
+        sections: [
+          {
+            title: "The Short Answer",
+            content: "For most visitors the best Shinjuku experience is a budget walking tour through the district's nightlife and secret backstreets, since Shinjuku's maze of alleys and neon are better understood with a guide pointing out what's genuinely worth a look versus just more signage.",
+            tourCard: { slug: "shinjuku-nightlife-and-secret-backstreets-walking-tour", title: "Shinjuku Nightlife and Secret Backstreets Walking Tour", description: "A budget walking tour of Shinjuku's nightlife district and hidden backstreets.", price: "From $32", duration: "1.5 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/shinjuku-nightlife-and-secret-backstreets-walking-tour/img0/1600.webp" },
+          },
+          {
+            title: "If you want a sumo show",
+            content: "Live sumo bouts with a ring challenge and photos with the wrestlers, worth it for travelers who want to see Japan's national sport up close in Shinjuku rather than traveling to a dedicated sumo venue.",
+            tourCard: { slug: "tokyo-shinjuku-sumo-show-ring-challenge", title: "Sumo in Shinjuku: Live Bouts, Ring Challenge and Photos with the Wrestlers", description: "A sumo show in Shinjuku with a ring challenge and wrestler photos included.", price: "From $104", duration: "1.5 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/tokyo-shinjuku-sumo-show-ring-challenge/img0/1600.webp" },
+          },
+          {
+            title: "If you want dinner with a show",
+            content: "A ninja kabuki performance paired with dinner at an izakaya, worth it for travelers who want an evening that combines a cultural show with a proper meal rather than booking the two separately.",
+            tourCard: { slug: "ninja-kabuki-show-and-dinner-at-izakaya-in-shinjuku", title: "Ninja Kabuki Show and Dinner at Izakaya in Shinjuku", description: "A ninja kabuki show paired with dinner at a Shinjuku izakaya.", price: "From $106", duration: "3 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/ninja-kabuki-show-and-dinner-at-izakaya-in-shinjuku/img0/1600.webp" },
+          },
+          {
+            title: "If you want Golden Gai's bars",
+            content: "A guided crawl through Shinjuku's izakayas and Golden Gai, the district's famously tiny bar alleys, worth it for travelers who want a local's route through bars that are easy to walk past without knowing which ones are worth entering.",
+            tourCard: { slug: "shinjuku-izakaya-and-golden-gai-bar-hopping-tour", title: "Shinjuku Izakaya and Golden Gai Bar Hopping Tour", description: "A guided bar-hopping tour of Shinjuku's izakayas and Golden Gai.", price: "From $124", duration: "2 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/shinjuku-izakaya-and-golden-gai-bar-hopping-tour/img0/1600.webp" },
+          },
+          {
+            title: "Practical Tips",
+            content: "Golden Gai's bars are famously tiny, often seating only 5-10 people, so some have a cover charge and a few are known to be unwelcoming to tourists without a local introduction, which is exactly what a guided crawl solves. Kabukicho, Shinjuku's nightlife core, is safe to walk through but touts do approach solo visitors, politely decline and keep moving."
+          }
+        ],
+        faqs: [
+          { q: "What is the best Shinjuku tour in Tokyo?", a: "A budget walking tour through the nightlife district and backstreets suits most visitors; add a sumo show or a Golden Gai bar crawl for a more specific evening." },
+          { q: "Is Golden Gai worth visiting without a guide?", a: "You can, but many of its tiny bars have unclear etiquette or cover charges for first-time visitors, which is why a guided crawl is worth it for a smoother first experience." },
+          { q: "Is Kabukicho safe to walk through?", a: "Yes, generally, though touts do approach solo visitors at night; politely declining and continuing to walk is the normal response." }
+        ],
+      };
+
     case "is-cat-cafe-tour-worth-it-tokyo":
       return {
         title: "Is the Gotokuji Cat Temple & Cat Cafe Tour Worth It in Tokyo?",
