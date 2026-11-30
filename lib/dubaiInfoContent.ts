@@ -1162,6 +1162,42 @@ export function getDubaiInfoContent(slug: string): CityInfoData | null {
         ],
       };
 
+    case "best-helicopter-tour-dubai":
+      return {
+        title: "Which Is the Best Helicopter Tour in Dubai?",
+        seoTitle: "Best Dubai Helicopter Tour 2026",
+        description: "A budget flight over the Palm and Burj Al Arab, a short 17-minute scenic ride, a longer 30-minute flight, or a helicopter and desert safari combo: an honest comparison of Dubai helicopter tours.",
+        heroImage: "https://images.asiabylocals.com/asiabylocals/tours/dubai-helicopter-tour-over-the-palm-and-burj-al-arab/img0/1600.webp",
+        sections: [
+          {
+            title: "The Short Answer",
+            content: "For most travelers the best helicopter tour is a flight over Palm Jumeirah and Burj Al Arab, since it covers Dubai's two most photographed landmarks from the air at the lowest price among the real options.",
+            tourCard: { slug: "dubai-helicopter-tour-over-the-palm-and-burj-al-arab", title: "Dubai Helicopter Tour over the Palm Jumeirah and Burj Al Arab", description: "A helicopter tour over Palm Jumeirah and Burj Al Arab.", price: "From $252", duration: "Flexible", image: "https://images.asiabylocals.com/asiabylocals/tours/dubai-helicopter-tour-over-the-palm-and-burj-al-arab/img0/1600.webp" },
+          },
+          {
+            title: "If you want a quick taste of flying",
+            content: "This version is a tight 17-minute scenic flight over Palm Jumeirah, worth it for travelers who want the experience of flying over Dubai without committing to a longer, pricier ride.",
+            tourCard: { slug: "dubai-17-minute-helicopter-tour-over-palm-jumeirah", title: "Dubai: 17-Minute Helicopter Tour over Palm Jumeirah", description: "A 17-minute helicopter tour over Palm Jumeirah.", price: "From $435", duration: "17 minutes", image: "https://images.asiabylocals.com/asiabylocals/tours/dubai-17-minute-helicopter-tour-over-palm-jumeirah/img0/1600.webp" },
+          },
+          {
+            title: "If you want more time in the air",
+            content: "This version extends the flight to 30 minutes, worth it for travelers who want to see a broader stretch of Dubai's skyline and coastline rather than a quick pass over one landmark.",
+            tourCard: { slug: "dubai-30-minute-scenic-helicopter-tour", title: "Dubai: 30-Minute Scenic Helicopter Tour", description: "A 30-minute scenic helicopter tour of Dubai.", price: "From $815", duration: "30 minutes", image: "https://images.asiabylocals.com/asiabylocals/tours/dubai-30-minute-scenic-helicopter-tour/img0/1600.webp" },
+          },
+          {
+            title: "If you want the desert added",
+            content: "This version combines a helicopter flight with a desert safari including camels and refreshments, worth it for travelers who want both the aerial view and a ground-level desert experience in one day.",
+            tourCard: { slug: "dubai-helicopter-ride-desert-safari-camels-refresh", title: "Dubai: Helicopter Ride, Desert Safari, Camels & Refreshments", description: "A helicopter ride combined with a desert safari, camels, and refreshments.", price: "From $507", duration: "6 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/dubai-helicopter-ride-desert-safari-camels-refresh/img0/1600.webp" },
+          },
+          { title: "Practical Tips", content: "Helicopter tours are genuinely weather-dependent and can be rescheduled or cancelled on short notice for wind or visibility, so build a buffer into your itinerary rather than booking it for your last hours in the city. Book a flight close to sunset for the best light over the skyline and coastline, though this time slot tends to sell out first." },
+        ],
+        faqs: [
+          { q: "What is the best helicopter tour in Dubai?", a: "A flight over Palm Jumeirah and Burj Al Arab suits most visitors at the lowest price; go for a short 17-minute ride on a budget, a 30-minute flight for more coverage, or add a desert safari for a fuller day." },
+          { q: "Can Dubai helicopter tours get cancelled?", a: "Yes, they're weather-dependent and can be rescheduled or cancelled on short notice for wind or visibility, so avoid booking it for your last hours in the city." },
+          { q: "What is the best time of day for a Dubai helicopter tour?", a: "Close to sunset, for the best light over the skyline and coastline, though that slot tends to sell out first." },
+        ],
+      };
+
     case "best-yacht-tour-dubai":
       return {
         title: "Which Is the Best Marina Yacht Tour in Dubai?",
