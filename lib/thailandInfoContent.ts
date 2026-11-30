@@ -583,6 +583,53 @@ export function getThailandInfoContent(slug: string): CityInfoData | null {
                 }
             };
 
+        case "best-phi-phi-tour-phuket":
+            return {
+                title: "Which Is the Best Phi Phi Islands Tour from Phuket?",
+                seoTitle: "Best Phi Phi Islands Tour from Phuket 2026: 4 Real Options",
+                description: "Budget ferry, early-morning speedboat, sunset finish, or small-group: an honest comparison of Phi Phi Islands and Maya Bay tours from Phuket.",
+                heroImage: "https://images.asiabylocals.com/asiabylocals/tours/phi-phi-islands-day-tour-by-ferry-with-lunch/img0/1600.webp",
+                sections: [
+                    {
+                        title: "The Short Answer",
+                        content: "For most travelers the best Phi Phi tour from Phuket is a standard day trip covering Maya Bay, the beach made famous by the film *The Beach*, plus Bamboo Island and the surrounding viewpoints. Every version of this tour visits roughly the same stops; the real differences are boat type, departure time, and how early you beat the crowds to Maya Bay.",
+                        tourCard: { slug: "phi-phi-islands-day-tour-by-ferry-with-lunch", title: "Phi Phi Islands Day Tour by Ferry with Lunch", description: "A standard ferry day trip to Phi Phi Islands and Maya Bay with lunch included.", price: "From $61", duration: "9 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/phi-phi-islands-day-tour-by-ferry-with-lunch/img0/1600.webp" }
+                    },
+                    {
+                        title: "If you want to beat the crowds",
+                        content: "An early-morning speedboat departure gets you to Maya Bay before the bulk of the day-trip boats arrive, worth it for travelers who'd rather see the beach with fewer people in the photos than sleep in.",
+                        tourCard: { slug: "koh-phi-phi-early-morning-maya-bay-bamboo-speedboat-tour-phuket", title: "Koh Phi Phi: Early Morning Maya Bay, Bamboo Speedboat Tour", description: "An early-departure speedboat tour reaching Maya Bay before the crowds.", price: "From $70", duration: "4 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/koh-phi-phi-early-morning-maya-bay-bamboo-speedboat-tour-phuket/img0/1600.webp" }
+                    },
+                    {
+                        title: "If you want sunset over the islands",
+                        content: "This version runs later into the day, adding a sunset stop on the way back, worth it for travelers who want the golden-hour views over the limestone cliffs rather than heading back while the sun is still high.",
+                        tourCard: { slug: "koh-phi-phi-one-day-maya-bay-bamboo-and-sunset-by-speedboat-phuket", title: "Koh Phi Phi: One-Day Maya Bay, Bamboo and Sunset by Speedboat", description: "A full-day Phi Phi tour extended to include a sunset finish.", price: "From $95", duration: "9 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/koh-phi-phi-one-day-maya-bay-bamboo-and-sunset-by-speedboat-phuket/img0/1600.webp" }
+                    },
+                    {
+                        title: "If you want a smaller boat",
+                        content: "A small-group speedboat keeps passenger numbers down, worth it for travelers who find the big-boat day trips too crowded and want more space and a calmer pace at each stop.",
+                        tourCard: { slug: "phi-phi-and-khai-island-small-group-speedboat-tour", title: "Phi Phi and Khai Island Small Group Speedboat Tour", description: "A small-group speedboat version of the Phi Phi tour with fewer passengers aboard.", price: "From $94", duration: "10 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/phi-phi-and-khai-island-small-group-speedboat-tour/img0/1600.webp" }
+                    },
+                    {
+                        title: "Practical Tips",
+                        content: "Maya Bay has visitor-number restrictions and set opening hours to protect the reef, so stops there are timed rather than open-ended regardless of which tour you book. This route crosses open sea, so it's the one most likely to be cancelled or rerouted in genuinely rough weather, unlike the sheltered Phang Nga Bay trips."
+                    }
+                ],
+                faqs: [
+                    { q: "Is Maya Bay open to visitors on the Phi Phi tour?", a: "Yes, with visitor-number restrictions and set hours to protect the reef, so the stop there is timed on every operator's tour." },
+                    { q: "What's the real difference between Phi Phi tour options from Phuket?", a: "The islands visited are nearly identical across operators. The differences are boat type, departure time, group size, and whether a sunset finish is included." },
+                    { q: "Does the Phi Phi tour run in rainy season?", a: "It crosses open sea, so it's more likely to be cancelled or rerouted in rough weather than Phang Nga Bay trips, which are sheltered by the mainland." }
+                ],
+                jsonLd: {
+                    "@context": "https://schema.org",
+                    "@type": "FAQPage",
+                    "mainEntity": [
+                        { "@type": "Question", "name": "Is Maya Bay open to visitors on the Phi Phi tour?", "acceptedAnswer": { "@type": "Answer", "text": "Yes, with visitor-number restrictions and set hours to protect the reef." } },
+                        { "@type": "Question", "name": "What's the real difference between Phi Phi tour options from Phuket?", "acceptedAnswer": { "@type": "Answer", "text": "The islands visited are nearly identical; the differences are boat type, departure time, group size, and whether sunset is included." } }
+                    ]
+                }
+            };
+
         // ============ BANGKOK ============
 
         case "best-time-to-visit-bangkok":
