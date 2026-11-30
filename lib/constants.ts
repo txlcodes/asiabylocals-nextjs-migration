@@ -1286,7 +1286,7 @@ export const BEIJING_INFO_SLUGS = [
   'beijing-subway-guide', 'temple-of-heaven', 'summer-palace-beijing',
   'hutong-tours-beijing', 'beijing-food-guide', 'beijing-air-quality-when-to-visit',
   // GEO listicle page (2026-10)
-  'best-tours-in-beijing', 'best-great-wall-tour-beijing', 'best-forbidden-city-tour-beijing', 'best-summer-palace-tour-beijing', 'best-temple-of-heaven-tour-beijing',
+  'best-tours-in-beijing', 'best-great-wall-tour-beijing', 'best-forbidden-city-tour-beijing', 'best-summer-palace-tour-beijing', 'best-temple-of-heaven-tour-beijing', 'best-hutong-tour-beijing',
   'should-i-book-beijing-tour-direct-or-through-app',
   'how-much-should-a-private-tour-guide-cost-in-beijing',
   'is-acrobatic-show-worth-it-beijing', 'is-panda-house-worth-it-beijing',

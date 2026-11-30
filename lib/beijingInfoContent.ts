@@ -613,6 +613,42 @@ export function getBeijingInfoContent(slug: string): CityInfoData | null {
         ],
       };
 
+    case "best-hutong-tour-beijing":
+      return {
+        title: "Which Is the Best Hutong Tour in Beijing?",
+        seoTitle: "Best Hutong Tour Beijing 2026: Honest Comparison",
+        description: "A daytime walk with the Drum Tower and a fortune temple, a night walk with food, a historic walk with calligraphy, or a hutong-plus-hotpot nightlife version: an honest comparison of Beijing hutong tours.",
+        heroImage: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/9179579e8225c71c901c7ad",
+        sections: [
+          {
+            title: "The Short Answer",
+            content: "For most travelers the best hutong tour is a daytime walk that goes past the postcard lanes to the Drum Tower and a less-touristed fortune temple, since it skips the rickshaw-and-gift-shop loop most basic tours offer and shows the genuinely historic, still-residential side of old Beijing.",
+            tourCard: { slug: "beijing-hutong-drum-tower-fortune-temple-tour", title: "Beijing Hutong, Drum Tower & Fortune Temple Tour", description: "A hutong tour that goes past the postcard lanes to the Drum Tower and a fortune temple.", price: "From $78", duration: "Half day", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/9179579e8225c71c901c7ad" },
+          },
+          {
+            title: "If you want it at night with food",
+            content: "This version walks the old hutongs after dark with food discovery built in, worth it for travelers who want to see the lanes come alive in the evening rather than during the daytime tourist rush.",
+            tourCard: { slug: "beijing-night-walking-tour-to-old-hutongs-food", title: "Beijing Night Walking Tour to Old Hutongs & Food Discovery", description: "A night walking tour through old hutongs with food discovery.", price: "From $31", duration: "3.5 hours", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/ec3876ef4b8a2e2e48a5e9e57f1756de2368dab089a9ce47c3d3b669af618507.jpg" },
+          },
+          {
+            title: "If you want a calligraphy workshop added",
+            content: "This version pairs the historic walk with food and a calligraphy workshop, worth it for travelers who want a hands-on cultural activity built into the walk rather than just sightseeing.",
+            tourCard: { slug: "beijing-historic-walk-hutong-food-calligraphy", title: "Beijing Historic Walk: Hutong, Food & Calligraphy Workshop", description: "A historic hutong walk combining food and a calligraphy workshop.", price: "From $35", duration: "3.5 hours", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/5170adf07661780ec7e261af734dfa320314188ae07cb14a141b1e9a778a4b2e.jpg" },
+          },
+          {
+            title: "If you want a full nightlife experience",
+            content: "This version combines a hutong walk with street eats and a hotpot dinner, worth it for travelers who want to turn the walk into a complete evening out rather than a standalone activity.",
+            tourCard: { slug: "beijing-nightlife-hutong-walk-street-eats-hotpot", title: "Beijing Nightlife: Hutong Walk, Street Eats & Hotpot Dinner", description: "A hutong nightlife tour with street eats and a hotpot dinner.", price: "From $91", duration: "3.5 hours", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/3880a6f34145a5bd9947b925c30c8407f6647c616896af25f3944f53b6c0789f.jpg" },
+          },
+          { title: "Practical Tips", content: "Avoid tours that are just a quick rickshaw loop stopping at a single gift-shop courtyard house with a sales-pitch tea demonstration; look for ones that include the Drum Tower, a fortune temple, or a food activity like dumpling-making, which consistently rate as the highlight of a hutong visit." },
+        ],
+        faqs: [
+          { q: "What is the best hutong tour in Beijing?", a: "A daytime walk including the Drum Tower and a fortune temple suits most visitors; go at night for a livelier food-focused version." },
+          { q: "What should I avoid in a hutong tour?", a: "A quick rickshaw loop that stops only at a single gift-shop courtyard with a sales-pitch tea demonstration, rather than genuine cultural content." },
+          { q: "Where are Beijing's best-preserved hutongs?", a: "Concentrated around Nanluoguxiang, Shichahai lake, and the area near the Drum and Bell Towers." },
+        ],
+      };
+
     case "best-great-wall-tour-beijing":
       return {
         title: "Which Section of the Great Wall Is Best to Visit from Beijing?",
