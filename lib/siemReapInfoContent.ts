@@ -1646,6 +1646,45 @@ export function getSiemReapInfoContent(slug: string): CityInfoData | null {
                 },
             };
 
+        case "best-cooking-class-siem-reap":
+            return {
+                title: "Which Is the Best Cooking Class in Siem Reap?",
+                seoTitle: "Best Cooking Class Siem Reap 2026",
+                description: "A Khmer cooking class at a local's home, a standard Cambodian cooking class, a version with a market tour, or a family-hosted class near Angkor: an honest comparison of Siem Reap cooking classes.",
+                heroImage: "https://images.asiabylocals.com/asiabylocals/tours/khmer-cooking-class-at-a-local-s-home/img0/1600.webp",
+                sections: [
+                    {
+                        title: "The Short Answer",
+                        content: "For most travelers the best cooking class is a Khmer cooking class at a local's home, since it gives a genuine, personal setting for learning Cambodian dishes rather than a commercial cooking school.",
+                        tourCard: { slug: "khmer-cooking-class-at-a-locals-home", title: "Khmer Cooking Class at a Local's Home", description: "A Khmer cooking class held at a local's home.", price: "From $38", duration: "3 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/khmer-cooking-class-at-a-local-s-home/img0/1600.webp" }
+                    },
+                    {
+                        title: "If you want a standard class",
+                        content: "This version is a straightforward Cambodian cooking class, worth it for travelers who want the core hands-on experience without extra add-ons.",
+                        tourCard: { slug: "cambodian-cooking-class-siem-reap", title: "Cambodian Cooking Class", description: "A standard Cambodian cooking class in Siem Reap.", price: "From $46", duration: "3 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/cambodian-cooking-class-siem-reap/img0/1600.webp" }
+                    },
+                    {
+                        title: "If you want a market tour added",
+                        content: "This version pairs the Khmer cooking class with a local market tour, worth it for travelers who want to see where ingredients come from before cooking with them.",
+                        tourCard: { slug: "siem-reap-khmer-cooking-class-and-local-market-tou", title: "Siem Reap Khmer Cooking Class and Local Market Tour", description: "A Khmer cooking class combined with a local market tour.", price: "From $51", duration: "4 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/siem-reap-khmer-cooking-class-and-local-market-tour/img0/1600.webp" }
+                    },
+                    {
+                        title: "If you want a family-hosted class near Angkor",
+                        content: "This version is hosted by a local family near the Angkor area, worth it for travelers who want a more personal, family setting alongside their temple sightseeing.",
+                        tourCard: { slug: "angkor-wat-cooking-class-with-local-family", title: "Angkor Wat Cooking Class with Local Family", description: "A cooking class hosted by a local family near Angkor.", price: "From $52", duration: "4 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/angkor-wat-cooking-class-with-local-family/img0/1600.webp" }
+                    },
+                    {
+                        title: "Practical Tips",
+                        content: "No prior cooking experience is needed; instructors guide you through each dish step by step. You typically eat what you make, so come hungry and skip a big meal beforehand."
+                    }
+                ],
+                faqs: [
+                    { q: "What is the best cooking class in Siem Reap?", a: "A Khmer cooking class at a local's home suits most visitors; add a market tour or a family-hosted version near Angkor for more context." },
+                    { q: "Do I eat what I cook in a Siem Reap cooking class?", a: "Yes, most classes end with eating the dishes you made, so come hungry." },
+                    { q: "Is prior cooking experience needed?", a: "No, instructors guide beginners through each step of the process." }
+                ],
+            };
+
         case "best-apsara-dance-show-siem-reap":
             return {
                 title: "Which Is the Best Apsara Dance Show in Siem Reap?",
