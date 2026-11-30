@@ -1823,6 +1823,42 @@ export function getSouthKoreaInfoContent(slug: string): CityInfoData | null {
         ],
       };
 
+    case "best-kpop-experience-tour-seoul":
+      return {
+        title: "Which Is the Best K-Pop Experience in Seoul?",
+        seoTitle: "Best K-Pop Experience Seoul 2026: 4 Real Options",
+        description: "A budget dance class near Lotte World, a version with video shooting and editing, a filming location tour, or a full studio recording experience: an honest comparison of Seoul's K-pop experiences.",
+        heroImage: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/8b23580e94a3fcae2f807a3ae87883bab580207befbd6772ab4c22fffc517917.jpg",
+        sections: [
+          {
+            title: "The Short Answer",
+            content: "For most travelers the best K-pop experience is a dance class near Lotte World with video included, since it's an affordable way to learn choreography and take home a video souvenir without committing to a studio recording.",
+            tourCard: { slug: "seoul-k-pop-dance-class-near-lotte-worldtower", title: "Seoul: K-Pop Dance Class near Lotte World/Tower + Video Incl", description: "A K-pop dance class near Lotte World with a video included.", price: "From $63", duration: "1 hour", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/8b23580e94a3fcae2f807a3ae87883bab580207befbd6772ab4c22fffc517917.jpg" },
+          },
+          {
+            title: "If you want video shooting and editing",
+            content: "This version adds proper video shooting and editing to the dance class, worth it for travelers who want a more polished social-media-ready video rather than a simple phone recording.",
+            tourCard: { slug: "seoul-kpop-dance-class-including-video-shooting", title: "Seoul: Kpop Dance Class Including Video Shooting & Editing", description: "A K-pop dance class including professional video shooting and editing.", price: "From $75", duration: "1.5 hours", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/64a53eaa64ad6.png" },
+          },
+          {
+            title: "If you want to visit real filming locations",
+            content: "This version is a guided tour of actual K-pop and K-pop Demon Hunters filming locations, worth it for fans who want to see the real places rather than practicing choreography themselves.",
+            tourCard: { slug: "seoul-k-pop-demon-hunters-filming-location-tour", title: "Seoul: K-Pop Demon Hunters Filming Location Tour", description: "A guided tour of K-pop Demon Hunters filming locations.", price: "From $141", duration: "8 hours", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/17d08b3cc6ca31baf12420b2b4777f2fe3c8856262e2904a61b212b0e8ab47b2.jpg" },
+          },
+          {
+            title: "If you want a real studio recording",
+            content: "This version puts you in a real professional recording studio with vocal coaching, worth it for genuine fans wanting a unique souvenir far beyond a typical dance class or photo stop.",
+            tourCard: { slug: "be-a-k-pop-star-in-seoul-studio-recording", title: "Be a K-Pop Star in Seoul: Studio Recording, Makeup & Video", description: "A professional studio recording experience with makeup and video.", price: "From $379", duration: "3 hours", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/735a6acd3c7d0a5f204f0723432e2cc29280f51e07f766a6afb5f850c99ad885.jpg" },
+          },
+          { title: "Practical Tips", content: "No dance experience is needed for any of the dance classes; instructors teach a simplified routine suited to beginners. Book the studio recording or filming tour well ahead if you have specific artists or songs in mind, since availability and routes can be limited." },
+        ],
+        faqs: [
+          { q: "What is the best K-pop experience in Seoul?", a: "A dance class with video suits most visitors on a budget; go for a filming location tour or studio recording if you want something more immersive." },
+          { q: "Do I need dance experience for a K-pop dance class?", a: "No, instructors teach a simplified routine suited to beginners." },
+          { q: "Can I record a real song as a K-pop fan in Seoul?", a: "Yes, studio recording experiences let you record a track with professional vocal coaching, makeup, and video." },
+        ],
+      };
+
     case "is-kpop-recording-experience-worth-it-seoul":
       return {
         title: "Is the 'Be a K-Pop Star' Studio Recording Experience Worth It in Seoul?",
