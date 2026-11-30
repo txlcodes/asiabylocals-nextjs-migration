@@ -2048,6 +2048,8 @@ async function buildAllEntries(): Promise<MetadataRoute.Sitemap> {
     'is-angkor-mountain-bike-tour-worth-it-siem-reap',
     'is-apopo-rats-museum-tour-worth-it-siem-reap', 'is-ox-cart-ride-worth-it-siem-reap',
     'is-spider-market-visit-worth-it-siem-reap', 'is-bamboo-train-sunset-bat-cave-worth-it-siem-reap',
+    'is-angkor-wat-photography-tour-worth-it-siem-reap', 'is-atv-quad-off-road-adventure-worth-it-siem-reap',
+    'is-evening-food-tour-one-stop-worth-it-siem-reap',
   ].map(slug => ({
     url: `${BASE_URL}/cambodia/siem-reap/${slug}`,
     lastModified: new Date(),

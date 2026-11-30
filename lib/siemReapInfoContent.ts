@@ -2348,6 +2348,51 @@ export function getSiemReapInfoContent(slug: string): CityInfoData | null {
                 ],
             };
 
+        case "is-angkor-wat-photography-tour-worth-it-siem-reap":
+            return {
+                title: "Is the Angkor Wat Photography Tour with a Local Expert Guide Worth It?",
+                description: "An honest look at this photography-focused tour of Angkor Wat and Ta Prohm, aimed at travelers who want genuinely good photos rather than quick phone snapshots.",
+                heroImage: "https://images.asiabylocals.com/asiabylocals/tours/angkor-wat-photography-tour-with-local-expert-guide/img0/1600.webp",
+                sections: [
+                    { title: "The Short Answer", content: "A guide who thinks in terms of light, angles, and timing gets you noticeably better photos of Angkor Wat and Ta Prohm than wandering on your own, worth it for travelers who specifically want quality images of their visit rather than just another guided walk through the temples.",
+                    tourCard: { slug: "angkor-wat-photography-tour-with-local-expert-guid", title: "Angkor Wat Photography Tour with Local Expert Guide", description: "A photography-focused tour of Angkor Wat and Ta Prohm with a local expert guide.", price: "From $51", duration: "4 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/angkor-wat-photography-tour-with-local-expert-guide/img0/1600.webp" } },
+                    { title: "Practical Tips", content: "Bring a wide lens or a phone with a good wide-angle mode, Angkor Wat's scale is hard to capture otherwise." }
+                ],
+                faqs: [
+                    { q: "Is the Angkor Wat photography tour with a local expert guide worth it?", a: "Yes, for travelers who specifically want quality photos of Angkor Wat and Ta Prohm rather than just another standard guided walk." }
+                ],
+            };
+
+        case "is-atv-quad-off-road-adventure-worth-it-siem-reap":
+            return {
+                title: "Is the ATV Quad Off-Road Adventure Worth It in Siem Reap?",
+                description: "An honest look at this short ATV quad bike ride through the countryside outside Siem Reap, a change of pace from temple sightseeing.",
+                heroImage: "https://images.asiabylocals.com/asiabylocals/tours/cambodia-siem-reap-atv-quad-off-road-adventure-experience/img0/1600.webp",
+                sections: [
+                    { title: "The Short Answer", content: "An hour tearing through rural backroads on a quad bike is a genuine adrenaline break from the temples, worth it for travelers who want an active, dirt-under-your-nails contrast to a day of walking through Angkor's ruins.",
+                    tourCard: { slug: "cambodia-siem-reap-atv-quad-off-road-adventure-exp", title: "Cambodia Siem Reap ATV Quad Off-Road Adventure Experience", description: "A short ATV quad bike ride through the countryside outside Siem Reap.", price: "From $55", duration: "1 hour", image: "https://images.asiabylocals.com/asiabylocals/tours/cambodia-siem-reap-atv-quad-off-road-adventure-experience/img0/1600.webp" } },
+                    { title: "Practical Tips", content: "Wear clothes you don't mind getting dusty or muddy, the backroads are genuinely unpaved." }
+                ],
+                faqs: [
+                    { q: "Is the ATV quad off-road adventure worth it in Siem Reap?", a: "Yes, for travelers wanting an active, adrenaline-driven break from temple sightseeing." }
+                ],
+            };
+
+        case "is-evening-food-tour-one-stop-worth-it-siem-reap":
+            return {
+                title: "Is the Siem Reap Evening Food Tour (One Stop Service) Worth It?",
+                description: "An honest look at this evening food tour, which handles pickup and transport between local eateries rather than a walking route between street stalls.",
+                heroImage: "https://images.asiabylocals.com/asiabylocals/tours/siem-reap-evening-food-tour-one-stop-service-transportation-siem-reap/img0/1600.webp",
+                sections: [
+                    { title: "The Short Answer", content: "Having transport handled between local spots like the family rice noodle shop and the BBQ beef stick stall means less walking and more eating, worth it for travelers who want a relaxed evening sampling genuinely local, non-touristy food without figuring out the route themselves.",
+                    tourCard: { slug: "siem-reap-evening-food-tour-one-stop-service-trans", title: "Siem Reap Evening Food Tour - One Stop Service Transportation", description: "An evening food tour in Siem Reap with transport handled between local eateries.", price: "From $51", duration: "Flexible", image: "https://images.asiabylocals.com/asiabylocals/tours/siem-reap-evening-food-tour-one-stop-service-transportation-siem-reap/img0/1600.webp" } },
+                    { title: "Practical Tips", content: "Come with an appetite and skip a big dinner beforehand, the stops add up to a full meal across several stalls." }
+                ],
+                faqs: [
+                    { q: "Is the Siem Reap evening food tour with one-stop transportation worth it?", a: "Yes, for travelers who want a relaxed evening of genuinely local food without handling their own route between stalls." }
+                ],
+            };
+
         default:
             return null;
     }
