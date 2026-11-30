@@ -3063,7 +3063,7 @@ async function buildAllEntries(): Promise<MetadataRoute.Sitemap> {
     'best-tours-in-ubud',
     'should-i-book-ubud-tour-direct-or-through-app',
     'how-much-should-a-private-tour-guide-cost-in-ubud',
-    'best-waterfall-tour-ubud', 'best-rafting-tour-ubud', 'best-atv-quad-bike-tour-ubud', 'best-blue-lagoon-snorkeling-tour-ubud', 'best-tegalalang-rice-terrace-tour', 'best-bali-swing-tour-ubud', 'best-monkey-forest-tour-ubud', 'best-tirta-empul-tour-ubud', 'best-lempuyang-temple-tour-ubud', 'best-mount-batur-sunrise-tour', 'best-balinese-cooking-class-ubud',
+    'best-waterfall-tour-ubud', 'best-rafting-tour-ubud', 'best-atv-quad-bike-tour-ubud', 'best-blue-lagoon-snorkeling-tour-ubud', 'best-tegalalang-rice-terrace-tour', 'best-bali-swing-tour-ubud', 'best-monkey-forest-tour-ubud', 'best-tirta-empul-tour-ubud', 'best-lempuyang-temple-tour-ubud', 'best-ulun-danu-beratan-temple-tour-ubud', 'best-mount-batur-sunrise-tour', 'best-balinese-cooking-class-ubud',
     'is-silver-jewelry-class-worth-it-ubud', 'is-coffee-plantation-tour-worth-it-ubud',
     'is-hidden-canyon-tour-worth-it-ubud', 'is-kintamani-downhill-cycling-worth-it-ubud',
     'is-beach-horse-riding-worth-it-ubud',

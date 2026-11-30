@@ -2088,6 +2088,42 @@ export function getUbudInfoContent(slug: string): CityInfoData | null {
         ],
       };
 
+    case "best-ulun-danu-beratan-temple-tour-ubud":
+      return {
+        title: "Which Is the Best Ulun Danu Beratan Temple Tour from Ubud?",
+        seoTitle: "Best Ulun Danu Beratan Temple Tour Ubud 2026",
+        description: "A budget full-day combo with Gitgit Waterfall, a Handara Gate and botanical garden version, a North Bali waterfall pairing, or a private Jatiluwih rice terrace day: an honest comparison of Ulun Danu Beratan Temple tours from Ubud.",
+        heroImage: "https://images.asiabylocals.com/asiabylocals/tours/full-day-ulun-danu-beratan-temple-and-gitgit-waterfall-in-ubud/img0/1600.webp",
+        sections: [
+          {
+            title: "The Short Answer",
+            content: "For most travelers the best way to see Ulun Danu Beratan Temple is a full-day combo with Gitgit Waterfall, since it covers the famous floating lake temple alongside a scenic waterfall stop at the lowest price among the real options.",
+            tourCard: { slug: "full-day-ulun-danu-beratan-temple-and-gitgit-waterfall-in-ubud", title: "Full Day Ulun Danu Beratan Temple and Gitgit Waterfall", description: "A full-day tour combining Ulun Danu Beratan Temple and Gitgit Waterfall.", price: "From $65", duration: "8 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/full-day-ulun-danu-beratan-temple-and-gitgit-waterfall-in-ubud/img0/1600.webp" },
+          },
+          {
+            title: "If you want the famous gate photo too",
+            content: "This version pairs the temple with Handara Gate, Bali's famous split entrance photo spot, and the Bedugul Botanical Garden, worth it for travelers who want three of North Bali's signature photo stops in one outing.",
+            tourCard: { slug: "ulun-danu-and-handara-gate-with-bedugul-botanical-garden", title: "Ulun Danu and Handara Gate with Bedugul Botanical Garden", description: "A tour combining Ulun Danu Temple, Handara Gate, and the Bedugul Botanical Garden.", price: "From $76", duration: "Flexible", image: "https://images.asiabylocals.com/asiabylocals/tours/ulun-danu-and-handara-gate-with-bedugul-botanical-garden/img0/1600.webp" },
+          },
+          {
+            title: "If you want another waterfall added",
+            content: "This version swaps Gitgit for Banyumala Waterfall, a less-visited cascade in North Bali, worth it for travelers who've already seen Gitgit or want a quieter waterfall stop.",
+            tourCard: { slug: "north-bali-banyumala-waterfall-and-ulun-danu-beratan-temple-ubud", title: "North Bali: Banyumala Waterfall and Ulun Danu Beratan Temple", description: "A North Bali tour combining Banyumala Waterfall and Ulun Danu Beratan Temple.", price: "From $79", duration: "Flexible", image: "https://images.asiabylocals.com/asiabylocals/tours/north-bali-banyumala-waterfall-and-ulun-danu-beratan-temple-ubud/img0/1600.webp" },
+          },
+          {
+            title: "If you want it private with rice terraces",
+            content: "This version runs privately and adds Jatiluwih's UNESCO-listed rice terraces alongside Handara Gate, worth it for travelers who want their own pace through North Bali's biggest highlights.",
+            tourCard: { slug: "ulun-danu-handara-gate-and-jatiluwih-private-tour", title: "Ulun Danu, Handara Gate and Jatiluwih Private Tour", description: "A private tour combining Ulun Danu Temple, Handara Gate, and Jatiluwih rice terraces.", price: "From $81", duration: "Flexible", image: "https://images.asiabylocals.com/asiabylocals/tours/ulun-danu-handara-gate-and-jatiluwih-private-tour/img0/1600.webp" },
+          },
+          { title: "Practical Tips", content: "Ulun Danu Beratan sits on Lake Bratan at a cooler, higher elevation than Ubud, so bring a light jacket since mornings especially can feel noticeably chillier than the lowlands. The temple's reflection in the lake is most striking in the early morning before wind picks up ripples on the water's surface." },
+        ],
+        faqs: [
+          { q: "What is the best Ulun Danu Beratan Temple tour from Ubud?", a: "A full-day combo with Gitgit Waterfall suits most visitors at the lowest price; add Handara Gate for the famous photo spot, or go private with Jatiluwih rice terraces for a fuller North Bali day." },
+          { q: "Is it cold at Ulun Danu Beratan Temple?", a: "Yes, noticeably cooler than Ubud given the higher lake elevation, so bring a light jacket." },
+          { q: "What is the best time of day for the temple's reflection photo?", a: "Early morning, before wind picks up ripples on the lake's surface." },
+        ],
+      };
+
     case "best-mount-batur-sunrise-tour":
       return {
         title: "Which Is the Best Mount Batur Sunrise Tour?",
