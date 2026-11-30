@@ -864,6 +864,42 @@ export function getSapaInfoContent(slug: string): CityInfoData | null {
         ],
       };
 
+    case "best-cat-cat-village-tour-sapa":
+      return {
+        title: "Which Is the Best Cat Cat Village Tour in Sapa?",
+        seoTitle: "Best Cat Cat Village Tour Sapa 2026",
+        description: "A budget waterfall and H'Mong culture half day, a cultural discovery version, a motorbike route adding Sin Chai, or a heritage combo with the church and museum: an honest comparison of Cat Cat Village tours.",
+        heroImage: "https://images.asiabylocals.com/asiabylocals/tours/cat-cat-village-waterfall-and-h-mong-culture-escape-in-sapa/img0/1600.webp",
+        sections: [
+          {
+            title: "The Short Answer",
+            content: "For most travelers the best Cat Cat Village tour is a half-day combining the village with its waterfall and H'Mong culture, since this covers the village's main sights, the terraced valley views on the walk down, and the waterfall at the bottom at an affordable price.",
+            tourCard: { slug: "cat-cat-village-waterfall-and-h-mong-culture-escape-in-sapa", title: "Cat Cat Village, Waterfall and H'Mong Culture Escape", description: "A half-day tour covering Cat Cat Village, its waterfall, and H'Mong culture.", price: "From $41", duration: "5 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/cat-cat-village-waterfall-and-h-mong-culture-escape-in-sapa/img0/1600.webp" },
+          },
+          {
+            title: "If you want a cultural focus",
+            content: "This version frames the half day as a cultural discovery tour rather than a waterfall walk, worth it for travelers who want more context on H'Mong traditions and daily life in the village.",
+            tourCard: { slug: "cat-cat-village-cultural-discovery-half-day-tour-in-sapa", title: "Cat Cat Village Cultural Discovery Half-Day Tour", description: "A half-day cultural discovery tour of Cat Cat Village.", price: "From $41", duration: "5 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/cat-cat-village-cultural-discovery-half-day-tour-in-sapa/img0/1600.webp" },
+          },
+          {
+            title: "If you want to add Sin Chai by motorbike",
+            content: "This version covers Cat Cat and the quieter nearby village of Sin Chai by motorbike, worth it for travelers who want to see a second, less-visited village in the same outing.",
+            tourCard: { slug: "motorbike-adventure-in-sapa-cat-cat-sin-chai-and-iconic-view-sapa", title: "Motorbike Adventure in Sapa: Cat Cat, Sin Chai and Iconic View", description: "A motorbike tour covering Cat Cat Village, Sin Chai, and iconic valley views.", price: "From $81", duration: "6 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/motorbike-adventure-in-sapa-cat-cat-sin-chai-and-iconic-view-sapa/img0/1600.webp" },
+          },
+          {
+            title: "If you want it paired with Sapa's heritage sites",
+            content: "This version pairs Cat Cat with Sapa town's stone church and museum, worth it for travelers who want to combine the village with the town's own colonial-era landmarks in one short outing.",
+            tourCard: { slug: "sapa-heritage-church-museum-and-cat-cat-tour-sapa", title: "Sapa Heritage: Church, Museum and Cat Cat Tour", description: "A tour combining Sapa's stone church, museum, and Cat Cat Village.", price: "From $90", duration: "3 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/sapa-heritage-church-museum-and-cat-cat-tour-sapa/img0/1600.webp" },
+          },
+          { title: "Practical Tips", content: "Cat Cat is the closest hill tribe village to Sapa town, reachable on foot in under 30 minutes, which is why it's the most commonly visited village even though it's also the most touristy one. The walk is downhill to the waterfall and uphill back, so expect a genuine climb on the return leg." },
+        ],
+        faqs: [
+          { q: "What is the best Cat Cat Village tour in Sapa?", a: "A waterfall and H'Mong culture half day suits most visitors; add Sin Chai by motorbike for a quieter second village, or combine it with Sapa's heritage sites for a shorter cultural outing." },
+          { q: "How far is Cat Cat Village from Sapa town?", a: "Under 30 minutes on foot, making it the closest and most commonly visited hill tribe village near Sapa." },
+          { q: "Is Cat Cat Village touristy?", a: "Yes, it's the most visited village near Sapa precisely because of how close it is, so expect more foot traffic than the villages reached on a longer valley trek." },
+        ],
+      };
+
     case "is-fansipan-summit-trek-worth-it-sapa":
       return {
         title: "Is the Fansipan Summit Trek Worth It?",
