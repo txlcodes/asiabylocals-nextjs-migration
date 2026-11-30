@@ -2329,6 +2329,42 @@ export function getOsakaInfoContent(slug: string): CityInfoData | null {
         ],
       };
 
+    case "best-dotonbori-tour-osaka":
+      return {
+        title: "Which Is the Best Dotonbori Tour in Osaka?",
+        seoTitle: "Best Dotonbori Tour Osaka 2026",
+        description: "A budget canal cruise with a guided walk, a bar crawl behind the neon, a highlights tour pairing it with the castle, or a night cruise with takoyaki: an honest comparison of Dotonbori tours in Osaka.",
+        heroImage: "https://images.asiabylocals.com/asiabylocals/tours/osaka-dotonbori-river-cruise-with-guided-walk/img0/1600.webp",
+        sections: [
+          {
+            title: "The Short Answer",
+            content: "For most travelers the best Dotonbori tour is a canal cruise with a guided walk, since it covers Osaka's famous neon canal from the water and on foot in a single short outing at an affordable price.",
+                tourCard: { slug: "osaka-dotonbori-river-cruise-with-guided-walk", title: "Dotonbori River Cruise and Guided Walk: Osaka's Canals from the Water", description: "A river cruise and guided walk covering Dotonbori's canals.", price: "From $46", duration: "2 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/osaka-dotonbori-river-cruise-with-guided-walk/img0/1600.webp" },
+          },
+          {
+            title: "If you want the nightlife side",
+            content: "This version is a bar crawl through Ura-Namba, the quieter backstreets just behind Dotonbori's neon strip, worth it for travelers who want a local's take on the area's nightlife rather than just the main canal view.",
+                tourCard: { slug: "osaka-dotonbori-ura-namba-izakaya-bar-crawl", title: "Ura-Namba Bar Crawl: Behind Dotonbori's Neon with a Local", description: "A bar crawl through Ura-Namba, the backstreets just behind Dotonbori.", price: "From $49", duration: "3 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/osaka-dotonbori-ura-namba-izakaya-bar-crawl/img0/1600.webp" },
+          },
+          {
+            title: "If you want it paired with the castle",
+            content: "This version pairs Dotonbori with Osaka Castle and other hidden gems in a single walking tour, worth it for travelers who want to cover the city's biggest landmark alongside its most famous nightlife district.",
+                tourCard: { slug: "osaka-highlights-tour-castle-dotonbori-and-hidden-gems-by-local-operator", title: "Osaka Highlights Tour: Castle, Dotonbori and Hidden Gems", description: "A walking tour covering Osaka Castle, Dotonbori, and hidden gems.", price: "From $83", duration: "4 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/osaka-highlights-tour-castle-dotonbori-and-hidden-gems-by-local-operator/img0/1600.webp" },
+          },
+          {
+            title: "If you want it at night with food",
+            content: "This version times the cruise for nighttime when Dotonbori's neon signs are at their best and adds a takoyaki and izakaya stop, worth it for travelers who want the canal's lit-up atmosphere plus a bite to eat.",
+                tourCard: { slug: "dotonbori-night-cruise-takoyaki-and-izakaya-tour", title: "Dotonbori Night Cruise, Takoyaki and Izakaya Tour", description: "A night cruise through Dotonbori with takoyaki and an izakaya stop.", price: "From $141", duration: "4 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/dotonbori-night-cruise-takoyaki-and-izakaya-tour/img0/1600.webp" },
+          },
+          { title: "Practical Tips", content: "Dotonbori's neon, including the famous Glico running man sign, looks best after dark, so an evening tour or cruise shows off the district at its most photogenic. The canal itself is narrow, so a cruise is a short ride, the real value is usually the guided context around it rather than the boat trip alone." },
+        ],
+        faqs: [
+          { q: "What is the best Dotonbori tour in Osaka?", a: "A canal cruise with a guided walk suits most visitors; go for a bar crawl for nightlife, or a night cruise with food for the area's best lit-up atmosphere." },
+          { q: "Is Dotonbori better at night?", a: "Yes, the neon signs, including the famous Glico running man, look their best after dark, so evening tours and cruises show off the district at its most photogenic." },
+          { q: "Can Dotonbori be combined with Osaka Castle?", a: "Yes, several walking tours pair the two landmarks in one outing since they're both central Osaka sights." },
+        ],
+      };
+
     case "is-sushi-food-replica-workshop-worth-it-osaka":
       return {
         title: "Is the Sushi Food Replica Making Workshop Worth It in Osaka?",
