@@ -13144,6 +13144,48 @@ const PAGES: Record<string, CityInfoData> = {
       { "q": "Is the Bangalore to Taj Mahal day trip with 5-star hotel stay worth it?", "a": "Yes, for travelers wanting a genuinely comfortable visit rather than the exhaustion of a single-day round trip." }
     ]
   },
+  "best-fatehpur-sikri-tour-agra": {
+    "title": "Which Is the Best Fatehpur Sikri Tour from Agra?",
+    "seoTitle": "Best Fatehpur Sikri Tour Agra 2026: 4 Real Options",
+    "description": "A budget standalone guided tour, a guide-only booking, a private full day, or a Delhi same-day round trip: an honest comparison of Fatehpur Sikri tours from Agra.",
+    "heroImage": "https://images.asiabylocals.com/asiabylocals/tours/from-agra-fatehpur-sikri-guided-tour/img0/1600.webp",
+    "sections": [
+      {
+        "title": "The Short Answer",
+        "icon": "sparkles",
+        "content": "For most travelers the best way to see Fatehpur Sikri is a budget standalone guided tour from Agra, since the abandoned Mughal capital, built and then deserted by Emperor Akbar within decades due to water shortages, is a genuinely distinct UNESCO site that deserves focused time rather than being rushed as an afterthought on a Taj Mahal day.",
+        "tourCard": { "slug": "from-agra-fatehpur-sikri-guided-tour", "title": "From Agra: Fatehpur Sikri Guided Tour", "description": "A standalone budget guided tour of Fatehpur Sikri from Agra.", "price": "From $6", "image": "https://images.asiabylocals.com/asiabylocals/tours/from-agra-fatehpur-sikri-guided-tour/img0/1600.webp" }
+      },
+      {
+        "title": "Cheapest: Guide-Only Booking",
+        "icon": "book",
+        "content": "If you already have your own transport, booking just a guide for the Fatehpur Sikri visit is the lowest-cost way to get proper historical context without paying for transfers you don't need.",
+        "tourCard": { "slug": "fatehpur-sikri-guided-tour", "title": "Book Tour Guide for Fatehpur Sikri Visit", "description": "A guide-only booking for a self-arranged Fatehpur Sikri visit.", "price": "From $20", "image": "https://res.cloudinary.com/dx2fxyaft/image/upload/v1771682385/tours/agra/tours/agra_1771682385309_0.jpg" }
+      },
+      {
+        "title": "If you want it private, with more time",
+        "icon": "car",
+        "content": "A private full-day tour gives your own vehicle and the flexibility to spend real time exploring the Buland Darwaza gate and the palace complex without rushing, worth it for travelers who want to properly absorb the site's scale.",
+        "tourCard": { "slug": "from-agra-fatehpur-sikri-private-tour", "title": "From Agra: Fatehpur Sikri Private Tour", "description": "A private full-day tour of Fatehpur Sikri from Agra.", "price": "From $20", "image": "https://images.asiabylocals.com/asiabylocals/tours/from-agra-fatehpur-sikri-private-tour/img0/1600.webp" }
+      },
+      {
+        "title": "If you're coming from Delhi",
+        "icon": "map",
+        "content": "This version builds Fatehpur Sikri into a same-day Delhi round trip alongside the Taj Mahal and Agra Fort, worth it for travelers not staying overnight in Agra who still want the abandoned city included in their single long day.",
+        "tourCard": { "slug": "from-delhi-taj-mahal-tour-with-agra-fort-fatehpur", "title": "From Delhi: Taj Mahal Tour with Agra Fort & Fatehpur Sikri", "description": "A same-day trip from Delhi covering the Taj Mahal, Agra Fort, and Fatehpur Sikri.", "price": "From $24", "image": "https://images.asiabylocals.com/asiabylocals/tours/from-delhi-taj-mahal-tour-with-agra-fort-fatehpur/img0/1600.webp" }
+      },
+      {
+        "title": "Practical Tips",
+        "icon": "sun",
+        "content": "Fatehpur Sikri is roughly 40 km from Agra, further than the Taj Mahal and Agra Fort, so factor in genuine travel time rather than treating it as a quick add-on stop. The complex is large and mostly outdoors with little shade, so bring water and a hat, especially in the hotter months."
+      }
+    ],
+    "faqs": [
+      { "q": "What is the best Fatehpur Sikri tour from Agra?", "a": "A standalone budget guided tour suits most visitors who want the site properly explained; go private if you want more time to explore." },
+      { "q": "Why was Fatehpur Sikri abandoned?", "a": "Emperor Akbar built it as his capital but abandoned it within decades, largely due to water shortages that made the city unsustainable long-term." },
+      { "q": "How far is Fatehpur Sikri from Agra?", "a": "Roughly 40 km, further than the Taj Mahal and Agra Fort, so it's worth budgeting real travel time rather than treating it as a quick stop." }
+    ]
+  },
   "best-akbars-tomb-sikandra-tour-agra": {
     "title": "Which Is the Best Akbar's Tomb (Sikandra) Tour in Agra?",
     "seoTitle": "Best Akbar's Tomb Sikandra Tour Agra 2026: 4 Real Options",

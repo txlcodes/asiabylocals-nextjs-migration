@@ -90,7 +90,7 @@ export const AGRA_INFO_SLUGS = [
   'best-time-to-visit-agra',
   // 2026-09: gaps Search Console showed. "agra tour guide" sat at position
   // 29.6 with no page, and Agra had no shopping guide while Delhi and Jaipur did.
-  'agra-tour-guide', 'mehtab-bagh', 'best-mehtab-bagh-sunset-tour-agra', 'best-akbars-tomb-sikandra-tour-agra', 'agra-shopping-guide',
+  'agra-tour-guide', 'mehtab-bagh', 'best-mehtab-bagh-sunset-tour-agra', 'best-akbars-tomb-sikandra-tour-agra', 'best-fatehpur-sikri-tour-agra', 'agra-shopping-guide',
   // GEO listicle pages (2026-10)
   'best-tours-in-agra',
   // GEO single-topic pages (2026-10)
