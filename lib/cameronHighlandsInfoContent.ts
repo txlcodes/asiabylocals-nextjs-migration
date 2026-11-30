@@ -23,6 +23,45 @@ export function getCameronHighlandsInfoContent(slug: string): CityInfoData | nul
                 ],
             };
 
+        case "best-mossy-forest-tour-cameron-highlands":
+            return {
+                title: "Which Is the Best Mossy Forest Tour in Cameron Highlands?",
+                seoTitle: "Best Mossy Forest Tour Cameron Highlands 2026",
+                description: "A budget private Land Rover half-day, a version adding a tea plantation stop, a Coral Hill nature tour, or a French-guided 4WD adventure: an honest comparison of Mossy Forest tours in Cameron Highlands.",
+                heroImage: "https://images.asiabylocals.com/asiabylocals/tours/cameron-highlands-mossy-forest-private-land-rover/img0/1600.webp",
+                sections: [
+                    {
+                        title: "The Short Answer",
+                        content: "For most travelers the best Mossy Forest tour is a private half-day Land Rover trip, since it covers the high-altitude cloud forest's stunted, moss-covered trees at the lowest price among the real options.",
+                        tourCard: { slug: "cameron-highlands-mossy-forest-private-land-rover", title: "Cameron Highlands: Mossy Forest Private Land Rover Half-day", description: "A private half-day Land Rover tour to the Mossy Forest.", price: "From $216", duration: "4 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/cameron-highlands-mossy-forest-private-land-rover/img0/1600.webp" },
+                    },
+                    {
+                        title: "If you want a tea plantation added",
+                        content: "This version pairs the Mossy Forest with a tea plantation stop, worth it for travelers who want the region's two signature landscapes, cloud forest and tea estate, in a single outing.",
+                        tourCard: { slug: "private-mossy-forest-tea-plantation-4wd-adventure", title: "Private Mossy Forest & Tea Plantation 4WD Adventure", description: "A private 4WD adventure combining the Mossy Forest and a tea plantation.", price: "From $259", duration: "4 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/private-mossy-forest-tea-plantation-4wd-adventure/img0/1600.webp" },
+                    },
+                    {
+                        title: "If you want it paired with Coral Hill",
+                        content: "This version frames the visit as a guided nature tour through the Mossy Forest of Coral Hill, worth it for travelers who want more naturalist context on the ecosystem rather than just a scenic drive.",
+                        tourCard: { slug: "the-mossy-forest-of-coral-hill-a-private-guided", title: "The Mossy Forest of Coral Hill: A Private Guided Nature Tour", description: "A private guided nature tour through the Mossy Forest of Coral Hill.", price: "From $311", duration: "4 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/the-mossy-forest-of-coral-hill-a-private-guided/img0/1600.webp" },
+                    },
+                    {
+                        title: "If you want a French-speaking guide",
+                        content: "This version is a private 4WD adventure specifically with a French-speaking guide, worth it for French-speaking travelers who want the tour explained in their own language.",
+                        tourCard: { slug: "private-mossy-forest-4wd-adventure-french-guide", title: "Private Mossy Forest 4WD Adventure (French Guide)", description: "A private 4WD Mossy Forest adventure with a French-speaking guide.", price: "From $453", duration: "4 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/private-mossy-forest-4wd-adventure-french-guide/img0/1600.webp" },
+                    },
+                    {
+                        title: "Practical Tips",
+                        content: "The Land Rover ride itself is genuinely bumpy on rough mountain roads, part of the experience rather than a smooth scenic drive, so secure loose belongings and dress for a jolting ride. The forest's misty, cooler air sits at a noticeably higher altitude than the rest of Cameron Highlands, so bring a jacket even if you were comfortable lower down."
+                    }
+                ],
+                faqs: [
+                    { q: "What is the best Mossy Forest tour in Cameron Highlands?", a: "A private half-day Land Rover trip suits most visitors at the lowest price; add a tea plantation stop or Coral Hill's guided nature framing for more depth." },
+                    { q: "Why is it called the Mossy Forest?", a: "Its high altitude creates a genuine cloud forest ecosystem, with stunted trees thickly covered in moss and cooler, mistier air than lower elevations." },
+                    { q: "Is the Land Rover ride to the Mossy Forest rough?", a: "Yes, the mountain roads are genuinely bumpy, part of the experience rather than a smooth scenic drive." },
+                ],
+            };
+
         case "is-mossy-forest-4wd-tour-worth-it-cameron-highlands":
             return {
                 title: "Is the Mossy Forest 4WD Tour Worth It in Cameron Highlands?",

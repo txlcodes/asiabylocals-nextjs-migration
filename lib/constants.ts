@@ -1799,7 +1799,7 @@ export const BORACAY_INFO_SLUGS = [
 // tour, a Cappadocia photoshoot) — flagged for a backend fix (task_425bc4bc),
 // not covered here.
 export const CAMERON_HIGHLANDS_INFO_SLUGS = [
-  'is-tea-plantation-tour-worth-it-cameron-highlands', 'is-mossy-forest-4wd-tour-worth-it-cameron-highlands',
+  'is-tea-plantation-tour-worth-it-cameron-highlands', 'best-mossy-forest-tour-cameron-highlands', 'is-mossy-forest-4wd-tour-worth-it-cameron-highlands',
   'is-rafflesia-trek-worth-it-cameron-highlands', 'is-coral-hill-adventure-worth-it-cameron-highlands',
 ];
 
