@@ -2658,6 +2658,42 @@ export function getPhilippinesInfoContent(slug: string): CityInfoData | null {
         ],
       };
 
+    case "best-firefly-watching-tour-bohol":
+      return {
+        title: "Which Is the Best Firefly Watching Tour in Bohol?",
+        seoTitle: "Best Firefly Watching Tour Bohol 2026",
+        description: "A budget Loboc River night cruise, a standard nature-dependent river cruise, an Abatan River kayaking eco-tour, or a sustainable mangrove tunnel kayaking trail: an honest comparison of firefly watching tours in Bohol.",
+        heroImage: "https://images.asiabylocals.com/asiabylocals/tours/bohol-firefly-watching-loboc-river-night-cruise/img0/1600.webp",
+        sections: [
+          {
+            title: "The Short Answer",
+            content: "For most travelers the best firefly watching tour is a Loboc River night cruise, since it covers the river's seasonal firefly displays at the lowest price among the real options, with a boat doing the work rather than paddling yourself.",
+            tourCard: { slug: "bohol-firefly-watching-loboc-river-night-cruise", title: "Bohol Firefly Watching: Loboc River Night Cruise", description: "A night cruise on the Loboc River to watch fireflies.", price: "From $44", duration: "Flexible", image: "https://images.asiabylocals.com/asiabylocals/tours/bohol-firefly-watching-loboc-river-night-cruise/img0/1600.webp" },
+          },
+          {
+            title: "If you want the standard nature cruise",
+            content: "This version is a standard river cruise explicitly marketed as nature-dependent, worth it for travelers who understand sightings vary by season and want a straightforward boat experience.",
+            tourCard: { slug: "bohol-firefly-watching-river-cruise-nature", title: "Bohol: Firefly Watching River Cruise (Nature-Dependent)", description: "A nature-dependent river cruise for firefly watching in Bohol.", price: "From $42", duration: "Flexible", image: "https://images.asiabylocals.com/asiabylocals/tours/bohol-firefly-watching-river-cruise-nature/img0/1600.webp" },
+          },
+          {
+            title: "If you'd rather paddle yourself",
+            content: "This version is a kayaking eco-tour on the Abatan River, worth it for travelers who want an active, hands-on alternative to sitting on a cruise boat.",
+            tourCard: { slug: "bohol-abatan-river-firefly-kayaking-eco-tour", title: "Bohol: Abatan River Firefly Kayaking Eco-Tour", description: "A kayaking eco-tour on the Abatan River for firefly watching.", price: "From $79", duration: "Flexible", image: "https://images.asiabylocals.com/asiabylocals/tours/bohol-abatan-river-firefly-kayaking-eco-tour/img0/1600.webp" },
+          },
+          {
+            title: "If sustainability matters to you",
+            content: "This version is a sustainable mangrove tunnel and firefly kayaking trail, worth it for travelers who want a tour explicitly run with conservation practices through a mangrove ecosystem.",
+            tourCard: { slug: "bohol-sustainable-mangrove-tunnels-firefly", title: "Bohol: SUSTAINABLE Mangrove Tunnels & Firefly Kayaking Trail", description: "A sustainable kayaking trail through mangrove tunnels for firefly watching.", price: "From $103", duration: "Flexible", image: "https://images.asiabylocals.com/asiabylocals/tours/bohol-sustainable-mangrove-tunnels-firefly/img0/1600.webp" },
+          },
+          { title: "Practical Tips", content: "Firefly numbers genuinely vary by season and weather, so tours are honestly marketed as nature-dependent rather than guaranteed; a dry, moonless night generally gives the best viewing conditions. Fireflies are sensitive to light and noise, so keep phone flashlights off and voices low once your guide signals you've reached a viewing area." },
+        ],
+        faqs: [
+          { q: "What is the best firefly watching tour in Bohol?", a: "A Loboc River night cruise suits most visitors at the lowest price; go kayaking on the Abatan River for an active option, or a sustainable mangrove trail if conservation practices matter to you." },
+          { q: "Are firefly sightings guaranteed in Bohol?", a: "No, numbers vary by season and weather, so most tours are honestly marketed as nature-dependent rather than guaranteed." },
+          { q: "What conditions are best for firefly watching?", a: "A dry, moonless night generally gives the best viewing conditions, with minimal light and noise once you reach the viewing area." },
+        ],
+      };
+
     case "best-chocolate-hills-tour-cebu":
       return {
         title: "Which Is the Best Chocolate Hills Tour in Bohol?",
