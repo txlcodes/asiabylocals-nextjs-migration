@@ -949,6 +949,42 @@ export function getHanoiInfoContent(slug: string): CityInfoData | null {
         ],
       };
 
+    case "best-ha-giang-loop-tour-hanoi":
+      return {
+        title: "Which Is the Best Ha Giang Loop Tour from Hanoi?",
+        seoTitle: "Best Ha Giang Loop Tour Hanoi 2026",
+        description: "A budget small-group 2-day easy rider trip, a 3-day UNESCO route with meals and a waterfall, a self-ride version for experienced riders, or a 4-day small-group adventure: an honest comparison of Ha Giang Loop tours from Hanoi.",
+        heroImage: "https://images.asiabylocals.com/asiabylocals/tours/small-group-2-day-1-night-ha-giang-loop-motorbike-tour-in-hanoi/img0/1600.webp",
+        sections: [
+          {
+            title: "The Short Answer",
+            content: "For most travelers the best Ha Giang Loop tour is a small-group 2-day easy rider trip, since it covers the loop's dramatic limestone mountain roads at the lowest price while a local driver handles the motorbike for those who don't want to drive it themselves.",
+            tourCard: { slug: "small-group-2-day-1-night-ha-giang-loop-motorbike-tour-in-hanoi", title: "Small Group: 2-Day 1-Night Ha Giang Loop Motorbike Tour", description: "A small-group 2-day Ha Giang Loop motorbike tour with an easy rider.", price: "From $172", duration: "2 days", image: "https://images.asiabylocals.com/asiabylocals/tours/small-group-2-day-1-night-ha-giang-loop-motorbike-tour-in-hanoi/img0/1600.webp" },
+          },
+          {
+            title: "If you want the full UNESCO route",
+            content: "This version runs 3 days and covers the UNESCO-listed Dong Van karst plateau with meals, motorbike transport, a swim stop, and a waterfall, worth it for travelers who want the complete loop rather than a shortened version.",
+            tourCard: { slug: "ha-giang-loop-unesco-meals-motorbike-swim-waterfall-3-days", title: "Ha Giang Loop UNESCO, Meals, Motorbike, Swim, Waterfall: 3 Days", description: "A 3-day Ha Giang Loop tour covering the UNESCO karst plateau with meals and activities included.", price: "From $205", duration: "3 days", image: "https://images.asiabylocals.com/asiabylocals/tours/ha-giang-loop-unesco-meals-motorbike-swim-waterfall-3-days/img0/1600.webp" },
+          },
+          {
+            title: "If you want to drive it yourself",
+            content: "This version is a self-ride tour for travelers with real motorbike experience, worth it if you'd rather control the bike yourself through the loop's mountain switchbacks rather than ride as a passenger.",
+            tourCard: { slug: "3-day-ha-giang-loop-motorbike-self-ride-tour", title: "3 Day Ha Giang Loop Motorbike Self-ride Tour", description: "A 3.5-day self-ride motorbike tour of the Ha Giang Loop.", price: "From $234", duration: "3.5 days", image: "https://images.asiabylocals.com/asiabylocals/tours/3-day-ha-giang-loop-motorbike-self-ride-tour/img0/1600.webp" },
+          },
+          {
+            title: "If you want more time on the loop",
+            content: "This version extends the trip to 4 days in a small group, worth it for travelers who want a slower pace through the mountains with more stops rather than a rushed 2-day version.",
+            tourCard: { slug: "4-day-ha-giang-loop-small-group-adventure-in-hanoi", title: "4-day Ha Giang Loop - Small Group Adventure", description: "A 4-day small-group Ha Giang Loop motorbike adventure.", price: "From $247", duration: "4 days", image: "https://images.asiabylocals.com/asiabylocals/tours/4-day-ha-giang-loop-small-group-adventure-in-hanoi/img0/1600.webp" },
+          },
+          { title: "Practical Tips", content: "An 'easy rider' format means a local driver handles the motorbike while you ride as passenger, a good option if you don't want to drive the mountain roads yourself; a 'self-ride' tour instead hands you the controls and is only suitable for travelers with genuine riding experience. The loop's roads are winding and exposed in places, so pack layers regardless of season, since mountain weather can shift quickly even when Hanoi itself is warm." },
+        ],
+        faqs: [
+          { q: "What is the best Ha Giang Loop tour from Hanoi?", a: "A small-group 2-day easy rider trip suits most travelers at the lowest price; go 3-day for the full UNESCO route, self-ride if you have riding experience, or 4-day for a slower pace." },
+          { q: "What is an easy rider on the Ha Giang Loop?", a: "A local driver who handles the motorbike while you ride as a passenger, a good option for travelers who don't want to drive the mountain roads themselves." },
+          { q: "Do I need motorbike experience for the Ha Giang Loop?", a: "Only for a self-ride tour; easy rider and passenger-format tours require no riding experience since a local driver handles the bike." },
+        ],
+      };
+
     case "best-ninh-binh-tour-hanoi":
       return {
         title: "Which Is the Best Ninh Binh Tour from Hanoi?",
