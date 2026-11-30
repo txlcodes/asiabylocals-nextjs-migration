@@ -1345,6 +1345,42 @@ export function getBeijingInfoContent(slug: string): CityInfoData | null {
         ],
       };
 
+    case "best-calligraphy-workshop-beijing":
+      return {
+        title: "Which Is the Best Calligraphy Workshop in Beijing?",
+        seoTitle: "Best Calligraphy Workshop Beijing 2026",
+        description: "A convenient Wangfujing class near the Forbidden City, a standard brush calligraphy workshop, a premium version with tea, or a masterclass with silk scroll craft: an honest comparison of Beijing calligraphy workshops.",
+        heroImage: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/a8aadbf74aae2a27.jpeg",
+        sections: [
+          {
+            title: "The Short Answer",
+            content: "For most travelers the best calligraphy workshop is a convenient class in Wangfujing near the Forbidden City, since it's easy to fit into a day of sightseeing without a separate trip across the city.",
+            tourCard: { slug: "beijing-wangfujing-calligraphy-class-nearby", title: "Beijing Wangfujing Calligraphy Class Nearby Forbidden City", description: "A calligraphy class near the Forbidden City in Wangfujing.", price: "From $51", duration: "45 minutes", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/a8aadbf74aae2a27.jpeg" },
+          },
+          {
+            title: "If you want a standard brush workshop",
+            content: "This version is a straightforward Chinese brush calligraphy workshop, worth it for travelers who want the core hands-on experience without extra add-ons.",
+            tourCard: { slug: "beijing-chinese-brush-calligraphy-workshop", title: "Beijing: Chinese Brush Calligraphy Workshop", description: "A standard Chinese brush calligraphy workshop.", price: "From $62", duration: "30 minutes", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/c4a45e6d596eca61052cc41f9e5212d1b6d9156284c647a262d489b32ce3d923.jpg" },
+          },
+          {
+            title: "If you want tea and snacks included",
+            content: "This premium version adds tea and snacks to the workshop, worth it for travelers who want a more relaxed, fuller experience alongside the hands-on calligraphy practice.",
+            tourCard: { slug: "beijing-premium-calligraphy-workshop-with-tea", title: "Beijing: Premium Calligraphy Workshop with Tea & Snacks", description: "A premium calligraphy workshop with tea and snacks.", price: "From $73", duration: "45 minutes", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/c273b390420012374ec01e3af0d73a2908e41aca157341143a804d9c60083ddc.png" },
+          },
+          {
+            title: "If you want a silk scroll craft added",
+            content: "This masterclass adds silk scroll craft to the calligraphy session, worth it for travelers who want a more elaborate souvenir piece to take home.",
+            tourCard: { slug: "beijing-chinese-calligraphy-masterclass-silk", title: "Beijing: Chinese Calligraphy Masterclass & Silk Scroll Craft", description: "A calligraphy masterclass including silk scroll craft.", price: "From $111", duration: "1.5 hours", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/517686e82f1dcf8f98196373c7c034760044aab51a0573103aa128c2429ce6cf.jpg" },
+          },
+          { title: "Practical Tips", content: "No prior experience is needed for any of these workshops; instructors guide you through basic brush strokes and characters. Most finished pieces can be taken home as a genuinely distinctive souvenir." },
+        ],
+        faqs: [
+          { q: "What is the best calligraphy workshop in Beijing?", a: "A convenient Wangfujing class suits most visitors; add tea and snacks or silk scroll craft for a fuller experience." },
+          { q: "Do I need experience for a calligraphy workshop?", a: "No, instructors guide beginners through basic brush strokes and characters." },
+          { q: "Can I keep what I make in a calligraphy workshop?", a: "Yes, most workshops let you take your finished piece home as a souvenir." },
+        ],
+      };
+
     case "is-calligraphy-masterclass-worth-it-beijing":
       return {
         title: "Is the Chinese Calligraphy Masterclass Worth It in Beijing?",
