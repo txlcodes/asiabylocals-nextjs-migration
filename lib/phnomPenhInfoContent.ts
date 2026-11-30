@@ -1242,6 +1242,45 @@ export function getPhnomPenhInfoContent(slug: string): CityInfoData | null {
                 ] },
             };
 
+        case "best-kampot-kep-tour-phnom-penh":
+            return {
+                title: "Which Is the Best Kampot and Kep Tour from Phnom Penh?",
+                seoTitle: "Best Kampot Kep Tour Phnom Penh 2026",
+                description: "A cheap countryside tour with Kep National Park, a pepper farm and salt fields combo, a premium 9-sight tour, or a small-group version with lunch: an honest comparison of Kampot and Kep day trips from Phnom Penh.",
+                heroImage: "https://images.asiabylocals.com/asiabylocals/tours/kampot-countryside-and-kep-national-parks-full-day-tours/img0/1600.webp",
+                sections: [
+                    {
+                        title: "The Short Answer",
+                        content: "For most travelers the best Kampot and Kep tour combines the countryside with Kep National Park, since this version covers the region's famous pepper farms and coastal scenery at an affordable price without an overnight stay.",
+                        tourCard: { slug: "kampot-countryside-and-kep-national-parks-full-day", title: "Kampot Countryside and Kep National Parks: Full-Day Tours", description: "A full-day tour combining Kampot countryside and Kep National Parks.", price: "From $28", duration: "Full day", image: "https://images.asiabylocals.com/asiabylocals/tours/kampot-countryside-and-kep-national-parks-full-day-tours/img0/1600.webp" }
+                    },
+                    {
+                        title: "If you want pepper farms and salt fields",
+                        content: "This version is built specifically around Kampot's protected pepper farms and the region's salt fields, worth it for travelers who want more depth on the local agriculture rather than just scenic viewpoints.",
+                        tourCard: { slug: "kampot-and-kep-countryside-tour-pepper-farm-salt-f", title: "Kampot and Kep: Countryside Tour, Pepper Farm, Salt Fields", description: "A countryside tour covering Kampot's pepper farms and salt fields.", price: "From $34", duration: "Full day", image: "https://images.asiabylocals.com/asiabylocals/tours/kampot-and-kep-countryside-tour-pepper-farm-salt-fields-and/img0/1600.webp" }
+                    },
+                    {
+                        title: "If you want a premium multi-sight day",
+                        content: "This premium version covers 9 top sights across both towns, worth it for travelers who want to see as much of the Kampot-Kep area as possible in a single day.",
+                        tourCard: { slug: "kampot-and-kep-full-day-premium-tour-of-9", title: "Kampot and Kep: Full Day Premium Tour of 9 Top Sights", description: "A premium full-day tour covering 9 top sights in Kampot and Kep.", price: "From $37", duration: "Full day", image: "https://images.asiabylocals.com/asiabylocals/tours/kampot-and-kep-full-day-premium-tour-of-9-top-sights/img0/1600.webp" }
+                    },
+                    {
+                        title: "If you want a small group with lunch",
+                        content: "This version keeps the group small and includes lunch, worth it for travelers who want a more personal pace and the crab-and-pepper meal handled as part of the booking.",
+                        tourCard: { slug: "small-group-one-day-phnom-penh-to-kampot-kep", title: "Small Group: One Day Phnom Penh to Kampot, Kep Include Lunch", description: "A small-group day trip from Phnom Penh to Kampot and Kep with lunch included.", price: "From $411", duration: "Full day", image: "https://images.asiabylocals.com/asiabylocals/tours/small-group-one-day-phnom-penh-to-kampot-kep-include-lunch-phnom-penh/img0/1600.webp" }
+                    },
+                    {
+                        title: "Practical Tips",
+                        content: "Phnom Penh to Kampot is a genuine 3-4 hour drive each way, so a day trip means a long day on the road. Don't leave without trying crab cooked with green Kampot pepper at the Kep crab market, widely considered one of the best meals in the country."
+                    }
+                ],
+                faqs: [
+                    { q: "What is the best Kampot and Kep tour from Phnom Penh?", a: "A countryside tour with Kep National Park suits most visitors; go premium for more sights, or small-group with lunch for a more personal pace." },
+                    { q: "How far is Kampot from Phnom Penh?", a: "About 150km, roughly 3-4 hours by road each way, making a day trip a long day on the road." },
+                    { q: "What should I eat in Kep?", a: "Crab cooked with green Kampot pepper at the Kep crab market, widely considered one of the best meals in Cambodia." }
+                ],
+            };
+
         case "best-silk-island-tour-phnom-penh":
             return {
                 title: "Which Is the Best Silk Island Tour from Phnom Penh?",
