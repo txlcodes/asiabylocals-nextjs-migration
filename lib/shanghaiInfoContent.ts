@@ -1610,6 +1610,42 @@ export function getShanghaiInfoContent(slug: string): CityInfoData | null {
         ],
       };
 
+    case "best-nanjing-day-trip-tour-shanghai":
+      return {
+        title: "Which Is the Best Nanjing Day Trip from Shanghai?",
+        seoTitle: "Best Nanjing Day Trip from Shanghai 2026",
+        description: "A budget train day trip, an Old Lanes and Ming Ruins version, a pandas and Ancient City Wall combo, or a history and Qinhuai Night tour: an honest comparison of Nanjing day trips from Shanghai.",
+        heroImage: "https://images.asiabylocals.com/asiabylocals/tours/from-shanghai-nanjing-private-day-trip-with-train/img0/1600.webp",
+        sections: [
+          {
+            title: "The Short Answer",
+            content: "For most travelers the best Nanjing day trip is a private day trip with train tickets included, since it covers transport and sightseeing in one booking at the lowest price among the real options.",
+            tourCard: { slug: "from-shanghai-nanjing-private-day-trip-with-train", title: "From Shanghai: Nanjing Private Day Trip with Train Tickets", description: "A private Nanjing day trip from Shanghai with train tickets included.", price: "From $537", duration: "Flexible", image: "https://images.asiabylocals.com/asiabylocals/tours/from-shanghai-nanjing-private-day-trip-with-train/img0/1600.webp" },
+          },
+          {
+            title: "If history is the focus",
+            content: "This version covers Nanjing's Old Lanes and Ming Dynasty ruins, worth it for travelers who want depth on the city's history as a former imperial capital.",
+            tourCard: { slug: "shanghai-to-nanjing-old-lanes-ming-ruins-private", title: "Shanghai to Nanjing: Old Lanes & Ming Ruins, Private Day Trip", description: "A private day trip covering Nanjing's Old Lanes and Ming Dynasty ruins.", price: "From $573", duration: "Flexible", image: "https://images.asiabylocals.com/asiabylocals/tours/shanghai-to-nanjing-old-lanes-ming-ruins-private/img0/1600.webp" },
+          },
+          {
+            title: "If you want pandas added",
+            content: "This version combines Nanjing's Ancient City Wall with a panda viewing stop, worth it for travelers who want wildlife alongside the historical sightseeing.",
+            tourCard: { slug: "nanjing-pandas-ancient-city-wall-private-day-trip", title: "Nanjing Pandas & Ancient City Wall: Private Day Trip", description: "A private day trip combining Nanjing's Ancient City Wall with panda viewing.", price: "From $589", duration: "Flexible", image: "https://images.asiabylocals.com/asiabylocals/tours/nanjing-pandas-ancient-city-wall-private-day-trip/img0/1600.webp" },
+          },
+          {
+            title: "If you want an evening on the river",
+            content: "This version pairs Nanjing's history with a Qinhuai River night tour, worth it for travelers who want to see the city's historic waterfront lit up in the evening.",
+            tourCard: { slug: "nanjing-history-qinhuai-night-private-day-tour", title: "Nanjing: History & Qinhuai Night, Private Day Tour", description: "A private day tour combining Nanjing's history with a Qinhuai River night visit.", price: "From $739", duration: "Flexible", image: "https://images.asiabylocals.com/asiabylocals/tours/nanjing-history-qinhuai-night-private-day-tour/img0/1600.webp" },
+          },
+          { title: "Practical Tips", content: "Nanjing served as China's capital under several dynasties and the early Republic of China, so its Ming-era city wall and historic lanes carry a different, more imperial-capital character than Shanghai's own colonial-era architecture. The city is reached by high-speed train from Shanghai, so most day trips bundle train tickets into the price given the logistics of timing the return journey." },
+        ],
+        faqs: [
+          { q: "What is the best Nanjing day trip from Shanghai?", a: "A private day trip with train tickets included suits most visitors at the lowest price; go for Old Lanes and Ming Ruins for history, or add pandas or a Qinhuai Night tour for extras." },
+          { q: "Why was Nanjing historically significant?", a: "It served as China's capital under several dynasties and the early Republic of China, giving it a different imperial-capital character from Shanghai." },
+          { q: "How do you get from Shanghai to Nanjing?", a: "By high-speed train, which is why most day trip tours bundle the train tickets into the booking." },
+        ],
+      };
+
     case "best-hangzhou-day-trip-tour-shanghai":
       return {
         title: "Which Is the Best Hangzhou Day Trip from Shanghai?",
