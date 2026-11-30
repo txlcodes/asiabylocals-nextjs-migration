@@ -827,6 +827,53 @@ export function getShanghaiInfoContent(slug: string): CityInfoData | null {
         ]
       };
 
+    case "best-water-town-tour-shanghai":
+      return {
+        title: "Which Water Town Is Best to Visit from Shanghai?",
+        seoTitle: "Best Water Town Tour from Shanghai 2026: Zhujiajiao vs Zhouzhuang vs Wuzhen vs Qibao",
+        description: "Zhujiajiao, Zhouzhuang, Wuzhen or Qibao: an honest comparison of Shanghai's most-visited ancient water towns, and which day trip to pick for each.",
+        heroImage: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/5c62a8b9f8818a8611a5e88aeb9428a43e88fa69645b5242b74bb35095c8c8ce.jpg",
+        sections: [
+          {
+            title: "The Short Answer",
+            content: "For most travelers the best water town is Zhujiajiao, since it's the closest to central Shanghai, which keeps the day trip short while still delivering the canal-side old streets, stone bridges, and boat rides that define all of these towns. The four main options, Zhujiajiao, Zhouzhuang, Wuzhen, and Qibao, share the same general canal-town character; the real differences are distance from the city and how touristy or commercialized each has become.",
+            tourCard: { slug: "shanghai-zhujiajiao-water-town-day-trip-with-boat", title: "Shanghai: Zhujiajiao Water Town Day Trip with Boat Ride", description: "A day trip to Zhujiajiao, the closest major water town to Shanghai, with a boat ride.", price: "From $197", duration: "6 hours", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/5c62a8b9f8818a8611a5e88aeb9428a43e88fa69645b5242b74bb35095c8c8ce.jpg" },
+          },
+          {
+            title: "If you want a bigger, more famous canal town",
+            content: "Zhouzhuang is further from Shanghai but more extensive and widely regarded as one of China's most picturesque water towns, worth it for travelers willing to spend more time traveling for a larger, more atmospheric canal network.",
+            tourCard: { slug: "from-shanghai-zhouzhuang-water-town-day-tour-with", title: "From Shanghai: Zhouzhuang Water Town Day Tour with Boat Ride", description: "A day tour to the larger, more famous Zhouzhuang water town.", price: "From $255", duration: "6 hours", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/06c920d6010d9ba97b42e8f697b92c3fa06e0a2bb2d2165fc12eaca6d8f8a291.jpg" },
+          },
+          {
+            title: "If you want it quieter in the evening",
+            content: "Wuzhen is known for keeping its canals genuinely preserved with fewer souvenir shops than some other towns, and running a quiet, atmospheric night scene, worth it for travelers who want a slower, less commercialized version of the water-town experience despite the longer drive.",
+            tourCard: { slug: "wuzhen-classic-water-town-walking-day-tour", title: "Wuzhen: Classic Water Town Walking Day Tour", description: "A walking day tour of the quieter, more preserved Wuzhen water town.", price: "From $254", duration: "1 day", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/373148ea62ebc20bbc8b409c2130cefd3aaa096dbcf8d150c3dc2d43054bc431.jpg" },
+          },
+          {
+            title: "If you want the shortest trip from the city",
+            content: "Qibao sits within Shanghai's own metropolitan area, making it the quickest option by far, worth it for travelers with limited time who still want a taste of the ancient-town atmosphere without a long drive out of the city.",
+            tourCard: { slug: "private-half-day-tour-to-qibao-ancient-water-town", title: "Private Half-Day Tour to Qibao Ancient Water Town", description: "A short, private half-day tour to Qibao, the closest water town within Shanghai itself.", price: "From $212", duration: "4 hours", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/3ea316848fadd27d1c2f73809557400dfe0bf645b4af868f43bf8e659b478607.jpg" },
+          },
+          {
+            title: "Practical Tips",
+            content: "All four towns charge a separate entrance fee on top of the transport and guide cost in most listings, and the boat rides through the canals are usually an additional optional fee, so budget for these as extra on-site costs. Weekends and public holidays bring noticeably larger crowds to all of these towns, so a weekday visit gives a genuinely calmer experience."
+          }
+        ],
+        faqs: [
+          { q: "Which water town is best for a short trip from Shanghai?", a: "Zhujiajiao, since it's the closest major water town to central Shanghai, or Qibao, which sits within Shanghai's own metropolitan area for an even shorter trip." },
+          { q: "What's the difference between Zhujiajiao and Zhouzhuang?", a: "Zhujiajiao is closer to Shanghai and more convenient for a shorter day trip; Zhouzhuang is further away but larger and more widely regarded as one of China's most picturesque canal towns." },
+          { q: "Which water town is least touristy?", a: "Wuzhen is generally considered better preserved with fewer souvenir shops than some other towns, though it requires a longer drive from Shanghai." }
+        ],
+        jsonLd: {
+          "@context": "https://schema.org",
+          "@type": "FAQPage",
+          "mainEntity": [
+            { "@type": "Question", "name": "Which water town is best for a short trip from Shanghai?", "acceptedAnswer": { "@type": "Answer", "text": "Zhujiajiao, the closest major water town to central Shanghai." } },
+            { "@type": "Question", "name": "What's the difference between Zhujiajiao and Zhouzhuang?", "acceptedAnswer": { "@type": "Answer", "text": "Zhujiajiao is closer and more convenient; Zhouzhuang is larger and more picturesque but farther away." } }
+          ]
+        },
+      };
+
     // GEO trust page (2026-11)
     case "should-i-book-shanghai-tour-direct-or-through-app":
       return {
