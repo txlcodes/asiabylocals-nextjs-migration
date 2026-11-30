@@ -2355,7 +2355,7 @@ async function buildAllEntries(): Promise<MetadataRoute.Sitemap> {
   // Colombo info pages
   const ellaInfoPages = [
     'nine-arch-bridge-guide',
-    'best-nine-arch-bridge-tour-ella',
+    'best-nine-arch-bridge-tour-ella', 'best-yala-safari-tour-ella',
     'little-adams-peak-and-ella-rock',
     'ella-city-guide',
     'getting-to-ella',

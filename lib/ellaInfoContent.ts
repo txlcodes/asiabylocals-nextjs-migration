@@ -1052,6 +1052,42 @@ export function getEllaInfoContent(slug: string): CityInfoData | null {
         ],
       };
 
+    case "best-yala-safari-tour-ella":
+      return {
+        title: "Which Is the Best Yala Safari Tour from Ella?",
+        seoTitle: "Best Yala Safari Tour from Ella 2026",
+        description: "A budget round-trip safari back to Ella, a coastal drop-off version, a leopard-focused safari, or a longer full-day option: an honest comparison of Yala safari tours from Ella.",
+        heroImage: "https://images.asiabylocals.com/asiabylocals/tours/yala-safari-tour-from-ella-return-back-to-ella/img0/1600.webp",
+        sections: [
+          {
+            title: "The Short Answer",
+            content: "For most travelers staying in Ella, the best Yala safari is a round-trip tour that returns you to Ella, since it keeps the day simple without needing to plan an onward drop-off to the coast.",
+            tourCard: { slug: "yala-safari-tour-from-ella-return-back-to-ella", title: "Yala Safari Tour: From Ella & Return back to Ella", description: "A round-trip Yala safari tour departing from and returning to Ella.", price: "From $38", duration: "7 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/yala-safari-tour-from-ella-return-back-to-ella/img0/1600.webp" },
+          },
+          {
+            title: "If you're heading to the coast next",
+            content: "This version combines the safari with a drop-off in Tangalle, Mirissa, or Galle, worth it for travelers moving on to the south coast who want the safari built into the transfer rather than booked as a separate day.",
+            tourCard: { slug: "from-ella-yala-safari-with-tangallemirissagalle", title: "From Ella: Yala Safari with Tangalle/Mirissa/Galle Drop-off", description: "A Yala safari from Ella with drop-off options in Tangalle, Mirissa, or Galle.", price: "From $17", duration: "9 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/from-ella-yala-safari-with-tangallemirissagalle/img0/1600.webp" },
+          },
+          {
+            title: "If leopards are the priority",
+            content: "This version is marketed specifically around leopard sightings rather than general wildlife, worth it for travelers who've picked Yala specifically for its leopard population and want a guide focused on tracking them.",
+            tourCard: { slug: "from-hikkaduwamirissagalletangalle-yala-leopard", title: "From Hikkaduwa/Mirissa/Galle/Tangalle - Yala Leopard Safari", description: "A Yala safari focused on leopard sightings, with pickup from the south coast.", price: "From $65", duration: "9 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/from-hikkaduwamirissagalletangalle-yala-leopard/img0/1600.webp" },
+          },
+          {
+            title: "If you want more time in the park",
+            content: "This longer version builds in extra hours in the park with a coastal drop-off at the end, worth it for travelers who want multiple game drives rather than a single pass through the park.",
+            tourCard: { slug: "yala-safari-from-ella-with-a-drop-at-tangalle-or-hiriketiya", title: "Yala Safari from Ella with a Drop at Tangalle or Hiriketiya", description: "An extended Yala safari from Ella with a coastal drop-off.", price: "From $74", duration: "17 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/yala-safari-from-ella-with-a-drop-at-tangalle-or-hiriketiya/img0/1600.webp" },
+          },
+          { title: "Practical Tips", content: "Yala has one of the world's highest leopard densities, but sightings are never guaranteed on any single game drive, so set expectations and enjoy the elephants, birds, and crocodiles you'll almost certainly see regardless. Part of the park closes seasonally for a few weeks around September-October, so if you're visiting then confirm with your operator which blocks are open." },
+        ],
+        faqs: [
+          { q: "What is the best Yala safari tour from Ella?", a: "A round-trip safari back to Ella suits most visitors who aren't continuing to the coast; a coastal drop-off version suits those heading onward to Tangalle, Mirissa, or Galle." },
+          { q: "Are leopard sightings guaranteed at Yala?", a: "No, Yala has one of the world's highest leopard densities but sightings are never guaranteed on a single game drive." },
+          { q: "Does Yala National Park close for part of the year?", a: "Part of the park closes seasonally for a few weeks, typically around September-October, so confirm with your operator which blocks are open if visiting then." },
+        ],
+      };
+
     case "is-cooking-class-worth-it-ella":
       return {
         title: "Is a Sri Lankan Cooking Class Worth It in Ella?",

@@ -2285,7 +2285,7 @@ export const NAGOYA_INFO_SLUGS = [
 // Re-add a slug here ONLY once its page exists in lib/ellaInfoContent.ts.
 export const ELLA_INFO_SLUGS = [
   'nine-arch-bridge-guide',
-  'best-nine-arch-bridge-tour-ella',
+  'best-nine-arch-bridge-tour-ella', 'best-yala-safari-tour-ella',
   'little-adams-peak-and-ella-rock',
   'ella-city-guide',
   'getting-to-ella',
