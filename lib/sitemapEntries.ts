@@ -2183,7 +2183,7 @@ async function buildAllEntries(): Promise<MetadataRoute.Sitemap> {
   // Osaka info pages
   const osakaInfoPages = [
     'best-time-to-visit-osaka', 'osaka-3-day-itinerary', 'getting-around-osaka',
-    'osaka-castle-guide', 'dotonbori-guide', 'osaka-food-guide', 'best-food-tour-osaka', 'best-dotonbori-tour-osaka',
+    'osaka-castle-guide', 'dotonbori-guide', 'osaka-food-guide', 'best-food-tour-osaka', 'best-dotonbori-tour-osaka', 'best-kobe-tour-osaka',
     'osaka-to-nara-day-trip', 'osaka-to-kyoto-day-trip', 'shinsekai-guide',
     'osaka-nightlife-guide',
     'kuromon-market-guide',

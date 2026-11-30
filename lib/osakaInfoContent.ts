@@ -2293,6 +2293,42 @@ export function getOsakaInfoContent(slug: string): CityInfoData | null {
         ],
       };
 
+    case "best-kobe-tour-osaka":
+      return {
+        title: "Which Is the Best Kobe Day Trip from Osaka?",
+        seoTitle: "Best Kobe Day Trip Osaka 2026: Honest Comparison",
+        description: "Kobe beef dining, an Arima Onsen day trip, or a private harbor and Chinatown tour: an honest comparison of Kobe day trips from Osaka.",
+        heroImage: "https://images.asiabylocals.com/asiabylocals/tours/kobe-sake-arima-onsen-and-mt-rokko-tour/img0/1600.webp",
+        sections: [
+          {
+            title: "The Short Answer",
+            content: "For most travelers the best pick is a **Kobe sake, Arima Onsen, and Mt. Rokko tour** — it combines Kobe's signature sake breweries with the historic Arima hot spring town and a scenic night view, covering the day's best sides without being limited to just the beef.",
+            tourCard: { slug: "kobe-sake-arima-onsen-and-mt-rokko-tour", title: "Kobe Sake, Arima Onsen, and Mt. Rokko Tour", description: "A tour combining Kobe's sake breweries, Arima Onsen, and Mt. Rokko.", price: "From $83", duration: "Full day", image: "https://images.asiabylocals.com/asiabylocals/tours/kobe-sake-arima-onsen-and-mt-rokko-tour/img0/1600.webp" },
+          },
+          {
+            title: "If the Kobe beef is the real draw",
+            content: "A dedicated restaurant reservation for A5 Kobe beef and sushi skips the sightseeing entirely and focuses on the meal itself, worth it for travelers who came specifically to eat.",
+            tourCard: { slug: "kobe-s-top-restaurant-reservation-for-a5-kobe-beef-and-sushi-osaka", title: "Kobe's Top Restaurant Reservation for A5 Kobe Beef and Sushi", description: "A reserved table for A5 Kobe beef and sushi in Kobe.", price: "From $77", duration: "2 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/kobe-s-top-restaurant-reservation-for-a5-kobe-beef-and-sushi-osaka/img0/1600.webp" },
+          },
+          {
+            title: "If you want the night view included",
+            content: "This version extends into the evening to add Mt. Rokko's night view alongside Arima Onsen, worth it for travelers who want to see Kobe lit up after dark rather than heading back early.",
+            tourCard: { slug: "kobe-day-and-night-tour-arima-onsen-and-mt-rokko", title: "Kobe Day and Night Tour, Arima Onsen and Mt. Rokko", description: "A day-and-night tour of Kobe covering Arima Onsen and Mt. Rokko's night view.", price: "From $81", duration: "9 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/kobe-day-and-night-tour-arima-onsen-and-mt-rokko/img0/1600.webp" },
+          },
+          {
+            title: "If you want a private tour of the harbor and Chinatown",
+            content: "A private version focused on Kobe's harbor and Chinatown skips the onsen entirely for travelers who want the city's waterfront and historic districts instead.",
+            tourCard: { slug: "private-kobe-day-trip-harbor-chinatown-and-scenic-views-osaka", title: "Private Kobe Day Trip – Harbor, Chinatown and Scenic Views", description: "A private day trip covering Kobe's harbor, Chinatown, and scenic views.", price: "From $254", duration: "9.5 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/private-kobe-day-trip-harbor-chinatown-and-scenic-views-osaka/img0/1600.webp" },
+          },
+          { title: "Practical Tips", content: "Kobe is only 20 to 30 minutes from Osaka by train, so it's an easy half-day or full-day add-on. Arima Onsen is a genuine hot spring town worth the extra stop if your tour includes it, and expect to pay USD 40 to 80 for a proper Kobe beef lunch." },
+        ],
+        faqs: [
+          { q: "What is the best Kobe day trip from Osaka?", a: "A sake, Arima Onsen, and Mt. Rokko tour suits most visitors, covering sightseeing and local flavor beyond just the beef." },
+          { q: "Is Kobe beef worth a dedicated tour?", a: "Yes, if the meal itself is the priority — a reserved restaurant visit skips the sightseeing and focuses entirely on the food." },
+          { q: "How far is Kobe from Osaka?", a: "Only 20 to 30 minutes by train, making it an easy day trip." },
+        ],
+      };
+
     case "best-food-tour-osaka":
       return {
         title: "Which Is the Best Food Tour in Osaka?",

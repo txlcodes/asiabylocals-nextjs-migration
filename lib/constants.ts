@@ -2604,7 +2604,7 @@ export const HIROSHIMA_INFO_SLUGS = [
 // Re-add a slug here ONLY once its page exists in lib/osakaInfoContent.ts.
 export const OSAKA_INFO_SLUGS = [
   'best-time-to-visit-osaka', 'osaka-3-day-itinerary', 'getting-around-osaka',
-  'osaka-castle-guide', 'dotonbori-guide', 'osaka-food-guide', 'best-food-tour-osaka', 'best-dotonbori-tour-osaka',
+  'osaka-castle-guide', 'dotonbori-guide', 'osaka-food-guide', 'best-food-tour-osaka', 'best-dotonbori-tour-osaka', 'best-kobe-tour-osaka',
   'osaka-to-nara-day-trip', 'osaka-to-kyoto-day-trip', 'shinsekai-guide',
   'osaka-nightlife-guide'
 ,
