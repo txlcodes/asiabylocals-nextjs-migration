@@ -933,6 +933,59 @@ export function getDelhiInfoContent(slug: string): CityInfoData | null {
         },
       };
 
+    case "best-varanasi-tour-delhi":
+      return {
+        title: "Which Is the Best Varanasi Tour from Delhi?",
+        seoTitle: "Best Varanasi Tour Delhi 2026: Real Options",
+        description: "By fastest train, an overnight spiritual escape, or by flight for a single day — which Varanasi tour from Delhi to pick, with real prices.",
+        heroImage: "https://images.asiabylocals.com/asiabylocals/tours/from-delhi-varanasi-guided-tour-ganga-aarti-boat-r/img0/1600.webp",
+        sections: [
+          {
+            title: "The Short Answer",
+            content: "For most visitors the best pick is the **guided tour covering the Ganga Aarti ceremony and a boat ride** — it captures Varanasi's essential spiritual experience without requiring a full overnight trip. Every option below is a live listing you can message about before you pay: WhatsApp +91 84495 38716 or email, and a person answers.",
+            tourCard: { slug: "from-delhi-varanasi-guided-tour-ganga-aarti-boat-r", title: "From Delhi: Varanasi Guided Tour – Ganga Aarti & Boat Ride", description: "A guided Varanasi tour from Delhi covering the Ganga Aarti ceremony and a boat ride.", price: "From $63", duration: "4 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/from-delhi-varanasi-guided-tour-ganga-aarti-boat-r/img0/1600.webp" },
+          },
+          {
+            title: "Cheapest: by the fastest train",
+            content: "Travelling by train instead of flight keeps the cost down while still giving a 2-day trip, worth it for budget-conscious travellers who don't mind the longer journey.",
+            tourCard: { slug: "from-delhi-2-days-varanasi-tour-by-fastest-train", title: "From Delhi: 2 Days Varanasi Tour By Fastest Train", description: "A 2-day Varanasi tour from Delhi by the fastest available train.", price: "From $58", duration: "2 days", image: "https://images.asiabylocals.com/asiabylocals/tours/from-delhi-varanasi-guided-tour-ganga-aarti-boat-r/img0/1600.webp" },
+          },
+          {
+            title: "If you want an overnight spiritual escape",
+            content: "A private car version turns the trip into a genuine overnight spiritual escape, giving real time at the ghats for sunrise and evening ceremonies rather than a rushed single day.",
+            tourCard: { slug: "delhi-varanasi-overnight-spiritual-escape-by-priva", title: "Delhi: Varanasi Overnight Spiritual Escape by Private Car", description: "An overnight spiritual escape to Varanasi from Delhi by private car.", price: "From $126", duration: "2 days", image: "https://images.asiabylocals.com/asiabylocals/tours/from-delhi-varanasi-guided-tour-ganga-aarti-boat-r/img0/1600.webp" },
+          },
+          {
+            title: "If you're short on time: a single day by flight",
+            content: "Flying to Varanasi and back in a single day makes India's holiest city reachable for travellers without time for an overnight, with a Ganges boat ride capturing the essential experience.",
+            tourCard: { slug: "delhi-1-day-varanasi-tour-with-flight-sacred-boat", title: "Delhi: 1 Day Varanasi Tour with Flight & Sacred Boat Ride", description: "A single-day Varanasi tour from Delhi by flight with a sacred boat ride.", price: "From $157", duration: "8.5 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/from-delhi-varanasi-guided-tour-ganga-aarti-boat-r/img0/1600.webp" },
+          },
+          {
+            title: "If you want it bundled into the Golden Triangle",
+            content: "Adding Varanasi onto a 6-day Golden Triangle itinerary with Agra and Jaipur covers India's biggest highlights plus the spiritual heart of the country in a single longer trip.",
+            tourCard: { slug: "6-day-golden-triangle-tour-with-varanasi-from", title: "6 Day Golden Triangle Tour with Varanasi from Delhi", description: "A 6-day Golden Triangle tour from Delhi that adds Varanasi.", price: "From $208", duration: "6 days", image: "https://images.asiabylocals.com/asiabylocals/tours/from-delhi-varanasi-guided-tour-ganga-aarti-boat-r/img0/1600.webp" },
+          },
+          {
+            title: "Practical Tips",
+            content: "The Ganga Aarti ceremony happens every evening at sunset, so time your visit around it regardless of which tour you pick. Sunrise boat rides on the Ganges are the other must-do, best booked the evening before. On AsiaByLocals, every option above can be questioned on WhatsApp or email before you pay, and we confirm with the operator and refund in full if they can't take your date.",
+          },
+        ],
+        faqs: [
+          { q: "What is the best Varanasi tour from Delhi?", a: "A guided tour covering the Ganga Aarti ceremony and a boat ride suits most visitors wanting the core experience without a full overnight trip." },
+          { q: "Should I fly or take the train to Varanasi from Delhi?", a: "Flying keeps it to a single long day; the train turns it into a slower, cheaper 2-day trip with more time at the ghats." },
+          { q: "Can I combine Varanasi with the Golden Triangle?", a: "Yes, several multi-day tours bundle Varanasi with Agra and Jaipur, often over 6 to 8 days." },
+        ],
+        jsonLd: {
+          "@context": "https://schema.org",
+          "@type": "FAQPage",
+          "mainEntity": [
+            { "@type": "Question", "name": "What is the best Varanasi tour from Delhi?", "acceptedAnswer": { "@type": "Answer", "text": "A guided tour covering the Ganga Aarti ceremony and a boat ride suits most visitors." } },
+            { "@type": "Question", "name": "Should I fly or take the train to Varanasi from Delhi?", "acceptedAnswer": { "@type": "Answer", "text": "Flying keeps it to one day; the train makes it a slower, cheaper 2-day trip." } },
+            { "@type": "Question", "name": "Can I combine Varanasi with the Golden Triangle?", "acceptedAnswer": { "@type": "Answer", "text": "Yes, several multi-day tours bundle Varanasi with Agra and Jaipur." } },
+          ],
+        },
+      };
+
     case "best-old-delhi-tour":
       return {
         title: "Which Is the Best Old Delhi Tour?",
