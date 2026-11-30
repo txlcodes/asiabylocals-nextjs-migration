@@ -1198,6 +1198,42 @@ export function getDubaiInfoContent(slug: string): CityInfoData | null {
         ],
       };
 
+    case "best-hatta-tour-dubai":
+      return {
+        title: "Which Is the Best Hatta Tour from Dubai?",
+        seoTitle: "Best Hatta Tour from Dubai 2026",
+        description: "A budget desert safari with an optional Hatta extension, a sightseeing tour with kayaking, a private mountain tour with a heritage village, or a version with a Bab Al Shams sunset: an honest comparison of Hatta tours from Dubai.",
+        heroImage: "https://images.asiabylocals.com/asiabylocals/tours/from-dubai-hatta-sightseeing-tour-with-kayaking/img0/1600.webp",
+        sections: [
+          {
+            title: "The Short Answer",
+            content: "For most travelers the best way to see Hatta is a desert safari with an optional Hatta extension, since it covers the Hajar Mountains' cooler terrain alongside the standard desert activities at the lowest price among the real options.",
+            tourCard: { slug: "dubai-desert-safari-with-camel-ride-and-optional-hatta-extension", title: "Dubai Desert Safari with Camel Ride and an Optional Hatta Extension", description: "A desert safari with a camel ride and an optional extension to Hatta.", price: "From $71", duration: "Flexible", image: "https://images.asiabylocals.com/asiabylocals/tours/from-dubai-hatta-sightseeing-tour-with-kayaking/img0/1600.webp" },
+          },
+          {
+            title: "If you want to kayak the dam",
+            content: "This version is a sightseeing tour with kayaking included, worth it for travelers who want time on Hatta's turquoise dam lake rather than just viewing the mountains from land.",
+            tourCard: { slug: "from-dubai-hatta-sightseeing-tour-with-kayaking", title: "From Dubai: Hatta Sightseeing Tour with Kayaking", description: "A Hatta sightseeing tour from Dubai including kayaking.", price: "From $104", duration: "Flexible", image: "https://images.asiabylocals.com/asiabylocals/tours/from-dubai-hatta-sightseeing-tour-with-kayaking/img0/1600.webp" },
+          },
+          {
+            title: "If you want it private with heritage",
+            content: "This version is a private mountain tour including a stop at the Hatta Heritage Village, worth it for travelers who want cultural context alongside the mountain scenery with their own vehicle.",
+            tourCard: { slug: "from-dubai-private-hatta-mountain-tour-w-heritage-", title: "From Dubai: Private Hatta Mountain Tour with Heritage Village", description: "A private Hatta mountain tour from Dubai including the Heritage Village.", price: "From $346", duration: "Flexible", image: "https://images.asiabylocals.com/asiabylocals/tours/from-dubai-private-hatta-mountain-tour-w-heritage-/img0/1600.webp" },
+          },
+          {
+            title: "If you want a desert sunset added",
+            content: "This version pairs the Hatta Mountains with a Bab Al Shams desert sunset, worth it for travelers who want to combine mountain scenery with a classic desert evening in the same trip.",
+            tourCard: { slug: "dubai-private-hatta-mountains-bab-al-shams-sunset", title: "Dubai: Private Hatta Mountains & Bab Al Shams Sunset Tour", description: "A private tour combining the Hatta Mountains with a Bab Al Shams desert sunset.", price: "From $519", duration: "Flexible", image: "https://images.asiabylocals.com/asiabylocals/tours/dubai-private-hatta-mountains-bab-al-shams-sunset/img0/1600.webp" },
+          },
+          { title: "Practical Tips", content: "Hatta is a Dubai exclave surrounded by Oman and other emirates, sitting in the Hajar Mountains, so it's noticeably cooler and greener than the rest of Dubai's desert landscape, a genuine change of scenery for a day trip. The Hatta Dam's turquoise water is a popular kayaking spot, but water levels and access can vary seasonally, so confirm current conditions before booking a kayak-focused tour." },
+        ],
+        faqs: [
+          { q: "What is the best Hatta tour from Dubai?", a: "A desert safari with an optional Hatta extension suits most visitors at the lowest price; add kayaking for the dam lake, or go private with heritage village or sunset stops for more depth." },
+          { q: "What makes Hatta different from the rest of Dubai?", a: "It's a mountainous exclave in the Hajar Mountains, noticeably cooler and greener than Dubai's usual desert landscape." },
+          { q: "Can you kayak at Hatta year-round?", a: "Water levels and access at the Hatta Dam can vary seasonally, so confirm current conditions before booking a kayak-focused tour." },
+        ],
+      };
+
     case "best-yacht-tour-dubai":
       return {
         title: "Which Is the Best Marina Yacht Tour in Dubai?",
