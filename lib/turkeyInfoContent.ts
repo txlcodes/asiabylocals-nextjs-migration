@@ -1379,6 +1379,45 @@ export function getTurkeyInfoContent(slug: string): CityInfoData | null {
         ],
       };
 
+    case "best-galata-tower-tour-istanbul":
+      return {
+        title: "Which Is the Best Galata Tower Tour in Istanbul?",
+        seoTitle: "Best Galata Tower Tour Istanbul 2026",
+        description: "A budget walking tour with Istiklal Street, a city walk adding Karaköy, an audio-guided entry ticket, or a combo with Chora Church and Balat: an honest comparison of Galata Tower tours in Istanbul.",
+        heroImage: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/7069bc7663489550890d101c9e4f33864799fee64cbbb31c5fa4afd3a01d951e.jpg",
+        sections: [
+          {
+            title: "The Short Answer",
+            content: "For most travelers the best Galata Tower experience is a walking tour pairing it with Pera and Istiklal Street, since it covers the medieval tower's views alongside Istanbul's most famous pedestrian avenue at the lowest price among the real options.",
+            tourCard: { slug: "istanbul-galata-tower-pera-istiklal-street", title: "Istanbul: Galata Tower, Pera & İstiklal Street Walking Tour", description: "A walking tour combining Galata Tower, Pera, and Istiklal Street.", price: "From $22", duration: "2.5 hours", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/7069bc7663489550890d101c9e4f33864799fee64cbbb31c5fa4afd3a01d951e.jpg" },
+          },
+          {
+            title: "If you want Karaköy added",
+            content: "This version swaps the exact route to include Karaköy, Istanbul's trendy waterfront district, worth it for travelers who want a different neighborhood mix alongside the tower and Istiklal Street.",
+            tourCard: { slug: "istanbul-city-walk-galata-tower-istiklal-street", title: "Istanbul City Walk: Galata Tower, Istiklal Street & Karaköy", description: "A city walk combining Galata Tower, Istiklal Street, and Karaköy.", price: "From $22", duration: "2 hours", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/7069bc7663489550890d101c9e4f33864799fee64cbbb31c5fa4afd3a01d951e.jpg" },
+          },
+          {
+            title: "If you'd rather explore on your own",
+            content: "This version is just an entry ticket with an audio guide, worth it for travelers who want the tower's panoramic view without a guided walking route attached.",
+            tourCard: { slug: "istanbul-galata-tower-entry-ticket-with-audio", title: "Istanbul: Galata Tower Entry Ticket with Audio Guide", description: "An entry ticket to Galata Tower with an audio guide.", price: "From $52", duration: "2 hours", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/7069bc7663489550890d101c9e4f33864799fee64cbbb31c5fa4afd3a01d951e.jpg" },
+          },
+          {
+            title: "If you want more historic sites",
+            content: "This version pairs Galata Tower with Chora Church and a walk through Balat, worth it for travelers who want a fuller historical day beyond the tower and Istiklal Street alone.",
+            tourCard: { slug: "istanbul-galata-tower-chora-church-and-balat-tour", title: "Istanbul: Galata Tower, Chora Church, and Balat Tour", description: "A tour combining Galata Tower, Chora Church, and the Balat neighborhood.", price: "From $520", duration: "4 hours", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/7069bc7663489550890d101c9e4f33864799fee64cbbb31c5fa4afd3a01d951e.jpg" },
+          },
+          {
+            title: "Practical Tips",
+            content: "Galata Tower dates back to 1348 and was built by the Genoese as part of their fortified colony, so it predates most of Istanbul's other famous landmarks by over a century. Book a timed-entry slot where offered, since the tower's small viewing platform fills up fast and lines can run long without one."
+          }
+        ],
+        faqs: [
+          { q: "What is the best Galata Tower tour in Istanbul?", a: "A walking tour with Pera and Istiklal Street suits most visitors at the lowest price; go standalone entry if you just want the view, or add Chora Church and Balat for a fuller historical day." },
+          { q: "How old is Galata Tower?", a: "It dates back to 1348, built by the Genoese as part of their fortified colony, making it older than most of Istanbul's other famous landmarks." },
+          { q: "Should I book a timed-entry slot for Galata Tower?", a: "Yes, where offered, since the small viewing platform fills up fast and lines can run long without one." },
+        ],
+      };
+
     case "best-food-tour-istanbul":
       return {
         title: "Which Is the Best Food Tour in Istanbul?",
