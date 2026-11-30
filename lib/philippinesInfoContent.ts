@@ -2277,6 +2277,49 @@ export function getPhilippinesInfoContent(slug: string): CityInfoData | null {
         },
       };
 
+    case "best-oslob-whale-shark-tour-cebu":
+      return {
+        title: "Which Is the Best Oslob Whale Shark Tour in Cebu?",
+        seoTitle: "Best Oslob Whale Shark Tour Cebu 2026: 4 Real Options",
+        description: "Budget standalone watching, a priority-line upgrade, a canyoneering combo, or a Sumilon Island day: an honest comparison of Oslob whale shark tours from Cebu.",
+        heroImage: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/2b261bd6a953a7a10df09c7306176b5c5f0ad9226a690b3b1f6bdfbd3927059b.jpg",
+        sections: [
+          {
+            title: "The Short Answer",
+            content: "For most travelers the best Oslob whale shark tour is a standalone watching trip, since the whale shark encounter itself is identical across every operator, booked through the same cooperative that manages the site. With dozens of near-identical combo listings, the real decision is whether you want the encounter alone or paired with another Cebu activity in the same long day.",
+            tourCard: { slug: "cebu-oslob-whale-shark-watching", title: "Cebu Oslob: Whale Shark Watching", description: "A standalone Oslob whale shark watching trip from Cebu.", price: "From $76", duration: "8 hours", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/2b261bd6a953a7a10df09c7306176b5c5f0ad9226a690b3b1f6bdfbd3927059b.jpg" },
+          },
+          {
+            title: "If you want to skip the queue",
+            content: "A priority-line version gets you into the water faster than the standard shared queue, worth it for travelers who've heard about the long waits during peak hours and want to minimize time standing around rather than swimming.",
+            tourCard: { slug: "cebu-oslob-whaleshark-experience-with-priority", title: "Cebu: Oslob Whaleshark Experience with Priority Line", description: "An Oslob whale shark tour with priority queue access.", price: "From $151", duration: "14 hours", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/2f2748fb7b730ff41246d2426a11a6cb9e85d95d491860eb464391cc0a9ae896.png" },
+          },
+          {
+            title: "If you want adventure added",
+            content: "Pairing the whale shark swim with Kawasan Falls canyoneering turns a wildlife morning into a full day of water-based adventure, worth it for travelers who want both the calm swim and the adrenaline of cliff jumps and rock slides in one booking.",
+            tourCard: { slug: "cebu-oslob-whale-shark-experience-kawasan", title: "Cebu: Oslob Whale Shark Experience & Kawasan Canyoneering", description: "A combo day pairing the Oslob whale shark swim with Kawasan Falls canyoneering.", price: "From $160", duration: "10 hours", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/1483b6fef4dceaedd286369126d81240915db36947de51759aeddbc86427c4c0.jpeg" },
+          },
+          {
+            title: "If you want an island beach day added",
+            content: "This version follows the whale shark swim with a day on Sumilon Island, a sandbar beach a short boat ride from Oslob, worth it for travelers who want to end the morning's wildlife encounter with a relaxed beach afternoon rather than heading straight back.",
+            tourCard: { slug: "cebu-oslob-whale-shark-swim-and-sumilon-island", title: "Cebu: Oslob Whale Shark Swim and Sumilon Island Day Tour", description: "A day combining the Oslob whale shark swim with Sumilon Island.", price: "From $113", duration: "11 hours", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/6146154a3827e033.jpeg" },
+          },
+          {
+            title: "Practical Tips",
+            content: "The feeding practice that makes whale shark sightings near-guaranteed at Oslob is genuinely debated among marine biologists and travelers; research your specific operator's approach beforehand if animal welfare is a priority for you. Arrive as early as possible regardless of which tour you book, since the water gets genuinely crowded with swimmers and boats by mid-morning."
+          }
+        ],
+        faqs: [
+          { q: "What is the best Oslob whale shark tour in Cebu?", a: "A standalone watching trip suits most visitors, since the encounter itself is identical across operators; add canyoneering or an island day if you want more activity in the same trip." },
+          { q: "Is whale shark feeding at Oslob ethical?", a: "It's genuinely debated. The feeding practice is what makes sightings near-guaranteed, but some travelers and marine biologists raise welfare concerns, so it's worth researching your operator's specific approach." },
+          { q: "What time should I book an Oslob whale shark tour?", a: "As early as possible. The site gets genuinely crowded with swimmers and boats by mid-morning, and an early slot gives calmer water and a less rushed encounter." }
+        ],
+        jsonLd: { "@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
+          { "@type": "Question", "name": "What is the best Oslob whale shark tour in Cebu?", "acceptedAnswer": { "@type": "Answer", "text": "A standalone watching trip suits most visitors, since the encounter itself is identical across operators." } },
+          { "@type": "Question", "name": "Is whale shark feeding at Oslob ethical?", "acceptedAnswer": { "@type": "Answer", "text": "It's genuinely debated; research your operator's specific approach if animal welfare matters to you." } }
+        ] },
+      };
+
     case "best-tours-in-cebu":
       return {
         title: "Best Tours in Cebu — 2026, Honestly Compared",
