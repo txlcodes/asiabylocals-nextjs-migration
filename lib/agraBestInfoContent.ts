@@ -13143,6 +13143,48 @@ const PAGES: Record<string, CityInfoData> = {
     "faqs": [
       { "q": "Is the Bangalore to Taj Mahal day trip with 5-star hotel stay worth it?", "a": "Yes, for travelers wanting a genuinely comfortable visit rather than the exhaustion of a single-day round trip." }
     ]
+  },
+  "best-mehtab-bagh-sunset-tour-agra": {
+    "title": "Which Is the Best Mehtab Bagh Sunset Tour in Agra?",
+    "seoTitle": "Best Mehtab Bagh Sunset Tour Agra 2026: 4 Real Options",
+    "description": "A budget private tour, a Baby Taj combo, a Delhi same-day pairing, or the Friday Taj-closed alternative: an honest comparison of Mehtab Bagh sunset tours in Agra.",
+    "heroImage": "https://images.asiabylocals.com/asiabylocals/tours/agra-baby-taj-and-mehtab-bagh-sunset-viewpoint-gui/img0/1600.webp",
+    "sections": [
+      {
+        "title": "The Short Answer",
+        "icon": "sparkles",
+        "content": "For most travelers the best Mehtab Bagh sunset tour is a Baby Taj and Mehtab Bagh sunset viewpoint combo, since the gardens across the river from the Taj Mahal are at their best in the evening light and pairing the trip with Itmad-ud-Daulah's tomb (the \"Baby Taj\") rounds out the afternoon before sunset.",
+        "tourCard": { "slug": "agra-baby-taj-and-mehtab-bagh-sunset-viewpoint-gui", "title": "Agra: Baby Taj and Mehtab Bagh Sunset Viewpoint Guided Tour", "description": "A guided tour pairing the Baby Taj with the Mehtab Bagh sunset viewpoint.", "price": "From $25", "duration": "5 hours", "image": "https://images.asiabylocals.com/asiabylocals/tours/agra-baby-taj-and-mehtab-bagh-sunset-viewpoint-gui/img0/1600.webp" }
+      },
+      {
+        "title": "Cheapest: Private Guided Tour with Pickup",
+        "icon": "car",
+        "content": "At a lower price, this still covers the Baby Taj and Mehtab Bagh with hotel pickup included, a straightforward budget option without the sunset-specific framing.",
+        "tourCard": { "slug": "agra-baby-taj-and-mehtab-bagh-private-guided-tour", "title": "Agra: Baby Taj and Mehtab Bagh Private Guided Tour w/ Pickup", "description": "A budget private guided tour of the Baby Taj and Mehtab Bagh with pickup.", "price": "From $18", "duration": "4 hours", "image": "https://images.asiabylocals.com/asiabylocals/tours/agra-baby-taj-and-mehtab-bagh-private-guided-tour/img0/1600.webp" }
+      },
+      {
+        "title": "If you're coming from Delhi",
+        "icon": "map",
+        "content": "This version builds the Mehtab Bagh sunset viewpoint into a same-day round trip from Delhi alongside the Taj Mahal and Agra Fort, worth it for travelers not staying overnight in Agra who still want the sunset view across the river.",
+        "tourCard": { "slug": "from-delhi-taj-mahal-agra-fort-mehtab-bagh-day", "title": "From Delhi: Taj Mahal, Agra Fort & Mehtab Bagh Day Tour", "description": "A same-day trip from Delhi covering the Taj Mahal, Agra Fort, and Mehtab Bagh sunset.", "price": "From $55", "duration": "Flexible", "image": "https://images.asiabylocals.com/asiabylocals/tours/from-delhi-taj-mahal-agra-fort-mehtab-bagh-day/img0/1600.webp" }
+      },
+      {
+        "title": "If you're visiting on a Friday",
+        "icon": "calendar",
+        "content": "The Taj Mahal is closed to visitors every Friday, so this version is built specifically as a Friday alternative, covering Agra Fort, the Baby Taj, and the Mehtab Bagh sunset instead.",
+        "tourCard": { "slug": "agra-friday-tour-taj-closed-alternative", "title": "Agra Friday Special Tour – Fort, Baby Taj & Mehtab Bagh Sunset", "description": "A Friday-specific Agra tour covering the Fort, Baby Taj, and Mehtab Bagh sunset while the Taj Mahal is closed.", "price": "From $60", "duration": "6 hours", "image": "https://res.cloudinary.com/dx2fxyaft/image/upload/v1771968962/tours/agra/tours/agra_1771968961387_0.jpg" }
+      },
+      {
+        "title": "Practical Tips",
+        "icon": "sun",
+        "content": "Mehtab Bagh is on the opposite riverbank from the Taj Mahal, so it's the classic spot for photographing the monument's marble catching the sunset light rather than viewing it up close. Arrive at least 30 to 45 minutes before actual sunset, since the garden fills up with other photographers as the light gets good, and the best color often comes in the last 10 minutes before the sun actually sets."
+      }
+    ],
+    "faqs": [
+      { "q": "What is the best Mehtab Bagh sunset tour in Agra?", "a": "A Baby Taj and Mehtab Bagh sunset combo suits most visitors, since the gardens are at their best in evening light and pairing it with the Baby Taj rounds out the afternoon." },
+      { "q": "Why visit Mehtab Bagh instead of just the Taj Mahal grounds?", "a": "Mehtab Bagh sits on the opposite riverbank, giving a classic photo angle of the Taj catching the sunset light that you can't get from inside the monument's own grounds." },
+      { "q": "Can Mehtab Bagh be visited when the Taj Mahal is closed on Fridays?", "a": "Yes, several tours are built specifically as Friday alternatives, pairing Mehtab Bagh with Agra Fort and the Baby Taj while the Taj Mahal itself is closed." }
+    ]
   }
 };
 export const AGRA_BEST_SLUGS = Object.keys(PAGES);
