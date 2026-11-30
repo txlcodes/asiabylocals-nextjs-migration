@@ -2052,6 +2052,42 @@ export function getUbudInfoContent(slug: string): CityInfoData | null {
         },
       };
 
+    case "best-lempuyang-temple-tour-ubud":
+      return {
+        title: "Which Is the Best Lempuyang Temple (Gate of Heaven) Tour from Ubud?",
+        seoTitle: "Best Lempuyang Temple Tour Ubud 2026",
+        description: "A budget 2-day combo with Mount Batur sunrise, a private East Bali day tour, a focused Gate of Heaven visit, or a version with a professional photographer: an honest comparison of Lempuyang Temple tours from Ubud.",
+        heroImage: "https://images.asiabylocals.com/asiabylocals/tours/lempuyang-temple-gate-of-heaven-ubud/img0/1600.webp",
+        sections: [
+          {
+            title: "The Short Answer",
+            content: "For most travelers the best way to see Lempuyang Temple is a private East Bali day tour, since it covers the famous Gate of Heaven photo spot alongside other East Bali highlights at an affordable price in a single day.",
+            tourCard: { slug: "east-bali-private-tour-with-lempuyang-temple-2", title: "East Bali Private Tour with Lempuyang Temple", description: "A private East Bali day tour including Lempuyang Temple.", price: "From $68", duration: "10 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/east-bali-private-tour-with-lempuyang-temple-2/img0/1600.webp" },
+          },
+          {
+            title: "If you want it combined with Mount Batur",
+            content: "This version pairs a Mount Batur sunrise hike with Lempuyang Temple over 2 days, worth it for travelers who want both of East Bali's iconic sunrise and photo experiences in one trip.",
+            tourCard: { slug: "2-day-tour-with-mount-batur-sunrise-and-lempuyang-temple", title: "2-Day Tour with Mount Batur Sunrise and Lempuyang Temple", description: "A 2-day tour combining a Mount Batur sunrise hike and Lempuyang Temple.", price: "From $61", duration: "2 days", image: "https://images.asiabylocals.com/asiabylocals/tours/2-day-tour-with-mount-batur-sunrise-and-lempuyang-temple/img0/1600.webp" },
+          },
+          {
+            title: "If you want it focused purely on the gate",
+            content: "This version is a dedicated visit to Lempuyang's Gate of Heaven without extra East Bali stops, worth it for travelers who specifically want the famous mirrored photo and nothing else bundled in.",
+            tourCard: { slug: "lempuyang-temple-gate-of-heaven-ubud", title: "Lempuyang Temple: Gate of Heaven", description: "A dedicated tour to Lempuyang Temple's famous Gate of Heaven.", price: "From $103", duration: "9 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/lempuyang-temple-gate-of-heaven-ubud/img0/1600.webp" },
+          },
+          {
+            title: "If you want professional photos",
+            content: "This version includes a professional photographer at the Gate of Heaven, worth it for travelers who want polished, well-composed shots rather than relying on a phone or a stranger's help at the mirror photo spot.",
+            tourCard: { slug: "discover-lempuyang-gate-of-heaven-professional-photographer-ubud", title: "Discover: Lempuyang Gate of Heaven Professional Photographer", description: "A Lempuyang Temple tour including a professional photographer at the Gate of Heaven.", price: "From $271", duration: "9 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/discover-lempuyang-gate-of-heaven-professional-photographer-ubud/img0/1600.webp" },
+          },
+          { title: "Practical Tips", content: "The famous \"Gate of Heaven\" photo, which appears to show the temple gate perfectly mirrored above a lake, is actually created with a mirror or phone held beneath the camera lens, since there's no real lake there; your guide or the on-site photo staff will know the trick. Expect a queue at peak times for the photo spot, since it's one of Bali's most Instagrammed locations, and the real temple sits a genuine uphill walk beyond the gate itself." },
+        ],
+        faqs: [
+          { q: "What is the best Lempuyang Temple tour from Ubud?", a: "A private East Bali day tour suits most visitors at an affordable price; combine it with Mount Batur sunrise for a 2-day trip, or add a professional photographer for better photos." },
+          { q: "Is the Lempuyang 'lake reflection' photo real?", a: "No, there's no lake there; the mirrored effect is created with a mirror or phone held beneath the camera lens, a trick your guide or on-site staff will know." },
+          { q: "Is there a queue for the Gate of Heaven photo?", a: "Yes, often, since it's one of Bali's most photographed spots; arriving early in the day tends to mean a shorter wait." },
+        ],
+      };
+
     case "best-mount-batur-sunrise-tour":
       return {
         title: "Which Is the Best Mount Batur Sunrise Tour?",
