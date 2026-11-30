@@ -361,6 +361,42 @@ export function getAbuDhabiInfoContent(slug: string): CityInfoData | null {
         ],
       };
 
+    case "best-yas-island-tour-abu-dhabi":
+      return {
+        title: "Which Is the Best Yas Island Tour in Abu Dhabi?",
+        seoTitle: "Best Yas Island Tour Abu Dhabi 2026: Honest Comparison",
+        description: "A Ferrari World entry ticket, a Warner Bros World ticket, a multi-park pass covering two to four parks, or a speedboat sightseeing tour: an honest comparison of Yas Island options in Abu Dhabi.",
+        heroImage: "https://images.asiabylocals.com/asiabylocals/tours/ferrari-world-abu-dhabi-entry-ticket/img0/1600.webp",
+        sections: [
+          {
+            title: "The Short Answer",
+            content: "For most visitors the best Yas Island choice is a Ferrari World entry ticket, since it's the island's signature attraction with the world's fastest roller coaster, and a standalone ticket keeps the day flexible rather than locking you into a bundled tour.",
+            tourCard: { slug: "ferrari-world-abu-dhabi-entry-ticket", title: "Ferrari World Abu Dhabi Entry Ticket", description: "An entry ticket to Ferrari World Abu Dhabi.", price: "From $122", duration: "Flexible", image: "https://images.asiabylocals.com/asiabylocals/tours/ferrari-world-abu-dhabi-entry-ticket/img0/1600.webp" },
+          },
+          {
+            title: "If you want the movie-themed park instead",
+            content: "This version is an entry ticket to Warner Bros World, worth it for travelers who want a park built around DC and Looney Tunes characters rather than motorsport.",
+            tourCard: { slug: "warner-bros-world-abu-dhabi-entry-ticket", title: "Warner Bros. World Abu Dhabi Entry Ticket", description: "An entry ticket to Warner Bros World Abu Dhabi.", price: "From $122", duration: "Flexible", image: "https://images.asiabylocals.com/asiabylocals/tours/warner-bros-world-abu-dhabi-entry-ticket/img0/1600.webp" },
+          },
+          {
+            title: "If you want to cover multiple parks",
+            content: "This multi-park pass covers two, three, or four of Yas Island's parks in one ticket, worth it for travelers staying multiple days who want to see Ferrari World, Warner Bros World, Yas Waterworld, and SeaWorld without buying separate tickets.",
+            tourCard: { slug: "yas-island-multi-park-pass-abu-dhabi-two-three-or-four-parks", title: "Yas Island Multi-Park Pass: Two, Three or Four Parks in Abu Dhabi", description: "A multi-park pass covering two to four of Yas Island's theme parks.", price: "From $137", duration: "Flexible", image: "https://images.asiabylocals.com/asiabylocals/tours/yas-island-multi-park-pass-abu-dhabi-two-three-or-four-parks/img0/1600.webp" },
+          },
+          {
+            title: "If you'd rather be on the water",
+            content: "This version is a guided speedboat sightseeing tour around Yas Island's waterways, worth it for travelers who want an active, outdoor alternative to the theme parks.",
+            tourCard: { slug: "abu-dhabi-75-minute-yas-island-sightseeing-speedbo", title: "Abu Dhabi: 75-Minute Yas Island Sightseeing Speedboat Tour", description: "A 75-minute guided speedboat sightseeing tour around Yas Island.", price: "From $93", duration: "1.25 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/abu-dhabi-75-minute-yas-island-sightseeing-speedbo/img0/1600.webp" },
+          },
+          { title: "Practical Tips", content: "Ferrari World's Formula Rossa is the world's fastest roller coaster, reaching speeds that require protective eyewear provided at the ride, so leave contact lenses or glasses secure before boarding. If you're combining multiple parks, a multi-park pass works out cheaper than buying tickets separately once you're visiting three or more." },
+        ],
+        faqs: [
+          { q: "What is the best Yas Island tour in Abu Dhabi?", a: "A Ferrari World entry ticket suits most first-time visitors; a multi-park pass is better value for travelers covering several parks, and a speedboat tour suits those wanting a water-based alternative." },
+          { q: "Which is faster, Formula Rossa at Ferrari World?", a: "Yes, it's recognized as the world's fastest roller coaster, and protective eyewear is provided for the ride." },
+          { q: "Is a multi-park pass worth it on Yas Island?", a: "Yes, once you're visiting three or more parks like Ferrari World, Warner Bros World, Yas Waterworld, and SeaWorld, a multi-park pass works out cheaper than separate tickets." },
+        ],
+      };
+
     case "abu-dhabi-desert-safari-guide":
       return {
         title: "Abu Dhabi Desert Safari: Emptier Dunes, and How It Differs from Dubai's",
