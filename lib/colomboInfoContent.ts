@@ -1085,6 +1085,54 @@ export function getColomboInfoContent(slug: string): CityInfoData | null {
         },
       };
 
+    case "best-galle-day-trip-tour-colombo":
+      return {
+        title: "Which Is the Best Galle Day Trip from Colombo?",
+        seoTitle: "Best Galle Day Trip Colombo 2026: Real Options",
+        description: "Galle Fort with jungle beach and shopping, a Madu River and turtle hatchery combo, or a food tour — which Galle day trip from Colombo to pick, with real prices.",
+        heroImage: "https://images.asiabylocals.com/asiabylocals/tours/from-colombo-galle-fort-jungle-beach-tour-with/img0/1600.webp",
+        sections: [
+          {
+            title: "The Short Answer",
+            content: "For most visitors the best pick is the **Galle Fort and Jungle Beach tour with shopping** — it's an efficient, lower-cost way to see the colonial-era fort plus a relaxed beach stop without committing a full day.",
+            tourCard: { slug: "from-colombo-galle-fort-jungle-beach-tour-with", title: "From Colombo: Galle Fort & Jungle Beach Tour with Shopping", description: "A Galle Fort and Jungle Beach tour from Colombo with shopping.", price: "From $51", duration: "3 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/from-colombo-galle-fort-jungle-beach-tour-with/img0/1600.webp" },
+          },
+          {
+            title: "If you want the Madu River and turtle hatchery added",
+            content: "This version adds a Madu River boat ride and a turtle hatchery visit alongside Galle, worth it for travelers who want nature and wildlife stops alongside the historic fort.",
+            tourCard: { slug: "galle-face-green-hatchery-boat-tour", title: "From Colombo/Negombo: Galle, Madu River, and Turtle Hatchery", description: "A tour combining Galle Fort with a Madu River boat ride and turtle hatchery.", price: "From $80", duration: "10 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/galle-face-green-hatchery-boat-tour/img0/1600.webp" },
+          },
+          {
+            title: "If food is the real draw",
+            content: "A dedicated food tour pairs Galle sightseeing with a local breakfast experience, worth it for travelers who want Sri Lankan cuisine to be the centerpiece of the day rather than just a stop along the way.",
+            tourCard: { slug: "colombo-galle-food-tour-with-local-breakfast", title: "Colombo: Galle Food Tour With Local Breakfast Experience", description: "A Galle food tour from Colombo with a local breakfast experience.", price: "From $102", duration: "10 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/colombo-galle-food-tour-with-local-breakfast/img0/1600.webp" },
+          },
+          {
+            title: "If you want it combined with go-karting",
+            content: "This version pairs Galle Fort with go-karting and water sports, worth it for travelers who want an active, less traditional day alongside the heritage sightseeing.",
+            tourCard: { slug: "from-colombo-go-karting-galle-fort-and-water", title: "From Colombo: Go-Karting, Galle Fort and Water Sports Tour", description: "A tour combining go-karting and water sports with Galle Fort from Colombo.", price: "From $110", duration: "8 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/from-colombo-go-karting-galle-fort-and-water/img0/1600.webp" },
+          },
+          {
+            title: "Practical Tips",
+            content: "Galle is roughly 2 to 2.5 hours from Colombo by road, so most day trips run 8 to 12 hours depending on added stops. The fort's ramparts are especially atmospheric at sunset, so a late-afternoon arrival timed toward dusk gives the best light for photos.",
+          },
+        ],
+        faqs: [
+          { q: "What is the best Galle day trip from Colombo?", a: "The Galle Fort and Jungle Beach tour with shopping suits most visitors wanting an efficient, lower-cost trip." },
+          { q: "How far is Galle from Colombo?", a: "Roughly 2 to 2.5 hours by road, making it a comfortable day trip." },
+          { q: "Can I combine Galle with the Madu River and turtle hatchery?", a: "Yes, several tours bundle Galle Fort with a Madu River boat ride and turtle conservation stop." },
+        ],
+        jsonLd: {
+          "@context": "https://schema.org",
+          "@type": "FAQPage",
+          "mainEntity": [
+            { "@type": "Question", "name": "What is the best Galle day trip from Colombo?", "acceptedAnswer": { "@type": "Answer", "text": "The Galle Fort and Jungle Beach tour with shopping suits most visitors." } },
+            { "@type": "Question", "name": "How far is Galle from Colombo?", "acceptedAnswer": { "@type": "Answer", "text": "Roughly 2 to 2.5 hours by road." } },
+            { "@type": "Question", "name": "Can I combine Galle with the Madu River and turtle hatchery?", "acceptedAnswer": { "@type": "Answer", "text": "Yes, several tours bundle this combination." } },
+          ],
+        },
+      };
+
     case "best-tuk-tuk-city-tour-colombo":
       return {
         title: "Which Is the Best Tuk-Tuk City Tour in Colombo?",

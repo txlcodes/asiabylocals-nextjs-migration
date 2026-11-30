@@ -2707,7 +2707,7 @@ async function buildAllEntries(): Promise<MetadataRoute.Sitemap> {
     'colombo-food-guide', 'day-trips-from-colombo', 'colombo-2-day-itinerary',
     'pettah-market-guide', 'galle-face-green-guide', 'best-tours-in-colombo', 'should-i-book-colombo-tour-direct-or-through-app',
     'how-much-should-a-private-tour-guide-cost-in-colombo',
-    'best-tuk-tuk-city-tour-colombo', 'best-food-tour-colombo', 'best-trincomalee-beach-whale-watching-tour-colombo', 'best-wilpattu-safari-tour-colombo', 'is-gangaramaya-temple-tour-worth-it-colombo',
+    'best-tuk-tuk-city-tour-colombo', 'best-galle-day-trip-tour-colombo', 'best-food-tour-colombo', 'best-trincomalee-beach-whale-watching-tour-colombo', 'best-wilpattu-safari-tour-colombo', 'is-gangaramaya-temple-tour-worth-it-colombo',
     'is-yala-safari-worth-it-colombo', 'is-pinnawala-kandy-tour-worth-it-colombo',
     'is-adams-peak-hike-worth-it-colombo', 'is-jaffna-tour-worth-it-colombo',
     'is-anuradhapura-day-trip-worth-it-colombo',
