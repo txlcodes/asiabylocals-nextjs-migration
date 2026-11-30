@@ -1981,7 +1981,7 @@ export const PHNOM_PENH_INFO_SLUGS = [
     'phnom-penh-with-kids',
     'phnom-penh-to-sihanoukville-and-the-islands',
     'phnom-penh-airport-guide',
-    'best-tours-in-phnom-penh', 'best-royal-palace-tour-phnom-penh', 'best-mekong-sunset-cruise-phnom-penh', 'best-cooking-class-phnom-penh', 'best-silk-island-tour-phnom-penh', 'best-kampot-kep-tour-phnom-penh', 'best-food-tour-phnom-penh', 'best-bamboo-train-tour-battambang',
+    'best-tours-in-phnom-penh', 'best-royal-palace-tour-phnom-penh', 'best-mekong-sunset-cruise-phnom-penh', 'best-cooking-class-phnom-penh', 'best-silk-island-tour-phnom-penh', 'best-kampot-kep-tour-phnom-penh', 'best-food-tour-phnom-penh', 'best-tuk-tuk-city-tour-phnom-penh', 'best-bamboo-train-tour-battambang',
     'should-i-book-phnom-penh-tour-direct-or-through-app',
     'how-much-should-a-private-tour-guide-cost-in-phnom-penh',
     'is-mekong-sunset-cruise-worth-it-phnom-penh', 'is-khmer-cooking-class-worth-it-phnom-penh',

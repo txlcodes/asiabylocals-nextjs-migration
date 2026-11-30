@@ -1320,6 +1320,45 @@ export function getPhnomPenhInfoContent(slug: string): CityInfoData | null {
                 ],
             };
 
+        case "best-tuk-tuk-city-tour-phnom-penh":
+            return {
+                title: "Which Is the Best Tuk-Tuk City Tour in Phnom Penh?",
+                seoTitle: "Best Tuk-Tuk City Tour Phnom Penh 2026",
+                description: "A budget evening or half-day tour, a standard city tour, a historical sites version, or an evening tour with dinner included: an honest comparison of Phnom Penh tuk-tuk city tours.",
+                heroImage: "https://images.asiabylocals.com/asiabylocals/tours/city-sights-evening-or-half-day-tour-by-tuk/img0/1600.webp",
+                sections: [
+                    {
+                        title: "The Short Answer",
+                        content: "For most travelers the best tuk-tuk city tour is a flexible evening-or-half-day sightseeing tour, since it covers the city's main sights at the lowest price while letting you pick the time slot that suits your schedule.",
+                        tourCard: { slug: "city-sights-evening-or-half-day-tour-by-tuk", title: "City Sights Evening or Half-Day Tour by Tuk Tuk", description: "A flexible evening or half-day city sights tour by tuk-tuk.", price: "From $21", duration: "Flexible", image: "https://images.asiabylocals.com/asiabylocals/tours/city-sights-evening-or-half-day-tour-by-tuk/img0/1600.webp" },
+                    },
+                    {
+                        title: "If you want a standard fixed itinerary",
+                        content: "This version is a standard city tour with a set 3-hour route, worth it for travelers who want a predictable schedule rather than open-ended flexibility.",
+                        tourCard: { slug: "phnom-penh-city-tour-by-tuk-tuk", title: "Phnom Penh City Tour by Tuk Tuk", description: "A standard 3-hour city tour of Phnom Penh by tuk-tuk.", price: "From $24", duration: "3 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/phnom-penh-city-tour-by-tuk-tuk/img0/1600.webp" },
+                    },
+                    {
+                        title: "If history is the focus",
+                        content: "This version is framed specifically around Phnom Penh's historical sites, worth it for travelers who want more context on the city's past rather than a general sightseeing loop.",
+                        tourCard: { slug: "phnom-penh-historical-sites-tour-by-tuk-tuk", title: "Phnom Penh Historical Sites Tour by Tuk Tuk", description: "A tuk-tuk tour focused on Phnom Penh's historical sites.", price: "From $39", duration: "Flexible", image: "https://images.asiabylocals.com/asiabylocals/tours/phnom-penh-historical-sites-tour-by-tuk-tuk/img0/1600.webp" },
+                    },
+                    {
+                        title: "If you want dinner included",
+                        content: "This version runs in the evening and includes a dinner stop, worth it for travelers who want sightseeing and a meal handled together rather than booking dinner separately afterward.",
+                        tourCard: { slug: "evening-city-tour-by-tuk-tuk-with-1-dinner", title: "Evening City Tour by Tuk Tuk with 1 Dinner", description: "An evening city tour by tuk-tuk including one dinner.", price: "From $51", duration: "5 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/evening-city-tour-by-tuk-tuk-with-1-dinner/img0/1600.webp" },
+                    },
+                    {
+                        title: "Practical Tips",
+                        content: "Tuk-tuks are an open-air ride, so bring sun protection for daytime tours and a light layer for evening ones once the breeze picks up. Confirm whether your driver speaks enough English to answer questions, or book a version that specifically includes an English-speaking guide if that matters to you."
+                    }
+                ],
+                faqs: [
+                    { q: "What is the best tuk-tuk city tour in Phnom Penh?", a: "A flexible evening-or-half-day tour suits most visitors at the lowest price; go historical-focused for more context, or add dinner for a fuller evening." },
+                    { q: "Do tuk-tuk drivers speak English in Phnom Penh?", a: "It varies, so confirm with the operator or book a version that specifically includes an English-speaking guide if that matters to you." },
+                    { q: "Is a tuk-tuk tour comfortable in the daytime heat?", a: "It's an open-air ride, so bring sun protection and water, especially for a daytime tour." },
+                ],
+            };
+
         case "best-bamboo-train-tour-battambang":
             return {
                 title: "Which Is the Best Bamboo Train Tour in Battambang?",
