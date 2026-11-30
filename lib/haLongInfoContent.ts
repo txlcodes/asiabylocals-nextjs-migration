@@ -224,6 +224,42 @@ export function getHaLongInfoContent(slug: string): CityInfoData | null {
         ],
       };
 
+    case "best-overnight-cruise-ha-long-bay":
+      return {
+        title: "Which Is the Best Overnight Cruise in Ha Long Bay?",
+        seoTitle: "Best Overnight Cruise Ha Long Bay 2026: Honest Comparison",
+        description: "A budget 1-or-2-day 5-star cruise, a 6-star yacht luxury escape, a 2-day kayak-caves-sunset cruise, or a Cat Ba Island and Lan Ha Bay combo: an honest comparison of overnight cruises in Ha Long Bay.",
+        heroImage: "https://images.asiabylocals.com/asiabylocals/tours/ha-long-bay-1-or-2-day-5-star-cruise/img0/1600.webp",
+        sections: [
+          {
+            title: "The Short Answer",
+            content: "For most travelers the best overnight cruise is a flexible 1-or-2-day 5-star option, since it lets you decide the length after booking and avoids the long same-day round trip from Hanoi that a day cruise requires, sleeping on board instead.",
+            tourCard: { slug: "ha-long-bay-1-or-2-day-5-star-cruise", title: "Ha Long Bay 1 or 2-Day 5-Star Cruise", description: "A flexible 1-or-2-day 5-star overnight cruise in Ha Long Bay.", price: "From $70", duration: "1 day", image: "https://images.asiabylocals.com/asiabylocals/tours/ha-long-bay-1-or-2-day-5-star-cruise/img0/1600.webp" },
+          },
+          {
+            title: "If you want it luxury",
+            content: "This version runs on a 6-star yacht with a choice of 2-day-1-night or 3-day-2-night itineraries, worth it for travelers who want a genuinely premium onboard experience rather than a standard cabin cruise.",
+            tourCard: { slug: "halong-bay-luxury-escape-2-day-1-night-or-3-day-2-night-on-a-6-star-yacht", title: "Halong Bay Luxury Escape: 2-Day 1-Night or 3-Day 2-Night on a 6-Star Yacht", description: "A luxury overnight cruise on a 6-star yacht with flexible itinerary length.", price: "From $103", duration: "2 days", image: "https://images.asiabylocals.com/asiabylocals/tours/halong-bay-luxury-escape-2-day-1-night-or-3-day-2-night-on-a-6-star-yacht/img0/1600.webp" },
+          },
+          {
+            title: "If kayaking and sunset matter most",
+            content: "This version builds the 2-day-1-night itinerary specifically around kayaking, cave visits, and a sunset, worth it for travelers who want those three experiences guaranteed rather than left to chance.",
+            tourCard: { slug: "ha-long-bay-2-day-1-night-cruise-kayak-caves-and-sunset", title: "Ha Long Bay 2-Day 1-Night Cruise – Kayak, Caves and Sunset", description: "A 2-day-1-night cruise centered on kayaking, caves, and sunset.", price: "From $130", duration: "2 days", image: "https://images.asiabylocals.com/asiabylocals/tours/ha-long-bay-2-day-1-night-cruise-kayak-caves-and-sunset/img0/1600.webp" },
+          },
+          {
+            title: "If you want Cat Ba Island included",
+            content: "This version adds a Cat Ba Island adventure to the Lan Ha Bay cruise, worth it for travelers who want time on land exploring the island alongside the boat portion of the trip.",
+            tourCard: { slug: "2-day-cat-ba-island-adventure-and-lan-ha-bay-cruise", title: "2-Day Cat Ba Island Adventure and Lan Ha Bay Cruise", description: "A 2-day trip combining a Cat Ba Island adventure with a Lan Ha Bay cruise.", price: "From $156", duration: "2 days", image: "https://images.asiabylocals.com/asiabylocals/tours/2-day-cat-ba-island-adventure-and-lan-ha-bay-cruise/img0/1600.webp" },
+          },
+          { title: "Practical Tips", content: "An overnight cruise avoids the 10-12 hour door-to-door day a same-day round trip from Hanoi requires, since you sleep on board instead of driving back the same night. Book a cabin with a window or balcony if seeing the karst scenery from your room matters to you, since not all cabins on a given boat have one." },
+        ],
+        faqs: [
+          { q: "What is the best overnight cruise in Ha Long Bay?", a: "A flexible 1-or-2-day 5-star cruise suits most visitors; go 6-star for luxury, or add Cat Ba Island if you want time on land too." },
+          { q: "Is an overnight cruise better than a day cruise in Ha Long Bay?", a: "It avoids the long same-day round trip from Hanoi and lets you see the bay at sunset and sunrise, though it costs more and takes longer overall." },
+          { q: "Do all cabins have a window or balcony?", a: "Not always; book specifically for one if seeing the karst scenery from your room matters to you." },
+        ],
+      };
+
     case "lan-ha-bay-and-cat-ba-guide":
       return {
         title: "Lan Ha Bay and Cat Ba: The Quieter Ha Long, the Cruises That Go There, Kayaking, and How to Reach the Island",

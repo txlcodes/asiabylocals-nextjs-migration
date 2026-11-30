@@ -2880,7 +2880,7 @@ async function buildAllEntries(): Promise<MetadataRoute.Sitemap> {
     'ha-long-bay-day-trip-or-overnight-cruise',
     'choosing-a-ha-long-bay-cruise',
     'getting-to-ha-long-bay-from-hanoi',
-    'best-time-to-visit-ha-long-bay', 'best-ha-long-bay-day-cruise',
+    'best-time-to-visit-ha-long-bay', 'best-ha-long-bay-day-cruise', 'best-overnight-cruise-ha-long-bay',
     'lan-ha-bay-and-cat-ba-guide',
     'ha-long-bay-caves-and-islands-guide',
     'ha-long-bay-with-kids',
