@@ -203,6 +203,42 @@ export function getBentotaInfoContent(slug: string): CityInfoData | null {
         },
       };
 
+    case "best-udawalawe-safari-tour-bentota":
+      return {
+        title: "Which Is the Best Udawalawe Safari Tour from Bentota?",
+        seoTitle: "Best Udawalawe Safari Tour Bentota 2026: Real Options",
+        description: "A private jeep safari, an all-inclusive version, or a wildlife-focused day tour — which Udawalawe safari tour from Bentota to pick, with real prices.",
+        heroImage: "https://images.asiabylocals.com/asiabylocals/tours/sl-1254100/img0/1600.webp",
+        sections: [
+          {
+            title: "The Short Answer",
+            content: "For most travelers the best pick is the **private Udawalawe National Park safari** — it's the most affordable way to see Sri Lanka's most reliable elephant park with your own jeep and pace.",
+            tourCard: { slug: "from-bentota-private-udawalawe-national-park", title: "From Bentota: Private Udawalawe National Park Safari", description: "A private Udawalawe National Park safari from Bentota.", price: "From $212", duration: "10 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/sl-1254100/img0/1600.webp" },
+          },
+          {
+            title: "If you want it all-inclusive",
+            content: "An all-inclusive private jeep safari bundles in everything from pickup to park fees, worth it for travelers who'd rather not handle separate charges along the way.",
+            tourCard: { slug: "all-inclusive-udawalawe-national-park-private", title: "All inclusive Udawalawe National Park Private Jeep Safari", description: "An all-inclusive private jeep safari to Udawalawe National Park.", price: "From $423", duration: "10 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/sl-1254100/img0/1600.webp" },
+          },
+          {
+            title: "If you want more pickup towns to choose from",
+            content: "This version offers pickup across Bentota, Aluthgama, and Ahungalla, worth it for travelers staying anywhere along that stretch of coast rather than in Bentota specifically.",
+            tourCard: { slug: "udawalawe-safari-day-tour-from", title: "Udawalawe Safari Day Tour From Bentota/Aluthgama/Ahungalla", description: "A Udawalawe safari day tour with pickup across Bentota, Aluthgama, and Ahungalla.", price: "From $660", duration: "10 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/sl-1254100/img0/1600.webp" },
+          },
+          {
+            title: "If a dedicated wildlife safari is the priority",
+            content: "This version is marketed specifically as a wildlife safari rather than a general sightseeing day, worth it for travelers who want the guide's focus purely on tracking and spotting animals.",
+            tourCard: { slug: "udawalawe-national-park-wildlife-safari-from", title: "Udawalawe National Park Wildlife Safari from Bentota", description: "A wildlife-focused safari tour to Udawalawe National Park from Bentota.", price: "From $406", duration: "10 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/sl-1254100/img0/1600.webp" },
+          },
+          { title: "Practical Tips", content: "Udawalawe is widely considered Sri Lanka's most reliable park for elephant sightings, with large, visible herds year-round, unlike Yala's more variable leopard sightings. The park stays open year-round with no seasonal closure like Yala's Block 1, so it's a safer bet if your travel dates fall in September or October." },
+        ],
+        faqs: [
+          { q: "What is the best Udawalawe safari tour from Bentota?", a: "The private safari option suits most visitors, giving your own jeep and pace at a reasonable price." },
+          { q: "Is Udawalawe or Yala better for elephants?", a: "Udawalawe is considered more reliable specifically for elephant sightings; Yala offers broader wildlife variety including leopards." },
+          { q: "Does Udawalawe close seasonally like Yala?", a: "No, Udawalawe stays open year-round, unlike Yala's Block 1 which closes for several weeks around September-October." },
+        ],
+      };
+
     case "best-yala-safari-tour-bentota":
       return {
         title: "Which Is the Best Yala Safari Tour from Bentota?",
