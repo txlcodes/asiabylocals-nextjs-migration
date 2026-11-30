@@ -1235,6 +1235,42 @@ export function getTurkeyInfoContent(slug: string): CityInfoData | null {
 
     // Tour-selling pages (2026-11-01) — each section sells one specific
     // real tour, not a generic FAQ. Pattern from lib/agraBestInfoContent.ts.
+    case "best-grand-bazaar-tour-istanbul":
+      return {
+        title: "Which Is the Best Grand Bazaar Tour in Istanbul?",
+        seoTitle: "Best Grand Bazaar Tour Istanbul 2026: Honest Comparison",
+        description: "A combo with Hagia Sophia and Blue Mosque, a private carpet shopping tour, a Topkapi Palace pairing, or a dedicated shopping tour with an assistant: an honest comparison of Grand Bazaar tours.",
+        heroImage: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/7069bc7663489550890d101c9e4f33864799fee64cbbb31c5fa4afd3a01d951e.jpg",
+        sections: [
+          {
+            title: "The Short Answer",
+            content: "For most travelers the best Grand Bazaar tour pairs it with Hagia Sophia and the Blue Mosque, since all three sit close together in Sultanahmet and this version covers Istanbul's three most essential sights in a single affordable outing.",
+            tourCard: { slug: "istanbul-hagia-sophia-blue-mosque-and-grand", title: "Istanbul: Hagia Sophia, Blue Mosque, and Grand Bazaar Tour", description: "A tour combining Hagia Sophia, the Blue Mosque, and the Grand Bazaar.", price: "From $38", duration: "4 hours", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/7069bc7663489550890d101c9e4f33864799fee64cbbb31c5fa4afd3a01d951e.jpg" },
+          },
+          {
+            title: "If you want help negotiating carpets",
+            content: "This private tour focuses specifically on carpet shopping, worth it for travelers who want a knowledgeable guide to help navigate quality, pricing, and negotiation with bazaar vendors.",
+            tourCard: { slug: "istanbul-grand-bazaar-private-carpet-shopping-tour", title: "Istanbul: Grand Bazaar Private Carpet Shopping Tour", description: "A private carpet shopping tour through the Grand Bazaar.", price: "From $52", duration: "3 hours", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/7f9f472a2991b86a0de3d98c7c86a2b13277cac1458e39b49072d9c9e33f85d4.png" },
+          },
+          {
+            title: "If you want Topkapi Palace added",
+            content: "This version pairs a morning at Topkapi Palace with the bazaar, worth it for travelers who want to see the Ottoman sultans' former residence alongside the shopping.",
+            tourCard: { slug: "istanbul-morning-topkapi-palace-grand-bazaar-tour", title: "Istanbul: Morning Topkapi Palace & Grand Bazaar Tour", description: "A morning tour combining Topkapi Palace and the Grand Bazaar.", price: "From $59", duration: "5 hours", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/2c2b331476f466dffba50dae8081b59b593b8efaf8d721f58d68d863086ecac6.png" },
+          },
+          {
+            title: "If you want a dedicated shopping assistant",
+            content: "This version gives you a shopping assistant for the full bazaar visit, worth it for travelers who want sustained guidance across multiple purchases rather than a single-item focus like carpets.",
+            tourCard: { slug: "istanbul-grand-bazaar-shopping-tour-shopping", title: "Istanbul: Grand Bazaar Shopping Tour & Shopping Assistant", description: "A Grand Bazaar shopping tour with a dedicated shopping assistant.", price: "From $176", duration: "3 hours", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/09e5af000b61afab317a5e87bc9d9c28f47e0a4575a4cc3eb8408c4f1c53871c.jpg" },
+          },
+          { title: "Practical Tips", content: "Bargaining is expected at the Grand Bazaar; a guide who knows fair local prices is genuinely useful if you're buying anything of real value, like carpets or jewelry. The bazaar is enormous and maze-like, so a guide also saves time finding specific sections." },
+        ],
+        faqs: [
+          { q: "What is the best Grand Bazaar tour in Istanbul?", a: "A combo with Hagia Sophia and the Blue Mosque suits most first-time visitors; go for a carpet-focused or shopping-assistant tour if you plan to buy something specific." },
+          { q: "Is bargaining expected at the Grand Bazaar?", a: "Yes, it's a normal part of shopping there, and a knowledgeable guide can help you gauge fair prices." },
+          { q: "How big is the Grand Bazaar?", a: "It's enormous and maze-like with thousands of shops, so a guide helps if you're looking for specific sections or items." },
+        ],
+      };
+
     case "best-hagia-sophia-blue-mosque-tour":
       return {
         title: "Which Is the Best Hagia Sophia & Blue Mosque Tour?",
