@@ -174,6 +174,56 @@ export function getHaLongInfoContent(slug: string): CityInfoData | null {
         ],
       };
 
+    case "best-ha-long-bay-day-cruise":
+      return {
+        title: "Which Is the Best Ha Long Bay Day Cruise?",
+        seoTitle: "Best Ha Long Bay Day Cruise 2026: 4 Real Options",
+        description: "Budget kayak-and-lunch cruise, 5-star premium with jacuzzi, a quieter Lan Ha Bay route, or VIP with hotel pickup: an honest comparison of Ha Long Bay day cruises.",
+        heroImage: "https://images.asiabylocals.com/asiabylocals/tours/ha-long-bay-day-trip-cruise-with-kayaking-and-lunch/img0/1600.webp",
+        fastFacts: [
+          { icon: "ship", label: "Standard route", value: "Cave, kayak, swim stop and buffet lunch on board" },
+          { icon: "clock", label: "Typical length", value: "6 hours on the water, plus 2-4 hours of transfer from Hanoi" },
+          { icon: "users", label: "Real decision", value: "Boat class and whether you want Ha Long or the quieter Lan Ha Bay" },
+          { icon: "alert-triangle", label: "Watch for", value: "Dozens of near-identical listings; price and boat class vary more than stops" },
+        ],
+        sections: [
+          {
+            title: "The Short Answer",
+            icon: "ship",
+            content: "For most travelers the best Ha Long Bay day cruise is the standard route covering a cave, kayaking, a swim stop, and a buffet lunch on board, since nearly every operator visits the same core stops. With dozens of near-identical listings at similar prices, the real decision is about boat class, extras like a jacuzzi, and whether you'd rather sail the quieter Lan Ha Bay instead of the more crowded main bay.",
+            tourCard: { slug: "ha-long-bay-day-trip-cruise-with-kayaking-and-lunch", title: "Ha Long Bay Day Trip Cruise with Kayaking and Lunch", description: "The standard Ha Long Bay day cruise with kayaking, a cave stop, and lunch.", price: "From $50", duration: "6 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/ha-long-bay-day-trip-cruise-with-kayaking-and-lunch/img0/1600.webp" },
+          },
+          {
+            title: "If you want more comfort for a similar price",
+            icon: "sparkles",
+            content: "A premium-class day cruise adds a buffet, a jacuzzi, and more cave stops, often at a price close to the budget standard, worth comparing before booking the cheapest-looking listing.",
+            tourCard: { slug: "premium-halong-day-cruise-buffet-jacuzzi-and-caves", title: "Premium Halong Day Cruise - Buffet, Jacuzzi and Caves", description: "A premium-class Ha Long Bay day cruise with a jacuzzi and buffet included.", price: "From $52", duration: "6 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/premium-halong-day-cruise-buffet-jacuzzi-and-caves/img0/1600.webp" },
+          },
+          {
+            title: "If you want fewer boats around you",
+            icon: "users",
+            content: "Sailing Lan Ha Bay instead of the main Ha Long Bay route genuinely cuts down on crowding, since most tourist traffic concentrates in Ha Long itself, worth it for travelers who've seen crowded cruise photos and want a calmer day on the water.",
+            tourCard: { slug: "full-day-boat-trip-kayak-in-lan-ha-and-ha-long-bay-avoid-crowds-by-local-operator", title: "Full Day Boat Trip: Kayak in Lan Ha and Ha Long Bay, Avoid Crowds", description: "A day cruise covering the quieter Lan Ha Bay alongside Ha Long Bay.", price: "From $58", duration: "9 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/full-day-boat-trip-kayak-in-lan-ha-and-ha-long-bay-avoid-crowds-by-local-operator/img0/1600.webp" },
+          },
+          {
+            title: "If you want hotel pickup handled end to end",
+            icon: "map",
+            content: "A VIP day trip bundles hotel pickup and drop-off with the cruise itself, worth it for travelers who'd rather not arrange their own transfer to the harbor on top of booking the boat.",
+            tourCard: { slug: "ha-long-bay-vip-day-trip-with-hotel-pickup", title: "Ha Long Bay VIP Day Trip with Hotel Pickup", description: "A VIP Ha Long Bay day cruise with hotel pickup and drop-off included.", price: "From $58", duration: "6 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/ha-long-bay-vip-day-trip-with-hotel-pickup/img0/1600.webp" },
+          },
+          {
+            title: "Practical Tips",
+            icon: "alert-triangle",
+            content: "A day cruise from Hanoi means 2 to 4 hours of transfer each way on top of the time on the water, so the full day runs 10 to 12 hours door to door, not just the 6 hours listed for the boat itself. If a short day matters more than seeing everything, an overnight cruise avoids the same-day round trip but adds a night's cost; see our [Lan Ha Bay and Cat Ba guide](/vietnam/ha-long/lan-ha-bay-and-cat-ba-guide) for the quieter multi-day alternative.",
+          },
+        ],
+        faqs: [
+          { q: "What does a standard Ha Long Bay day cruise include?", a: "A cave visit, kayaking, a swim stop, and a buffet lunch on board, which is the core format shared by nearly every operator's day cruise." },
+          { q: "Is Lan Ha Bay better than Ha Long Bay for a day cruise?", a: "Lan Ha Bay is genuinely less crowded since most tourist boat traffic concentrates in the main Ha Long Bay, worth it for travelers who want a calmer day on similar karst scenery." },
+          { q: "How long is a Ha Long Bay day cruise including transfer from Hanoi?", a: "The boat portion is usually around 6 hours, but with 2 to 4 hours of transfer each way, the full door-to-door day runs 10 to 12 hours." },
+        ],
+      };
+
     case "lan-ha-bay-and-cat-ba-guide":
       return {
         title: "Lan Ha Bay and Cat Ba: The Quieter Ha Long, the Cruises That Go There, Kayaking, and How to Reach the Island",
