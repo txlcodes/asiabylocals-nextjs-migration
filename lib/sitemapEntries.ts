@@ -46,7 +46,7 @@ async function buildAllEntries(): Promise<MetadataRoute.Sitemap> {
     'agra-travel-guide-2026', 'taj-mahal', 'agra-fort', 'fatehpur-sikri',
     'agra-gatimaan-entry-ticket', 'delhi-to-agra', 'same-day-agra-tour-from-delhi',
     'best-time-to-visit-agra',
-    'agra-tour-guide', 'mehtab-bagh', 'best-mehtab-bagh-sunset-tour-agra', 'agra-shopping-guide',
+    'agra-tour-guide', 'mehtab-bagh', 'best-mehtab-bagh-sunset-tour-agra', 'best-akbars-tomb-sikandra-tour-agra', 'agra-shopping-guide',
     'best-tours-in-agra',
     'best-taj-mahal-tour', 'best-taj-mahal-sunrise-tour', 'best-full-day-agra-tour',
     'taj-mahal-skip-the-line-tickets', 'best-taj-mahal-photography-tour',

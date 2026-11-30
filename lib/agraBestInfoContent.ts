@@ -13144,6 +13144,48 @@ const PAGES: Record<string, CityInfoData> = {
       { "q": "Is the Bangalore to Taj Mahal day trip with 5-star hotel stay worth it?", "a": "Yes, for travelers wanting a genuinely comfortable visit rather than the exhaustion of a single-day round trip." }
     ]
   },
+  "best-akbars-tomb-sikandra-tour-agra": {
+    "title": "Which Is the Best Akbar's Tomb (Sikandra) Tour in Agra?",
+    "seoTitle": "Best Akbar's Tomb Sikandra Tour Agra 2026: 4 Real Options",
+    "description": "A budget combo with Baby Taj and Mehtab Bagh, a private tomb-and-fort day, a Delhi sunrise pairing, or a Fatehpur Sikri combo: an honest comparison of Akbar's Tomb tours in Agra.",
+    "heroImage": "https://images.asiabylocals.com/asiabylocals/tours/agra-day-tour-to-tomb-of-akbar-baby-taj/img0/1600.webp",
+    "sections": [
+      {
+        "title": "The Short Answer",
+        "icon": "sparkles",
+        "content": "For most travelers the best way to see Akbar's Tomb at Sikandra is a day tour pairing it with the Baby Taj and Mehtab Bagh, since the tomb's distinctive red sandstone architecture, a genuine departure from the white marble of the Taj Mahal, is worth seeing alongside Agra's other lesser-visited but significant monuments.",
+        "tourCard": { "slug": "agra-day-tour-to-tomb-of-akbar-baby-taj", "title": "Agra: Day Tour to Tomb of Akbar, Baby Taj, Mehtab and more", "description": "A day tour combining Akbar's Tomb, Baby Taj, and Mehtab Bagh.", "price": "From $40", "image": "https://images.asiabylocals.com/asiabylocals/tours/agra-day-tour-to-tomb-of-akbar-baby-taj/img0/1600.webp" }
+      },
+      {
+        "title": "If you want it private with Agra Fort added",
+        "icon": "car",
+        "content": "A private tour pairing Akbar's Tomb with Agra Fort and the Baby Taj gives your own vehicle and pace rather than a shared group's, worth it for travelers who want to cover three sites comfortably in one private day.",
+        "tourCard": { "slug": "private-agra-tour-akbar-tomb-agra-fort-and-baby", "title": "Private Agra Tour: Akbar Tomb, Agra Fort, and Baby Taj", "description": "A private tour combining Akbar's Tomb, Agra Fort, and the Baby Taj.", "price": "From $42", "image": "https://images.asiabylocals.com/asiabylocals/tours/private-agra-tour-akbar-tomb-agra-fort-and-baby/img0/1600.webp" }
+      },
+      {
+        "title": "If you're coming from Delhi for sunrise",
+        "icon": "sun",
+        "content": "This version builds Akbar's Tomb into a same-day Delhi round trip alongside a Taj Mahal sunrise visit and Agra Fort, worth it for travelers not staying overnight in Agra who still want the tomb included in their single long day.",
+        "tourCard": { "slug": "from-delhi-taj-mahal-sunrise-agra-fort-akbars-tomb", "title": "From Delhi: Taj Mahal Sunrise, Agra Fort & Akbar's Tomb Tour", "description": "A same-day trip from Delhi covering Taj Mahal sunrise, Agra Fort, and Akbar's Tomb.", "price": "From $104", "image": "https://images.asiabylocals.com/asiabylocals/tours/from-delhi-taj-mahal-sunrise-agra-fort-akbars-tomb/img0/1600.webp" }
+      },
+      {
+        "title": "If you want Fatehpur Sikri added instead",
+        "icon": "map",
+        "content": "This version pairs Sikandra with Fatehpur Sikri, the abandoned Mughal capital, worth it for travelers who want to see Akbar's tomb alongside the city he actually built and later abandoned, tying the history together in one trip.",
+        "tourCard": { "slug": "from-agra-explore-fatehpur-sikri-and-sikandra-akba", "title": "From Agra: Explore Fatehpur Sikri and Sikandra (Akbar Tomb)", "description": "A day trip combining Fatehpur Sikri with Sikandra and Akbar's Tomb.", "price": "From $45", "image": "https://images.asiabylocals.com/asiabylocals/tours/from-agra-explore-fatehpur-sikri-and-sikandra-akba/img0/1600.webp" }
+      },
+      {
+        "title": "Practical Tips",
+        "icon": "sparkles",
+        "content": "Sikandra sits roughly 10 km from central Agra, slightly further than the Taj Mahal and Agra Fort, so it's usually worth combining with other stops rather than visiting on its own. The tomb's distinctive red sandstone and marble gateway is itself worth a close look, a deliberate departure from his son Jahangir's later marble-focused style seen at the Taj Mahal."
+      }
+    ],
+    "faqs": [
+      { "q": "What is the best Akbar's Tomb tour in Agra?", "a": "A day tour pairing it with the Baby Taj and Mehtab Bagh suits most visitors; a private tour or a Fatehpur Sikri combo work for different priorities." },
+      { "q": "Why is Akbar's Tomb at Sikandra significant?", "a": "It's built mostly of red sandstone rather than the white marble associated with the Taj Mahal, reflecting Akbar's own architectural preferences before his descendants shifted toward marble." },
+      { "q": "How far is Sikandra from central Agra?", "a": "Roughly 10 km, slightly further than the Taj Mahal and Agra Fort, so it's usually worth combining with other stops in one trip." }
+    ]
+  },
   "best-mehtab-bagh-sunset-tour-agra": {
     "title": "Which Is the Best Mehtab Bagh Sunset Tour in Agra?",
     "seoTitle": "Best Mehtab Bagh Sunset Tour Agra 2026: 4 Real Options",
