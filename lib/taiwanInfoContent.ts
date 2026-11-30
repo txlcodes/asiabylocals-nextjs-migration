@@ -1200,6 +1200,42 @@ export function getTaiwanInfoContent(slug: string): CityInfoData | null {
         ]
       };
 
+    case "best-sun-moon-lake-tour-taipei":
+      return {
+        title: "Which Is the Best Sun Moon Lake Tour from Taipei?",
+        seoTitle: "Best Sun Moon Lake Tour Taipei 2026",
+        description: "A standard Nantou and Sun Moon Lake day tour, an SUP version, a private tour with a boat cruise, or a version with temples and a tea factory: an honest comparison of Sun Moon Lake tours from Taipei.",
+        heroImage: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/621622ce5d42d38b.png",
+        sections: [
+          {
+            title: "The Short Answer",
+            content: "For most travelers the best Sun Moon Lake tour is a standard Nantou and Sun Moon Lake day trip, since Taiwan's largest lake sits far enough from Taipei that a full-day guided tour makes the most practical sense for a day trip.",
+            tourCard: { slug: "from-taipei-nantou-and-sun-moon-lake-view-day", title: "From Taipei: Nantou and Sun Moon Lake View Day Tour", description: "A standard day tour covering Nantou and Sun Moon Lake.", price: "From $117", duration: "12 hours", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/621622ce5d42d38b.png" },
+          },
+          {
+            title: "If you want to get on the water",
+            content: "This version includes a stand-up paddleboard session on the lake, worth it for travelers who want an active way to experience Sun Moon Lake rather than just viewing it from the shore.",
+            tourCard: { slug: "from-taipei-sun-moon-lake-sup-tour-round-trip", title: "From Taipei: Sun Moon Lake SUP Tour & Round-Trip Bus Tickets", description: "A stand-up paddleboard tour of Sun Moon Lake with round-trip bus tickets.", price: "From $143", duration: "2 hours", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/e199c9c1ddaae17a77a86f1afcbf89abd6fffb2076d48d04295866ef0daaa9c5.jpg" },
+          },
+          {
+            title: "If you want it private with a boat cruise",
+            content: "This version runs privately and includes a boat cruise on the lake, worth it for travelers who want their own pace and a classic lake cruise rather than a shared group schedule.",
+            tourCard: { slug: "from-taipei-private-sun-moon-lake-tour-with-boat", title: "From Taipei: Private Sun Moon Lake Tour with Boat Cruise", description: "A private Sun Moon Lake tour including a boat cruise.", price: "From $327", duration: "12 hours", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/d292bf6000d5dcc5694055b7f3c4a2f908d7e5b97b497cb7a6f71c9c4083c892.png" },
+          },
+          {
+            title: "If you want temples and a tea factory added",
+            content: "This version adds nearby temples and a tea factory visit, worth it for travelers who want more cultural stops alongside the lake scenery.",
+            tourCard: { slug: "from-taipei-sun-moon-lake-temples-and-tea-factory", title: "From Taipei: Sun Moon Lake, Temples and Tea Factory Day Trip", description: "A day trip combining Sun Moon Lake, temples, and a tea factory.", price: "From $896", duration: "12 hours", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/24263659594340f20790b3b6b8ddc3b1e5edf3c214df22dabfd63bb1676b09f5.jpg" },
+          },
+          { title: "Practical Tips", content: "Sun Moon Lake is a genuine full-day trip from Taipei given the travel distance, so expect a long day on the road. The lake's own boat cruise and the bike path around part of the shoreline are both worth building time for if your tour allows it." },
+        ],
+        faqs: [
+          { q: "What is the best Sun Moon Lake tour from Taipei?", a: "A standard day tour suits most visitors; go private for your own pace, or add SUP, temples, or a tea factory depending on your interests." },
+          { q: "How far is Sun Moon Lake from Taipei?", a: "Far enough that most tours run as a full 10-12 hour day trip, including significant travel time each way." },
+          { q: "Is Sun Moon Lake good for water activities?", a: "Yes, boat cruises and SUP sessions are popular ways to experience Taiwan's largest lake." },
+        ],
+      };
+
     case "best-jiufen-shifen-tour-taipei":
       return {
         title: "Which Is the Best Jiufen and Shifen Tour from Taipei?",
