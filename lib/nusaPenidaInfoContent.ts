@@ -939,6 +939,42 @@ export function getNusaPenidaInfoContent(slug: string): CityInfoData | null {
         ],
       };
 
+    case "best-manta-ray-snorkeling-tour-nusa-penida":
+      return {
+        title: "Which Is the Best Manta Ray Snorkeling Tour in Nusa Penida?",
+        seoTitle: "Best Manta Ray Snorkeling Tour Nusa Penida 2026",
+        description: "A budget Manta Point and Gamat Bay trip, a turtle and manta combo, a 3-spot snorkel with GoPro footage, or an all-day premium yacht version: an honest comparison of Nusa Penida manta ray snorkeling tours.",
+        heroImage: "https://images.asiabylocals.com/asiabylocals/tours/manta-point-and-gamat-bay-snorkeling-tour-in-nusa-penida/img0/1600.webp",
+        sections: [
+          {
+            title: "The Short Answer",
+            content: "For most travelers the best manta ray snorkeling tour pairs Manta Point with Gamat Bay, since it covers the manta sighting spot and a second snorkel site at the lowest price among the real options.",
+            tourCard: { slug: "manta-point-and-gamat-bay-snorkeling-tour-in-nusa-penida", title: "Manta Point and Gamat Bay Snorkeling Tour in Nusa Penida", description: "A snorkeling tour covering Manta Point and Gamat Bay in Nusa Penida.", price: "From $15", duration: "3 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/manta-point-and-gamat-bay-snorkeling-tour-in-nusa-penida/img0/1600.webp" },
+          },
+          {
+            title: "If you want turtles added",
+            content: "This version adds turtle sightings alongside the manta encounter and beautiful coral, worth it for travelers who want more marine life variety in the same outing.",
+            tourCard: { slug: "nusa-penida-manta-snorkeling-with-turtle-and-beautiful-corals-nusa-penida", title: "Nusa Penida Manta Snorkeling with Turtle and Beautiful Corals", description: "A manta snorkeling tour in Nusa Penida including turtle sightings and coral.", price: "From $47", duration: "3 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/nusa-penida-manta-snorkeling-with-turtle-and-beautiful-corals-nusa-penida/img0/1600.webp" },
+          },
+          {
+            title: "If you want more spots and GoPro footage",
+            content: "This version covers 3 snorkel spots and includes GoPro footage of the trip, worth it for travelers who want to come away with their own video of the mantas rather than relying on memory.",
+            tourCard: { slug: "nusa-penida-3-spot-manta-bay-snorkel-with-gopro", title: "Nusa Penida 3-Spot Manta Bay Snorkel with GoPro", description: "A 3-spot manta snorkeling tour in Nusa Penida with GoPro footage included.", price: "From $38", duration: "4 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/nusa-penida-3-spot-manta-bay-snorkel-with-gopro/img0/1600.webp" },
+          },
+          {
+            title: "If you want a full day on a premium yacht",
+            content: "This version combines manta snorkeling with a land tour aboard a premium yacht, worth it for travelers who want a more comfortable boat and a full day combining water and island sightseeing.",
+            tourCard: { slug: "premium-yacht-nusa-penida-manta-snorkeling-and-land-tour", title: "Premium Yacht Nusa Penida Manta Snorkeling and Land Tour", description: "A premium yacht tour combining manta snorkeling with Nusa Penida's land sightseeing.", price: "From $132", duration: "9 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/premium-yacht-nusa-penida-manta-snorkeling-and-land-tour/img0/1600.webp" },
+          },
+          { title: "Practical Tips", content: "Manta Point's current can be strong, so basic swimming comfort matters more here than at calmer snorkel sites, and boats generally ask guests to stay close to the group. Mantas are present year-round at this site, but morning trips tend to have calmer water and better visibility than afternoon ones." },
+        ],
+        faqs: [
+          { q: "What is the best manta ray snorkeling tour in Nusa Penida?", a: "A Manta Point and Gamat Bay trip suits most visitors at the lowest price; add turtles or GoPro footage for extras, or go premium yacht for a full day combining snorkeling and land sightseeing." },
+          { q: "Is it hard to snorkel at Manta Point?", a: "The current can be strong, so basic swimming comfort helps; boats generally ask guests to stay close to the group." },
+          { q: "Are mantas guaranteed at Nusa Penida's Manta Point?", a: "They're present year-round at this site, though sightings aren't guaranteed on any single trip, and morning trips tend to have calmer, clearer water." },
+        ],
+      };
+
     case "is-coral-reef-restoration-worth-it-nusa-penida":
       return {
         title: "Is Coral Reef Restoration with Marine Scientists Worth It in Nusa Penida?",
