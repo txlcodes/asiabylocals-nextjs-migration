@@ -613,6 +613,42 @@ export function getBeijingInfoContent(slug: string): CityInfoData | null {
         ],
       };
 
+    case "best-lama-temple-tour-beijing":
+      return {
+        title: "Which Is the Best Lama Temple Tour in Beijing?",
+        seoTitle: "Best Lama Temple Tour Beijing 2026",
+        description: "A budget entry ticket, a guided tour, a Confucius Temple and Guozijian Museum combo, or a version with hutong walks: an honest comparison of Lama Temple tours in Beijing.",
+        heroImage: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/c5ffdb392bcc6ee7daddb881019c812311b6f2998ecf8bc8c756452cac444422.jpg",
+        sections: [
+          {
+            title: "The Short Answer",
+            content: "For most travelers the best way to see the Lama Temple is a basic entry ticket, since Beijing's largest functioning Tibetan Buddhist temple, with active worship and a 26-meter sandalwood Buddha statue, is easy to explore independently at a low price.",
+            tourCard: { slug: "beijing-lama-temple-entry-ticket-booking-auto", title: "Beijing: Lama Temple Entry Ticket Booking (auto-guide free)", description: "A basic entry ticket to the Lama Temple with a free auto-guide.", price: "From $10", duration: "2 hours", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/c5ffdb392bcc6ee7daddb881019c812311b6f2998ecf8bc8c756452cac444422.jpg" },
+          },
+          {
+            title: "If you want a guide",
+            content: "This version includes a dedicated guide, worth it for travelers who want the symbolism and history of the temple's halls explained rather than reading signage.",
+            tourCard: { slug: "beijing-guided-tour-of-lama-temple", title: "Beijing: Guided Tour of Lama Temple", description: "A guided tour of the Lama Temple.", price: "From $38", duration: "2 hours", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/b4e430b465e0b6f5fda057e46f4f43958678f218822a3f61d199160421f40025.jpg" },
+          },
+          {
+            title: "If you want the Confucius Temple added",
+            content: "This version pairs the Lama Temple with the Confucius Temple and Guozijian Museum across the street, worth it for travelers who want a quieter, scholarly contrast alongside the Buddhist temple.",
+            tourCard: { slug: "beijing-lama-temple-confucius-temple-and", title: "Beijing: Lama Temple, Confucius Temple and Guozijian Museum", description: "A tour combining the Lama Temple, Confucius Temple, and Guozijian Museum.", price: "From $198", duration: "4 hours", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/bc9958d67c9f5351c48a453d7117b05ed06aee473f6ce581564bf1753a8641d9.jpg" },
+          },
+          {
+            title: "If you want hutong walks and day trips added",
+            content: "This version pairs the temple with hutong walks and other day-trip options, worth it for travelers who want to build a fuller day around this part of the city.",
+            tourCard: { slug: "beijing-lama-temple-tours-hutong-walks-day-trips", title: "Beijing: Lama Temple Tours, Hutong Walks & Day Trips", description: "A tour combining the Lama Temple with hutong walks and day trips.", price: "From $19", duration: "3 hours", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/fea17f6e75a81375b54e59416bd785a8011d9e3919f37cddce00a6dff580cb02.png" },
+          },
+          { title: "Practical Tips", content: "This is an active place of worship, so dress modestly and keep noise down near the main halls. Combine it with the Confucius Temple directly across the street to make the most of the trip out to this part of the city." },
+        ],
+        faqs: [
+          { q: "What is the best Lama Temple tour in Beijing?", a: "A basic entry ticket suits most visitors; add a guide for context, or combine it with the Confucius Temple or hutong walks for a fuller day." },
+          { q: "What makes the Lama Temple different from Beijing's other sites?", a: "It's an active Tibetan Buddhist temple with ongoing worship, a genuinely different atmosphere from the Forbidden City and Temple of Heaven's imperial architecture." },
+          { q: "Is the Lama Temple near the Confucius Temple?", a: "Yes, they sit directly across the street from each other, making them easy to combine in one visit." },
+        ],
+      };
+
     case "best-hutong-tour-beijing":
       return {
         title: "Which Is the Best Hutong Tour in Beijing?",
