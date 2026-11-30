@@ -1646,6 +1646,45 @@ export function getSiemReapInfoContent(slug: string): CityInfoData | null {
                 },
             };
 
+        case "best-apsara-dance-show-siem-reap":
+            return {
+                title: "Which Is the Best Apsara Dance Show in Siem Reap?",
+                seoTitle: "Best Apsara Dance Show Siem Reap 2026",
+                description: "A budget show with round-trip pickup, a private theatre version, a Khmer fine dining combo, or a buffet dinner experience: an honest comparison of Apsara dance shows in Siem Reap.",
+                heroImage: "https://images.asiabylocals.com/asiabylocals/tours/apsara-dance-dinner-show-with-round-trip-pickup/img0/1600.webp",
+                sections: [
+                    {
+                        title: "The Short Answer",
+                        content: "For most travelers the best Apsara dance show is a standard dinner show with round-trip pickup, since it covers the traditional Khmer classical dance performance and a buffet dinner at an affordable price with transport handled.",
+                        tourCard: { slug: "apsara-dance-dinner-show-with-round-trip-pickup", title: "Apsara Dance Dinner Show with Round-Trip Pickup", description: "A standard Apsara dance dinner show with round-trip pickup.", price: "From $26", duration: "3 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/apsara-dance-dinner-show-with-round-trip-pickup/img0/1600.webp" }
+                    },
+                    {
+                        title: "If you want a private theatre setting",
+                        content: "This version is a dedicated theatre show with private round-trip transfers, worth it for travelers who want a more formal, theatre-style setting for the performance.",
+                        tourCard: { slug: "apsara-theatre-show-private-round-trip-transfers", title: "Apsara Theatre Show Private Round-Trip Transfers", description: "A private Apsara theatre show with round-trip transfers.", price: "From $30", duration: "3 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/apsara-theatre-show-private-round-trip-transfers/img0/1600.webp" }
+                    },
+                    {
+                        title: "If you want Khmer fine dining",
+                        content: "This version pairs the show with Khmer fine dining rather than a standard buffet, worth it for travelers who want a more elevated culinary experience alongside the performance.",
+                        tourCard: { slug: "apsara-dance-show-with-khmer-fine-dining-in-siem", title: "Apsara Dance Show with Khmer Fine Dining in Siem Reap", description: "An Apsara dance show paired with Khmer fine dining.", price: "From $43", duration: "2 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/apsara-dance-show-with-khmer-fine-dining-in-siem-reap-siem-reap/img0/1600.webp" }
+                    },
+                    {
+                        title: "If you want a full buffet dinner experience",
+                        content: "This version frames the evening as a complete buffet dinner experience alongside the dance show, worth it for travelers who want a hearty meal with variety alongside the performance.",
+                        tourCard: { slug: "a-night-to-remember-apsara-dance-show-with-buffet", title: "A Night To Remember: Apsara Dance Show with Buffet Dinner", description: "An Apsara dance show with a full buffet dinner.", price: "From $36", duration: "3 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/a-night-to-remember-apsara-dance-show-with-buffet-dinner/img0/1600.webp" }
+                    },
+                    {
+                        title: "Practical Tips",
+                        content: "Apsara dance is a traditional Khmer classical art form with centuries of history, so arrive on time, since shows often begin with context on the dance's cultural significance. Most shows run in the evening and pair naturally with a day spent at the Angkor temples."
+                    }
+                ],
+                faqs: [
+                    { q: "What is the best Apsara dance show in Siem Reap?", a: "A standard dinner show with round-trip pickup suits most visitors; go for a private theatre setting or fine dining for a more elevated evening." },
+                    { q: "What is Apsara dance?", a: "A traditional Khmer classical dance form depicting celestial dancers, with centuries of cultural history behind it." },
+                    { q: "Is dinner included in Apsara dance shows?", a: "Yes, most versions bundle a buffet or fine dining meal with the performance." }
+                ],
+            };
+
         case "is-apsara-dance-show-worth-it-siem-reap":
             return {
                 title: "Is the Apsara Dance Show Worth It in Siem Reap?",
