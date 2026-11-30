@@ -3208,7 +3208,7 @@ async function buildAllEntries(): Promise<MetadataRoute.Sitemap> {
   const daNangInfoPages = [
     'ba-na-hills-golden-bridge-guide',
     'best-ba-na-hills-golden-bridge-tour-da-nang',
-    'best-marble-mountains-tour-da-nang',
+    'best-marble-mountains-tour-da-nang', 'best-food-tour-da-nang',
     'best-hai-van-pass-tour-da-nang', 'best-hue-imperial-city-tour-da-nang',
     'marble-mountains-guide',
     'getting-around-da-nang',

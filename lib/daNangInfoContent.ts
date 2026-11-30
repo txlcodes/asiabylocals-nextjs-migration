@@ -618,6 +618,42 @@ export function getDaNangInfoContent(slug: string): CityInfoData | null {
         ],
       };
 
+    case "best-food-tour-da-nang":
+      return {
+        title: "Which Is the Best Food Tour in Da Nang?",
+        seoTitle: "Best Food Tour Da Nang 2026: Real Options",
+        description: "A budget private motorbike tour, a nighttime 15+ tastings version, a standard walking tour, or a Michelin-selected option — which Da Nang food tour to pick, with real prices.",
+        heroImage: "https://images.asiabylocals.com/asiabylocals/tours/private-motor-street-food-tour-with-a-local-guide-in-da-nang/img0/1600.webp",
+        sections: [
+          {
+            title: "The Short Answer",
+            content: "For most visitors the best pick is the **private motorbike street food tour with a local guide** — it's an affordable way to reach multiple local eateries with the flexibility of a private rather than shared format.",
+            tourCard: { slug: "private-motor-street-food-tour-with-a-local-guide-in-da-nang", title: "Private Motor Street Food Tour with a Local Guide in Da Nang", description: "A private motorbike street food tour in Da Nang with a local guide.", price: "From $24", duration: "Flexible", image: "https://images.asiabylocals.com/asiabylocals/tours/private-motor-street-food-tour-with-a-local-guide-in-da-nang/img0/1600.webp" },
+          },
+          {
+            title: "If you want more tastings at night",
+            content: "This version runs after dark with 15 or more tastings, worth it for travelers who want a fuller food crawl and to see Da Nang's street food scene come alive in the evening.",
+            tourCard: { slug: "da-nang-nights-food-tour-with-15-tastings-by-local-operator", title: "Da Nang Nights Food Tour with 15+ Tastings by Local Operator", description: "A nighttime Da Nang food tour with 15 or more tastings.", price: "From $59", duration: "Flexible", image: "https://images.asiabylocals.com/asiabylocals/tours/private-motor-street-food-tour-with-a-local-guide-in-da-nang/img0/1600.webp" },
+          },
+          {
+            title: "If you'd rather walk than ride",
+            content: "A standard walking tour covers the same street food scene on foot rather than by motorbike, worth it for travelers who prefer a slower pace or aren't comfortable riding as a passenger.",
+            tourCard: { slug: "da-nang-street-food-walking-tour-by-local-operator", title: "Da Nang Street Food Walking Tour by Local Operator", description: "A walking street food tour in Da Nang.", price: "From $62", duration: "Flexible", image: "https://images.asiabylocals.com/asiabylocals/tours/private-motor-street-food-tour-with-a-local-guide-in-da-nang/img0/1600.webp" },
+          },
+          {
+            title: "If Michelin-selected stops matter",
+            content: "This version is built around stalls selected by the Michelin Guide, worth it for travelers who want some assurance of quality behind the stops rather than a purely word-of-mouth route.",
+            tourCard: { slug: "michelin-selected-street-food-tour-with-local-guide-in-da-nang", title: "Michelin-Selected Street Food Tour with Local Guide in Da Nang", description: "A Michelin-selected street food tour in Da Nang with a local guide.", price: "From $62", duration: "Flexible", image: "https://images.asiabylocals.com/asiabylocals/tours/private-motor-street-food-tour-with-a-local-guide-in-da-nang/img0/1600.webp" },
+          },
+          { title: "Practical Tips", content: "Come hungry and pace yourself across the stops, since most food tours involve multiple tastings that add up to a full meal. Mention any dietary restrictions when booking, since several operators can adapt or already run dedicated vegetarian versions." },
+        ],
+        faqs: [
+          { q: "What is the best food tour in Da Nang?", a: "A private motorbike street food tour with a local guide suits most visitors, balancing affordability with flexibility." },
+          { q: "Should I book a day or night food tour in Da Nang?", a: "Night tours tend to cover more tastings and a livelier street food scene, since Da Nang's stalls are busiest after dark." },
+          { q: "Can I find a Michelin-selected food tour in Da Nang?", a: "Yes, a dedicated Michelin-selected street food tour exists for travelers who want curated, critically-reviewed stops." },
+        ],
+      };
+
     case "best-marble-mountains-tour-da-nang":
       return {
         title: "Which Is the Best Marble Mountains Tour in Da Nang?",
