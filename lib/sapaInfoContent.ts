@@ -828,6 +828,42 @@ export function getSapaInfoContent(slug: string): CityInfoData | null {
         ],
       };
 
+    case "best-fansipan-cable-car-tour-sapa":
+      return {
+        title: "Which Is the Best Fansipan Cable Car Tour in Sapa?",
+        seoTitle: "Best Fansipan Cable Car Tour Sapa 2026",
+        description: "A budget train-and-cable-car combo with buffet, a standalone Sunworld ticket, a Cat Cat Village pairing, or plain cable car tickets: an honest comparison of Fansipan cable car tours.",
+        heroImage: "https://images.asiabylocals.com/asiabylocals/tours/muong-hoa-train-fansipan-cable-car-buffet-half-day/img0/1600.webp",
+        sections: [
+          {
+            title: "The Short Answer",
+            content: "For most travelers the best way to reach Fansipan's summit is the Muong Hoa train and cable car combo with a buffet, since it covers the scenic train ride, the cable car to Indochina's highest peak, and a meal at a reasonable half-day price without the 2-day trekking commitment.",
+            tourCard: { slug: "muong-hoa-train-fansipan-cable-car-buffet-half-day", title: "Muong Hoa Train, Fansipan Cable Car, Buffet Half Day", description: "A combo of the Muong Hoa train, Fansipan cable car, and a buffet.", price: "From $36", duration: "4 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/muong-hoa-train-fansipan-cable-car-buffet-half-day/img0/1600.webp" },
+          },
+          {
+            title: "If you want the standalone Sunworld ticket",
+            content: "This version is just the Sunworld Fansipan Legend ticket, worth it for travelers who want flexibility to explore the summit complex, including its temples and gardens, at their own pace.",
+            tourCard: { slug: "sunworld-fansipan-legend-ticket", title: "Sunworld Fansipan Legend Ticket", description: "A standalone ticket to the Sunworld Fansipan Legend complex.", price: "From $59", duration: "Flexible", image: "https://images.asiabylocals.com/asiabylocals/tours/sunworld-fansipan-legend-ticket/img0/1600.webp" },
+          },
+          {
+            title: "If you want Cat Cat Village added",
+            content: "This version pairs the Fansipan cable car with a visit to Cat Cat Village, worth it for travelers who want to see a traditional hill tribe village alongside the summit experience.",
+            tourCard: { slug: "fansipan-peak-and-cat-cat-village-roof-of-indochina-adventure-sapa", title: "Fansipan Peak and Cat Cat Village: Roof of Indochina Adventure", description: "A tour combining Fansipan Peak with Cat Cat Village.", price: "From $65", duration: "7 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/fansipan-peak-and-cat-cat-village-roof-of-indochina-adventure-sapa/img0/1600.webp" },
+          },
+          {
+            title: "If you just want cable car tickets",
+            content: "This version is plain cable car tickets without extras, worth it for travelers who already have their own plan for the rest of the day and just need the ride up.",
+            tourCard: { slug: "fansipan-cable-car-tickets-sapa", title: "Fansipan: Cable Car Tickets", description: "Plain cable car tickets to Fansipan's summit.", price: "From $77", duration: "Flexible", image: "https://images.asiabylocals.com/asiabylocals/tours/fansipan-cable-car-tickets-sapa/img0/1600.webp" },
+          },
+          { title: "Practical Tips", content: "The cable car reaches the summit in minutes, a far easier option than the genuine 2-day physical challenge of trekking to the top. Bring a jacket regardless of the season, since the summit is noticeably colder than Sapa town below." },
+        ],
+        faqs: [
+          { q: "What is the best Fansipan cable car tour in Sapa?", a: "A train-and-cable-car combo with buffet suits most visitors; go standalone or with Cat Cat Village depending on your plans for the rest of the day." },
+          { q: "Is the Fansipan cable car or the trek better?", a: "The cable car reaches the summit in minutes; the trek is a genuine 2-day physical challenge for those who want the climb itself." },
+          { q: "Is it cold at Fansipan's summit?", a: "Yes, noticeably colder than Sapa town below, so bring a jacket regardless of the season." },
+        ],
+      };
+
     case "is-fansipan-summit-trek-worth-it-sapa":
       return {
         title: "Is the Fansipan Summit Trek Worth It?",
