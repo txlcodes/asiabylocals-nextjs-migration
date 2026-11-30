@@ -834,6 +834,45 @@ export function getPattayaInfoContent(slug: string): CityInfoData | null {
                 ],
             };
 
+        case "best-cabaret-show-tour-pattaya":
+            return {
+                title: "Which Is the Best Cabaret Show in Pattaya?",
+                seoTitle: "Best Cabaret Show Pattaya 2026: Alcazar vs Tiffany's vs Colosseum",
+                description: "A budget Alcazar evening show, a hotel-transfer Colosseum ticket, Tiffany's show with dinner and VIP upgrade, or a dinner cruise combo: an honest comparison of Pattaya's cabaret shows.",
+                heroImage: "https://images.asiabylocals.com/asiabylocals/tours/alcazar-theatre-pattaya-second-road-evening-tour/img0/1600.webp",
+                sections: [
+                    {
+                        title: "The Short Answer",
+                        content: "For most visitors the best cabaret show is Alcazar's standard evening ticket, since it's one of Pattaya's longest-running and best-known shows at the lowest price among the real options.",
+                        tourCard: { slug: "alcazar-theatre-pattaya-second-road-evening-tour", title: "Pattaya: Alcazar Cabaret Evening Show Ticket", description: "A standard evening ticket to the Alcazar cabaret show.", price: "From $35", duration: "75 minutes", image: "https://images.asiabylocals.com/asiabylocals/tours/alcazar-theatre-pattaya-second-road-evening-tour/img0/1600.webp" },
+                    },
+                    {
+                        title: "If you want hotel transfer included",
+                        content: "This version is a ticket to the Colosseum show with hotel transfer included, worth it for travelers who want transport handled and a different venue's production style.",
+                        tourCard: { slug: "colosseum-cabaret-show-ticket-and-hotel-transfer-in-pattaya", title: "Colosseum Cabaret Show Ticket and Hotel Transfer", description: "A Colosseum cabaret show ticket with hotel transfer included.", price: "From $62", duration: "3 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/colosseum-cabaret-show-ticket-and-hotel-transfer-in-pattaya/img0/1600.webp" },
+                    },
+                    {
+                        title: "If you want Tiffany's with dinner",
+                        content: "This version is Tiffany's Show, one of the original Pattaya cabarets, with dinner and a VIP seat upgrade included, worth it for travelers who want a fuller evening at the most established of the three venues.",
+                        tourCard: { slug: "tiffanys-show-theatre-north-pattaya-entry-ticket", title: "Tiffany's Show Pattaya: Cabaret Ticket with Dinner & VIP Seat Upgrade", description: "A Tiffany's Show cabaret ticket with dinner and a VIP seat upgrade.", price: "From $65", duration: "2.5 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/tiffanys-show-theatre-north-pattaya-entry-ticket/img0/1600.webp" },
+                    },
+                    {
+                        title: "If you want a dinner cruise added",
+                        content: "This version combines a dinner cruise with a cabaret show, worth it for travelers who want the evening to include time on the water alongside the performance.",
+                        tourCard: { slug: "oriental-atlantis-dinner-cruise-and-cabaret-show-in-pattaya", title: "Oriental Atlantis Dinner Cruise and Cabaret Show", description: "A dinner cruise combined with a cabaret show in Pattaya.", price: "From $93", duration: "105 minutes", image: "https://images.asiabylocals.com/asiabylocals/tours/oriental-atlantis-dinner-cruise-and-cabaret-show-in-pattaya/img0/1600.webp" },
+                    },
+                    {
+                        title: "Practical Tips",
+                        content: "Alcazar, Tiffany's, and Colosseum are Pattaya's three main cabaret venues, each with its own elaborate costumes and production style, so the real choice comes down to venue reputation and whether dinner or transfer is included rather than one being clearly superior. VIP seating is worth the extra cost at any of these shows, since the costume and makeup detail is better appreciated up close."
+                    }
+                ],
+                faqs: [
+                    { q: "What is the best cabaret show in Pattaya?", a: "Alcazar's standard evening ticket suits most visitors at the lowest price; Tiffany's is the most established venue with dinner included, and Colosseum offers hotel transfer." },
+                    { q: "Is VIP seating worth it for a Pattaya cabaret show?", a: "Yes, the elaborate costumes and makeup are better appreciated up close, so VIP seating is generally worth the extra cost." },
+                    { q: "What's the difference between Alcazar, Tiffany's, and Colosseum?", a: "All three are long-running Pattaya cabaret venues with their own production styles; the practical differences are mainly whether dinner, VIP seating, or hotel transfer is included." },
+                ],
+            };
+
         case "is-coral-island-tour-worth-it-pattaya":
             return {
                 title: "Is the Coral Island Tour Worth It from Pattaya?",

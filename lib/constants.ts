@@ -1933,7 +1933,7 @@ export const PATTAYA_INFO_SLUGS = [
   'is-pattaya-worth-visiting', 'sanctuary-of-truth-pattaya',
   'koh-larn-island-guide', 'where-to-stay-in-pattaya',
   'best-time-to-visit-pattaya', 'nong-nooch-tropical-garden-pattaya',
-  'pattaya-2-day-itinerary', 'pattaya-cabaret-shows-guide', 'best-coral-island-tour-pattaya', 'best-sanctuary-of-truth-tour-pattaya', 'best-floating-market-tour-pattaya',
+  'pattaya-2-day-itinerary', 'pattaya-cabaret-shows-guide', 'best-coral-island-tour-pattaya', 'best-sanctuary-of-truth-tour-pattaya', 'best-floating-market-tour-pattaya', 'best-cabaret-show-tour-pattaya',
   // GEO listicle pages (2026-10)
   'best-tours-in-pattaya',
   'should-i-book-pattaya-tour-direct-or-through-app',
