@@ -719,6 +719,51 @@ export function getDubaiInfoContent(slug: string): CityInfoData | null {
 
     // Tour-selling pages (2026-11-01) — each section sells one specific
     // real tour, not a generic FAQ. Pattern from lib/agraBestInfoContent.ts.
+    case "best-food-tour-dubai":
+      return {
+        title: "Which Is the Best Food Tour in Dubai?",
+        seoTitle: "Best Food Tour Dubai 2026: Real Options",
+        description: "A budget Old Dubai souks and street food walk, a 4-cuisines deep dive, a VIP tour with Burj Khalifa access, or a private 12-tastings experience — which Dubai food tour to pick, with real prices.",
+        heroImage: "https://images.asiabylocals.com/asiabylocals/tours/dubai-old-town-street-food-creek-souks-emirati-hou/img0/1600.webp",
+        sections: [
+          {
+            title: "The Short Answer",
+            content: "For most visitors the best pick is the **Old Town, Street Food, Creek, Souks & Emirati House tour** — it's the most affordable way to see Dubai's historic creek side while sampling local street food along the way.",
+            tourCard: { slug: "dubai-old-town-street-food-creek-souks-emirati-hou", title: "Dubai: Old Town, Street Food, Creek, Souks, & Emirati House", description: "A budget tour of Dubai's Old Town, street food, creek, souks and an Emirati house.", price: "From $28", duration: "Flexible", image: "https://images.asiabylocals.com/asiabylocals/tours/dubai-old-town-street-food-creek-souks-emirati-hou/img0/1600.webp" },
+          },
+          {
+            title: "If you want a dedicated multi-cuisine food tour",
+            content: "This version is built specifically around food, covering 4 cuisines across souks and street bites, worth it for travelers who want the eating itself to be the focus rather than general sightseeing with food as a side element.",
+            tourCard: { slug: "dubai-food-tour-4-cuisines-souks-street-bites", title: "Dubai Food Tour: 4 Cuisines, Souks & Street Bites", description: "A dedicated Dubai food tour covering 4 cuisines across souks and street bites.", price: "From $117", duration: "Flexible", image: "https://images.asiabylocals.com/asiabylocals/tours/dubai-old-town-street-food-creek-souks-emirati-hou/img0/1600.webp" },
+          },
+          {
+            title: "If you want it VIP with Burj Khalifa access",
+            content: "This version pairs 7 or more tastings with Burj Khalifa access, worth it for travelers who want to combine a food crawl with one of Dubai's biggest landmark visits in the same outing.",
+            tourCard: { slug: "dubai-vip-food-tour-with-7-tastings-burj-khalifa", title: "Dubai VIP Food Tour with 7+ Tastings & Burj Khalifa Access", description: "A VIP Dubai food tour with 7 or more tastings and Burj Khalifa access.", price: "From $254", duration: "Flexible", image: "https://images.asiabylocals.com/asiabylocals/tours/dubai-old-town-street-food-creek-souks-emirati-hou/img0/1600.webp" },
+          },
+          {
+            title: "If you want it private with locals",
+            content: "A private tour with 12 tastings and local hosts gives your own pace and vehicle rather than a shared group's schedule, worth it for travelers who want a more personal, flexible experience.",
+            tourCard: { slug: "private-food-tour-12-tastings-with-locals", title: "Private Food Tour – 12 Tastings with Locals", description: "A private Dubai food tour with 12 tastings hosted by locals.", price: "From $364", duration: "Flexible", image: "https://images.asiabylocals.com/asiabylocals/tours/dubai-old-town-street-food-creek-souks-emirati-hou/img0/1600.webp" },
+          },
+          { title: "Practical Tips", content: "Old Dubai's souks and creek side are the common thread across most food tours here, so expect an abra boat ride across the creek on most versions. Come hungry and pace yourself, since most tours involve multiple tastings across several stops that add up to a full meal." },
+        ],
+        faqs: [
+          { q: "What is the best food tour in Dubai?", a: "The Old Town, Street Food, Creek, Souks & Emirati House tour suits most visitors, combining historic sightseeing with an affordable food crawl." },
+          { q: "Does a Dubai food tour include an abra boat ride?", a: "Most do, since the souks and creek side are the common setting for these tours." },
+          { q: "Can I combine a Dubai food tour with the Burj Khalifa?", a: "Yes, a VIP version pairs the food tastings with Burj Khalifa access." },
+        ],
+        jsonLd: {
+          "@context": "https://schema.org",
+          "@type": "FAQPage",
+          "mainEntity": [
+            { "@type": "Question", "name": "What is the best food tour in Dubai?", "acceptedAnswer": { "@type": "Answer", "text": "The Old Town, Street Food, Creek, Souks & Emirati House tour suits most visitors." } },
+            { "@type": "Question", "name": "Does a Dubai food tour include an abra boat ride?", "acceptedAnswer": { "@type": "Answer", "text": "Most do, since the souks and creek side are the common setting." } },
+            { "@type": "Question", "name": "Can I combine a Dubai food tour with the Burj Khalifa?", "acceptedAnswer": { "@type": "Answer", "text": "Yes, a VIP version includes Burj Khalifa access." } },
+          ],
+        },
+      };
+
     case "best-desert-safari-dubai":
       return {
         title: "Which Is the Best Desert Safari in Dubai?",

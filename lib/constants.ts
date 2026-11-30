@@ -3024,7 +3024,7 @@ export const DUBAI_INFO_SLUGS = [
   // GEO single-topic page (2026-10/31)
   'how-much-should-a-private-tour-guide-cost-in-dubai',
   // Tour-selling pages (2026-11-01)
-  'best-desert-safari-dubai', 'best-burj-khalifa-tour-dubai', 'best-dhow-cruise-tour-dubai', 'best-yacht-tour-dubai', 'best-jet-ski-tour-dubai', 'best-helicopter-tour-dubai', 'best-hatta-tour-dubai', 'best-city-tour-dubai', 'best-atlantis-tour-dubai', 'best-dubai-frame-tour-dubai',
+  'best-desert-safari-dubai', 'best-food-tour-dubai', 'best-burj-khalifa-tour-dubai', 'best-dhow-cruise-tour-dubai', 'best-yacht-tour-dubai', 'best-jet-ski-tour-dubai', 'best-helicopter-tour-dubai', 'best-hatta-tour-dubai', 'best-city-tour-dubai', 'best-atlantis-tour-dubai', 'best-dubai-frame-tour-dubai',
   // New real-tour pages (2026-11-21)
   'atlantis-aquaventure-waterpark-guide', 'dubai-aquarium-underwater-zoo-guide',
   'museum-of-the-future-dubai-frame-guide', 'global-village-dubai-guide',
