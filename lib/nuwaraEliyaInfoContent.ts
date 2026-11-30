@@ -472,6 +472,42 @@ export function getNuwaraEliyaInfoContent(slug: string): CityInfoData | null {
         ],
       };
 
+    case "best-horton-plains-tour-nuwara-eliya":
+      return {
+        title: "Which Is the Best Horton Plains Tour from Nuwara Eliya?",
+        seoTitle: "Best Horton Plains Tour Nuwara Eliya 2026: Real Options",
+        description: "A budget sunrise trek with an onward transfer, a guided hike with lunch, a private tea-plucking day, or a Pekoe Trail hike — which Horton Plains tour from Nuwara Eliya to pick, with real prices.",
+        heroImage: "https://images.asiabylocals.com/asiabylocals/tours/sl-1361286/img0/1600.webp",
+        sections: [
+          {
+            title: "The Short Answer",
+            content: "For most travelers the best pick is the **sunrise trek with a transfer on to Haputale or Ella** — it catches World's End at its clearest in the morning light and handles onward transport for travelers continuing their trip.",
+            tourCard: { slug: "horton-plains-sunrise-trek-with-a-transfer-on-to-haputale-or-ella", title: "Horton Plains Sunrise Trek with a Transfer On to Haputale or Ella", description: "A Horton Plains sunrise trek with an onward transfer to Haputale or Ella.", price: "From $83", duration: "Full day", image: "https://images.asiabylocals.com/asiabylocals/tours/sl-1361286/img0/1600.webp" },
+          },
+          {
+            title: "If you want a guided hike with lunch included",
+            content: "This version bundles in a guided hike and lunch, worth it for travelers who'd rather not arrange food separately on a full day out in the park.",
+            tourCard: { slug: "nuwara-eliya-horton-plains-guided-hike-with-lunch", title: "Nuwara Eliya: Horton Plains Guided Hike with Lunch", description: "A guided Horton Plains hike from Nuwara Eliya with lunch included.", price: "From $220", duration: "Full day", image: "https://images.asiabylocals.com/asiabylocals/tours/sl-1361286/img0/1600.webp" },
+          },
+          {
+            title: "If you want a private tea-plucking day",
+            content: "This exclusive private version adds a tea-plucking experience and lunch, worth it for travelers who want to combine Horton Plains with hands-on tea culture rather than hiking alone.",
+            tourCard: { slug: "exclusive-private-horton-plains-tea-plucking-tour", title: "Exclusive: Private Horton Plains, Tea Plucking tour & Lunch", description: "A private Horton Plains tour with tea plucking and lunch.", price: "From $186", duration: "Full day", image: "https://images.asiabylocals.com/asiabylocals/tours/sl-1361286/img0/1600.webp" },
+          },
+          {
+            title: "If you want a dedicated long-distance trail hike",
+            content: "This version follows Pekoe Trail Stage 11 from Horton Plains to Udaweriya via the Devil's Staircase, worth it for travelers with a genuine interest in long-distance hiking beyond the standard World's End loop.",
+            tourCard: { slug: "pekoe-trail-stage-11-guided-hike-horton-plains-to-udaweriya", title: "Pekoe Trail Stage 11 Guided Hike: Horton Plains to Udaweriya by the Devil's Staircase", description: "A guided hike along Pekoe Trail Stage 11 from Horton Plains to Udaweriya.", price: "From $195", duration: "Full day", image: "https://images.asiabylocals.com/asiabylocals/tours/sl-1361286/img0/1600.webp" },
+          },
+          { title: "Practical Tips", content: "World's End is reliably clear only in the early morning before clouds roll in, so a sunrise-timed hike is genuinely the right way to see it — arriving later in the day is a common mistake that leads to a clouded-over view. Bring a light jacket, since Horton Plains' high elevation makes it noticeably cooler than Nuwara Eliya itself." },
+        ],
+        faqs: [
+          { q: "What is the best Horton Plains tour from Nuwara Eliya?", a: "A sunrise trek with an onward transfer suits most visitors, catching World's End at its clearest before continuing their trip." },
+          { q: "When should I visit World's End at Horton Plains?", a: "Early morning, before clouds roll in and obscure the view — arriving later is a common mistake." },
+          { q: "Is Horton Plains colder than Nuwara Eliya?", a: "Yes, its high elevation makes it noticeably cooler, so bring a light jacket regardless of season." },
+        ],
+      };
+
     case "best-tea-factory-tour-nuwara-eliya":
       return {
         title: "Which Is the Best Tea Factory Tour near Nuwara Eliya?",

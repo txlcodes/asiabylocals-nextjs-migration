@@ -2372,7 +2372,7 @@ export const NUWARA_ELIYA_INFO_SLUGS = [
   'nuwara-eliya-tea-guide',
   'horton-plains-guide',
   'best-tours-in-nuwara-eliya',
-  'best-tea-factory-tour-nuwara-eliya',
+  'best-tea-factory-tour-nuwara-eliya', 'best-horton-plains-tour-nuwara-eliya',
   'should-i-book-nuwara-eliya-tour-direct-or-through-app',
   'how-much-should-a-private-tour-guide-cost-in-nuwara-eliya',
   'is-horseback-riding-worth-it-nuwara-eliya', 'is-adams-peak-hike-worth-it-nuwara-eliya',
