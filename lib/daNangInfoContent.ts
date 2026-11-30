@@ -577,6 +577,47 @@ export function getDaNangInfoContent(slug: string): CityInfoData | null {
         ],
       };
 
+    case "best-ba-na-hills-golden-bridge-tour-da-nang":
+      return {
+        title: "Which Is the Best Ba Na Hills and Golden Bridge Tour from Da Nang?",
+        seoTitle: "Best Ba Na Hills Golden Bridge Tour Da Nang 2026",
+        description: "A budget group tour, a small-group version, one that adds Marble Mountains, or a sunset-with-dinner option: an honest comparison of Ba Na Hills and Golden Bridge tours from Da Nang.",
+        heroImage: "https://images.asiabylocals.com/asiabylocals/tours/ba-na-hills-and-golden-bridge-tour-and-options/img0/1600.webp",
+        sections: [
+          {
+            title: "The Short Answer",
+            content: "For most travelers the best way to see Ba Na Hills and the Golden Bridge is a standard full-day group tour, since it covers the cable car ride, the Golden Bridge's hands sculpture, and the French Village at the top without paying extra for a smaller group or added stops.",
+            tourCard: { slug: "full-day-golden-bridge-and-ba-na-hills-group-tour", title: "Full Day Golden Bridge and Ba Na Hills Group Tour", description: "A standard full-day group tour covering the Golden Bridge and Ba Na Hills.", price: "From $19", duration: "8 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/full-day-golden-bridge-and-ba-na-hills-group-tour/img0/1600.webp" },
+          },
+          {
+            title: "Cheapest: Tour and Options",
+            content: "The lowest-priced version with flexible add-on options, good for travelers who want to keep the core visit cheap and only pay extra for specific extras they actually want.",
+            tourCard: { slug: "ba-na-hills-and-golden-bridge-tour-and-options", title: "Ba Na Hills and Golden Bridge Tour and Options", description: "A budget tour of Ba Na Hills and the Golden Bridge with optional add-ons.", price: "From $16", duration: "8 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/ba-na-hills-and-golden-bridge-tour-and-options/img0/1600.webp" },
+          },
+          {
+            title: "If you want a smaller group",
+            content: "This version caps the group size, worth it for travelers who find standard large-bus day tours crowded and want more room on the cable car and at the viewpoints.",
+            tourCard: { slug: "bana-hills-and-golden-bridge-small-group-tour-in-da-nang", title: "Bana Hills and Golden Bridge Small Group Tour in Da Nang", description: "A small-group tour of Ba Na Hills and the Golden Bridge.", price: "From $26", duration: "9 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/bana-hills-and-golden-bridge-small-group-tour-in-da-nang/img0/1600.webp" },
+          },
+          {
+            title: "If you want Marble Mountains added",
+            content: "This version adds a stop at the Marble Mountains, worth it for travelers who want to combine Da Nang's two biggest landmark visits into one day rather than booking them separately.",
+            tourCard: { slug: "ba-na-hills-golden-bridge-and-marble-mountains", title: "Ba Na Hills, Golden Bridge and Marble Mountains", description: "A tour combining Ba Na Hills, the Golden Bridge, and the Marble Mountains.", price: "From $36", duration: "5 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/ba-na-hills-golden-bridge-and-marble-mountains/img0/1600.webp" },
+          },
+          {
+            title: "If you want sunset timing with dinner",
+            content: "This version times the visit for sunset and includes dinner at the top, worth it for travelers who want the Golden Bridge in golden-hour light rather than the midday crowds.",
+            tourCard: { slug: "explore-ba-na-hill-golden-bridge-in-the-sunset-with-dinner-da-nang", title: "Explore Ba Na Hill, Golden Bridge in the Sunset with Dinner", description: "A sunset tour of Ba Na Hills and the Golden Bridge with dinner included.", price: "From $40", duration: "7 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/explore-ba-na-hill-golden-bridge-in-the-sunset-with-dinner-da-nang/img0/1600.webp" },
+          },
+          { title: "Practical Tips", content: "Go early or aim for the sunset slot to avoid the midday crowds at the Golden Bridge's hands sculpture, which gets very busy by late morning. The cable car ride itself is one of the world's longest and is worth the trip on its own, regardless of weather." },
+        ],
+        faqs: [
+          { q: "What is the best Ba Na Hills and Golden Bridge tour from Da Nang?", a: "A standard full-day group tour suits most visitors; go small-group or add Marble Mountains depending on your priorities." },
+          { q: "Is the Golden Bridge worth the trip from Da Nang?", a: "Yes, it's one of Vietnam's most photographed landmarks, and the cable car ride up is itself one of the longest in the world." },
+          { q: "When is the best time to visit the Golden Bridge?", a: "Early morning or sunset, to avoid the midday crowds at the hands sculpture." },
+        ],
+      };
+
     case "is-son-tra-wildlife-tour-worth-it-da-nang":
       return {
         title: "Is the Son Tra Wildlife Experience Worth It in Da Nang?",
