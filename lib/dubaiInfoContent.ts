@@ -1219,6 +1219,42 @@ export function getDubaiInfoContent(slug: string): CityInfoData | null {
         ],
       };
 
+    case "best-dubai-frame-tour-dubai":
+      return {
+        title: "Which Is the Best Dubai Frame Tour?",
+        seoTitle: "Best Dubai Frame Tour 2026: Honest Comparison",
+        description: "A cheap combo with Old Town and the Blue Mosque, a version with the Museum of the Future, a Miracle Garden and Global Village combo, or a pairing with The View at the Palm: an honest comparison of Dubai Frame tours.",
+        heroImage: "https://res.cloudinary.com/dx2fxyaft/image/upload/v1788867971/asiabylocals/tours/dubai-frame-tickets-with-old-town-creek-and-blue-mosque-tour/img1.jpg",
+        sections: [
+          {
+            title: "The Short Answer",
+            content: "For most travelers the best Dubai Frame tour pairs the entry ticket with Old Dubai, the Creek, and the Blue Mosque, since the Frame itself is a relatively quick visit, mostly the elevator ride and the glass-floor sky bridge, and this version makes the most of the trip by adding nearby old-city sightseeing.",
+            tourCard: { slug: "dubai-frame-tickets-with-old-town-creek-and-blue-mosque-tour", title: "Dubai Frame Tickets with Old Town, Creek and Blue Mosque Tour", description: "Dubai Frame entry tickets combined with Old Town, the Creek, and the Blue Mosque.", price: "From $35", duration: "Flexible", image: "https://res.cloudinary.com/dx2fxyaft/image/upload/v1788867971/asiabylocals/tours/dubai-frame-tickets-with-old-town-creek-and-blue-mosque-tour/img1.jpg" },
+          },
+          {
+            title: "If you want it with the Museum of the Future",
+            content: "This version pairs the Frame with Burj Al Arab views and the Museum of the Future, worth it for travelers who want to cover two of Dubai's most photographed modern landmarks in one booking.",
+            tourCard: { slug: "dubai-future-museum-burj-al-arab-and-dubai-frame", title: "Dubai: Future Museum, Burj Al Arab, and Dubai Frame Tour", description: "A tour combining the Museum of the Future, Burj Al Arab, and the Dubai Frame.", price: "From $65", duration: "Flexible", image: "https://images.asiabylocals.com/asiabylocals/tours/uae-539600/img0/1600.webp" },
+          },
+          {
+            title: "If you want gardens added",
+            content: "This version combines the Frame with Miracle Garden and Global Village options, worth it for travelers who want a broader sampler of Dubai's attractions rather than a single stop.",
+            tourCard: { slug: "dubai-miracle-garden-global-village-dubai-frame-op", title: "Dubai: Miracle Garden, Global Village, & Dubai Frame Options", description: "A tour combining Miracle Garden, Global Village, and the Dubai Frame.", price: "From $91", duration: "Flexible", image: "https://images.asiabylocals.com/asiabylocals/tours/uae-540443/img0/1600.webp" },
+          },
+          {
+            title: "If you want it paired with The View at the Palm",
+            content: "This version combines the Frame with The View at the Palm, Dubai's other major observation deck, worth it for travelers who want two different skyline perspectives in one day.",
+            tourCard: { slug: "dubai-dubai-frame-and-the-view-at-the-palm", title: "Dubai: Dubai Frame and The View at The Palm with Transfer", description: "A tour combining the Dubai Frame and The View at the Palm.", price: "From $392", duration: "Flexible", image: "https://images.asiabylocals.com/asiabylocals/tours/uae-1483831/img0/1600.webp" },
+          },
+          { title: "Practical Tips", content: "The Frame sits between Old and New Dubai, framing both skylines in one view, so pairing it with Old Dubai sightseeing makes efficient use of the location. Afternoon visits catch better light for photos from the glass-floor bridge." },
+        ],
+        faqs: [
+          { q: "What is the best Dubai Frame tour?", a: "A combo with Old Dubai and the Blue Mosque suits most visitors; add the Museum of the Future or gardens for a fuller day." },
+          { q: "How long does a Dubai Frame visit take?", a: "The Frame itself is a relatively quick visit, mostly the elevator ride and glass-floor bridge, so most tours pair it with other nearby sights." },
+          { q: "What makes the Dubai Frame special?", a: "It frames both Old and New Dubai's skylines in a single view from its elevated glass-floor bridge." },
+        ],
+      };
+
     case "is-atlantis-aquaventure-worth-it-dubai":
       return {
         title: "Is Atlantis Aquaventure Worth It in Dubai?",
