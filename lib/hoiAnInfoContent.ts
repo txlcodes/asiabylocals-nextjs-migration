@@ -127,6 +127,42 @@ export function getHoiAnInfoContent(slug: string): CityInfoData | null {
         ],
       };
 
+    case "best-my-son-sanctuary-tour-hoi-an":
+      return {
+        title: "Which Is the Best My Son Sanctuary Tour from Hoi An?",
+        seoTitle: "Best My Son Sanctuary Tour Hoi An 2026",
+        description: "An early-morning tour with breakfast, a version with local noodles, a river cruise combo, or a pairing with Marble Mountains: an honest comparison of My Son Sanctuary tours.",
+        heroImage: "https://images.asiabylocals.com/asiabylocals/tours/my-son-sanctuary-early-morning-w-breakfast-and-coffee/img0/1600.webp",
+        sections: [
+          {
+            title: "The Short Answer",
+            content: "For most travelers the best My Son Sanctuary tour is an early-morning departure with breakfast, since going early is the single biggest factor in how good the visit is — My Son has almost no shade and gets punishingly hot by mid-morning, so beating the heat and the crowds matters more than any add-on.",
+            tourCard: { slug: "my-son-sanctuary-early-morning-w-breakfast-and-coffee", title: "My Son Sanctuary Early Morning w. Breakfast and Coffee", description: "An early-morning My Son Sanctuary tour with breakfast and coffee included.", price: "From $16", duration: "5 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/my-son-sanctuary-early-morning-w-breakfast-and-coffee/img0/1600.webp" },
+          },
+          {
+            title: "If you want a local food twist",
+            content: "This version pairs the early visit with Quang noodle, a specialty regional dish, worth it for travelers who want a genuine local food stop built into the tour rather than a generic breakfast.",
+            tourCard: { slug: "my-son-morning-tour-with-quang-noodle-in-hoi-an", title: "My Son Morning Tour with Quang Noodle", description: "A My Son Sanctuary morning tour including the regional Quang noodle dish.", price: "From $19", duration: "5 hours", image: "https://res.cloudinary.com/dx2fxyaft/image/upload/v1789201682/asiabylocals/tours/my-son-morning-tour-with-quang-noodle-in-hoi-an/img0.jpg" },
+          },
+          {
+            title: "If you want a river cruise back",
+            content: "This version returns via a Thu Bon River cruise instead of the standard road trip, worth it for travelers who want a more scenic, relaxed way back to Hoi An after the ruins.",
+            tourCard: { slug: "my-son-sanctuary-and-thu-bon-river-cruise-from-hoi-an-ha-long", title: "My Son Sanctuary - Thu Bon River Cruise From Hoi An", description: "A My Son Sanctuary tour with a return via Thu Bon River cruise.", price: "From $29", duration: "5 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/my-son-sanctuary-and-thu-bon-river-cruise-from-hoi-an-ha-long/img0/1600.webp" },
+          },
+          {
+            title: "If you want it paired with Marble Mountains",
+            content: "This version combines My Son with a stop at the Marble Mountains, worth it for travelers who want both of the region's major historical and natural landmarks covered in a single day.",
+            tourCard: { slug: "my-son-sanctuary-and-marble-mountains-guided-tour-in-hoi-an", title: "My Son Sanctuary and Marble Mountains Guided Tour", description: "A tour combining My Son Sanctuary and the Marble Mountains.", price: "From $29", duration: "7 hours", image: "https://res.cloudinary.com/dx2fxyaft/image/upload/v1789201754/asiabylocals/tours/my-son-sanctuary-and-marble-mountains-guided-tour-in-hoi-an/img0.jpg" },
+          },
+          { title: "Practical Tips", content: "Take the earliest departure you can find, usually around 5:30-6am; there's almost no shade at the site and it gets genuinely punishing by mid-morning. Bring water regardless of which tour you pick, since shelter is limited even in the early hours." },
+        ],
+        faqs: [
+          { q: "What is the best My Son Sanctuary tour from Hoi An?", a: "An early-morning departure with breakfast suits most visitors, since going early matters more than any other difference between tours." },
+          { q: "Why is My Son missing some of its temples?", a: "Parts of the site were destroyed by American bombing during the war, when the valley was used by Viet Cong forces." },
+          { q: "How long does a My Son Sanctuary tour take?", a: "Most run 4.5-7 hours round trip from Hoi An, depending on whether they include extra stops like Marble Mountains." },
+        ],
+      };
+
     case "best-time-to-visit-hoi-an":
       return {
         title: "Best Time to Visit Hoi An",

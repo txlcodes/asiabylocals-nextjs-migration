@@ -3206,6 +3206,7 @@ export const HOI_AN_INFO_SLUGS = [
   'hoi-an-ancient-town-guide',
   'hoi-an-tailoring-guide',
   'my-son-sanctuary-guide',
+  'best-my-son-sanctuary-tour-hoi-an',
   'best-time-to-visit-hoi-an',
   'hoi-an-cooking-classes-guide',
   'hoi-an-lantern-festival-and-night-guide',
