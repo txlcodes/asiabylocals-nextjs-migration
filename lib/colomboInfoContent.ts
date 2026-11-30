@@ -1288,6 +1288,42 @@ export function getColomboInfoContent(slug: string): CityInfoData | null {
         ],
       };
 
+    case "best-food-tour-colombo":
+      return {
+        title: "Which Is the Best Food Tour in Colombo?",
+        seoTitle: "Best Food Tour Colombo 2026: Honest Comparison",
+        description: "A rail-and-foot street food tour, a budget tuk-tuk option with pickup, a sightseeing-plus-food combo, or an evening tastings tour: an honest comparison of Colombo food tours.",
+        heroImage: "https://images.asiabylocals.com/achefstour/colombo-lunch-1/1600.webp",
+        sections: [
+          {
+            title: "The Short Answer",
+            content: "For most travelers the best food tour is the street food tour by rail and foot, since it covers genuine local eating spots on foot and via Colombo's commuter rail, a more authentic angle than a tuk-tuk circuit built mainly for sightseeing.",
+            tourCard: { slug: "colombo-street-food-tour-by-rail-and-foot", title: "Colombo Street Food Tour by Rail and Foot", description: "A street food tour of Colombo combining rail travel and walking.", price: "From $51", duration: "4 hours", image: "https://images.asiabylocals.com/achefstour/colombo-lunch-1/1600.webp" },
+          },
+          {
+            title: "Cheapest: Local Food Tour by Tuk-Tuk with Pickup",
+            content: "A lower-priced, shorter tuk-tuk food tour with hotel pickup included, good for travelers who want the tuk-tuk food format without committing to a longer afternoon.",
+            tourCard: { slug: "colombo-local-food-tour-by-tuk-tuk-with-pickup", title: "Colombo: Local Food Tour by Tuk-Tuk with Pickup: All-Include", description: "A budget local food tour by tuk-tuk with hotel pickup included.", price: "From $52", duration: "2 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/sl-1445327/img0/1600.webp" },
+          },
+          {
+            title: "If you want food and sightseeing combined",
+            content: "This version pairs the food stops with general city sightseeing by tuk-tuk, worth it for travelers who want both covered in one booking rather than doing a separate city tour.",
+            tourCard: { slug: "colombo-local-food-tour-sightseeing-by-tuk-tuk", title: "Colombo: Local Food Tour & Sightseeing by Tuk-Tuk with Meals", description: "A tuk-tuk tour combining local food stops with city sightseeing.", price: "From $81", duration: "3 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/sl-705092/img0/1600.webp" },
+          },
+          {
+            title: "If you want it in the evening",
+            content: "This version runs in the evening with tastings included, worth it for travelers who want to see Colombo's street food scene come alive after dark rather than during the day.",
+            tourCard: { slug: "colombo-evening-street-food-tour-tastings-included", title: "Colombo Evening Street Food Tour with Tastings Included", description: "An evening street food tour of Colombo with tastings included.", price: "From $143", duration: "3 hours", image: "https://res.cloudinary.com/dx2fxyaft/image/upload/v1788368488/asiabylocals/tours/all-inclusive-colombo-food-experience-tour-evening-night/img0.jpg" },
+          },
+          { title: "Practical Tips", content: "Come hungry; the format is several small tastings across stops, not one large sit-down meal. Tell your guide about spice tolerance upfront, since Sri Lankan street food runs genuinely hot by default." },
+        ],
+        faqs: [
+          { q: "What is the best food tour in Colombo?", a: "A street food tour by rail and foot suits most visitors for authenticity; go tuk-tuk for convenience, or evening for a livelier atmosphere." },
+          { q: "Is Sri Lankan street food very spicy?", a: "Yes, by default; tell your guide about your spice tolerance before the tastings begin." },
+          { q: "How many stops are included in a Colombo food tour?", a: "Most cover several small tastings across multiple stops rather than one large meal, so pace yourself." },
+        ],
+      };
+
     case "is-tuk-tuk-food-tour-worth-it-colombo":
       return {
         title: "Is the Colombo Food Tasting Tour by Tuk-Tuk Worth It?",

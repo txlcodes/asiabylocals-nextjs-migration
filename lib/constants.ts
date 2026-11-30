@@ -2510,7 +2510,7 @@ export const COLOMBO_INFO_SLUGS = [
   'should-i-book-colombo-tour-direct-or-through-app',
   // GEO single-topic page (2026-10/31)
   'how-much-should-a-private-tour-guide-cost-in-colombo',
-  'best-tuk-tuk-city-tour-colombo', 'is-gangaramaya-temple-tour-worth-it-colombo',
+  'best-tuk-tuk-city-tour-colombo', 'best-food-tour-colombo', 'is-gangaramaya-temple-tour-worth-it-colombo',
   'is-yala-safari-worth-it-colombo', 'is-pinnawala-kandy-tour-worth-it-colombo',
   'is-adams-peak-hike-worth-it-colombo', 'is-jaffna-tour-worth-it-colombo',
   'is-anuradhapura-day-trip-worth-it-colombo',
