@@ -1058,6 +1058,49 @@ export function getQatarInfoContent(slug: string): CityInfoData | null {
         ],
       };
 
+    case "best-desert-safari-tour-doha":
+      return {
+        title: "Which Is the Best Desert Safari Tour from Doha?",
+        seoTitle: "Best Desert Safari Tour Doha 2026: 4 Real Options",
+        description: "Budget dune bashing, night safari with stargazing, premium all-activities, or an ATV and quad bike combo: an honest comparison of Doha desert safari tours.",
+        heroImage: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/6ecaf6343c8b14f45ccc01475cfa91710fd7fcd15dca19bc95414b631871a03c.png",
+        sections: [
+          {
+            title: "The Short Answer",
+            content: "For most travelers the best desert safari from Doha is a budget-friendly standard tour covering dune bashing in a 4x4, since the core format, dune bashing plus a stop at the Inland Sea, is nearly identical across the hundreds of listings on offer. With this much supply at similar prices, the real decision is daytime versus night, how many extra activities get added, and whether you want ATV or quad time as well.",
+            tourCard: { slug: "doha-budget-friendly-desert-safari-with-dune", title: "Doha: Budget-Friendly Desert Safari with Dune Bashing", description: "The standard budget desert safari from Doha with 4x4 dune bashing.", price: "From $19", duration: "4 hours", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/6ecaf6343c8b14f45ccc01475cfa91710fd7fcd15dca19bc95414b631871a03c.png" },
+          },
+          {
+            title: "If you want stargazing over daytime heat",
+            content: "A night safari swaps the midday desert heat for dune bashing after dark followed by stargazing under genuinely clear desert skies, worth it for travelers who'd rather avoid Doha's daytime temperatures and get a different kind of view instead.",
+            tourCard: { slug: "doha-night-safari-with-dune-bashing-clear-sky", title: "Doha: Night Safari with Dune Bashing & Clear-Sky Stargazing", description: "A night desert safari with dune bashing and stargazing.", price: "From $26", duration: "4 hours", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/9eb1727443af0361ec8886f3feb625d8a63aaad8e2f142e90251760e7d462d0e.jpeg" },
+          },
+          {
+            title: "If you want the fullest version with the Inland Sea",
+            content: "A premium version adds a proper visit to Khor Al Adaid, the Inland Sea where the desert meets open water with no barrier, worth it for travelers who want the single most distinctive Qatari landscape included rather than just the dunes.",
+            tourCard: { slug: "qatar-premium-desert-safari-with-inland-sea-visit", title: "Qatar: Premium Desert Safari with Inland Sea Visit", description: "A premium desert safari including a visit to the Inland Sea.", price: "From $29", duration: "4 hours", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/6ecdcd90b841ebc3b1b182edbff4815755746df40da43be4ebf0a25bfd0ccc16.jpeg" },
+          },
+          {
+            title: "If you want more adrenaline added",
+            content: "This version adds ATV and quad/buggy time alongside the standard dune bashing, camel ride, and sandboarding, worth it for travelers who want more active time in the dunes rather than just riding as a passenger in the 4x4.",
+            tourCard: { slug: "doha-atv-quadbuggy-dune-bashing-camel-ride", title: "Doha: ATV, Quad/Buggy Dune Bashing, Camel Ride, Sandboarding", description: "A desert safari adding ATV and quad/buggy riding to the standard activities.", price: "From $19", duration: "4 hours", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/f3d529920b2c44756bc81246bfe41d01239cc058982c487be7d54dea5992c0cd.png" },
+          },
+          {
+            title: "Practical Tips",
+            content: "With hundreds of nearly identical listings at similar prices, confirm your operator's actual pickup time and vehicle type before booking rather than assuming; a few listings run genuinely short on time (some as little as 20 minutes of actual dune bashing) despite similar-looking titles. If you're prone to motion sickness, mention it when booking, since dune bashing is a genuinely rough, bouncing ride by design."
+          }
+        ],
+        faqs: [
+          { q: "What is the best desert safari tour from Doha?", a: "A budget-friendly standard dune bashing tour suits most visitors, since the core format is nearly identical across operators; add a night departure for stargazing or the Inland Sea for the fullest version." },
+          { q: "Day or night desert safari in Doha?", a: "Night safaris avoid the daytime heat and add stargazing under clear desert skies; day safaris give better visibility for photos of the dunes themselves." },
+          { q: "What's included in a standard Doha desert safari?", a: "4x4 dune bashing is the core activity, usually paired with some combination of camel riding, sandboarding, and a stop at or near the Inland Sea, depending on the specific tour." }
+        ],
+        jsonLd: { "@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
+          { "@type": "Question", "name": "What is the best desert safari tour from Doha?", "acceptedAnswer": { "@type": "Answer", "text": "A budget-friendly standard dune bashing tour suits most visitors." } },
+          { "@type": "Question", "name": "Day or night desert safari in Doha?", "acceptedAnswer": { "@type": "Answer", "text": "Night safaris avoid the heat and add stargazing; day safaris give better visibility for photos." } }
+        ] },
+      };
+
     case "best-tours-in-doha":
       return {
         title: "Best Tours in Doha — 2026, Honestly Compared",
