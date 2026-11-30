@@ -2622,6 +2622,42 @@ export function getPhilippinesInfoContent(slug: string): CityInfoData | null {
         ],
       };
 
+    case "best-temple-of-leah-sirao-garden-tour-cebu":
+      return {
+        title: "Which Is the Best Temple of Leah and Sirao Garden Tour in Cebu?",
+        seoTitle: "Best Temple of Leah Sirao Garden Tour Cebu 2026",
+        description: "A budget half-day Sirao Garden tour, a photo tour adding Temple of Leah and La Vie, a Taoist Temple combo, or a sunset version with dinner: an honest comparison of Temple of Leah and Sirao Garden tours in Cebu.",
+        heroImage: "https://images.asiabylocals.com/asiabylocals/tours/cebu-city-with-sirao-garden-half-day-tour/img0/1600.webp",
+        sections: [
+          {
+            title: "The Short Answer",
+            content: "For most travelers the best way to see this highland area is a half-day Cebu City tour with Sirao Garden, since it covers the colorful flower garden alongside city sightseeing at the lowest price among the real options.",
+            tourCard: { slug: "cebu-city-with-sirao-garden-half-day-tour", title: "Cebu City with Sirao Garden Half Day Tour", description: "A half-day Cebu City tour including Sirao Garden.", price: "From $77", duration: "Flexible", image: "https://images.asiabylocals.com/asiabylocals/tours/cebu-city-with-sirao-garden-half-day-tour/img0/1600.webp" },
+          },
+          {
+            title: "If photos are the priority",
+            content: "This version is framed as a dedicated photo tour covering Sirao Garden, Temple of Leah, and La Vie, worth it for travelers who want composition guidance and multiple scenic backdrops.",
+            tourCard: { slug: "cebu-photo-tour-of-sirao-garden-temple-of-leah", title: "Cebu: Photo Tour of Sirao Garden, Temple of Leah & La Vie", description: "A photo tour covering Sirao Garden, Temple of Leah, and La Vie in Cebu.", price: "From $87", duration: "Flexible", image: "https://images.asiabylocals.com/asiabylocals/tours/cebu-photo-tour-of-sirao-garden-temple-of-leah/img0/1600.webp" },
+          },
+          {
+            title: "If you want a Taoist Temple added",
+            content: "This version pairs Temple of Leah and Sirao Garden with a visit to the Taoist Temple, worth it for travelers who want a third religious or cultural landmark in the same outing.",
+            tourCard: { slug: "cebu-temple-of-leah-sirao-garden-taoist-temple", title: "Cebu: Temple of Leah, Sirao Garden, & Taoist Temple Tour", description: "A tour combining Temple of Leah, Sirao Garden, and the Taoist Temple.", price: "From $151", duration: "Flexible", image: "https://images.asiabylocals.com/asiabylocals/tours/cebu-temple-of-leah-sirao-garden-taoist-temple/img0/1600.webp" },
+          },
+          {
+            title: "If you want sunset with dinner",
+            content: "This version is a highlands sunset tour with Temple of Leah and dinner included, worth it for travelers who want the golden-hour light over the city view followed by a meal.",
+            tourCard: { slug: "cebu-highlands-sunset-tour-with-temple-of-leah", title: "Cebu: Highlands Sunset Tour with Temple of Leah & Dinner", description: "A highlands sunset tour with Temple of Leah and dinner included.", price: "From $162", duration: "Flexible", image: "https://images.asiabylocals.com/asiabylocals/tours/cebu-highlands-sunset-tour-with-temple-of-leah/img0/1600.webp" },
+          },
+          { title: "Practical Tips", content: "Temple of Leah is a privately built Roman-inspired temple dedicated to a businessman's late wife, so it's a modern monument rather than an ancient religious site, worth knowing before you go in expecting centuries of history. Sirao Garden's flowers bloom best in the cooler, drier months, so check seasonal conditions if the garden's colors are your main reason for visiting." },
+        ],
+        faqs: [
+          { q: "What is the best Temple of Leah and Sirao Garden tour in Cebu?", a: "A half-day Cebu City tour with Sirao Garden suits most visitors at the lowest price; go for a dedicated photo tour, add the Taoist Temple, or book sunset with dinner for a fuller evening." },
+          { q: "Is Temple of Leah an ancient temple?", a: "No, it's a modern, privately built Roman-inspired monument dedicated to a businessman's late wife, not an ancient religious site." },
+          { q: "When is the best time to see Sirao Garden's flowers?", a: "During the cooler, drier months, when the garden's blooms are at their best." },
+        ],
+      };
+
     case "best-chocolate-hills-tour-cebu":
       return {
         title: "Which Is the Best Chocolate Hills Tour in Bohol?",
