@@ -1011,6 +1011,42 @@ export function getNusaPenidaInfoContent(slug: string): CityInfoData | null {
         ],
       };
 
+    case "best-scuba-diving-tour-nusa-penida":
+      return {
+        title: "Which Is the Best Scuba Diving Tour in Nusa Penida?",
+        seoTitle: "Best Scuba Diving Tour Nusa Penida 2026",
+        description: "A budget fun diving island adventure, a beginner 2-dive course, a version adding Nusa Lembongan, or a 3-dive trip from Sanur: an honest comparison of Nusa Penida scuba diving tours.",
+        heroImage: "https://images.asiabylocals.com/asiabylocals/tours/fun-diving-island-adventure-1-day-trip-lunch-in-nusa-penida/img0/1600.webp",
+        sections: [
+          {
+            title: "The Short Answer",
+            content: "For most travelers the best scuba diving tour is a fun diving island adventure with lunch, since it covers Nusa Penida's dive sites at the lowest price among the real options for certified divers.",
+            tourCard: { slug: "fun-diving-island-adventure-1-day-trip-lunch-in-nusa-penida", title: "Fun Diving Island Adventure 1-Day Trip + Lunch", description: "A 1-day fun diving trip around Nusa Penida with lunch included.", price: "From $184", duration: "1 day", image: "https://images.asiabylocals.com/asiabylocals/tours/fun-diving-island-adventure-1-day-trip-lunch-in-nusa-penida/img0/1600.webp" },
+          },
+          {
+            title: "If you've never dived before",
+            content: "This version is a beginner course with 2 ocean dives, worth it for travelers with no diving certification who want to try it under instructor supervision rather than snorkeling at the surface.",
+            tourCard: { slug: "beginner-scuba-diving-with-2-ocean-dives-in-nusa-penida", title: "Beginner Scuba Diving with 2 Ocean Dives", description: "A beginner scuba diving experience with 2 ocean dives in Nusa Penida.", price: "From $237", duration: "1 day", image: "https://images.asiabylocals.com/asiabylocals/tours/beginner-scuba-diving-with-2-ocean-dives-in-nusa-penida/img0/1600.webp" },
+          },
+          {
+            title: "If you want Lembongan added",
+            content: "This version is a beginner dive trip covering both Nusa Penida and Nusa Lembongan, worth it for travelers who want dive sites around both islands in one package.",
+            tourCard: { slug: "beginner-scuba-diving-to-nusa-penida-and-lembongan", title: "Beginner Scuba Diving to Nusa Penida and Lembongan", description: "A beginner scuba diving trip covering Nusa Penida and Nusa Lembongan.", price: "From $363", duration: "1 day", image: "https://images.asiabylocals.com/asiabylocals/tours/beginner-scuba-diving-to-nusa-penida-and-lembongan/img0/1600.webp" },
+          },
+          {
+            title: "If you want 3 dives from Sanur",
+            content: "This version is a 3-dive day trip departing from Sanur in Bali, worth it for certified divers staying in Bali who want a fuller day of diving rather than just 1-2 dives.",
+            tourCard: { slug: "bali-sanur-scuba-diving-day-trip-to-nusa-penida-3-dives-nusa-penida", title: "Bali Sanur: Scuba Diving Day Trip to Nusa Penida, 3 Dives", description: "A 3-dive scuba diving day trip to Nusa Penida departing from Sanur.", price: "From $527", duration: "1 day", image: "https://images.asiabylocals.com/asiabylocals/tours/bali-sanur-scuba-diving-day-trip-to-nusa-penida-3-dives-nusa-penida/img0/1600.webp" },
+          },
+          { title: "Practical Tips", content: "Nusa Penida's dive sites are known for strong currents, especially around Manta Point and Crystal Bay, so this isn't the easiest place for a first-ever dive even with instructor supervision; mention your experience level honestly when booking. Mola mola (oceanic sunfish) pass through seasonally, typically July to September, so time your trip for then if that's a specific goal." },
+        ],
+        faqs: [
+          { q: "What is the best scuba diving tour in Nusa Penida?", a: "A fun diving island adventure suits certified divers at the lowest price; beginners should book a dedicated 2-dive course, and those wanting more diving can add Lembongan or book 3 dives from Sanur." },
+          { q: "Is Nusa Penida good for beginner divers?", a: "The currents can be strong, especially around Manta Point and Crystal Bay, so be honest about your experience level when booking a beginner course." },
+          { q: "When can you see mola mola at Nusa Penida?", a: "Typically July to September, when the oceanic sunfish passes through the area's waters seasonally." },
+        ],
+      };
+
     case "is-coral-reef-restoration-worth-it-nusa-penida":
       return {
         title: "Is Coral Reef Restoration with Marine Scientists Worth It in Nusa Penida?",
