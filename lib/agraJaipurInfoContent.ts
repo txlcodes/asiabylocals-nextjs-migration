@@ -1929,6 +1929,42 @@ export function getAgraJaipurInfoContent(slug: string): CityInfoData | null {
         ],
       };
 
+    case "best-monkey-temple-tour-jaipur":
+      return {
+        title: "Which Is the Best Monkey Temple Tour in Jaipur?",
+        seoTitle: "Best Monkey Temple Tour Jaipur 2026: Honest Comparison",
+        description: "A cheap sunset tour, a morning version with a local market, a sunset-and-night-city combo, or a monkey-and-sun-temple pairing: an honest comparison of Galtaji Monkey Temple tours in Jaipur.",
+        heroImage: "https://images.asiabylocals.com/asiabylocals/tours/jaipur-private-evening-tour-with-monkey-temple/img0/1600.webp",
+        sections: [
+          {
+            title: "The Short Answer",
+            content: "For most travelers the best Monkey Temple tour is the private evening sunset tour, since Galtaji's hilltop gorge setting gives genuinely good sunset views over Jaipur, and seeing the resident monkeys and sacred water tanks at dusk is a different pace from daytime monument-hopping, all at a very low price.",
+            tourCard: { slug: "jaipur-private-evening-tour-with-monkey-temple", title: "Jaipur: Private Evening Tour with Monkey Temple Sunset", description: "A private evening sunset tour to the Monkey Temple.", price: "From $7", duration: "5 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/jaipur-private-evening-tour-with-monkey-temple/img0/1600.webp" },
+          },
+          {
+            title: "If you want it in the morning with a local market",
+            content: "This version visits in the morning and adds a local market stop, worth it for travelers who prefer cooler morning temperatures and want a market-browsing element added to the temple visit.",
+            tourCard: { slug: "jaipur-morning-monkey-temple-guided-tour-with-loca", title: "Jaipur: Morning Monkey Temple Guided Tour with Local Market", description: "A morning guided tour to the Monkey Temple with a local market stop.", price: "From $13", duration: "4 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/jaipur-morning-monkey-temple-guided-tour-with-loca/img0/1600.webp" },
+          },
+          {
+            title: "If you want it paired with a night city tour",
+            content: "This version combines the sunset temple visit with a night tuk-tuk tour of the city, worth it for travelers who want to extend the evening into illuminated Jaipur sightseeing rather than ending at the temple.",
+            tourCard: { slug: "jaipur-monkey-temple-sunset-and-night-city-tour-by", title: "Jaipur: Monkey Temple Sunset and Night City Tour by Tuk-Tuk", description: "A sunset Monkey Temple visit combined with a night city tuk-tuk tour.", price: "From $30", duration: "4 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/jaipur-monkey-temple-sunset-and-night-city-tour-by/img0/1600.webp" },
+          },
+          {
+            title: "If you want it paired with the Sun Temple",
+            content: "This version pairs Galtaji with the nearby Sun Temple on the opposite hilltop, worth it for travelers who want both of the area's two temple complexes covered in one visit.",
+            tourCard: { slug: "jaipur-monkey-temple-and-sun-temple-guided-tour", title: "Jaipur: Monkey Temple and Sun Temple Guided Tour", description: "A guided tour covering both the Monkey Temple and the Sun Temple.", price: "From $30", duration: "2 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/jaipur-monkey-temple-and-sun-temple-guided-tour/img0/1600.webp" },
+          },
+          { title: "Practical Tips", content: "Keep food and loose items put away; the resident monkeys are used to tourists and will grab anything accessible. Arrive before sunset to get a good spot at the hilltop viewpoint before it fills up." },
+        ],
+        faqs: [
+          { q: "What is the best Monkey Temple tour in Jaipur?", a: "A private evening sunset tour suits most visitors; go morning for cooler weather with a market stop, or pair it with the Sun Temple or a night city tour." },
+          { q: "Is it safe to visit the Monkey Temple in Jaipur?", a: "Yes, but keep food and loose items put away, since the resident monkeys are accustomed to tourists and will grab anything accessible." },
+          { q: "What is the Monkey Temple actually called?", a: "Galtaji, a Hindu pilgrimage site in a hilltop gorge known for its resident monkeys and sacred water tanks." },
+        ],
+      };
+
     case "is-monkey-temple-sunset-tour-worth-it-jaipur":
       return {
         title: "Is the Monkey Temple Sunset Tour Worth It in Jaipur?",
