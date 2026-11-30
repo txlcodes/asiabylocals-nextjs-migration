@@ -2694,6 +2694,42 @@ export function getPhilippinesInfoContent(slug: string): CityInfoData | null {
         ],
       };
 
+    case "best-puerto-princesa-underground-river-tour":
+      return {
+        title: "Which Is the Best Puerto Princesa Underground River Tour?",
+        seoTitle: "Best Puerto Princesa Underground River Tour 2026",
+        description: "A budget guided day trip, a standard tour from the city, a boat tour with a souvenir kit, or a version adding Honda Bay island hopping: an honest comparison of Puerto Princesa Underground River tours.",
+        heroImage: "https://images.asiabylocals.com/asiabylocals/tours/from-puerto-princesa-underground-river-guided-day/img0/1600.webp",
+        sections: [
+          {
+            title: "The Short Answer",
+            content: "For most travelers the best Underground River tour is a guided day trip, since it covers the UNESCO-listed cave system at the lowest price among the real options.",
+            tourCard: { slug: "from-puerto-princesa-underground-river-guided-day", title: "From Puerto Princesa: Underground River Guided Day Trip", description: "A guided day trip to the Puerto Princesa Underground River.", price: "From $52", duration: "Flexible", image: "https://images.asiabylocals.com/asiabylocals/tours/from-puerto-princesa-underground-river-guided-day/img0/1600.webp" },
+          },
+          {
+            title: "If you're starting from the city proper",
+            content: "This version departs directly from Puerto Princesa city proper, worth it for travelers who want pickup and drop-off handled from their city accommodation rather than a separate transfer point.",
+            tourCard: { slug: "puerto-princesa-underground-river-tour-from-city", title: "Puerto Princesa: Underground River Tour From City Proper", description: "An Underground River tour departing from Puerto Princesa city proper.", price: "From $65", duration: "Flexible", image: "https://images.asiabylocals.com/asiabylocals/tours/puerto-princesa-underground-river-tour-from-city/img0/1600.webp" },
+          },
+          {
+            title: "If you want a keepsake included",
+            content: "This version includes a boat tour and a souvenir kit, worth it for travelers who want a physical memento of the visit bundled into the booking.",
+            tourCard: { slug: "puerto-princesa-underground-river-boat-tour", title: "Puerto Princesa Underground River: Boat Tour & Souvenir Kit", description: "An Underground River boat tour with a souvenir kit included.", price: "From $90", duration: "Flexible", image: "https://images.asiabylocals.com/asiabylocals/tours/puerto-princesa-underground-river-boat-tour/img0/1600.webp" },
+          },
+          {
+            title: "If you want Honda Bay added",
+            content: "This version pairs the Underground River with multiple days of Honda Bay island hopping, worth it for travelers who want to extend their Puerto Princesa time across both the cave system and nearby islands.",
+            tourCard: { slug: "puerto-princesa-3-days-honda-bay-island-hopping", title: "Puerto Princesa 3 Days Honda Bay Island Hopping", description: "A 3-day itinerary covering Honda Bay island hopping from Puerto Princesa.", price: "From $133", duration: "3 days", image: "https://images.asiabylocals.com/asiabylocals/tours/puerto-princesa-3-days-honda-bay-island-hopping/img0/1600.webp" },
+          },
+          { title: "Practical Tips", content: "The Underground River is a UNESCO World Heritage Site and one of the New7Wonders of Nature, with daily visitor numbers capped by permit, so book ahead in peak season rather than assuming you can walk up and join a boat. The cave tour covers only a portion of the full river system by boat, with bats and swiftlets commonly seen along the ceiling, so bring a light jacket since the cave interior is noticeably cooler than outside." },
+        ],
+        faqs: [
+          { q: "What is the best Puerto Princesa Underground River tour?", a: "A guided day trip suits most visitors at the lowest price; pick a city-proper departure for convenience, or add Honda Bay island hopping for a fuller multi-day Puerto Princesa itinerary." },
+          { q: "Do I need to book the Underground River tour in advance?", a: "Yes, daily visitor numbers are capped by permit, so booking ahead in peak season is strongly advised rather than assuming a walk-up spot." },
+          { q: "Is the Underground River a UNESCO site?", a: "Yes, it's a UNESCO World Heritage Site and one of the New7Wonders of Nature." },
+        ],
+      };
+
     case "best-coron-island-hopping-tour":
       return {
         title: "Which Is the Best Coron Island Hopping Tour?",
