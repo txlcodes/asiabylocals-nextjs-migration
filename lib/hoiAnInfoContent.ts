@@ -811,6 +811,42 @@ export function getHoiAnInfoContent(slug: string): CityInfoData | null {
         ],
       };
 
+    case "best-basket-boat-tour-hoi-an":
+      return {
+        title: "Which Is the Best Basket Boat Tour in Hoi An?",
+        seoTitle: "Best Basket Boat Tour Hoi An 2026: Honest Comparison",
+        description: "A budget coconut forest ride, a version with fishing, a market-and-cooking-class combo, or a deeper coconut village experience: an honest comparison of Hoi An basket boat tours.",
+        heroImage: "https://images.asiabylocals.com/asiabylocals/tours/hoi-an-basket-boat-ride-in-water-coconut-forest/img0/1600.webp",
+        sections: [
+          {
+            title: "The Short Answer",
+            content: "For most travelers the best basket boat tour is a standard ride through the water coconut forest, since it covers the full experience, paddling the distinctive round Vietnamese craft through narrow mangrove waterways, at a low price without extra add-ons.",
+            tourCard: { slug: "hoi-an-basket-boat-ride-in-water-coconut-forest", title: "Hoi An Basket Boat Ride in Water Coconut Forest", description: "A standard basket boat ride through Hoi An's water coconut forest.", price: "From $9", duration: "50 minutes", image: "https://images.asiabylocals.com/asiabylocals/tours/hoi-an-basket-boat-ride-in-water-coconut-forest/img0/1600.webp" },
+          },
+          {
+            title: "If you want a fishing experience added",
+            content: "This version adds a fishing activity to the basket boat ride, worth it for travelers who want a bit more to do on the water than just paddling through the forest.",
+            tourCard: { slug: "coconut-basket-boat-ride-and-fishing-experience-in-hoi-an", title: "Coconut Basket Boat Ride and Fishing Experience", description: "A basket boat ride combined with a fishing experience.", price: "From $12", duration: "45 minutes", image: "https://res.cloudinary.com/dx2fxyaft/image/upload/v1789201791/asiabylocals/tours/coconut-basket-boat-ride-and-fishing-experience-in-hoi-an/img0.jpg" },
+          },
+          {
+            title: "If you want a market tour and cooking class",
+            content: "This version pairs the basket boat ride with a local market tour and a cooking class, worth it for travelers who want to turn the activity into a fuller half-day of local culture.",
+            tourCard: { slug: "market-tour-basket-boat-ride-cooking-class-in-hoi-an", title: "Market Tour, Basket Boat Ride, Cooking Class", description: "A combined market tour, basket boat ride, and cooking class.", price: "From $23", duration: "2.5 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/market-tour-basket-boat-ride-cooking-class-in-hoi-an/img0/1600.webp" },
+          },
+          {
+            title: "If you want to see the coconut village",
+            content: "This version focuses on the coconut village itself alongside the boat ride, worth it for travelers who want more context on local life in the Cam Thanh area, not just the boat activity.",
+            tourCard: { slug: "discover-coconut-village-on-a-basket-boat-ride-in-hoi-an", title: "Discover Coconut Village on a Basket Boat Ride", description: "A basket boat ride that includes a look at the coconut village.", price: "From $34", duration: "2.5 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/discover-coconut-village-on-a-basket-boat-ride-in-hoi-an/img0/1600.webp" },
+          },
+          { title: "Practical Tips", content: "Some guides add playful spinning tricks with the basket boat, a fun, low-stakes moment good for most ages. Morning slots tend to be cooler and less crowded than midday." },
+        ],
+        faqs: [
+          { q: "What is the best basket boat tour in Hoi An?", a: "A standard ride through the water coconut forest suits most visitors; add fishing, a market tour, or a village visit depending on what interests you." },
+          { q: "What is a basket boat?", a: "A distinctively round Vietnamese craft, traditionally used by local fishermen, now used to paddle tourists through the coconut forest's mangrove waterways." },
+          { q: "How long does a basket boat ride take?", a: "Most run 45 minutes to 1.5 hours, though combo versions with a market tour or cooking class run longer." },
+        ],
+      };
+
     case "is-basket-boat-coconut-forest-worth-it-hoi-an":
       return {
         title: "Is the Basket Boat Coconut Forest Tour Worth It in Hoi An?",

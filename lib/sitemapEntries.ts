@@ -2997,6 +2997,7 @@ async function buildAllEntries(): Promise<MetadataRoute.Sitemap> {
     'my-son-sanctuary-guide',
     'best-my-son-sanctuary-tour-hoi-an',
     'best-lantern-boat-tour-hoi-an',
+    'best-basket-boat-tour-hoi-an',
     'best-time-to-visit-hoi-an',
     'hoi-an-cooking-classes-guide',
     'hoi-an-lantern-festival-and-night-guide',
