@@ -389,7 +389,7 @@ async function buildAllEntries(): Promise<MetadataRoute.Sitemap> {
     'myeongdong-shopping-guide', 'seoul-korean-bbq-guide', 'hongdae-nightlife-guide',
     'seoul-to-busan-travel', 'namsan-tower-guide', 'seoul-k-pop-tour-guide',
     'bukchon-hanok-village-guide', 'insadong-guide', 'gwangjang-market-guide',
-    'seoul-palaces-guide', 'seoul-night-market-food-guide', 'best-tours-in-seoul', 'should-i-book-seoul-tour-direct-or-through-app',
+    'seoul-palaces-guide', 'seoul-night-market-food-guide', 'best-tours-in-seoul', 'best-dmz-tour-seoul', 'should-i-book-seoul-tour-direct-or-through-app',
     'how-much-should-a-private-tour-guide-cost-in-seoul',
     'is-nami-island-tour-worth-it-seoul', 'is-han-river-cruise-worth-it-seoul',
     'is-kimchi-cooking-class-worth-it-seoul', 'is-everland-worth-it-seoul',

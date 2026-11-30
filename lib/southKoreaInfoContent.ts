@@ -1194,6 +1194,53 @@ export function getSouthKoreaInfoContent(slug: string): CityInfoData | null {
         ]
       };
 
+    case "best-dmz-tour-seoul":
+      return {
+        title: "Which Is the Best DMZ Tour from Seoul?",
+        seoTitle: "Best DMZ Tour from Seoul 2026: 4 Real Options",
+        description: "Budget tunnel and observatory trip, a defector Q&A, a veteran-led private tour, or the Starbucks observatory angle: an honest comparison of DMZ tours from Seoul.",
+        heroImage: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/683421fc25e778b26c31fe755d4dc6e301d09a2c799dd4aaff01dd692d2cf5ac.png",
+        sections: [
+          {
+            title: "The Short Answer",
+            content: "For most travelers the best DMZ tour is a standard half-day trip covering the Third Infiltration Tunnel, an observatory with North Korea views, and a photo zone, since this is the single most-booked day trip from Seoul and genuinely unlike anything else available anywhere. Note that the JSA/Panmunjom blue-hut area has been closed to civilian tours since 2023, so every current DMZ tour, including the ones below, covers what's actually open rather than the JSA itself.",
+            tourCard: { slug: "seoul-dmztunnel-observatory-jsa-photo-zone-hotel", title: "Seoul: DMZ—Tunnel, Observatory, JSA Photo Zone, Hotel Pickup", description: "A standard DMZ tour covering the tunnel, observatory, and a JSA-themed photo zone.", price: "From $65", duration: "7 hours", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/683421fc25e778b26c31fe755d4dc6e301d09a2c799dd4aaff01dd692d2cf5ac.png" },
+          },
+          {
+            title: "If you want the Starbucks observatory angle",
+            content: "This version centers on the Aegibong Starbucks Observatory, a genuinely unusual coffee shop with a North Korea view, worth it for travelers who want a more unique photo spot than the standard observatory stop.",
+            tourCard: { slug: "seoul-aegibong-starbucks-observatory-dmz-north", title: "Seoul: Aegibong Starbucks Observatory & DMZ North Korea View", description: "A DMZ tour centered on the Aegibong Starbucks Observatory with North Korea views.", price: "From $59", duration: "5 hours", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/b5df34c6f206e08f0151535694ada5159807698152bcb16603612c78092c83da.png" },
+          },
+          {
+            title: "If you want a North Korean defector's perspective",
+            content: "This version adds a meet-up and Q&A with a North Korean defector, worth it for travelers who want firsthand perspective on the divided peninsula rather than just a guide's commentary.",
+            tourCard: { slug: "seoul-dmz-north-korean-defector-meet-up-hotel", title: "Seoul: DMZ & North Korean Defector Meet Up & Hotel Pickup", description: "A DMZ tour including a meet-up and Q&A with a North Korean defector.", price: "From $65", duration: "7 hours", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/38aee8ca1f30409928ba16f1098e6a391773a7cacdb367fafd1209207f92c027.jpg" },
+          },
+          {
+            title: "If you want a veteran's firsthand account",
+            content: "This private tour is led by a veteran who actually served at the DMZ, worth it for travelers who want a genuinely personal, firsthand account rather than a standard tour guide's secondhand knowledge.",
+            tourCard: { slug: "seoul-private-dmz-tour-with-a-veteran-who-served", title: "Seoul: Private DMZ Tour with a Veteran Who Served There", description: "A private DMZ tour led by a veteran who served there.", price: "From $273", duration: "6 hours", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/cf9cb458e492aa352a58a1d46cd7fc29d134b05e9372d9b38d8bd38b0c3eff2a.jpg" },
+          },
+          {
+            title: "Practical Tips",
+            content: "Bring your passport, it's required for entry to the DMZ area and tours will turn you away without it. The JSA/Panmunjom blue-hut area has been closed to civilian visits since 2023, so don't book expecting to actually stand in the shared security area, every current tour covers the tunnel, observatories, and Imjingak Park instead."
+          }
+        ],
+        faqs: [
+          { q: "What is the best DMZ tour from Seoul?", a: "A standard half-day tour covering the Third Infiltration Tunnel, an observatory, and a photo zone suits most visitors, since it's the most-booked version of Seoul's single most unique day trip." },
+          { q: "Can I visit the JSA on a DMZ tour?", a: "No, the JSA/Panmunjom blue-hut area has been closed to civilian tours since 2023. Current DMZ tours cover the Third Infiltration Tunnel, observatories, and Imjingak Park instead." },
+          { q: "What do I need to bring for a DMZ tour?", a: "Your passport is required for entry to the DMZ area, and tours will turn you away without it." }
+        ],
+        jsonLd: {
+          "@context": "https://schema.org",
+          "@type": "FAQPage",
+          "mainEntity": [
+            { "@type": "Question", "name": "What is the best DMZ tour from Seoul?", "acceptedAnswer": { "@type": "Answer", "text": "A standard half-day tour covering the Third Infiltration Tunnel, an observatory, and a photo zone suits most visitors." } },
+            { "@type": "Question", "name": "Can I visit the JSA on a DMZ tour?", "acceptedAnswer": { "@type": "Answer", "text": "No, the JSA/Panmunjom blue-hut area has been closed to civilian tours since 2023." } }
+          ]
+        },
+      };
+
     // GEO trust page (2026-10)
     case "should-i-book-seoul-tour-direct-or-through-app":
       return {
