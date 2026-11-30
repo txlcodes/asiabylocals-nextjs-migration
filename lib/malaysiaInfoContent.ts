@@ -3592,6 +3592,45 @@ export function getMalaysiaInfoContent(slug: string): CityInfoData | null {
                 ],
             };
 
+        case "best-malacca-day-trip-kuala-lumpur":
+            return {
+                title: "Which Is the Best Malacca Day Trip from Kuala Lumpur?",
+                seoTitle: "Best Malacca Day Trip from Kuala Lumpur 2026",
+                description: "A budget historical tour with a lunch option, a UNESCO heritage day tour, a version with a river cruise, or a private day tour: an honest comparison of Malacca day trips from Kuala Lumpur.",
+                heroImage: "https://images.asiabylocals.com/asiabylocals/tours/from-kuala-lumpur-historical-malacca-tour-with/img0/1600.webp",
+                sections: [
+                    {
+                        title: "The Short Answer",
+                        content: "For most travelers the best Malacca day trip is a historical tour with a lunch option, since it covers the UNESCO-listed old town's colonial landmarks at the lowest price among the real options.",
+                        tourCard: { slug: "from-kuala-lumpur-historical-malacca-tour-with", title: "From Kuala Lumpur: Historical Malacca Tour with Lunch Option", description: "A historical Malacca day tour from Kuala Lumpur with an optional lunch.", price: "From $64", duration: "Flexible", image: "https://images.asiabylocals.com/asiabylocals/tours/from-kuala-lumpur-historical-malacca-tour-with/img0/1600.webp" },
+                    },
+                    {
+                        title: "If you want the full UNESCO story",
+                        content: "This version is framed specifically around Malacca's UNESCO World Heritage status, worth it for travelers who want deeper context on the city's layered Portuguese, Dutch, and British colonial history.",
+                        tourCard: { slug: "from-kuala-lumpur-malacca-unesco-heritage-day-tour", title: "From Kuala Lumpur: Malacca UNESCO Heritage Day Tour", description: "A UNESCO heritage-focused day tour of Malacca from Kuala Lumpur.", price: "From $143", duration: "Flexible", image: "https://images.asiabylocals.com/asiabylocals/tours/from-kuala-lumpur-malacca-unesco-heritage-day-tour/img0/1600.webp" },
+                    },
+                    {
+                        title: "If you want to add a river cruise",
+                        content: "This version pairs the day trip with a river cruise and lunch, worth it for travelers who want to see Malacca's riverside murals and old godowns from the water as part of the day.",
+                        tourCard: { slug: "kuala-lumpur-malacca-day-trip-with-river-cruise", title: "Kuala Lumpur: Malacca Day Trip with River Cruise and Lunch", description: "A Malacca day trip from Kuala Lumpur including a river cruise and lunch.", price: "From $151", duration: "Flexible", image: "https://images.asiabylocals.com/asiabylocals/tours/kuala-lumpur-malacca-day-trip-with-river-cruise/img0/1600.webp" },
+                    },
+                    {
+                        title: "If you want it private",
+                        content: "This version is a private day tour, worth it for travelers who want their own vehicle and pace rather than joining a shared group through the old town.",
+                        tourCard: { slug: "from-kuala-lumpur-malacca-private-day-tour", title: "From Kuala Lumpur: Malacca Private Day Tour", description: "A private day tour to Malacca from Kuala Lumpur.", price: "From $125", duration: "Flexible", image: "https://images.asiabylocals.com/asiabylocals/tours/from-kuala-lumpur-malacca-private-day-tour/img0/1600.webp" },
+                    },
+                    {
+                        title: "Practical Tips",
+                        content: "Malacca is roughly 2 hours from Kuala Lumpur by road, making it a genuinely doable day trip, though the old town's major sights, A Famosa, Jonker Street, and the Stadthuys, reward more time than a rushed few hours. Evening tours time themselves for Jonker Street's weekend night market, which is a different, livelier experience than the daytime old town."
+                    }
+                ],
+                faqs: [
+                    { q: "What is the best Malacca day trip from Kuala Lumpur?", a: "A historical tour with a lunch option suits most visitors at the lowest price; go for the UNESCO heritage version for more context, or add a river cruise for a different perspective on the old town." },
+                    { q: "How far is Malacca from Kuala Lumpur?", a: "Roughly 2 hours by road, making it a genuinely doable day trip without an overnight stay." },
+                    { q: "Is Jonker Street different at night?", a: "Yes, it transforms into a lively night market on weekend evenings, a different experience from the daytime old town." },
+                ],
+            };
+
         case "best-genting-highlands-tour-kuala-lumpur":
             return {
                 title: "Which Is the Best Genting Highlands Day Tour from Kuala Lumpur?",
