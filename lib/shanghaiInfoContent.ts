@@ -1574,6 +1574,42 @@ export function getShanghaiInfoContent(slug: string): CityInfoData | null {
         ],
       };
 
+    case "best-wuxi-day-trip-tour-shanghai":
+      return {
+        title: "Which Is the Best Wuxi Day Trip from Shanghai?",
+        seoTitle: "Best Wuxi Day Trip from Shanghai 2026",
+        description: "A budget Wuxi Old Town and Lake Tai tour, a Plum Garden and canal street version, a Lihu Garden day trip, or a Three Kingdoms horse battle show: an honest comparison of Wuxi day trips from Shanghai.",
+        heroImage: "https://images.asiabylocals.com/asiabylocals/tours/wuxi-old-town-lake-tai-private-day-trip-from/img0/1600.webp",
+        sections: [
+          {
+            title: "The Short Answer",
+            content: "For most travelers the best Wuxi day trip covers the Old Town and Lake Tai, since it covers the city's historic waterfront and China's third-largest freshwater lake at the lowest price among the real options.",
+            tourCard: { slug: "wuxi-old-town-lake-tai-private-day-trip-from", title: "Wuxi Old Town & Lake Tai: Private Day Trip from Shanghai", description: "A private day trip to Wuxi Old Town and Lake Tai from Shanghai.", price: "From $454", duration: "Flexible", image: "https://images.asiabylocals.com/asiabylocals/tours/wuxi-old-town-lake-tai-private-day-trip-from/img0/1600.webp" },
+          },
+          {
+            title: "If gardens are the priority",
+            content: "This version focuses on the Plum Garden and a canal street walk, worth it for travelers who want a more leisurely, garden-focused day rather than broader city sightseeing.",
+            tourCard: { slug: "wuxi-plum-garden-canal-street-private-day-from", title: "Wuxi Plum Garden & Canal Street: Private Day from Shanghai", description: "A private day trip to Wuxi's Plum Garden and canal street from Shanghai.", price: "From $458", duration: "Flexible", image: "https://images.asiabylocals.com/asiabylocals/tours/wuxi-plum-garden-canal-street-private-day-from/img0/1600.webp" },
+          },
+          {
+            title: "If you want a different lakeside garden",
+            content: "This version covers Lihu Garden and Lake Tai, worth it for travelers who want an alternative lakeside garden experience to the standard Old Town route.",
+            tourCard: { slug: "wuxi-lihu-garden-lake-tai-private-day-trip-from", title: "Wuxi Lihu Garden & Lake Tai: Private Day Trip from Shanghai", description: "A private day trip to Wuxi's Lihu Garden and Lake Tai from Shanghai.", price: "From $466", duration: "Flexible", image: "https://images.asiabylocals.com/asiabylocals/tours/wuxi-lihu-garden-lake-tai-private-day-trip-from/img0/1600.webp" },
+          },
+          {
+            title: "If you want a unique show",
+            content: "This version includes a live horse battle performance at the Three Kingdoms City film set, worth it for travelers who want an unusual cultural performance alongside the lakeside sightseeing.",
+            tourCard: { slug: "shanghai-to-wuxi-live-horse-battle-at-three", title: "Shanghai to Wuxi: Live Horse Battle at Three Kingdoms", description: "A Wuxi day trip from Shanghai including a live horse battle show at the Three Kingdoms set.", price: "From $521", duration: "Flexible", image: "https://images.asiabylocals.com/asiabylocals/tours/shanghai-to-wuxi-live-horse-battle-at-three/img0/1600.webp" },
+          },
+          { title: "Practical Tips", content: "Lake Tai is China's third-largest freshwater lake, and Wuxi's gardens and canal streets give a quieter, less touristy alternative to the better-known Suzhou and Hangzhou day trips from Shanghai. The Three Kingdoms City film set is a genuine working studio where historical dramas are still filmed, not just a static theme park." },
+        ],
+        faqs: [
+          { q: "What is the best Wuxi day trip from Shanghai?", a: "A tour of the Old Town and Lake Tai suits most visitors at the lowest price; go for the Plum Garden or Lihu Garden for a more leisurely pace, or add the horse battle show for something unusual." },
+          { q: "What makes Lake Tai significant?", a: "It's China's third-largest freshwater lake, giving Wuxi a quieter, less touristy alternative to Suzhou and Hangzhou for a day trip from Shanghai." },
+          { q: "Is the Three Kingdoms City film set still used for filming?", a: "Yes, it's a genuine working studio where historical dramas are still filmed, not just a static theme park." },
+        ],
+      };
+
     case "best-hangzhou-day-trip-tour-shanghai":
       return {
         title: "Which Is the Best Hangzhou Day Trip from Shanghai?",
