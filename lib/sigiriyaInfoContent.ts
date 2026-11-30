@@ -670,6 +670,42 @@ export function getSigiriyaInfoContent(slug: string): CityInfoData | null {
         },
       };
 
+    case "best-polonnaruwa-tour-sigiriya":
+      return {
+        title: "Which Is the Best Polonnaruwa Tour from Sigiriya?",
+        seoTitle: "Best Polonnaruwa Tour Sigiriya 2026",
+        description: "A budget UNESCO and Ancient Lake tour, a private Dambulla Cave combo, a version with a sunset kayak ride, or a bicycle tour with Minneriya safari: an honest comparison of Polonnaruwa tours from Sigiriya.",
+        heroImage: "https://images.asiabylocals.com/asiabylocals/tours/sigiriya-unesco-polonnaruwa-ancient-lake-heritage/img0/1600.webp",
+        sections: [
+          {
+            title: "The Short Answer",
+            content: "For most travelers the best Polonnaruwa tour is a UNESCO and Ancient Lake heritage tour, since it covers the ancient capital's ruins and reservoir at the lowest price among the real options.",
+            tourCard: { slug: "sigiriya-unesco-polonnaruwa-ancient-lake-heritage", title: "Sigiriya: UNESCO Polonnaruwa & Ancient Lake Heritage Tour", description: "A UNESCO heritage tour of Polonnaruwa and its Ancient Lake from Sigiriya.", price: "From $75", duration: "Flexible", image: "https://images.asiabylocals.com/asiabylocals/tours/sigiriya-unesco-polonnaruwa-ancient-lake-heritage/img0/1600.webp" },
+          },
+          {
+            title: "If you want it private with caves",
+            content: "This version is a private day tour combining Dambulla Cave Temple with Polonnaruwa, worth it for travelers who want both UNESCO sites covered with their own vehicle and pace.",
+            tourCard: { slug: "from-sigiriya-dambulla-cave-polonnaruwa-private", title: "From Sigiriya: Dambulla Cave & Polonnaruwa Private Day Tour", description: "A private day tour combining Dambulla Cave Temple and Polonnaruwa from Sigiriya.", price: "From $77", duration: "Flexible", image: "https://images.asiabylocals.com/asiabylocals/tours/from-sigiriya-dambulla-cave-polonnaruwa-private/img0/1600.webp" },
+          },
+          {
+            title: "If you want to end the day on the water",
+            content: "This version pairs the Polonnaruwa city tour with a sunset kayak boat ride, worth it for travelers who want a relaxed, scenic finish to the day rather than heading straight back after the ruins.",
+            tourCard: { slug: "sigiriya-polonnaruwa-city-tour-sunset-kayak-boat", title: "Sigiriya: Polonnaruwa City Tour & Sunset Kayak Boat Ride", description: "A Polonnaruwa city tour paired with a sunset kayak boat ride.", price: "From $77", duration: "Flexible", image: "https://images.asiabylocals.com/asiabylocals/tours/sigiriya-polonnaruwa-city-tour-sunset-kayak-boat/img0/1600.webp" },
+          },
+          {
+            title: "If you want to cycle and see wildlife",
+            content: "This version covers the Polonnaruwa site by bicycle and adds a Minneriya National Park jeep safari, worth it for travelers who want a more active way to explore the ruins alongside elephant sightings.",
+            tourCard: { slug: "sigiriyapolonnaruwa-site-bicycletourminneriyanp", title: "Sigiriya: Polonnaruwa Site Bicycle Tour, Minneriya NP Jeep Safari", description: "A bicycle tour of Polonnaruwa combined with a Minneriya National Park jeep safari.", price: "From $80", duration: "Flexible", image: "https://images.asiabylocals.com/asiabylocals/tours/sigiriyapolonnaruwa-site-bicycletourminneriyanp/img0/1600.webp" },
+          },
+          { title: "Practical Tips", content: "Polonnaruwa is spread out enough that a bicycle genuinely helps cover the ruins more comfortably than walking, and most tours rent bikes on-site if yours doesn't include one. Unlike Anuradhapura, Polonnaruwa is treated more as a historical ruin than an active pilgrimage site, so the pace and dress code expectations are a bit more relaxed." },
+        ],
+        faqs: [
+          { q: "What is the best Polonnaruwa tour from Sigiriya?", a: "A UNESCO and Ancient Lake heritage tour suits most visitors at the lowest price; go private with Dambulla Cave for a fuller day, or add a bicycle tour and Minneriya safari for more activity." },
+          { q: "Is Polonnaruwa better explored by bicycle?", a: "Yes, the site is spread out enough that cycling covers the ruins more comfortably than walking, and most tours offer bike rental if yours doesn't include one." },
+          { q: "Is Polonnaruwa an active pilgrimage site like Anuradhapura?", a: "No, it's treated more as a historical ruin, so the pace and dress code expectations are more relaxed than at Anuradhapura." },
+        ],
+      };
+
     case "polonnaruwa-guide":
       return {
         title: "Polonnaruwa: The Ancient City You Should Cycle, and the Gal Vihara",
