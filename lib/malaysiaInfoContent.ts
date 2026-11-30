@@ -3631,6 +3631,45 @@ export function getMalaysiaInfoContent(slug: string): CityInfoData | null {
                 ],
             };
 
+        case "best-putrajaya-tour-kuala-lumpur":
+            return {
+                title: "Which Is the Best Putrajaya Tour from Kuala Lumpur?",
+                seoTitle: "Best Putrajaya Tour from Kuala Lumpur 2026",
+                description: "A budget combo covering KL and Putrajaya in one day, a lake cruise version, a cycling tour of the landmarks, or a sunset cruise with KL night exploration: an honest comparison of Putrajaya tours from Kuala Lumpur.",
+                heroImage: "https://images.asiabylocals.com/asiabylocals/tours/private-kuala-lumpur-and-putrajaya-highlights-in/img0/1600.webp",
+                sections: [
+                    {
+                        title: "The Short Answer",
+                        content: "For most travelers the best Putrajaya tour is a private combo covering both Kuala Lumpur and Putrajaya in one day, since it covers Malaysia's planned administrative capital alongside KL's own highlights at the lowest price among the real options.",
+                        tourCard: { slug: "private-kuala-lumpur-and-putrajaya-highlights-in", title: "Private Kuala Lumpur and Putrajaya Highlights in One Day", description: "A private tour combining Kuala Lumpur and Putrajaya highlights in one day.", price: "From $34", duration: "Flexible", image: "https://images.asiabylocals.com/asiabylocals/tours/private-kuala-lumpur-and-putrajaya-highlights-in/img0/1600.webp" },
+                    },
+                    {
+                        title: "If you want a lake cruise",
+                        content: "This version adds a lake cruise to the Putrajaya tour, worth it for travelers who want to see the Pink Mosque and lakeside landmarks from the water rather than just on foot.",
+                        tourCard: { slug: "from-kuala-lumpur-putrajaya-tour-with-lake-cruise", title: "From Kuala Lumpur: Putrajaya Tour with Lake Cruise", description: "A Putrajaya tour from Kuala Lumpur including a lake cruise.", price: "From $59", duration: "Flexible", image: "https://images.asiabylocals.com/asiabylocals/tours/from-kuala-lumpur-putrajaya-tour-with-lake-cruise/img0/1600.webp" },
+                    },
+                    {
+                        title: "If you want an active way to see it",
+                        content: "This version is a bike tour decoding the capital's iconic landmarks, worth it for travelers who want an active, flexible way to cover Putrajaya's wide boulevards and bridges.",
+                        tourCard: { slug: "putrajaya-by-bike-decode-the-capitals-iconic", title: "Putrajaya by Bike: Decode the Capital's Iconic Landmarks", description: "A bike tour covering Putrajaya's iconic landmarks.", price: "From $83", duration: "Flexible", image: "https://images.asiabylocals.com/asiabylocals/tours/putrajaya-by-bike-decode-the-capitals-iconic/img0/1600.webp" },
+                    },
+                    {
+                        title: "If you want sunset and KL nightlife",
+                        content: "This version pairs a Putrajaya sunset cruise with a KL night exploration, worth it for travelers who want to end the day with the capital's golden hour followed by the city's nightlife.",
+                        tourCard: { slug: "kuala-lumpur-putrajaya-sunset-cruise-kl-night", title: "Kuala Lumpur: Putrajaya Sunset Cruise & KL Night Exploration", description: "A Putrajaya sunset cruise followed by a KL night exploration.", price: "From $106", duration: "Flexible", image: "https://images.asiabylocals.com/asiabylocals/tours/kuala-lumpur-putrajaya-sunset-cruise-kl-night/img0/1600.webp" },
+                    },
+                    {
+                        title: "Practical Tips",
+                        content: "Putrajaya was purpose-built as Malaysia's administrative capital starting in the 1990s, so expect wide boulevards, modern architecture, and a very different feel from Kuala Lumpur's older, denser city center. The Pink Mosque (Putra Mosque) is one of the most photographed landmarks here, so time your visit for good light if photos are a priority."
+                    }
+                ],
+                faqs: [
+                    { q: "What is the best Putrajaya tour from Kuala Lumpur?", a: "A private combo covering both KL and Putrajaya suits most visitors at the lowest price; add a lake cruise for the Pink Mosque views, or a sunset cruise for golden-hour photos followed by KL nightlife." },
+                    { q: "What is Putrajaya known for?", a: "It's Malaysia's purpose-built administrative capital, known for wide boulevards, modern architecture, and landmarks like the Pink Mosque." },
+                    { q: "Can Putrajaya be combined with other KL day trips?", a: "Yes, several tours pair it with Batu Caves, Genting Highlands, or a multi-day KL itinerary." },
+                ],
+            };
+
         case "best-genting-highlands-tour-kuala-lumpur":
             return {
                 title: "Which Is the Best Genting Highlands Day Tour from Kuala Lumpur?",

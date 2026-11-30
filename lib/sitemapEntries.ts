@@ -1686,7 +1686,7 @@ async function buildAllEntries(): Promise<MetadataRoute.Sitemap> {
     'malaysia-visa-guide-for-tourists', 'best-tours-in-kuala-lumpur', 'should-i-book-kuala-lumpur-tour-direct-or-through-app',
     'how-much-should-a-private-tour-guide-cost-in-kuala-lumpur',
     'best-petronas-towers-tour-kuala-lumpur', 'best-batu-caves-tour-kuala-lumpur', 'best-fireflies-tour-kuala-lumpur',
-    'best-genting-highlands-tour-kuala-lumpur', 'best-taman-negara-tour-kuala-lumpur', 'best-sunway-lagoon-tour-kuala-lumpur', 'best-malacca-day-trip-kuala-lumpur', 'is-kuala-selangor-firefly-tour-worth-it-kuala-lumpur',
+    'best-genting-highlands-tour-kuala-lumpur', 'best-taman-negara-tour-kuala-lumpur', 'best-sunway-lagoon-tour-kuala-lumpur', 'best-malacca-day-trip-kuala-lumpur', 'best-putrajaya-tour-kuala-lumpur', 'is-kuala-selangor-firefly-tour-worth-it-kuala-lumpur',
     'is-kl-bird-park-aquaria-tour-worth-it-kuala-lumpur',
     'best-cameron-highlands-tour-kuala-lumpur', 'is-escape-room-worth-it-kuala-lumpur',
     'is-batu-caves-tour-worth-it-kuala-lumpur', 'is-genting-highlands-day-trip-worth-it-kuala-lumpur',
