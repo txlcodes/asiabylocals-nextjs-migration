@@ -2838,6 +2838,42 @@ export function getPhilippinesInfoContent(slug: string): CityInfoData | null {
         ],
       };
 
+    case "best-balabac-island-hopping-tour":
+      return {
+        title: "Which Is the Best Balabac Island Hopping Tour?",
+        seoTitle: "Best Balabac Island Hopping Tour 2026",
+        description: "A budget 3-day expedition from Puerto Princesa, a 4-day tour with Onok Island turtles, a speedboat version, or a full 4D3N overnight experience: an honest comparison of Balabac island hopping tours.",
+        heroImage: "https://images.asiabylocals.com/asiabylocals/tours/from-puerto-princesa-3-day-2-night-expedition-to/img0/1600.webp",
+        sections: [
+          {
+            title: "The Short Answer",
+            content: "For most travelers the best Balabac island hopping tour is a 3-day, 2-night expedition from Puerto Princesa, since it covers Balabac's famously turquoise sandbars and islands at the lowest price among the real options.",
+            tourCard: { slug: "from-puerto-princesa-3-day-2-night-expedition-to", title: "From Puerto Princesa: 3-Day, 2-Night Expedition to Balabac", description: "A 3-day, 2-night expedition to Balabac from Puerto Princesa.", price: "From $425", duration: "3 days", image: "https://images.asiabylocals.com/asiabylocals/tours/from-puerto-princesa-3-day-2-night-expedition-to/img0/1600.webp" },
+          },
+          {
+            title: "If you want turtle sightings",
+            content: "This version is a 4-day island-hopping tour specifically including Onok Island, known for its turtle population, worth it for travelers who want a genuine wildlife encounter built into the itinerary.",
+            tourCard: { slug: "balabac-4-day-island-hopping-tour-with-onok", title: "Balabac: 4-Day Island-Hopping Tour with Onok Island Turtles", description: "A 4-day Balabac island hopping tour including Onok Island's turtles.", price: "From $465", duration: "4 days", image: "https://images.asiabylocals.com/asiabylocals/tours/balabac-4-day-island-hopping-tour-with-onok/img0/1600.webp" },
+          },
+          {
+            title: "If you want a faster boat",
+            content: "This version travels by speedboat rather than a standard boat, worth it for travelers who want to spend less time in transit and more time at each island stop.",
+            tourCard: { slug: "palawan-balabac-island-hopping-via-speedboat", title: "Palawan: Balabac Island Hopping via Speedboat", description: "A Balabac island hopping tour using a speedboat.", price: "From $539", duration: "4 days", image: "https://images.asiabylocals.com/asiabylocals/tours/palawan-balabac-island-hopping-via-speedboat/img0/1600.webp" },
+          },
+          {
+            title: "If you want an overnight on Onok Island",
+            content: "This version is a full 4D3N tour including an overnight stay directly on Onok Island, worth it for travelers who want to wake up on the island itself rather than returning to a mainland base each night.",
+            tourCard: { slug: "balabac-4d3n-island-tour-onok-island-overnight", title: "Balabac: 4D3N Island Tour & Onok Island Overnight Experience", description: "A 4D3N Balabac island tour with an overnight stay on Onok Island.", price: "From $1425", duration: "4 days", image: "https://images.asiabylocals.com/asiabylocals/tours/balabac-4d3n-island-tour-onok-island-overnight/img0/1600.webp" },
+          },
+          { title: "Practical Tips", content: "Balabac is one of the Philippines' most remote and least-visited island groups, which is exactly why its sandbars and water stay so pristine, but it also means genuinely limited infrastructure and multi-day commitment to get there and back. Weather and sea conditions affect departures more than at closer destinations like El Nido or Coron, so build flexibility into your travel dates." },
+        ],
+        faqs: [
+          { q: "What is the best Balabac island hopping tour?", a: "A 3-day, 2-night expedition from Puerto Princesa suits most travelers at the lowest price; add Onok Island for turtles, a speedboat for less transit time, or an overnight stay for a fuller island experience." },
+          { q: "Why is Balabac so expensive compared to El Nido or Coron?", a: "It's one of the Philippines' most remote island groups with limited infrastructure, requiring a longer, multi-day commitment that drives up the cost compared to closer, more developed destinations." },
+          { q: "Is Balabac worth the extra effort?", a: "Many travelers find it worth it precisely because it's so remote and less visited, keeping its sandbars and water genuinely pristine compared to busier island destinations." },
+        ],
+      };
+
     case "best-coron-island-hopping-tour":
       return {
         title: "Which Is the Best Coron Island Hopping Tour?",
