@@ -1574,6 +1574,42 @@ export function getShanghaiInfoContent(slug: string): CityInfoData | null {
         ],
       };
 
+    case "best-hangzhou-day-trip-tour-shanghai":
+      return {
+        title: "Which Is the Best Hangzhou Day Trip from Shanghai?",
+        seoTitle: "Best Hangzhou Day Trip from Shanghai 2026",
+        description: "A budget West Lake cruise day trip, a version adding Lingyin Temple, a tea-picking and West Lake combo, or a fully private bullet train day: an honest comparison of Hangzhou day trips from Shanghai.",
+        heroImage: "https://images.asiabylocals.com/asiabylocals/tours/from-shanghai-hangzhou-day-trip-with-west-lake/img0/1600.webp",
+        sections: [
+          {
+            title: "The Short Answer",
+            content: "For most travelers the best Hangzhou day trip includes a West Lake cruise, since it covers the UNESCO-listed lake that defines the city at the lowest price among the real options.",
+            tourCard: { slug: "from-shanghai-hangzhou-day-trip-with-west-lake", title: "From Shanghai: Hangzhou Day Trip with West Lake Cruise", description: "A day trip from Shanghai to Hangzhou with a West Lake cruise.", price: "From $345", duration: "10 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/from-shanghai-hangzhou-day-trip-with-west-lake/img0/1600.webp" },
+          },
+          {
+            title: "If you want Lingyin Temple added",
+            content: "This version pairs the West Lake visit with Lingyin Temple, one of China's largest and oldest Buddhist temples, worth it for travelers who want a cultural site alongside the lake scenery.",
+            tourCard: { slug: "shanghai-hangzhou-day-trip-with-west-lake-lingyin", title: "Shanghai: Hangzhou Day Trip with West Lake & Lingyin Temple", description: "A Hangzhou day trip from Shanghai covering West Lake and Lingyin Temple.", price: "From $350", duration: "1 day", image: "https://images.asiabylocals.com/asiabylocals/tours/shanghai-hangzhou-day-trip-with-west-lake-lingyin/img0/1600.webp" },
+          },
+          {
+            title: "If you want tea picking added",
+            content: "This version combines a tea-picking experience in Hangzhou's famous Longjing tea hills with the West Lake visit, worth it for travelers who want a hands-on activity alongside the sightseeing.",
+            tourCard: { slug: "shanghai-to-hangzhouteapicking-west-lake-day-tour", title: "Shanghai to Hangzhou: Tea-Picking & West Lake Day Tour", description: "A Hangzhou day trip from Shanghai with tea picking and a West Lake visit.", price: "From $389", duration: "8 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/shanghai-to-hangzhouteapicking-west-lake-day-tour/img0/1600.webp" },
+          },
+          {
+            title: "If you want it private with bullet train",
+            content: "This version is a fully private day trip with a choice of bullet train or car, worth it for travelers who want their own pace and vehicle rather than a shared group itinerary.",
+            tourCard: { slug: "shanghai-to-hangzhou-private-day-trip-bullet", title: "Shanghai to Hangzhou Private Day Trip: Bullet Train or Car", description: "A private Hangzhou day trip from Shanghai with a choice of bullet train or car.", price: "From $585", duration: "12 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/shanghai-to-hangzhou-private-day-trip-bullet/img0/1600.webp" },
+          },
+          { title: "Practical Tips", content: "Hangzhou sits roughly an hour from Shanghai by bullet train, making it a genuinely doable day trip despite West Lake alone deserving more time than a single day allows. Longjing, one of China's most famous green teas, is grown in the hills around the lake, so a tea-picking stop gives real context if you're a tea drinker." },
+        ],
+        faqs: [
+          { q: "What is the best Hangzhou day trip from Shanghai?", a: "A West Lake cruise day trip suits most visitors at the lowest price; add Lingyin Temple for culture, tea-picking for a hands-on activity, or go private for your own pace." },
+          { q: "How far is Hangzhou from Shanghai?", a: "Roughly an hour by bullet train, making it a realistic day trip despite West Lake alone deserving more time." },
+          { q: "What tea is Hangzhou known for?", a: "Longjing, one of China's most famous green teas, grown in the hills surrounding West Lake." },
+        ],
+      };
+
     case "best-french-concession-tour-shanghai":
       return {
         title: "Which Is the Best French Concession Tour in Shanghai?",
