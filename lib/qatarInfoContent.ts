@@ -1101,6 +1101,49 @@ export function getQatarInfoContent(slug: string): CityInfoData | null {
         ] },
       };
 
+    case "best-souq-waqif-tour-doha":
+      return {
+        title: "Which Is the Best Souq Waqif Tour in Doha?",
+        seoTitle: "Best Souq Waqif Tour Doha 2026: 4 Real Options",
+        description: "A standalone walking tour, a Corniche-and-Katara combo, a food tasting walk, or a sensory spice experience: an honest comparison of Souq Waqif tours in Doha.",
+        heroImage: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/8d75754e9ac2d6a1c6d446f0d2087cc1b4661b72a80564582d7e95f3334756cb.jpg",
+        sections: [
+          {
+            title: "The Short Answer",
+            content: "For most travelers the best Souq Waqif tour is a focused standalone walking tour of the market itself, since the restored lanes, stalls, and falcon market reward a slower, dedicated visit rather than being rushed through as one stop on a bigger city loop. With 40-plus similar listings, the real decision is whether you want the souq alone, bundled with other Doha landmarks, or built around a specific theme like food or spices.",
+            tourCard: { slug: "walking-tour-discover-souq-waqif", title: "Walking Tour: Discover Souq Waqif", description: "A focused standalone walking tour of Souq Waqif.", price: "From $33", duration: "2 hours", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/8d75754e9ac2d6a1c6d446f0d2087cc1b4661b72a80564582d7e95f3334756cb.jpg" },
+          },
+          {
+            title: "If you want it bundled with the Corniche and Katara",
+            content: "This version pairs Souq Waqif with the Corniche waterfront and Katara Cultural Village, worth it for travelers who want broader city coverage in one booking rather than visiting the souq as a standalone stop.",
+            tourCard: { slug: "doha-corniche-souq-waqif-katara-cultural-village", title: "Doha: Corniche, Souq Waqif & Katara Cultural Village Tour", description: "A combo tour covering the Corniche, Souq Waqif, and Katara Cultural Village.", price: "From $45", duration: "4 hours", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/6d046fcb7507a332507fd2884c9cf16c7522bfbeee860fae32ef4660b98980a8.jpg" },
+          },
+          {
+            title: "If food is the real reason you're going",
+            content: "This version is built around tasting authentic Arabic food at stops throughout the souq, worth it for travelers who want a genuine food experience woven into the walk rather than just browsing stalls on their own.",
+            tourCard: { slug: "souq-waqif-guided-tour-with-authentic-arabic-food", title: "Souq Waqif Guided Tour with Authentic Arabic Food Tasting", description: "A guided Souq Waqif tour centered on Arabic food tasting.", price: "From $104", duration: "2 hours", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/8e4f6b69212e5c77687b8edb4eeb79ab12fd03295ba28ce2f4795bc296ed9833.png" },
+          },
+          {
+            title: "If you want something more unusual",
+            content: "This version pairs a sensory spice walk through the souq's spice stalls with a round of Dama, a traditional Qatari board game, worth it for travelers who want a more immersive, hands-on cultural angle rather than a standard walking commentary.",
+            tourCard: { slug: "doha-souq-waqif-sensory-spice-walk-dama-game", title: "Doha: Souq Waqif Sensory Spice Walk & Dama Game", description: "A Souq Waqif tour combining a sensory spice walk with the traditional Dama board game.", price: "From $117", duration: "2 hours", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/4c3036d983a6322bde4a3dd1c994d2d531a7fb3d2f4f21511dae99bf77b5c602.png" },
+          },
+          {
+            title: "Practical Tips",
+            content: "Souq Waqif is at its most atmospheric in the evening, when the lanes light up and the heat of the day has passed, so an evening slot is worth prioritizing over a daytime one if your tour offers a choice. The falcon market within the souq is a genuinely distinctive stop that many combo tours skip in favor of the main shopping lanes, so ask specifically if it's included."
+          }
+        ],
+        faqs: [
+          { q: "What is the best Souq Waqif tour in Doha?", a: "A focused standalone walking tour suits most visitors wanting to properly explore the market; bundle it with the Corniche and Katara for broader city coverage." },
+          { q: "What time of day is best to visit Souq Waqif?", a: "Evening, when the lanes light up and the daytime heat has passed, giving the market its most atmospheric feel." },
+          { q: "Does a Souq Waqif tour include the falcon market?", a: "Not always, since many combo tours focus on the main shopping lanes; check the specific itinerary if the falcon market is a priority for you." }
+        ],
+        jsonLd: { "@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
+          { "@type": "Question", "name": "What is the best Souq Waqif tour in Doha?", "acceptedAnswer": { "@type": "Answer", "text": "A focused standalone walking tour suits most visitors." } },
+          { "@type": "Question", "name": "What time of day is best to visit Souq Waqif?", "acceptedAnswer": { "@type": "Answer", "text": "Evening, when the lanes light up and the heat has passed." } }
+        ] },
+      };
+
     case "best-tours-in-doha":
       return {
         title: "Best Tours in Doha — 2026, Honestly Compared",
