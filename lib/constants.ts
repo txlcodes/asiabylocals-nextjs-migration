@@ -164,7 +164,7 @@ export const DELHI_INFO_SLUGS = [
   'should-i-book-delhi-tour-direct-or-through-app',
   'how-much-should-a-private-tour-guide-cost-in-delhi',
   // Tour-selling pages (2026-11-10)
-  'best-old-delhi-tour', 'best-varanasi-tour-delhi', 'best-amritsar-tour-delhi', 'best-india-gate-tour', 'best-qutub-minar-tour',
+  'best-old-delhi-tour', 'best-mathura-vrindavan-tour-delhi', 'best-varanasi-tour-delhi', 'best-amritsar-tour-delhi', 'best-india-gate-tour', 'best-qutub-minar-tour',
   'best-akshardham-temple-tour-delhi', 'best-lotus-temple-tour-delhi',
   'best-red-fort-tour-delhi', 'best-ranthambore-tiger-safari-tour-delhi', 'best-humayuns-tomb-tour-delhi',
   'is-humayuns-tomb-tour-worth-it-delhi', 'is-chandni-chowk-food-tour-worth-it-delhi',

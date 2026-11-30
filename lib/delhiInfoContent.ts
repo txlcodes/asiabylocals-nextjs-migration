@@ -986,6 +986,54 @@ export function getDelhiInfoContent(slug: string): CityInfoData | null {
         },
       };
 
+    case "best-mathura-vrindavan-tour-delhi":
+      return {
+        title: "Which Is the Best Mathura and Vrindavan Tour from Delhi?",
+        seoTitle: "Best Mathura Vrindavan Tour Delhi 2026: Real Options",
+        description: "Budget day trip with lunch, a private full-day version, a luxury tour, or a multi-day temple circuit — which Mathura and Vrindavan tour from Delhi to pick, with real prices.",
+        heroImage: "https://images.asiabylocals.com/asiabylocals/tours/from-delhi-mathura-vrindavan-day-tour-with-lunch/img0/1600.webp",
+        sections: [
+          {
+            title: "The Short Answer",
+            content: "For most visitors the best pick is the **budget day trip with lunch included** — it covers the core pilgrimage sights tied to Krishna's birthplace and childhood without paying for extras you may not need. Every option below is a live listing you can message about before you pay: WhatsApp +91 84495 38716 or email, and a person answers.",
+            tourCard: { slug: "delhi-mathura-and-vrindavan-day-trip-with-lunch", title: "Delhi: Mathura and Vrindavan Day Trip with Lunch", description: "A budget day trip to Mathura and Vrindavan from Delhi with lunch included.", price: "From $42", duration: "10 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/from-delhi-mathura-vrindavan-day-tour-with-lunch/img0/1600.webp" },
+          },
+          {
+            title: "If you want it private, by car",
+            content: "A private full-day version by car gives your own schedule rather than a shared group's, worth it for travellers who want more flexibility at each temple stop.",
+            tourCard: { slug: "from-delhi-private-full-day-mathura-vrindavan", title: "From Delhi: Private Full Day Mathura & Vrindavan Tour by Car", description: "A private full-day Mathura and Vrindavan tour from Delhi by car.", price: "From $68", duration: "12 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/from-delhi-mathura-vrindavan-day-tour-with-lunch/img0/1600.webp" },
+          },
+          {
+            title: "If you want a luxury version with a guide",
+            content: "A private luxury tour with a dedicated guide is worth it for travellers who want higher comfort and a deeper explanation of the pilgrimage sites' significance rather than just transport and entry.",
+            tourCard: { slug: "delhi-mathura-vrindavan-private-luxury-tour-with", title: "Delhi: Mathura & Vrindavan Private Luxury Tour with Guide", description: "A private luxury Mathura and Vrindavan tour from Delhi with a guide.", price: "From $78", duration: "10 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/from-delhi-mathura-vrindavan-day-tour-with-lunch/img0/1600.webp" },
+          },
+          {
+            title: "If you want a fuller multi-day temple circuit",
+            content: "A 3-day version gives genuine time across Mathura and Vrindavan's many temples, worth it for travellers with a specific devotional interest rather than a single rushed day.",
+            tourCard: { slug: "from-delhi-3-day-mathura-vrindavan-temple-tour", title: "From Delhi: 3-Day Mathura & Vrindavan Temple Tour", description: "A 3-day Mathura and Vrindavan temple tour from Delhi.", price: "From $258", duration: "3 days", image: "https://images.asiabylocals.com/asiabylocals/tours/from-delhi-mathura-vrindavan-day-tour-with-lunch/img0/1600.webp" },
+          },
+          {
+            title: "Practical Tips",
+            content: "Dress modestly and be ready for genuinely crowded temples, especially around festival dates tied to Krishna's life. Mathura and Vrindavan can also be bundled into a longer Golden Triangle itinerary if you want to combine the pilgrimage circuit with Agra and Jaipur. On AsiaByLocals, every option above can be questioned on WhatsApp or email before you pay, and we confirm with the operator and refund in full if they can't take your date.",
+          },
+        ],
+        faqs: [
+          { q: "What is the best Mathura and Vrindavan tour from Delhi?", a: "The budget day trip with lunch included suits most visitors wanting the core pilgrimage sights without extra cost." },
+          { q: "How long does a Mathura and Vrindavan trip from Delhi take?", a: "Most day trips run 10 to 12 hours; a fuller temple circuit can extend to 3 days." },
+          { q: "Can I combine Mathura and Vrindavan with the Golden Triangle?", a: "Yes, several multi-day tours bundle the pilgrimage circuit with Agra and Jaipur." },
+        ],
+        jsonLd: {
+          "@context": "https://schema.org",
+          "@type": "FAQPage",
+          "mainEntity": [
+            { "@type": "Question", "name": "What is the best Mathura and Vrindavan tour from Delhi?", "acceptedAnswer": { "@type": "Answer", "text": "The budget day trip with lunch included suits most visitors." } },
+            { "@type": "Question", "name": "How long does a Mathura and Vrindavan trip from Delhi take?", "acceptedAnswer": { "@type": "Answer", "text": "Most day trips run 10 to 12 hours." } },
+            { "@type": "Question", "name": "Can I combine Mathura and Vrindavan with the Golden Triangle?", "acceptedAnswer": { "@type": "Answer", "text": "Yes, several multi-day tours bundle it with Agra and Jaipur." } },
+          ],
+        },
+      };
+
     case "best-old-delhi-tour":
       return {
         title: "Which Is the Best Old Delhi Tour?",
