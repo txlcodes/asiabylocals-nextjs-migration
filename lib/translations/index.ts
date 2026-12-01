@@ -27,16 +27,33 @@ export interface ItineraryT {
   faqs?: { question: string; answer: string }[];
 }
 
-import { FR_TOURS, FR_PAGES, FR_CITIES, FR_ITINERARIES } from './fr';
-import { DE_TOURS, DE_PAGES, DE_CITIES, DE_ITINERARIES } from './de';
-import { ES_TOURS, ES_PAGES, ES_CITIES, ES_ITINERARIES } from './es';
-import { IT_TOURS, IT_PAGES, IT_CITIES, IT_ITINERARIES } from './it';
-import { ZH_TOURS, ZH_PAGES, ZH_CITIES, ZH_ITINERARIES } from './zh';
-
-const TOURS: Record<Lang, Record<string, TourT>> = { fr: FR_TOURS, de: DE_TOURS, es: ES_TOURS, it: IT_TOURS, zh: ZH_TOURS };
-const PAGES: Record<Lang, Record<string, PageT>> = { fr: FR_PAGES, de: DE_PAGES, es: ES_PAGES, it: IT_PAGES, zh: ZH_PAGES };
-const CITIES: Record<Lang, Record<string, CityT>> = { fr: FR_CITIES, de: DE_CITIES, es: ES_CITIES, it: IT_CITIES, zh: ZH_CITIES };
-const ITINS: Record<Lang, Record<string, ItineraryT>> = { fr: FR_ITINERARIES, de: DE_ITINERARIES, es: ES_ITINERARIES, it: IT_ITINERARIES, zh: ZH_ITINERARIES };
+// The per-language data lives in data/translations/<lang>.json (generated from
+// lib/translations/<lang>.ts by scripts/translations-to-json.mjs at prebuild).
+// It is read from disk lazily on the server instead of being imported: bundled,
+// the ~120 MB of translations overflowed V8's string limit and broke `next build`.
+import fs from 'node:fs';
+import path from 'node:path';
+type LangData = { tours: Record<string, TourT>; pages: Record<string, PageT>; cities: Record<string, CityT>; itineraries: Record<string, ItineraryT> };
+const EMPTY: LangData = { tours: {}, pages: {}, cities: {}, itineraries: {} };
+const cache: Partial<Record<Lang, LangData>> = {};
+function load(l: Lang): LangData {
+  const hit = cache[l];
+  if (hit) return hit;
+  let data = EMPTY;
+  try {
+    data = JSON.parse(fs.readFileSync(path.join(process.cwd(), 'data', 'translations', `${l}.json`), 'utf8'));
+  } catch (e) {
+    console.error(`[translations] could not load ${l}.json, falling back to English`, e);
+  }
+  cache[l] = data;
+  return data;
+}
+const lazy = <K extends keyof LangData>(k: K) =>
+  new Proxy({} as Record<Lang, LangData[K]>, { get: (_t, l) => load(l as Lang)[k] });
+const TOURS = lazy('tours');
+const PAGES = lazy('pages');
+const CITIES = lazy('cities');
+const ITINS = lazy('itineraries');
 
 export const tourT = (lang: Lang | null | undefined, slug: string): TourT | null => (lang && TOURS[lang][slug]) || null;
 export const pageT = (lang: Lang | null | undefined, slug: string): PageT | null => (lang && PAGES[lang][slug]) || null;

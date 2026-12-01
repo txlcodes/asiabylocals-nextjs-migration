@@ -37,3 +37,4 @@ server/dev.db-journal
 # which cut the sitemap from ~800 URLs to 211 and dropped all of Japan
 # and Sri Lanka. Ignored so an unrelated `git add -A` cannot bring it back.
 public/sitemap.xml
+/data/translations/
