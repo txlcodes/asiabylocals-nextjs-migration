@@ -8,10 +8,6 @@ import { getTurkeyInfoContent } from './turkeyInfoContent';
 import { getQatarInfoContent } from './qatarInfoContent';
 import { getMaldivesInfoContent } from './maldivesInfoContent';
 import { getPhilippinesInfoContent } from './philippinesInfoContent';
-import { getBoracayInfoContent } from './boracayInfoContent';
-import { getCameronHighlandsInfoContent } from './cameronHighlandsInfoContent';
-import { getMadabaInfoContent } from './madabaInfoContent';
-import { getBengaluruInfoContent } from './bengaluruInfoContent';
 import { getTokyoInfoContent } from './tokyoInfoContent';
 import { getKyotoInfoContent } from './kyotoInfoContent';
 import { getOsakaInfoContent } from './osakaInfoContent';
@@ -21,7 +17,6 @@ import { getNaraInfoContent } from './naraInfoContent';
 import { getNagoyaInfoContent } from './nagoyaInfoContent';
 import { getHakoneInfoContent } from './hakoneInfoContent';
 import { getColomboInfoContent } from './colomboInfoContent';
-import { getKashmirInfoContent } from './kashmirInfoContent';
 import { getKandyInfoContent } from './kandyInfoContent';
 import { getDubaiInfoContent } from './dubaiInfoContent';
 import { getAbuDhabiInfoContent } from './abuDhabiInfoContent';
@@ -63,8 +58,6 @@ import { getMongoliaInfoContent } from './mongoliaInfoContent';
 import { getIsraelInfoContent } from './israelInfoContent';
 import { getBhutanInfoContent } from './bhutanInfoContent';
 import { getGulfSmallInfoContent } from './gulfSmallInfoContent';
-import { getRajasthanInfoContent } from './rajasthanInfoContent';
-import { getAurangabadInfoContent } from './aurangabadInfoContent';
 
 export interface CityInfoData {
     /** On-page H1. Can be long and descriptive. */
@@ -87,12 +80,6 @@ export function getCityInfoContent(slug: string): CityInfoData | null {
     // Delhi's own file, added 2026-09 when the city went from 7 pages to 13.
     const jaipurDelhiMorePage = getJaipurDelhiMoreInfoContent(slug);
     if (jaipurDelhiMorePage) return jaipurDelhiMorePage;
-
-    const rajasthanPage = getRajasthanInfoContent(slug);
-    if (rajasthanPage) return rajasthanPage;
-
-    const aurangabadPage = getAurangabadInfoContent(slug);
-    if (aurangabadPage) return aurangabadPage;
 
     const uzbekistanPage = getUzbekistanInfoContent(slug);
     if (uzbekistanPage) return uzbekistanPage;
@@ -239,9 +226,6 @@ export function getCityInfoContent(slug: string): CityInfoData | null {
     const colomboPage = getColomboInfoContent(slug);
     if (colomboPage) return colomboPage;
 
-    const kashmirPage = getKashmirInfoContent(slug);
-    if (kashmirPage) return kashmirPage;
-
     const thailandPage = getThailandInfoContent(slug);
     if (thailandPage) return thailandPage;
 
@@ -262,18 +246,6 @@ export function getCityInfoContent(slug: string): CityInfoData | null {
 
     const philippinesPage = getPhilippinesInfoContent(slug);
     if (philippinesPage) return philippinesPage;
-
-    const boracayPage = getBoracayInfoContent(slug);
-    if (boracayPage) return boracayPage;
-
-    const cameronHighlandsPage = getCameronHighlandsInfoContent(slug);
-    if (cameronHighlandsPage) return cameronHighlandsPage;
-
-    const madabaPage = getMadabaInfoContent(slug);
-    if (madabaPage) return madabaPage;
-
-    const bengaluruPage = getBengaluruInfoContent(slug);
-    if (bengaluruPage) return bengaluruPage;
 
     const turkeyPage = getTurkeyInfoContent(slug);
     if (turkeyPage) return turkeyPage;
@@ -5585,106 +5557,6 @@ description: "Amber Fort at opening, City Palace, Hawa Mahal and Nahargarh for s
                     },
                 };
 
-            case "is-pashmina-craft-tour-worth-it-kashmir":
-                return {
-                    title: "Is the Cashmere Pashmina Craft Tour Worth It in Kashmir?",
-                    description: "An honest look at Srinagar's pashmina craft tour with master artisans, a hands-on introduction to Kashmir's famous cashmere weaving.",
-                    heroImage: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/f182d4a1fb716b4bea45345ebd47fb754c925968208ff31b405e3dc68c760517.png",
-                    sections: [
-                        {
-                            title: "The Short Answer",
-                            content: "Kashmir is the source of genuine pashmina, and this short workshop with master artisans shows how the raw wool is spun and woven by hand, which also makes it much easier to tell a real handwoven pashmina from a machine-made imitation when shopping afterward.",
-                            tourCard: { slug: "srinagar-cashmere-pashmina-craft-tour-with-master", title: "Srinagar: Cashmere Pashmina Craft Tour with Master Artisans", description: "A hands-on pashmina weaving demonstration with master artisans.", price: "From $48", duration: "1.5 hours", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/f182d4a1fb716b4bea45345ebd47fb754c925968208ff31b405e3dc68c760517.png" },
-                        },
-                        {
-                            title: "Practical Tips",
-                            content: "Worth doing before, not after, any pashmina shopping in Srinagar's markets — it makes spotting a genuine handwoven piece far easier." },
-                    ],
-                    faqs: [
-                        { q: "Is pashmina from Kashmir genuine?", a: "Authentic pashmina is hand-spun and hand-woven from Kashmir's cashmere goat wool; this tour shows the real process so you can recognise machine-made imitations later." },
-                    ],
-                };
-
-            case "is-gulmarg-gondola-skiing-worth-it-kashmir":
-                return {
-                    title: "Is Gulmarg Gondola Skiing Worth It?",
-                    description: "An honest look at guided skiing on the Gulmarg Gondola, one of the world's highest cable cars and a genuine winter-sports draw in Kashmir.",
-                    heroImage: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/09e62805fe466f02c66874af6686d03403f01c44a924638a685d87949ca61274.png",
-                    sections: [
-                        {
-                            title: "The Short Answer",
-                            content: "Gulmarg's gondola climbs to some of the highest skiable terrain in the world, and a guided day with Gulmarg Snowkings covers gear, lift access, and instruction, making it workable even for skiers without their own equipment or local know-how.",
-                            tourCard: { slug: "gulmarg-gondola-skiing-with-gulmarg-snowkings", title: "Gulmarg: Gondola Skiing with Gulmarg Snowkings + Pickup", description: "A guided skiing day on the Gulmarg Gondola with equipment and pickup.", price: "From $137", duration: "7 hours", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/09e62805fe466f02c66874af6686d03403f01c44a924638a685d87949ca61274.png" },
-                        },
-                        {
-                            title: "Practical Tips",
-                            content: "A guided freeride option with the same operator is also available for more experienced skiers wanting off-piste terrain rather than the main gondola runs." },
-                    ],
-                    faqs: [
-                        { q: "Can beginners ski at Gulmarg?", a: "Yes, a guided day with gear and instruction included makes the gondola runs workable even without prior equipment or local knowledge of the mountain." },
-                    ],
-                };
-
-            case "is-doodhpathri-day-trip-worth-it-kashmir":
-                return {
-                    title: "Is the Doodhpathri Day Trip Worth It from Srinagar?",
-                    description: "An honest look at the Doodhpathri day trip, a quieter alpine meadow alternative to the more crowded Gulmarg and Sonamarg.",
-                    heroImage: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/eafd390f7ae3d09155d8a50508102cfd3ca12fdd8e75bcb5c44c08bfd0f5a961.jpeg",
-                    sections: [
-                        {
-                            title: "The Short Answer",
-                            content: "Doodhpathri, meaning 'valley of milk', is a grassy alpine meadow that sees far fewer visitors than Gulmarg or Sonamarg, making this day trip with transfers a good pick for travellers who've already done the bigger-name meadows and want somewhere quieter.",
-                            tourCard: { slug: "srinagar-doodhpathri-day-trip-with-transfers", title: "Srinagar: Doodhpathri Day Trip with Transfers", description: "A day trip to the Doodhpathri meadow with transfers from Srinagar.", price: "From $40", duration: "8 hours", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/eafd390f7ae3d09155d8a50508102cfd3ca12fdd8e75bcb5c44c08bfd0f5a961.jpeg" },
-                        },
-                        {
-                            title: "Practical Tips",
-                            content: "Best for travellers on a second or third Kashmir visit, or anyone wanting a meadow day without Gulmarg's crowds." },
-                    ],
-                    faqs: [
-                        { q: "Is Doodhpathri worth visiting instead of Gulmarg?", a: "It's a good complement rather than a replacement — quieter and less developed, which suits travellers who've already seen Gulmarg or want to avoid its crowds." },
-                    ],
-                };
-
-            case "is-yousmarg-day-trip-worth-it-kashmir":
-                return {
-                    title: "Is the Yousmarg Day Trip Worth It from Srinagar?",
-                    description: "An honest look at the Yousmarg day trip, a forested meadow destination less visited than Gulmarg or Pahalgam.",
-                    heroImage: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/51fbc8c7b1cd55fe3e63f975e498adeb32ffca57bf6fef86a22c3dccaf6fc4ec.jpg",
-                    sections: [
-                        {
-                            title: "The Short Answer",
-                            content: "Yousmarg sits further from Srinagar than the main tourist circuit, which keeps it genuinely quiet — pine forests and open meadows with a fraction of Gulmarg's foot traffic, reached on this full-day trip with transfers.",
-                            tourCard: { slug: "from-srinagar-full-day-trip-to-yousmarg", title: "From Srinagar: Full-Day Trip to Yousmarg", description: "A full-day trip to the Yousmarg meadow with transfers from Srinagar.", price: "From $40", duration: "8 hours", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/51fbc8c7b1cd55fe3e63f975e498adeb32ffca57bf6fef86a22c3dccaf6fc4ec.jpg" },
-                        },
-                        {
-                            title: "Practical Tips",
-                            content: "Pack for a full day out; Yousmarg has little in the way of restaurants or shops compared to Gulmarg." },
-                    ],
-                    faqs: [
-                        { q: "Is Yousmarg less crowded than Gulmarg?", a: "Yes, it's further off the main circuit and sees a fraction of the foot traffic, at the cost of fewer facilities." },
-                    ],
-                };
-
-            case "is-vaishno-devi-tour-worth-it-kashmir":
-                return {
-                    title: "Is the Vaishno Devi Tour Worth It from Srinagar?",
-                    description: "An honest look at the multi-day Vaishno Devi pilgrimage tour, which combines the Kashmir valley circuit with a visit to one of India's most-visited Hindu shrines.",
-                    heroImage: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/dcd76c055aeaeed4dad52809581ff090af83e6cd9143b5f6881011f17de17a6d.jpg",
-                    sections: [
-                        {
-                            title: "The Short Answer",
-                            content: "Vaishno Devi, near Katra in Jammu, is one of India's most-visited pilgrimage sites, and this multi-day tour pairs it with the Kashmir valley circuit rather than treating it as a separate trip, which suits travellers whose visit has a spiritual component alongside sightseeing.",
-                            tourCard: { slug: "srinagar-winter-vaishno-devi-7-day-tour", title: "Srinagar: Winter Vaishno Devi 7-Day Tour", description: "A 7-day tour combining the Kashmir valley circuit with the Vaishno Devi pilgrimage.", price: "From $1027", duration: "8 days", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/dcd76c055aeaeed4dad52809581ff090af83e6cd9143b5f6881011f17de17a6d.jpg" },
-                        },
-                        {
-                            title: "Practical Tips",
-                            content: "The shrine involves a steep uphill walk (or pony/helicopter options); build in rest time if travelling with elderly family members." },
-                    ],
-                    faqs: [
-                        { q: "Is Vaishno Devi part of a typical Kashmir trip?", a: "Not usually on a short valley-only visit, but it pairs naturally with a longer tour for travellers who want the pilgrimage alongside the sightseeing circuit." },
-                    ],
-                };
-
             case "is-fantasea-show-worth-it-phuket":
                 return {
                     title: "Is the FantaSea Show Worth It in Phuket?",
@@ -5706,111 +5578,6 @@ description: "Amber Fort at opening, City Palace, Hawa Mahal and Nahargarh for s
                     ],
                 };
 
-            case "is-james-bond-island-tour-worth-it-phuket":
-                return {
-                    title: "Is the James Bond Island Tour Worth It from Phuket?",
-                    description: "An honest look at the James Bond Island speedboat tour through Phang Nga Bay, famous for its dramatic limestone karst scenery.",
-                    heroImage: "https://res.cloudinary.com/dx2fxyaft/image/upload/v1772835259/tours/phuket/james-bond-island-speedboat-tour-phuket-0.jpg",
-                    sections: [
-                        {
-                            title: "The Short Answer",
-                            content: "James Bond Island, officially Khao Phing Kan, became famous after featuring in a 1974 Bond film, and touring Phang Nga Bay's dramatic limestone karsts by speedboat gives genuinely different scenery from Phuket's main beaches, often including sea cave canoeing.",
-                            tourCard: { slug: "james-bond-island-speedboat-tour-phuket", title: "James Bond Island Speedboat Tour Phuket", description: "A speedboat tour to James Bond Island and Phang Nga Bay.", price: "From $99", duration: "6 hours", image: "https://res.cloudinary.com/dx2fxyaft/image/upload/v1772835259/tours/phuket/james-bond-island-speedboat-tour-phuket-0.jpg" },
-                        },
-                        {
-                            title: "Practical Tips",
-                            content: "The island itself gets genuinely crowded with day-trip boats — the surrounding karst scenery and canoeing are often the real highlight rather than the island itself.",
-                        },
-                    ],
-                    faqs: [
-                        { q: "Is James Bond Island worth visiting from Phuket?", a: "Yes, for Phang Nga Bay's dramatic limestone karst scenery, though the island itself gets crowded — the boat journey and canoeing are often the highlight." },
-                    ],
-                };
-
-            case "is-phi-phi-shark-point-diving-worth-it-phuket":
-                return {
-                    title: "Is Phi Phi and Shark Point Diving Worth It from Phuket?",
-                    description: "An honest look at the 3-dive Koh Phi Phi and Shark Point scuba diving day trip, covering two of the Andaman Sea's best-known dive sites.",
-                    heroImage: "https://images.asiabylocals.com/asiabylocals/tours/3-dive-koh-phi-phi-shark-point-scuba-diving-day-trip/img0/1600.webp",
-                    sections: [
-                        {
-                            title: "The Short Answer",
-                            content: "This full-day trip packs three dives across Koh Phi Phi and Shark Point, two of the Andaman Sea's best-known sites, into one outing, aimed at certified divers wanting a serious diving day rather than a single introductory dive.",
-                            tourCard: { slug: "3-dive-koh-phi-phi-shark-point-scuba-diving-day-trip", title: "3-Dive Koh Phi Phi & Shark Point Scuba Diving Day Trip", description: "A 3-dive day trip covering Koh Phi Phi and Shark Point.", price: "From $214", duration: "12 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/3-dive-koh-phi-phi-shark-point-scuba-diving-day-trip/img0/1600.webp" },
-                        },
-                        {
-                            title: "Practical Tips",
-                            content: "This requires existing dive certification — check the specific requirements with the operator if you're not already certified.",
-                        },
-                    ],
-                    faqs: [
-                        { q: "Is the Phi Phi and Shark Point diving trip worth it?", a: "Yes, for certified divers wanting three dives across two of the Andaman Sea's best-known sites in one serious diving day." },
-                    ],
-                };
-
-            case "is-coral-island-tour-worth-it-phuket":
-                return {
-                    title: "Is the Coral Island Tour Worth It from Phuket?",
-                    description: "An honest look at the Coral Island day tour by speedboat, a genuinely close, easy half-day snorkeling escape from the main island.",
-                    heroImage: "https://images.asiabylocals.com/asiabylocals/tours/coral-island-day-tour-by-speedboat/img0/1600.webp",
-                    sections: [
-                        {
-                            title: "The Short Answer",
-                            content: "Coral Island sits genuinely close to Phuket, making this one of the easiest half-day beach and snorkeling escapes available, a good pick for travelers without time for the longer trips to Phi Phi or James Bond Island.",
-                            tourCard: { slug: "coral-island-day-tour-by-speedboat", title: "Coral Island Day Tour by Speedboat", description: "A day tour to Coral Island by speedboat.", price: "From $64", duration: "7 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/coral-island-day-tour-by-speedboat/img0/1600.webp" },
-                        },
-                        {
-                            title: "Practical Tips",
-                            content: "A good pick specifically for travelers short on time who still want a genuine beach and snorkeling day without the longer boat ride to Phi Phi.",
-                        },
-                    ],
-                    faqs: [
-                        { q: "Is Coral Island worth visiting from Phuket?", a: "Yes, it's one of the easiest, closest half-day snorkeling escapes available, a good pick for travelers short on time." },
-                    ],
-                };
-
-            case "is-big-buddha-old-town-tour-worth-it-phuket":
-                return {
-                    title: "Is the Big Buddha and Old Town Tour Worth It in Phuket?",
-                    description: "An honest look at the Big Buddha, Old Town, and discovery city tour, pairing Phuket's giant hilltop statue with its colonial-era Sino-Portuguese architecture.",
-                    heroImage: "https://images.asiabylocals.com/asiabylocals/tours/big-buddha-old-town-and-discovery-city-tour-in-phuket/img0/1600.webp",
-                    sections: [
-                        {
-                            title: "The Short Answer",
-                            content: "Phuket's Big Buddha sits atop a hill with sweeping island views, and pairing it with Phuket Old Town's colorful Sino-Portuguese shophouses gives a genuinely land-based cultural day distinct from the island's usual beach and boat activities.",
-                            tourCard: { slug: "big-buddha-old-town-and-discovery-city-tour-in-phuket", title: "Big Buddha, Old Town and Discovery City Tour in Phuket", description: "A tour combining the Big Buddha statue with Phuket Old Town's colonial architecture.", price: "From $33", duration: "7 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/big-buddha-old-town-and-discovery-city-tour-in-phuket/img0/1600.webp" },
-                        },
-                        {
-                            title: "Practical Tips",
-                            content: "Dress modestly for the Big Buddha visit — shoulders and knees covered, as it's an active religious site.",
-                        },
-                    ],
-                    faqs: [
-                        { q: "Is the Big Buddha and Old Town tour worth it?", a: "Yes, for a genuinely land-based cultural day combining sweeping island views with Phuket's colorful colonial-era architecture." },
-                    ],
-                };
-
-            case "is-andamanda-water-park-worth-it-phuket":
-                return {
-                    title: "Is Andamanda Water Park Worth It in Phuket?",
-                    description: "An honest look at Andamanda, one of Southeast Asia's largest water parks, a genuine theme-park alternative to Phuket's beaches.",
-                    heroImage: "https://images.asiabylocals.com/asiabylocals/tours/andamanda-water-park-full-day-adventure-in-phuket/img0/1600.webp",
-                    sections: [
-                        {
-                            title: "The Short Answer",
-                            content: "Andamanda is one of Southeast Asia's largest water parks, with themed slides and attractions based on Thai folklore, a genuine full-day theme-park alternative to Phuket's beaches, especially good for families with kids.",
-                            tourCard: { slug: "andamanda-water-park-full-day-adventure-in-phuket", title: "Andamanda Water Park Full-Day Adventure in Phuket", description: "A full-day visit to Andamanda water park.", price: "From $271", duration: "6 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/andamanda-water-park-full-day-adventure-in-phuket/img0/1600.webp" },
-                        },
-                        {
-                            title: "Practical Tips",
-                            content: "A good pick for families with kids wanting a change of pace from beach days — lockers and changing facilities are available on-site.",
-                        },
-                    ],
-                    faqs: [
-                        { q: "Is Andamanda water park worth it in Phuket?", a: "Yes, especially for families with kids wanting a full-day theme-park alternative to the island's beaches." },
-                    ],
-                };
-
             case "best-racha-islands-tour-phuket":
                 return {
                     title: "Which Is the Best Racha Islands Day Trip from Phuket?",
@@ -5829,90 +5596,6 @@ description: "Amber Fort at opening, City Palace, Hawa Mahal and Nahargarh for s
                     ],
                     faqs: [
                         { q: "What are the Racha Islands known for?", a: "Exceptionally clear water and good snorkeling, with a shorter boat ride from Phuket than the Phi Phi Islands." },
-                    ],
-                };
-
-            case "is-simon-cabaret-show-worth-it-phuket":
-                return {
-                    title: "Is the Simon Cabaret Show Worth It in Phuket?",
-                    description: "An honest look at the Simon Cabaret ladyboy cabaret show in Phuket, a long-running evening entertainment staple.",
-                    heroImage: "https://images.asiabylocals.com/asiabylocals/tours/simon-cabaret-show-entry-ticket-in-phuket/img0/1600.webp",
-                    sections: [
-                        {
-                            title: "The Short Answer",
-                            content: "Simon Cabaret is a long-running, polished production with elaborate costumes and sets, and at 1.5 hours and a modest ticket price it's an easy evening add-on distinct from Phuket's beach and island-hopping days.",
-                            tourCard: { slug: "simon-cabaret-show-entry-ticket-in-phuket", title: "Simon Cabaret Show Entry Ticket", description: "An entry ticket to the Simon Cabaret show in Phuket.", price: "From $33", duration: "1.5 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/simon-cabaret-show-entry-ticket-in-phuket/img0/1600.webp" },
-                        },
-                        {
-                            title: "Practical Tips",
-                            content: "Book ahead for a good seat, since front-row tables tend to sell out first for the evening shows.",
-                        },
-                    ],
-                    faqs: [
-                        { q: "Is the Simon Cabaret show worth it in Phuket?", a: "Yes, it's a polished, long-running production that makes for an easy, affordable evening add-on." },
-                    ],
-                };
-
-            case "is-similan-islands-tour-worth-it-phuket":
-                return {
-                    title: "Is a Similan Islands Day Trip Worth It from Phuket?",
-                    description: "An honest look at the Similan Islands day trip by speed catamaran, one of Thailand's most pristine marine national parks.",
-                    heroImage: "https://images.asiabylocals.com/asiabylocals/tours/similan-islands-speed-catamaran-tour-with-lunch/img0/1600.webp",
-                    sections: [
-                        {
-                            title: "The Short Answer",
-                            content: "The Similan Islands are widely considered among Thailand's best diving and snorkeling waters, genuinely more pristine than the busier Phi Phi circuit, though the longer boat ride from Phuket makes this a full-day commitment.",
-                            tourCard: { slug: "similan-islands-speed-catamaran-tour-with-lunch", title: "Similan Islands Speed Catamaran Tour with Lunch", description: "A day trip to the Similan Islands by speed catamaran with lunch included.", price: "From $128", duration: "8 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/similan-islands-speed-catamaran-tour-with-lunch/img0/1600.webp" },
-                        },
-                        {
-                            title: "Practical Tips",
-                            content: "The Similans are seasonal, typically closed from mid-May to mid-October, so check the park is open before booking.",
-                        },
-                    ],
-                    faqs: [
-                        { q: "Is a Similan Islands day trip worth it from Phuket?", a: "Yes, the Similans are widely considered among Thailand's most pristine diving and snorkeling waters, though it's a longer full-day trip." },
-                    ],
-                };
-
-            case "is-blue-elephant-cooking-class-worth-it-phuket":
-                return {
-                    title: "Is the Blue Elephant Thai Cooking Class Worth It in Phuket?",
-                    description: "An honest look at the Blue Elephant Thai cooking class with market tour in Phuket, a higher-end cooking school experience.",
-                    heroImage: "https://images.asiabylocals.com/asiabylocals/tours/blue-elephant-thai-cooking-class-with-market-tour-in-phuket/img0/1600.webp",
-                    sections: [
-                        {
-                            title: "The Short Answer",
-                            content: "Blue Elephant is a recognized, higher-end Thai cooking school brand, and this class pairs a real market tour with professional instruction, justifying its premium price over a basic hotel cooking class for travelers who want a genuinely polished culinary experience.",
-                            tourCard: { slug: "blue-elephant-thai-cooking-class-with-market-tour-in-phuket", title: "Blue Elephant Thai Cooking Class with Market Tour", description: "A Thai cooking class with market tour from the Blue Elephant cooking school in Phuket.", price: "From $222", duration: "4 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/blue-elephant-thai-cooking-class-with-market-tour-in-phuket/img0/1600.webp" },
-                        },
-                        {
-                            title: "Practical Tips",
-                            content: "This is priced well above a basic cooking class, so it suits travelers specifically wanting the recognized Blue Elephant brand experience.",
-                        },
-                    ],
-                    faqs: [
-                        { q: "Is the Blue Elephant cooking class worth it in Phuket?", a: "Yes, for travelers wanting a genuinely polished culinary experience from a recognized cooking school brand, worth the premium over a basic class." },
-                    ],
-                };
-
-            case "is-khao-sok-bamboo-rafting-worth-it-phuket":
-                return {
-                    title: "Is the Khao Sok Lake & Bamboo Rafting Tour Worth It from Phuket?",
-                    description: "An honest look at the Khao Sok Lake and bamboo rafting day trip from Phuket, covering one of Thailand's oldest rainforests.",
-                    heroImage: "https://images.asiabylocals.com/asiabylocals/tours/khao-sok-lake-and-bamboo-rafting-tour-in-phuket/img0/1600.webp",
-                    sections: [
-                        {
-                            title: "The Short Answer",
-                            content: "Khao Sok is one of Thailand's oldest rainforests, and pairing a visit to its limestone-lined lake with bamboo rafting gives a genuinely different landscape from Phuket's beaches and islands, worth the fairly long drive each way.",
-                            tourCard: { slug: "khao-sok-lake-and-bamboo-rafting-tour-in-phuket", title: "Khao Sok Lake & Bamboo Rafting Tour", description: "A day trip from Phuket to Khao Sok Lake with bamboo rafting.", price: "From $194", duration: "10 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/khao-sok-lake-and-bamboo-rafting-tour-in-phuket/img0/1600.webp" },
-                        },
-                        {
-                            title: "Practical Tips",
-                            content: "It's a long day with significant drive time each way, so this suits travelers who specifically want to see Khao Sok's rainforest landscape rather than another beach day.",
-                        },
-                    ],
-                    faqs: [
-                        { q: "Is the Khao Sok Lake and bamboo rafting tour worth it from Phuket?", a: "Yes, Khao Sok's rainforest and limestone-lined lake offer a genuinely different landscape worth the long drive." },
                     ],
                 };
 
