@@ -621,6 +621,49 @@ ${a(9)}`;
     }));
   };
 
+  // Phone photos are several MB each; shrink them so the upload request stays small.
+  const shrinkImage = (dataUrl: string): Promise<string> =>
+    new Promise(resolve => {
+      if (dataUrl.startsWith('data:image/svg') || dataUrl.startsWith('data:image/gif')) return resolve(dataUrl);
+      const img = new window.Image();
+      img.onload = () => {
+        const scale = Math.min(1, 1600 / Math.max(img.width, img.height));
+        const canvas = document.createElement('canvas');
+        canvas.width = Math.round(img.width * scale);
+        canvas.height = Math.round(img.height * scale);
+        const ctx = canvas.getContext('2d');
+        if (!ctx) return resolve(dataUrl);
+        ctx.drawImage(img, 0, 0, canvas.width, canvas.height);
+        const out = canvas.toDataURL('image/jpeg', 0.85);
+        resolve(out.length < dataUrl.length ? out : dataUrl);
+      };
+      img.onerror = () => resolve(dataUrl);
+      img.src = dataUrl;
+    });
+
+  // Uploads only the new (base64) photos, one per request, and keeps their positions.
+  // Throws on any failure: a base64 photo saved to the tour is hidden on the public page.
+  const uploadNewImages = async (apiUrl: string): Promise<string[]> => {
+    const urls = [...formData.images];
+    for (let i = 0; i < urls.length; i++) {
+      if (!urls[i].startsWith('data:image')) continue;
+      setSubmissionStatus(`Uploading photo ${i + 1} of ${urls.length}...`);
+      const res = await fetch(`${apiUrl}/api/tours/upload-images`, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ images: [await shrinkImage(urls[i])], city: formData.city })
+      });
+      const data = await res.json().catch(() => null);
+      const url = data?.urls?.[0];
+      if (!res.ok || !data?.success || typeof url !== 'string' || !url.startsWith('http')) {
+        throw new Error(`Photo ${i + 1} did not upload (${data?.message || res.status}). Nothing was saved, please try again.`);
+      }
+      urls[i] = url;
+    }
+    setFormData(prev => ({ ...prev, images: urls }));
+    return urls;
+  };
+
   const handleImageUpload = (e: React.ChangeEvent<HTMLInputElement>) => {
     const files = e.target.files;
     if (!files) return;
@@ -769,24 +812,7 @@ ${a(9)}`;
       const API_URL = process.env.NEXT_PUBLIC_API_URL || (typeof window !== 'undefined' ? window.location.origin : 'http://localhost:3001');
 
       // Upload any new base64 images first
-      let imageUrls = formData.images;
-      const hasBase64Images = formData.images.some(img => img.startsWith('data:image'));
-      if (hasBase64Images && formData.images.length > 0) {
-        setSubmissionStatus('Uploading images...');
-        try {
-          const uploadResponse = await fetch(`${API_URL}/api/tours/upload-images`, {
-            method: 'POST',
-            headers: { 'Content-Type': 'application/json' },
-            body: JSON.stringify({ images: formData.images, city: formData.city })
-          });
-          if (uploadResponse.ok) {
-            const uploadData = await uploadResponse.json();
-            if (uploadData.success && uploadData.urls) imageUrls = uploadData.urls;
-          }
-        } catch (uploadErr) {
-          console.warn('Image upload failed during draft save, will retry on final submit', uploadErr);
-        }
-      }
+      const imageUrls = await uploadNewImages(API_URL);
 
       setSubmissionStatus('Saving draft...');
 
@@ -974,53 +1000,8 @@ ${a(9)}`;
     try {
       const API_URL = process.env.NEXT_PUBLIC_API_URL || (typeof window !== 'undefined' ? window.location.origin : 'http://localhost:3001');
 
-      // STEP 1: Upload images to Cloudinary FIRST (if they're base64)
-      // This makes tour creation MUCH faster (small payload instead of 10-20MB)
-      let imageUrls = formData.images;
-      const hasBase64Images = formData.images.some(img => img.startsWith('data:image'));
-
-      if (hasBase64Images && formData.images.length > 0) {
-        setSubmissionStatus(`Uploading ${formData.images.length} images to Cloudinary...`);
-        console.log(`📤 Step 1: Uploading ${formData.images.length} images to Cloudinary...`);
-        const uploadStartTime = Date.now();
-
-        try {
-          const uploadResponse = await fetch(`${API_URL}/api/tours/upload-images`, {
-            method: 'POST',
-            headers: { 'Content-Type': 'application/json' },
-            body: JSON.stringify({
-              images: formData.images,
-              city: formData.city
-            })
-          });
-
-          if (!uploadResponse.ok) {
-            if (uploadResponse.status === 404) {
-              throw new Error('Image upload endpoint not found. Please restart the backend server.');
-            }
-            const uploadError = await uploadResponse.json().catch(() => ({ message: 'Failed to upload images' }));
-            throw new Error(uploadError.message || `Failed to upload images (${uploadResponse.status})`);
-          }
-
-          const uploadData = await uploadResponse.json();
-          if (uploadData.success && uploadData.urls) {
-            imageUrls = uploadData.urls;
-            const uploadTime = Date.now() - uploadStartTime;
-            console.log(`✅ Images uploaded in ${uploadTime}ms. URLs received:`, imageUrls.length);
-            setSubmissionStatus('Images uploaded! Creating tour...');
-          } else {
-            throw new Error(uploadData.message || 'Failed to upload images');
-          }
-        } catch (uploadError: unknown) {
-          console.error('❌ Image upload failed:', uploadError);
-          // Fallback: continue with base64 images (backend will handle it)
-          console.warn('⚠️ Continuing with base64 images (backend will upload in background)');
-          imageUrls = formData.images;
-          setSubmissionStatus('Creating tour with images...');
-        }
-      } else {
-        console.log('ℹ️ Images are already URLs, skipping upload step');
-      }
+      // STEP 1: Upload new photos first. A failure aborts the save.
+      const imageUrls = await uploadNewImages(API_URL);
 
       // STEP 2: Create tour with image URLs (much smaller payload - just URLs, not base64)
       setSubmissionStatus('Creating tour...');
