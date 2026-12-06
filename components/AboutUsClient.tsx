@@ -6,6 +6,21 @@ import Image from 'next/image';
 import { Globe, Heart, Users, Code, Award, ShieldCheck, XCircle, CheckCircle } from 'lucide-react';
 import StaticPageHeader from './StaticPageHeader';
 
+type Certificate = { id: string; title: string; issuer: string; detail?: string; src: string; alt: string };
+
+// Only add a certificate here once its image file exists in /public/certificates/ (or /public).
+// A missing file would show a broken image, which looks worse than showing fewer certificates.
+const CERTIFICATES: Certificate[] = [
+    {
+        id: 'gttaa',
+        title: 'GTTAA Active Membership',
+        issuer: 'Global Tourism Travel Agents Association of India',
+        detail: 'Membership no. GTTAA/26-27/321, valid up to 31 March 2027',
+        src: '/gttaa-certificate.jpg',
+        alt: 'GTTAA Certificate of Membership - AsiaByLocals - Global Tourism Travel Agents Association of India - Active Member - Valid until 2027',
+    },
+];
+
 const ABOUT_FAQS = [
     {
         q: 'Does AsiaByLocals reply to questions before I book?',
@@ -36,6 +51,8 @@ const aboutFaqSchema = {
 };
 
 export default function AboutUsClient() {
+    const [openCert, setOpenCert] = React.useState<Certificate | null>(null);
+
     return (
         <div className="min-h-screen bg-white">
             <script
@@ -81,48 +98,71 @@ export default function AboutUsClient() {
                 </section>
 
                 <section className="mb-16">
-                    <h2 className="text-2xl font-black text-[#001A33] mb-6">Certifications & Memberships</h2>
-                    <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-                        <div className="bg-gray-50 rounded-xl overflow-hidden border border-gray-200">
-                            <Image
-                                src="/gttaa-certificate.jpg"
-                                alt="GTTAA Certificate of Membership - AsiaByLocals - Global Tourism Travel Agents Association of India - Active Member - Valid until 2027"
-                                width={600}
-                                height={400}
-                                className="w-full h-auto"
-                            />
-                            <div className="p-3 text-center">
-                                <p className="text-sm font-semibold text-gray-600">GTTAA Active Member - Global Tourism Travel Agents Association of India</p>
-                            </div>
-                        </div>
-                        <div className="bg-gray-50 rounded-xl overflow-hidden border border-gray-200">
-                            <Image
-                                src="https://res.cloudinary.com/dx2fxyaft/image/upload/v1773779507/about/founder-certificate.jpg"
-                                alt="Government of India - Ministry of Tourism - Official Tourist Guide Certificate"
-                                width={600}
-                                height={400}
-                                className="w-full h-auto"
-                            />
-                            <div className="p-3 text-center">
-                                <p className="text-sm font-semibold text-gray-600">Ministry of Tourism - Govt. of India Licensed</p>
-                            </div>
-                        </div>
+                    <div className="text-center mb-8">
+                        <p className="text-xs font-black tracking-[0.2em] text-[#10B981] uppercase mb-2">Verified credentials</p>
+                        <h2 className="text-2xl md:text-3xl font-black text-[#001A33]">Certifications & Memberships</h2>
+                        <p className="text-gray-600 font-semibold mt-2 max-w-2xl mx-auto">Registered, licensed and recognised. Tap any certificate to view it in full size.</p>
                     </div>
-                    <div className="flex justify-center mt-6">
-                        <div className="bg-gray-50 rounded-xl overflow-hidden border border-gray-200 max-w-md w-full">
-                            <Image
-                                src="https://res.cloudinary.com/dx2fxyaft/image/upload/v1773779510/about/founder-id-card.jpg"
-                                alt="IITTM Refresher Course Certificate"
-                                width={600}
-                                height={400}
-                                className="w-full h-auto"
-                            />
-                            <div className="p-3 text-center">
-                                <p className="text-sm font-semibold text-gray-600">IITTM Refresher Course Certificate</p>
+                    <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+                        {CERTIFICATES.map((c) => (
+                            <button
+                                key={c.id}
+                                type="button"
+                                onClick={() => setOpenCert(c)}
+                                className="group text-left rounded-2xl p-[2px] bg-gradient-to-br from-[#D4AF37] via-[#F3E2A9] to-[#B8892B] shadow-md hover:shadow-xl transition-all duration-300 hover:-translate-y-1 focus:outline-none focus:ring-2 focus:ring-[#10B981]"
+                                aria-label={`View certificate: ${c.title}`}
+                            >
+                                <div className="bg-white rounded-[14px] overflow-hidden h-full flex flex-col">
+                                    <div className="bg-gray-50 p-3">
+                                        <Image
+                                            src={c.src}
+                                            alt={c.alt}
+                                            width={600}
+                                            height={420}
+                                            className="w-full h-56 object-contain"
+                                        />
+                                    </div>
+                                    <div className="p-4 flex-1 flex flex-col gap-1">
+                                        <span className="inline-flex items-center gap-1 self-start text-[11px] font-black text-[#059669] bg-[#10B981]/10 px-2 py-1 rounded-full">
+                                            <CheckCircle className="w-3.5 h-3.5" /> Verified
+                                        </span>
+                                        <p className="font-black text-[#001A33] leading-snug mt-1">{c.title}</p>
+                                        <p className="text-sm font-semibold text-gray-600">{c.issuer}</p>
+                                        {c.detail && <p className="text-xs font-semibold text-gray-500 mt-auto pt-2">{c.detail}</p>}
+                                    </div>
+                                </div>
+                            </button>
+                        ))}
+                    </div>
+                    {openCert && (
+                        <div
+                            className="fixed inset-0 z-[100] bg-black/80 flex items-center justify-center p-4"
+                            role="dialog"
+                            aria-modal="true"
+                            aria-label={openCert.title}
+                            onClick={() => setOpenCert(null)}
+                        >
+                            <div className="relative max-w-3xl w-full" onClick={(e) => e.stopPropagation()}>
+                                <button
+                                    type="button"
+                                    onClick={() => setOpenCert(null)}
+                                    className="absolute -top-3 -right-3 z-10 bg-white rounded-full shadow-lg p-1"
+                                    aria-label="Close"
+                                >
+                                    <XCircle className="w-7 h-7 text-[#001A33]" />
+                                </button>
+                                <Image
+                                    src={openCert.src}
+                                    alt={openCert.alt}
+                                    width={1400}
+                                    height={1000}
+                                    className="w-full h-auto max-h-[85vh] object-contain rounded-xl bg-white"
+                                />
+                                <p className="text-center text-white font-bold mt-3">{openCert.title}</p>
                             </div>
                         </div>
-                    </div>
-                    <div className="flex flex-wrap gap-3 mt-6 justify-center">
+                    )}
+                    <div className="flex flex-wrap gap-3 mt-8 justify-center">
                         <span className="px-4 py-2 bg-[#10B981]/10 rounded-lg text-sm font-black text-[#10B981] border border-[#10B981]/20">GTTAA Certified</span>
                         <span className="px-4 py-2 bg-[#10B981]/10 rounded-lg text-sm font-black text-[#10B981] border border-[#10B981]/20">ETAA Member</span>
                         <span className="px-4 py-2 bg-[#10B981]/10 rounded-lg text-sm font-black text-[#10B981] border border-[#10B981]/20">Govt. of India Approved</span>
