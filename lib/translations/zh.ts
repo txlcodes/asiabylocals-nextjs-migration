@@ -8842,14 +8842,15 @@ export const ZH_TOURS: Record<string, TourT> = {
   "title": "崩密列私人游：失落丛林寺庙体验",
   "metaTitle": "崩密列私人游：失落丛林寺庙体验",
   "shortDescription": "Siem Reap半天游览，含Krong Siem Reap and Beng Mealea。直接向BAYON GUIDES订位，而非通过分销商。",
-  "fullDescription": "一次半天行程，出发自Siem Reap，游览Krong Siem Reap and Beng Mealea。\n\nTa Prohm is the temple the French conservators deliberately left half-swallowed, so the silk-cotton and strangler fig roots still pour over its galleries, and it is the one every visitor recognises from Tomb Raider. It was built by Jayavarman VII in 1186 as a Buddhist monastery and university; an inscription records that it once supported more than 12,500 people, with another 80,000 in the villages that fed it. Wooden walkways now route visitors past the famous roots, which means the queue for the best-known tree can be long by mid-morning. Preah Khan, its larger companion to the north, gets a fraction of the crowds and is the better walk for anyone who wants the same atmosphere without the line.\n\n价格包含空调车交通、经验丰富的英语向导和车上矿泉水及冰凉毛巾。不包含崩密列门票10美元，或可使用吴哥寺庙门票（可使用同一张Ang，请另行预算。本页已完整列出所有包含项目；未列出的项目即视为不含在价格内。\n\n价格约为每人51美元，因此3人的团队总价为153美元。本页显示的金额是所选团队规模的总价，不是需要再乘以人数的单价。\n\nBAYON GUIDES负责运营。我们直接向他们订位，因此迎接您的向导是为该运营商工作，而不是为分销商工作。",
+  "fullDescription": "这是一次从暹粒出发的半天私人行程，前往崩密列。这座12世纪的吴哥时期寺庙位于市区以东的乡间，大部分未经修复，树根穿过回廊，坍塌的砂岩石块仍留在原地，游客沿木栈道穿行其间。沿途可以看到稻田和村庄。\n\n价格包含空调车、英语向导、矿泉水和冰凉毛巾。不包含崩密列门票和小费。\n\nBAYON GUIDES负责运营。我们直接向他们订位，因此迎接您的向导是为该运营商工作，而不是为分销商工作。",
   "included": [
    "空调车交通",
    "经验丰富的英语向导",
    "车上矿泉水及冰凉毛巾"
   ],
   "notIncluded": [
-   "崩密列门票10美元，或可使用吴哥寺庙门票（可使用同一张Ang"
+   "崩密列门票（10美元，或使用吴哥寺庙通票）",
+   "个人消费和小费"
   ]
  },
  "1-2-and-3-day-phnom-penh-tour-and": {
