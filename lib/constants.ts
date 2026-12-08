@@ -217,6 +217,7 @@ export const PENANG_INFO_SLUGS = [
 ];
 
 export const LANGKAWI_INFO_SLUGS = [
+  'best-tours-in-langkawi', 'should-i-book-langkawi-tour-direct-or-through-app', 'how-much-should-a-private-tour-guide-cost-in-langkawi',
   'langkawi-cable-car-guide', 'langkawi-duty-free-shopping',
   // Tour-selling pages (2026-11-14)
   'best-kilim-geoforest-mangrove-tour-langkawi', 'best-island-hopping-tour-langkawi',
@@ -225,11 +226,13 @@ export const LANGKAWI_INFO_SLUGS = [
 ];
 
 export const MALACCA_INFO_SLUGS = [
+  'should-i-book-malacca-tour-direct-or-through-app', 'how-much-should-a-private-tour-guide-cost-in-malacca', 'best-tours-in-malacca',
   'malacca-unesco-heritage-guide', 'best-time-to-visit-malacca',
   'best-food-tour-malacca', 'is-river-cruise-trishaw-tour-worth-it-malacca',
 ];
 
 export const KOTA_KINABALU_INFO_SLUGS = [
+  'best-tours-in-kota-kinabalu', 'should-i-book-kota-kinabalu-tour-direct-or-through-app', 'how-much-should-a-private-tour-guide-cost-in-kota-kinabalu',
   'mount-kinabalu-guide', 'kota-kinabalu-island-hopping',
   // Tour-selling pages (2026-11-16)
   'best-mari-mari-cultural-village-tour-kota-kinabalu', 'best-island-hopping-tour-kota-kinabalu',
@@ -247,6 +250,7 @@ export const KOTA_KINABALU_INFO_SLUGS = [
 ];
 
 export const KUCHING_INFO_SLUGS = [
+  'best-tours-in-kuching', 'should-i-book-kuching-tour-direct-or-through-app', 'how-much-should-a-private-tour-guide-cost-in-kuching',
   'is-sarawak-8-day-tour-worth-it-kuching',
   'best-semenggoh-orangutan-tour-kuching', 'best-bako-national-park-tour-kuching',
   'best-fairy-cave-tour-kuching', 'best-sarawak-cultural-village-tour-kuching',
@@ -262,6 +266,7 @@ export const KUCHING_INFO_SLUGS = [
 
 // Nepal launched 2026-11-16 with 1,535 live tours and zero authority pages.
 export const KATHMANDU_INFO_SLUGS = [
+  'best-tours-in-kathmandu', 'should-i-book-kathmandu-tour-direct-or-through-app', 'how-much-should-a-private-tour-guide-cost-in-kathmandu',
   'best-everest-base-camp-trek-kathmandu', 'best-everest-base-camp-helicopter-tour-kathmandu',
   // Tour-selling pages batch 2 (2026-11-16)
   'best-kathmandu-durbar-square-tour-kathmandu', 'best-pashupatinath-boudhanath-tour-kathmandu',
@@ -280,6 +285,7 @@ export const KATHMANDU_INFO_SLUGS = [
 
 // Georgia launched 2026-11-16 with 1,024 live tours and zero authority pages.
 export const TBILISI_INFO_SLUGS = [
+  'best-tours-in-tbilisi', 'should-i-book-tbilisi-tour-direct-or-through-app', 'how-much-should-a-private-tour-guide-cost-in-tbilisi',
   'best-kazbegi-day-tour-tbilisi', 'best-kakheti-wine-tour-tbilisi',
   // Batch 2 (2026-11-16)
   'best-old-town-walking-tour-tbilisi', 'best-mtskheta-jvari-day-trip-tbilisi',
@@ -299,6 +305,7 @@ export const TBILISI_INFO_SLUGS = [
 
 // Oman launched 2026-11-16 with 709 live tours and zero authority pages.
 export const MUSCAT_INFO_SLUGS = [
+  'best-tours-in-muscat', 'should-i-book-muscat-tour-direct-or-through-app', 'how-much-should-a-private-tour-guide-cost-in-muscat',
   'best-wahiba-sands-desert-tour-muscat', 'best-dolphin-watching-tour-muscat',
   // Batch 2 (2026-11-16): bring Muscat to 20 tour-selling pages
   'best-sultan-qaboos-grand-mosque-tour-muscat', 'best-nizwa-jebel-akhdar-day-trip-muscat',
@@ -314,6 +321,7 @@ export const MUSCAT_INFO_SLUGS = [
 
 // Armenia launched 2026-11-19 with 547 live tours and zero authority pages.
 export const YEREVAN_INFO_SLUGS: string[] = [
+  'best-tours-in-yerevan', 'should-i-book-yerevan-tour-direct-or-through-app', 'how-much-should-a-private-tour-guide-cost-in-yerevan',
   'best-garni-geghard-tour-yerevan', 'best-lake-sevan-tour-yerevan',
   'best-khor-virap-tour-yerevan', 'best-wine-tasting-tour-yerevan',
   'best-tatev-monastery-tour-yerevan', 'best-noravank-tour-yerevan',
@@ -330,6 +338,7 @@ export const YEREVAN_INFO_SLUGS: string[] = [
 
 // Jordan launched 2026-11-19 with 507 live tours and zero authority pages.
 export const PETRA_INFO_SLUGS: string[] = [
+  'best-tours-in-petra', 'should-i-book-petra-tour-direct-or-through-app', 'how-much-should-a-private-tour-guide-cost-in-petra',
   'best-petra-day-tour-from-amman', 'best-petra-wadi-rum-2-day-tour',
   'best-multi-day-jordan-highlights-tour', 'best-private-petra-guide-tour',
   'best-petra-monastery-hike-tour', 'is-little-petra-worth-it',
@@ -344,6 +353,7 @@ export const PETRA_INFO_SLUGS: string[] = [
   'best-petra-beyond-the-ruins-experience-petra',
 ];
 export const AMMAN_INFO_SLUGS: string[] = [
+  'best-tours-in-amman', 'should-i-book-amman-tour-direct-or-through-app', 'how-much-should-a-private-tour-guide-cost-in-amman',
   'best-dead-sea-day-trip-tour-amman', 'best-jerash-day-trip-tour-amman',
   'best-citadel-walking-tour-amman', 'best-desert-castles-tour-amman',
   'best-madaba-mount-nebo-tour-amman', 'best-helicopter-tour-amman',
@@ -358,6 +368,7 @@ export const AMMAN_INFO_SLUGS: string[] = [
   'is-dabke-dance-class-worth-it-amman',
 ];
 export const AQABA_INFO_SLUGS: string[] = [
+  'best-tours-in-aqaba', 'should-i-book-aqaba-tour-direct-or-through-app', 'how-much-should-a-private-tour-guide-cost-in-aqaba',
   'best-wadi-rum-half-day-jeep-tour-aqaba', 'best-wadi-rum-full-day-jeep-tour-aqaba',
   'best-wadi-rum-overnight-camp-tour-aqaba', 'best-wadi-rum-sandboarding-tour-aqaba',
   'best-wadi-rum-camel-ride-tour-aqaba', 'is-wadi-rum-stargazing-worth-it-aqaba',
@@ -373,6 +384,7 @@ export const AQABA_INFO_SLUGS: string[] = [
 
 // Azerbaijan launched 2026-11-19 with 403 live tours and zero authority pages.
 export const BAKU_INFO_SLUGS: string[] = [
+  'best-tours-in-baku', 'should-i-book-baku-tour-direct-or-through-app', 'how-much-should-a-private-tour-guide-cost-in-baku',
   'best-gobustan-tour-baku', 'best-old-city-walking-tour-baku',
   'best-ateshgah-yanar-dag-tour-baku', 'best-caspian-sea-boat-tour-baku',
   'best-city-tour-baku', 'best-highland-park-tour-baku',
@@ -389,6 +401,7 @@ export const BAKU_INFO_SLUGS: string[] = [
 
 // Singapore launched 2026-11-19 with 318 live tours and zero authority pages.
 export const SINGAPORE_INFO_SLUGS: string[] = [
+  'best-tours-in-singapore', 'should-i-book-singapore-tour-direct-or-through-app', 'how-much-should-a-private-tour-guide-cost-in-singapore',
   'best-gardens-by-the-bay-tour-singapore', 'best-chinatown-walking-tour-singapore',
   'best-night-safari-tour-singapore', 'best-night-river-cruise-singapore',
   'best-sentosa-tour-singapore', 'best-food-tour-singapore',
@@ -408,6 +421,7 @@ export const SINGAPORE_INFO_SLUGS: string[] = [
 
 // Laos launched 2026-11-19 with 304 live tours and zero authority pages.
 export const LUANG_PRABANG_INFO_SLUGS: string[] = [
+  'best-tours-in-luang-prabang', 'should-i-book-luang-prabang-tour-direct-or-through-app', 'how-much-should-a-private-tour-guide-cost-in-luang-prabang',
   'best-kuang-si-waterfall-tour-luang-prabang', 'best-alms-giving-ceremony-tour-luang-prabang',
   'best-mekong-sunset-cruise-luang-prabang', 'best-pak-ou-caves-tour-luang-prabang',
   'best-cooking-class-luang-prabang', 'best-food-tour-luang-prabang',
@@ -425,6 +439,7 @@ export const LUANG_PRABANG_INFO_SLUGS: string[] = [
 
 // Saudi Arabia launched 2026-11-19 with 289 live tours and zero authority pages.
 export const RIYADH_INFO_SLUGS: string[] = [
+  'best-tours-in-riyadh', 'should-i-book-riyadh-tour-direct-or-through-app', 'how-much-should-a-private-tour-guide-cost-in-riyadh',
   'best-edge-of-the-world-tour-riyadh', 'best-desert-safari-tour-riyadh',
   'best-old-riyadh-walking-tour-riyadh', 'best-city-tour-riyadh',
   'best-national-museum-tour-riyadh', 'best-diriyah-tour-riyadh',
@@ -444,6 +459,7 @@ export const RIYADH_INFO_SLUGS: string[] = [
 
 // Saudi Arabia batch 2 (2026-11-19): Jeddah and AlUla
 export const JEDDAH_INFO_SLUGS: string[] = [
+  'best-tours-in-jeddah', 'should-i-book-jeddah-tour-direct-or-through-app', 'how-much-should-a-private-tour-guide-cost-in-jeddah',
   'best-al-balad-walking-tour-jeddah', 'best-bayada-island-boat-trip-jeddah',
   'best-taif-day-trip-jeddah', 'best-desert-safari-tour-jeddah',
   'best-red-sea-boat-tour-jeddah', 'best-snorkeling-diving-tour-jeddah',
@@ -457,6 +473,7 @@ export const JEDDAH_INFO_SLUGS: string[] = [
   'is-jet-car-ride-worth-it-jeddah',
 ];
 export const ALULA_INFO_SLUGS: string[] = [
+  'best-tours-in-alula', 'should-i-book-alula-tour-direct-or-through-app', 'how-much-should-a-private-tour-guide-cost-in-alula',
   'best-hegra-tour-alula', 'best-dadan-jabal-ikmah-tour-alula',
   'best-old-town-tour-alula', 'is-elephant-rock-tour-worth-it-alula',
   'is-maraya-experience-worth-it-alula', 'best-desert-4x4-tour-alula',
@@ -473,6 +490,7 @@ export const ALULA_INFO_SLUGS: string[] = [
 
 // Laos batch 2 (2026-11-19): Vientiane and Vang Vieng
 export const VIENTIANE_INFO_SLUGS: string[] = [
+  'best-tours-in-vientiane', 'should-i-book-vientiane-tour-direct-or-through-app', 'how-much-should-a-private-tour-guide-cost-in-vientiane',
   'best-buddha-park-tour-vientiane', 'best-patuxai-that-luang-tour-vientiane',
   'best-city-tour-vientiane', 'best-food-tour-vientiane',
   'best-cooking-class-vientiane', 'best-mekong-river-cruise-vientiane',
@@ -486,6 +504,7 @@ export const VIENTIANE_INFO_SLUGS: string[] = [
   'is-lao-art-museum-tuk-tuk-tour-worth-it-vientiane', 'is-traditional-lao-wedding-ceremony-worth-it-vientiane',
 ];
 export const VANG_VIENG_INFO_SLUGS: string[] = [
+  'best-tours-in-vang-vieng', 'should-i-book-vang-vieng-tour-direct-or-through-app', 'how-much-should-a-private-tour-guide-cost-in-vang-vieng',
   'best-hot-air-balloon-tour-vang-vieng', 'best-blue-lagoon-tour-vang-vieng',
   'best-paramotor-tour-vang-vieng', 'best-kayaking-cave-tour-vang-vieng',
   'is-nam-song-tubing-worth-it-vang-vieng', 'is-village-trekking-worth-it-vang-vieng',
@@ -500,6 +519,7 @@ export const VANG_VIENG_INFO_SLUGS: string[] = [
 
 // Kazakhstan launched 2026-11-19 with 209 live tours and zero authority pages.
 export const ALMATY_INFO_SLUGS: string[] = [
+  'best-tours-in-almaty', 'should-i-book-almaty-tour-direct-or-through-app', 'how-much-should-a-private-tour-guide-cost-in-almaty',
   'best-charyn-canyon-day-trip-almaty', 'best-2-day-charyn-kolsai-kaindy-tour-almaty',
   'best-big-almaty-lake-tour-almaty', 'best-altyn-emel-singing-dunes-tour-almaty',
   'best-city-tour-almaty', 'best-shymbulak-medeu-tour-almaty',
@@ -516,6 +536,7 @@ export const ALMATY_INFO_SLUGS: string[] = [
 
 // Mongolia launched 2026-11-19 with 139 live tours and zero authority pages.
 export const ULAANBAATAR_INFO_SLUGS: string[] = [
+  'best-tours-in-ulaanbaatar', 'should-i-book-ulaanbaatar-tour-direct-or-through-app', 'how-much-should-a-private-tour-guide-cost-in-ulaanbaatar',
   'best-terelj-national-park-day-tour-ulaanbaatar', 'best-city-tour-ulaanbaatar',
   'best-hustai-national-park-tour-ulaanbaatar', 'best-gobi-desert-multi-day-tour-ulaanbaatar',
   'best-kharkhorin-central-mongolia-tour-ulaanbaatar', 'best-khuvsgul-lake-tour-ulaanbaatar',
@@ -539,6 +560,7 @@ export const ULAANBAATAR_INFO_SLUGS: string[] = [
 
 // Israel launched 2026-11-19 with 110 live tours and zero authority pages.
 export const JERUSALEM_INFO_SLUGS: string[] = [
+  'best-tours-in-jerusalem', 'should-i-book-jerusalem-tour-direct-or-through-app', 'how-much-should-a-private-tour-guide-cost-in-jerusalem',
   'best-old-city-tour-jerusalem', 'best-bethlehem-day-trip-jerusalem',
   'best-dead-sea-day-trip-jerusalem', 'is-western-wall-heritage-tour-worth-it-jerusalem',
   'is-city-of-david-mount-of-olives-worth-it-jerusalem', 'is-mamilla-mahane-yehuda-tour-worth-it-jerusalem',
@@ -551,6 +573,7 @@ export const JERUSALEM_INFO_SLUGS: string[] = [
   'jerusalem-to-bethlehem-checkpoint-guide',
 ];
 export const TEL_AVIV_INFO_SLUGS: string[] = [
+  'best-tours-in-tel-aviv', 'should-i-book-tel-aviv-tour-direct-or-through-app', 'how-much-should-a-private-tour-guide-cost-in-tel-aviv',
   'best-jaffa-old-city-tour-tel-aviv', 'best-carmel-market-food-tour-tel-aviv',
   'best-boat-cruise-tour-tel-aviv', 'best-bauhaus-white-city-tour-tel-aviv',
   'best-caesarea-haifa-acre-day-trip-tel-aviv', 'best-beach-activity-tel-aviv',
@@ -565,6 +588,7 @@ export const TEL_AVIV_INFO_SLUGS: string[] = [
 
 // Bhutan launched 2026-11-19 with 92 live tours and zero authority pages.
 export const THIMPHU_INFO_SLUGS: string[] = [
+  'best-tours-in-thimphu', 'should-i-book-thimphu-tour-direct-or-through-app', 'how-much-should-a-private-tour-guide-cost-in-thimphu',
   'best-3-day-bhutan-tour-thimphu', 'best-4-day-bhutan-tour-thimphu',
   'best-tigers-nest-multi-day-tour-thimphu', 'best-festival-tour-thimphu',
   'best-photography-tour-thimphu', 'is-thimphu-city-highlights-tour-worth-it',
@@ -577,6 +601,7 @@ export const THIMPHU_INFO_SLUGS: string[] = [
   'thimphu-dress-code-guide', 'thimphu-weather-guide',
 ];
 export const PARO_INFO_SLUGS: string[] = [
+  'best-tours-in-paro', 'should-i-book-paro-tour-direct-or-through-app', 'how-much-should-a-private-tour-guide-cost-in-paro',
   'best-tigers-nest-hike-tour-paro', 'best-national-museum-tour-paro',
   'best-multi-day-bhutan-tour-paro', 'is-punakha-day-trip-worth-it-paro',
   'is-private-paro-car-tour-worth-it', 'is-chele-la-hike-worth-it-paro',
@@ -592,12 +617,14 @@ export const PARO_INFO_SLUGS: string[] = [
 // Kuwait, Bahrain, Iraq, Lebanon launched 2026-11-19 (smallest remaining
 // countries: 10/32/31/16 live tours respectively) with zero authority pages.
 export const KUWAIT_CITY_INFO_SLUGS = [
+  'best-tours-in-kuwait-city', 'should-i-book-kuwait-city-tour-direct-or-through-app', 'how-much-should-a-private-tour-guide-cost-in-kuwait-city',
   'best-desert-city-tour-kuwait-city', 'is-kuwait-private-city-tour-worth-it',
   'kuwait-city-travel-guide-2026', 'best-time-to-visit-kuwait-city',
   'is-kuwait-city-safe', 'is-kuwait-day-night-skyline-tour-worth-it',
 ];
 
 export const MANAMA_INFO_SLUGS = [
+  'best-tours-in-manama', 'should-i-book-manama-tour-direct-or-through-app', 'how-much-should-a-private-tour-guide-cost-in-manama',
   'best-pearling-path-tour-manama', 'best-city-desert-tour-manama',
   'is-bahrain-food-tasting-tour-worth-it-manama', 'manama-travel-guide-2026',
   'best-time-to-visit-manama', 'is-manama-safe',
@@ -607,6 +634,7 @@ export const MANAMA_INFO_SLUGS = [
 ];
 
 export const BAGHDAD_INFO_SLUGS = [
+  'best-tours-in-baghdad', 'should-i-book-baghdad-tour-direct-or-through-app', 'how-much-should-a-private-tour-guide-cost-in-baghdad',
   'best-babylon-day-trip-baghdad', 'best-baghdad-city-tour-baghdad',
   'is-karbala-day-trip-worth-it-baghdad', 'baghdad-travel-guide-2026',
   'iraq-visa-guide-for-tourists',
@@ -616,6 +644,7 @@ export const BAGHDAD_INFO_SLUGS = [
 ];
 
 export const BEIRUT_INFO_SLUGS = [
+  'best-tours-in-beirut', 'should-i-book-beirut-tour-direct-or-through-app', 'how-much-should-a-private-tour-guide-cost-in-beirut',
   'best-jeita-grotto-tour-beirut', 'best-baalbek-day-trip-beirut',
   'is-cedars-of-god-tour-worth-it-beirut', 'beirut-travel-guide-2026',
   'lebanon-visa-guide-for-tourists',
@@ -627,59 +656,70 @@ export const BEIRUT_INFO_SLUGS = [
 // Secondary cities batch (2026-11-21): thin-inventory cities in
 // already-covered countries.
 export const DILIJAN_INFO_SLUGS = [
+  'best-tours-in-dilijan', 'should-i-book-dilijan-tour-direct-or-through-app', 'how-much-should-a-private-tour-guide-cost-in-dilijan',
   'best-wine-tasting-tour-dilijan', 'best-hiking-tour-dilijan',
   'is-molokans-village-tour-worth-it-dilijan', 'dilijan-travel-guide-2026',
   'best-time-to-visit-dilijan',
 ];
 
 export const GYUMRI_INFO_SLUGS = [
+  'should-i-book-gyumri-tour-direct-or-through-app', 'how-much-should-a-private-tour-guide-cost-in-gyumri', 'best-tours-in-gyumri',
   'best-architecture-tour-gyumri', 'is-gurdjieff-tour-worth-it-gyumri',
   'gyumri-travel-guide-2026', 'armenia-visa-guide-for-tourists-gyumri',
 ];
 
 export const SHEKI_INFO_SLUGS = [
+  'best-tours-in-sheki', 'should-i-book-sheki-tour-direct-or-through-app', 'how-much-should-a-private-tour-guide-cost-in-sheki',
   'best-old-town-tour-sheki', 'best-day-trip-from-baku-sheki',
   'is-sheki-overnight-tour-worth-it', 'sheki-travel-guide-2026',
   'best-time-to-visit-sheki',
 ];
 
 export const ASTANA_INFO_SLUGS = [
+  'should-i-book-astana-tour-direct-or-through-app', 'how-much-should-a-private-tour-guide-cost-in-astana', 'best-tours-in-astana',
   'best-city-tour-astana', 'is-burabay-national-park-tour-worth-it-astana',
   'astana-travel-guide-2026', 'best-time-to-visit-astana',
 ];
 
 export const BORJOMI_INFO_SLUGS = [
+  'should-i-book-borjomi-tour-direct-or-through-app', 'how-much-should-a-private-tour-guide-cost-in-borjomi', 'best-tours-in-borjomi',
   'best-borjomi-activity-tour-borjomi', 'best-bakuriani-ski-tour-borjomi',
   'borjomi-travel-guide-2026',
 ];
 
 export const KHASAB_INFO_SLUGS = [
+  'should-i-book-khasab-tour-direct-or-through-app', 'how-much-should-a-private-tour-guide-cost-in-khasab', 'best-tours-in-khasab',
   'best-dhow-cruise-khasab', 'best-musandam-adventure-tour-khasab',
   'khasab-travel-guide-2026',
 ];
 
 export const NIZWA_INFO_SLUGS = [
+  'should-i-book-nizwa-tour-direct-or-through-app', 'how-much-should-a-private-tour-guide-cost-in-nizwa', 'best-tours-in-nizwa',
   'best-nizwa-day-trip-nizwa', 'best-jebel-akhdar-tour-nizwa',
   'nizwa-travel-guide-2026',
 ];
 
 export const SHYMKENT_INFO_SLUGS = [
+  'should-i-book-shymkent-tour-direct-or-through-app', 'how-much-should-a-private-tour-guide-cost-in-shymkent', 'best-tours-in-shymkent',
   'best-turkistan-tour-shymkent', 'is-city-tour-worth-it-shymkent',
   'is-aksu-canyon-tour-worth-it-shymkent',
 ];
 
 export const HAIFA_INFO_SLUGS = [
+  'should-i-book-haifa-tour-direct-or-through-app', 'how-much-should-a-private-tour-guide-cost-in-haifa', 'best-tours-in-haifa',
   'best-bahai-gardens-tour-haifa', 'is-nazareth-day-trip-worth-it-haifa',
   'haifa-travel-guide-2026',
 ];
 
 export const EILAT_INFO_SLUGS = [
+  'should-i-book-eilat-tour-direct-or-through-app', 'how-much-should-a-private-tour-guide-cost-in-eilat', 'best-tours-in-eilat',
   'best-glass-bottom-boat-tour-eilat', 'best-desert-jeep-tour-eilat',
   'best-snorkeling-diving-tour-eilat', 'eilat-travel-guide-2026',
 ];
 
 // Pokhara (Nepal) — 504 live tours, launched 2026-11-21.
 export const POKHARA_INFO_SLUGS = [
+  'best-tours-in-pokhara', 'should-i-book-pokhara-tour-direct-or-through-app', 'how-much-should-a-private-tour-guide-cost-in-pokhara',
   'best-paragliding-tour-pokhara', 'best-sarangkot-sunrise-tour-pokhara',
   'best-annapurna-day-hike-pokhara', 'best-phewa-lake-tour-pokhara',
   'best-zipline-tour-pokhara', 'pokhara-travel-guide-2026',
@@ -689,6 +729,7 @@ export const POKHARA_INFO_SLUGS = [
 
 // Batumi & Kutaisi (Georgia) — launched 2026-11-21.
 export const BATUMI_INFO_SLUGS = [
+  'best-tours-in-batumi', 'should-i-book-batumi-tour-direct-or-through-app', 'how-much-should-a-private-tour-guide-cost-in-batumi',
   'best-walking-tour-batumi', 'best-martvili-canyon-tour-batumi',
   'best-wine-tasting-tour-batumi', 'is-batumi-jet-ski-worth-it',
   'batumi-travel-guide-2026', 'best-time-to-visit-batumi',
@@ -697,6 +738,7 @@ export const BATUMI_INFO_SLUGS = [
 ];
 
 export const KUTAISI_INFO_SLUGS = [
+  'best-tours-in-kutaisi', 'should-i-book-kutaisi-tour-direct-or-through-app', 'how-much-should-a-private-tour-guide-cost-in-kutaisi',
   'best-old-town-tour-kutaisi', 'best-monasteries-tour-kutaisi',
   'best-prometheus-cave-tour-kutaisi', 'is-tskaltubo-sanatoriums-tour-worth-it-kutaisi',
   'kutaisi-travel-guide-2026',
@@ -705,6 +747,7 @@ export const KUTAISI_INFO_SLUGS = [
 
 // Salalah (Oman) — 93 live tours, launched 2026-11-21.
 export const SALALAH_INFO_SLUGS = [
+  'best-tours-in-salalah', 'should-i-book-salalah-tour-direct-or-through-app', 'how-much-should-a-private-tour-guide-cost-in-salalah',
   'best-wadi-darbat-tour-salalah', 'best-empty-quarter-desert-safari-salalah',
   'best-dolphin-watching-tour-salalah', 'best-west-salalah-beach-tour-salalah',
   'is-frankincense-trail-tour-worth-it-salalah', 'best-city-tour-salalah',
@@ -713,30 +756,35 @@ export const SALALAH_INFO_SLUGS = [
 
 // Bhaktapur & Lumbini (Nepal) — launched 2026-11-21.
 export const BHAKTAPUR_INFO_SLUGS = [
+  'best-tours-in-bhaktapur', 'should-i-book-bhaktapur-tour-direct-or-through-app', 'how-much-should-a-private-tour-guide-cost-in-bhaktapur',
   'best-durbar-square-tour-bhaktapur', 'best-pottery-workshop-bhaktapur',
   'is-changunarayan-hike-worth-it-bhaktapur', 'is-bicycle-heritage-tour-worth-it-bhaktapur',
   'is-woodcarving-workshop-worth-it-bhaktapur', 'bhaktapur-travel-guide-2026',
 ];
 
 export const LUMBINI_INFO_SLUGS = [
+  'should-i-book-lumbini-tour-direct-or-through-app', 'how-much-should-a-private-tour-guide-cost-in-lumbini', 'best-tours-in-lumbini',
   'best-buddhas-birthplace-tour-lumbini', 'is-beyond-lumbini-tour-worth-it',
   'is-crane-watching-tour-worth-it-lumbini', 'lumbini-travel-guide-2026',
 ];
 
 // Kazbegi & Mestia (Georgia) — launched 2026-11-21.
 export const KAZBEGI_INFO_SLUGS = [
+  'best-tours-in-kazbegi', 'should-i-book-kazbegi-tour-direct-or-through-app', 'how-much-should-a-private-tour-guide-cost-in-kazbegi',
   'best-gergeti-church-tour-kazbegi', 'best-gveleti-waterfall-hike-kazbegi',
   'is-truso-valley-tour-worth-it-kazbegi', 'best-horse-riding-tour-kazbegi',
   'kazbegi-travel-guide-2026',
 ];
 
 export const MESTIA_INFO_SLUGS = [
+  'should-i-book-mestia-tour-direct-or-through-app', 'how-much-should-a-private-tour-guide-cost-in-mestia', 'best-tours-in-mestia',
   'best-ushguli-day-trip-mestia', 'best-chalaadi-glacier-tour-mestia',
   'best-koruldi-lakes-tour-mestia', 'mestia-travel-guide-2026',
 ];
 
 // Wadi Rum (Jordan) — 36 live tours, launched 2026-11-21.
 export const WADI_RUM_INFO_SLUGS = [
+  'best-tours-in-wadi-rum', 'should-i-book-wadi-rum-tour-direct-or-through-app', 'how-much-should-a-private-tour-guide-cost-in-wadi-rum',
   'best-jeep-tour-wadi-rum', 'best-overnight-camping-tour-wadi-rum',
   'best-camel-tour-wadi-rum', 'is-khazali-canyon-horseback-worth-it-wadi-rum',
   'wadi-rum-travel-guide-2026',
@@ -744,11 +792,13 @@ export const WADI_RUM_INFO_SLUGS = [
 
 // Pakse & Nong Khiaw (Laos) — launched 2026-11-21.
 export const PAKSE_INFO_SLUGS = [
+  'should-i-book-pakse-tour-direct-or-through-app', 'how-much-should-a-private-tour-guide-cost-in-pakse', 'best-tours-in-pakse',
   'best-wat-phou-tour-pakse', 'best-4000-islands-tour-pakse',
   'best-bolaven-plateau-tour-pakse', 'pakse-travel-guide-2026',
 ];
 
 export const NONG_KHIAW_INFO_SLUGS = [
+  'should-i-book-nong-khiaw-tour-direct-or-through-app', 'how-much-should-a-private-tour-guide-cost-in-nong-khiaw', 'best-tours-in-nong-khiaw',
   'best-trekking-camping-tour-nong-khiaw', 'is-100-waterfalls-tour-worth-it-nong-khiaw',
   'nong-khiaw-travel-guide-2026',
 ];
@@ -757,6 +807,7 @@ export const NONG_KHIAW_INFO_SLUGS = [
 // here is for Muslim pilgrims; Mecca entry is restricted to Muslims under
 // Saudi law, stated factually in the content itself.
 export const MECCA_INFO_SLUGS = [
+  'best-tours-in-mecca', 'should-i-book-mecca-tour-direct-or-through-app', 'how-much-should-a-private-tour-guide-cost-in-mecca',
   'best-ziyarat-tour-mecca', 'best-jabal-al-nour-tour-mecca',
   'is-clock-tower-museum-worth-it-mecca', 'is-umrah-guidance-tour-worth-it-mecca',
   'mecca-travel-guide-2026',
@@ -765,11 +816,13 @@ export const MECCA_INFO_SLUGS = [
 // Medina (Saudi Arabia) — 31 live tours, launched 2026-11-21. Unlike
 // Mecca, Medina is generally open to visitors (stated factually below).
 export const MEDINA_INFO_SLUGS = [
+  'should-i-book-medina-tour-direct-or-through-app', 'how-much-should-a-private-tour-guide-cost-in-medina', 'best-tours-in-medina',
   'best-ziyarah-tour-medina', 'is-uhud-battlefield-tour-worth-it-medina',
   'best-city-tour-medina', 'medina-travel-guide-2026',
 ];
 
 export const JOHOR_BAHRU_INFO_SLUGS = [
+  'best-tours-in-johor-bahru', 'should-i-book-johor-bahru-tour-direct-or-through-app', 'how-much-should-a-private-tour-guide-cost-in-johor-bahru',
   'best-jetski-tour-johor-bahru',
   'best-hop-on-hop-off-tour-johor-bahru', 'best-private-city-tour-johor-bahru',
   'best-desaru-day-trip-johor-bahru', 'best-kluang-day-trip-johor-bahru',
@@ -801,6 +854,7 @@ export const BEIJING_INFO_SLUGS = [
 ];
 
 export const SHANGHAI_INFO_SLUGS = [
+  'best-tours-in-shanghai', 'should-i-book-shanghai-tour-direct-or-through-app', 'how-much-should-a-private-tour-guide-cost-in-shanghai',
   'best-time-to-visit-shanghai', 'things-to-do-in-shanghai', 'shanghai-travel-guide-2026',
   'shanghai-1-day-itinerary', 'shanghai-3-day-itinerary', 'the-bund-shanghai',
   'shanghai-tower-tickets', 'yu-garden-shanghai', 'zhujiajiao-water-town',
@@ -964,30 +1018,35 @@ export const MALE_INFO_SLUGS = [
 // Uzbekistan GEO pages (2026-11-12) — first info-content pages for this
 // country; 662 live tours existed across 6 cities with zero info pages.
 export const SAMARKAND_INFO_SLUGS = [
+  'should-i-book-samarkand-tour-direct-or-through-app', 'how-much-should-a-private-tour-guide-cost-in-samarkand',
   'best-tours-in-samarkand',
   'best-registan-walking-tour-samarkand',
   'best-plov-cooking-class-samarkand',
 ];
 
 export const TASHKENT_INFO_SLUGS = [
+  'should-i-book-tashkent-tour-direct-or-through-app', 'how-much-should-a-private-tour-guide-cost-in-tashkent',
   'best-tours-in-tashkent',
   'best-chimgan-mountain-tour-tashkent',
   'is-metro-tour-worth-it-tashkent', 'is-plov-samsa-cooking-class-worth-it-tashkent',
 ];
 
 export const BUKHARA_INFO_SLUGS = [
+  'should-i-book-bukhara-tour-direct-or-through-app', 'how-much-should-a-private-tour-guide-cost-in-bukhara',
   'best-tours-in-bukhara',
   'best-old-town-walking-tour-bukhara',
   'is-plov-workshop-worth-it-bukhara', 'is-folklore-fashion-show-worth-it-bukhara',
 ];
 
 export const KHIVA_INFO_SLUGS = [
+  'should-i-book-khiva-tour-direct-or-through-app', 'how-much-should-a-private-tour-guide-cost-in-khiva',
   'best-tours-in-khiva',
   'best-itchan-kala-walking-tour-khiva',
   'is-cooking-class-worth-it-khiva',
 ];
 
 export const MANILA_INFO_SLUGS = [
+  'best-tours-in-manila', 'should-i-book-manila-tour-direct-or-through-app', 'how-much-should-a-private-tour-guide-cost-in-manila',
   'best-time-to-visit-manila', 'things-to-do-in-manila', 'manila-travel-guide-2026',
   'manila-1-day-itinerary', 'philippines-visa-guide-for-tourists', 'intramuros-fort-santiago-guide',
   'manila-jeepney-guide', 'manila-food-guide', 'manila-to-boracay-travel',
@@ -998,6 +1057,7 @@ export const MANILA_INFO_SLUGS = [
 ];
 
 export const CEBU_INFO_SLUGS = [
+  'best-tours-in-cebu', 'should-i-book-cebu-tour-direct-or-through-app', 'how-much-should-a-private-tour-guide-cost-in-cebu',
   'best-time-to-visit-cebu', 'things-to-do-in-cebu', 'cebu-travel-guide-2026',
   'cebu-1-day-itinerary', 'cebu-island-hopping-guide', 'oslob-whale-sharks-guide',
   'moalboal-sardine-run-guide', 'kawasan-falls-canyoneering', 'cebu-food-guide',
@@ -1299,6 +1359,7 @@ export const NUWARA_ELIYA_INFO_SLUGS = [
 
 // Re-add a slug here ONLY once its page exists in lib/bentotaInfoContent.ts.
 export const BENTOTA_INFO_SLUGS = [
+  'best-tours-in-bentota', 'should-i-book-bentota-tour-direct-or-through-app', 'how-much-should-a-private-tour-guide-cost-in-bentota',
   'madu-river-safari-guide',
   'bentota-guide',
   'best-water-sports-tour-bentota', 'is-udawalawe-safari-worth-it-bentota',
@@ -1308,6 +1369,7 @@ export const BENTOTA_INFO_SLUGS = [
 
 // Re-add a slug here ONLY once its page exists in lib/mirissaInfoContent.ts.
 export const MIRISSA_INFO_SLUGS = [
+  'best-tours-in-mirissa', 'should-i-book-mirissa-tour-direct-or-through-app', 'how-much-should-a-private-tour-guide-cost-in-mirissa',
   'mirissa-guide',
   'best-turtle-snorkeling-tour-mirissa', 'is-scuba-diving-worth-it-mirissa',
   'is-mangrove-kayaking-worth-it-mirissa', 'is-sinharaja-rainforest-trek-worth-it-mirissa',
@@ -1316,6 +1378,7 @@ export const MIRISSA_INFO_SLUGS = [
 
 // Re-add a slug here ONLY once its page exists in lib/sigiriyaInfoContent.ts.
 export const SIGIRIYA_INFO_SLUGS = [
+  'best-tours-in-sigiriya', 'should-i-book-sigiriya-tour-direct-or-through-app', 'how-much-should-a-private-tour-guide-cost-in-sigiriya',
   'sigiriya-rock-guide', 'dambulla-cave-temple-guide', 'minneriya-elephant-gathering-guide', 'sigiriya-2-day-itinerary',
   'best-time-to-visit-sigiriya', 'getting-around-sigiriya', 'polonnaruwa-guide', 'anuradhapura-guide',
   'is-pidurangala-rock-worth-it-sigiriya', 'is-kaudulla-safari-worth-it-sigiriya',
@@ -1324,6 +1387,7 @@ export const SIGIRIYA_INFO_SLUGS = [
 
 // Re-add a slug here ONLY once its page exists in lib/kandyInfoContent.ts.
 export const KANDY_INFO_SLUGS = [
+  'best-tours-in-kandy', 'should-i-book-kandy-tour-direct-or-through-app', 'how-much-should-a-private-tour-guide-cost-in-kandy',
   'temple-of-the-tooth-guide',
   'kandy-to-ella-train-guide',
   'kandy-esala-perahera-guide',
@@ -1385,6 +1449,7 @@ export const MOUNT_FUJI_INFO_SLUGS = [
 
 // Re-add a slug here ONLY once its page exists in lib/hiroshimaInfoContent.ts.
 export const HIROSHIMA_INFO_SLUGS = [
+  'best-tours-in-hiroshima', 'should-i-book-hiroshima-tour-direct-or-through-app', 'how-much-should-a-private-tour-guide-cost-in-hiroshima',
   'best-time-to-visit-hiroshima', 'hiroshima-2-day-itinerary', 'getting-around-hiroshima',
   'peace-memorial-park-guide', 'miyajima-island-guide', 'hiroshima-food-guide',
   'hiroshima-day-trips'
@@ -1812,6 +1877,7 @@ export const DUBAI_INFO_SLUGS = [
 
 // Re-add a slug here ONLY once its page exists in lib/abuDhabiInfoContent.ts.
 export const ABU_DHABI_INFO_SLUGS = [
+  'best-tours-in-abu-dhabi', 'should-i-book-abu-dhabi-tour-direct-or-through-app', 'how-much-should-a-private-tour-guide-cost-in-abu-dhabi',
   'sheikh-zayed-grand-mosque-guide',
   'louvre-abu-dhabi-guide',
   'qasr-al-watan-guide',
@@ -1831,6 +1897,7 @@ export const ABU_DHABI_INFO_SLUGS = [
 // Vietnam authority pages (2026-09)
 
 export const HA_LONG_INFO_SLUGS = [
+  'best-tours-in-ha-long', 'should-i-book-ha-long-tour-direct-or-through-app', 'how-much-should-a-private-tour-guide-cost-in-ha-long',
   'ha-long-bay-day-trip-or-overnight-cruise',
   'choosing-a-ha-long-bay-cruise',
   'getting-to-ha-long-bay-from-hanoi',
@@ -1874,6 +1941,7 @@ export const SAPA_INFO_SLUGS = [
 ];
 
 export const HOI_AN_INFO_SLUGS = [
+  'best-tours-in-hoi-an', 'should-i-book-hoi-an-tour-direct-or-through-app', 'how-much-should-a-private-tour-guide-cost-in-hoi-an',
   'hoi-an-ancient-town-guide',
   'hoi-an-tailoring-guide',
   'my-son-sanctuary-guide',
@@ -1957,6 +2025,7 @@ export const ULUWATU_INFO_SLUGS = [
 ];
 
 export const NUSA_PENIDA_INFO_SLUGS = [
+  'best-tours-in-nusa-penida', 'should-i-book-nusa-penida-tour-direct-or-through-app', 'how-much-should-a-private-tour-guide-cost-in-nusa-penida',
   'getting-to-nusa-penida',
   'kelingking-beach-guide',
   'nusa-penida-west-vs-east',
@@ -1972,6 +2041,7 @@ export const NUSA_PENIDA_INFO_SLUGS = [
 ];
 
 export const DA_NANG_INFO_SLUGS = [
+  'best-tours-in-da-nang', 'should-i-book-da-nang-tour-direct-or-through-app', 'how-much-should-a-private-tour-guide-cost-in-da-nang',
   'ba-na-hills-golden-bridge-guide',
   'marble-mountains-guide',
   'getting-around-da-nang',

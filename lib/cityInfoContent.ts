@@ -1,3 +1,4 @@
+import { getLowCityAiContent } from './aiPagesLowCities';
 import { getThailandInfoContent } from './thailandInfoContent';
 import { getMalaysiaInfoContent } from './malaysiaInfoContent';
 import { getChinaInfoContent } from './chinaInfoContent';
@@ -77,6 +78,9 @@ export interface CityInfoData {
 }
 
 export function getCityInfoContent(slug: string): CityInfoData | null {
+    const lowCityAiPage = getLowCityAiContent(slug);
+    if (lowCityAiPage) return lowCityAiPage;
+
     // Delhi's own file, added 2026-09 when the city went from 7 pages to 13.
     const jaipurDelhiMorePage = getJaipurDelhiMoreInfoContent(slug);
     if (jaipurDelhiMorePage) return jaipurDelhiMorePage;
