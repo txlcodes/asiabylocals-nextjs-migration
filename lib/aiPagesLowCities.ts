@@ -5033,6 +5033,1490 @@ const CITIES: City[] = [
     }
    }
   ]
+ },
+ {
+  "city": "madaba",
+  "name": "Madaba",
+  "country": "jordan",
+  "count": 33,
+  "slugs": {
+   "best": "best-tours-in-madaba",
+   "direct": "should-i-book-madaba-tour-direct-or-through-app",
+   "cost": "how-much-should-a-private-tour-guide-cost-in-madaba"
+  },
+  "miss": [
+   "best",
+   "direct",
+   "cost"
+  ],
+  "picks": [
+   {
+    "slug": "amman-privategroup-dead-sea-baptism-site-nebo-st",
+    "title": "Amman :Private/group Dead Sea, Baptism site, Nebo, St John",
+    "image": "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/2aaf81f69ebc9bc7997738850ebba73106adb74b3856a561e6bf9f092d871dab.jpg",
+    "duration": "10 hours",
+    "p": {
+     "1": 77,
+     "2": 153,
+     "4": 298
+    }
+   },
+   {
+    "slug": "amman-umm-ar-rasas-madaba-mount-nebo-dead-sea",
+    "title": "Amman: Umm ar-Rasas, Madaba, Mount Nebo, & Dead Sea Day Trip",
+    "image": "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/3ac7f2874bb8abfaea2890446bdad2ceccea5b9631b101030a6cec0ae25335ea.jpg",
+    "duration": "8 hours",
+    "p": {
+     "1": 174,
+     "2": 191
+    }
+   },
+   {
+    "slug": "jordan-mosaic-wonders-umm-ar-rasas-madaba-mount",
+    "title": "Jordan Mosaic Wonders: Umm ar-Rasas, Madaba & Mount Nebo",
+    "image": "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/6ef0a20a6190ebc7105013264ab8493eaf5d23272da4215c5dbcd5761aef2b7e.jpg",
+    "duration": "1 day",
+    "p": {
+     "1": 212,
+     "2": 221
+    }
+   },
+   {
+    "slug": "amman-dead-sea-baptism-site-mount-nebo-and-st",
+    "title": "Amman: Dead Sea, Baptism Site, Mount Nebo and St George Tour",
+    "image": "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/fed4093d34ffaf0d035920483aa6c023913f2f73dc93ea421cae37fe293ae9b8.jpg",
+    "duration": "10 hours",
+    "p": {
+     "1": 246,
+     "2": 248,
+     "4": 372
+    }
+   },
+   {
+    "slug": "amman-main-hot-springs-and-dead-sea-day-trip",
+    "title": "Amman: Ma'in Hot Springs and Dead Sea Day Trip",
+    "image": "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/3fe171aab8037fa33fdd45687bd1aa425e214b4189465db66a722cba28773fb8.jpg",
+    "duration": "7 hours",
+    "p": {
+     "1": 267,
+     "2": 306,
+     "4": 458
+    }
+   }
+  ]
+ },
+ {
+  "city": "mirbat",
+  "name": "Mirbat",
+  "country": "oman",
+  "count": 20,
+  "slugs": {
+   "best": "best-tours-in-mirbat",
+   "direct": "should-i-book-mirbat-tour-direct-or-through-app",
+   "cost": "how-much-should-a-private-tour-guide-cost-in-mirbat"
+  },
+  "miss": [
+   "best",
+   "direct",
+   "cost"
+  ],
+  "picks": [
+   {
+    "slug": "via-ferrata-salalah-jabal-samhan-mountain",
+    "title": "Via Ferrata Salalah Jabal Samhan Mountain Climbing Adventure",
+    "image": "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/7ac2c013ad13741e71e97a55b27dd279115462608440e9e7c30910d620e52e23.jpeg",
+    "duration": "4 hours",
+    "p": {
+     "1": 88,
+     "2": 176,
+     "4": 351
+    }
+   },
+   {
+    "slug": "salalah-sunset-at-taqah-viewpoint",
+    "title": "Salalah Sunset at Taqah Viewpoint",
+    "image": "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/fc572564f3de899f22a649f6e7bbc92e1ed451569bc28955bcb0962ba4d032f4.jpeg",
+    "duration": "5 hours",
+    "p": {
+     "1": 130,
+     "2": 260,
+     "4": 520
+    }
+   },
+   {
+    "slug": "salalah-jabal-samhan-abseiling-and-hiking",
+    "title": "Salalah: Jabal Samhan Abseiling and Hiking Adventure",
+    "image": "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/727a1db18bb37996cf5f51c3d0ad0e5e9cafe9c1ca6b852ee3b2dd67eeea3348.jpeg",
+    "duration": "6 hours",
+    "p": {
+     "1": 221,
+     "2": 442,
+     "4": 884
+    }
+   },
+   {
+    "slug": "salalah-scuba-diving-discover-omans-hidden",
+    "title": "Salalah: Scuba Diving Discover Oman’s hidden underwater gems",
+    "image": "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/acc23e84b6f18ddace7bf8dfbb8d0805510ce3bebea5c1723c66d1c21c4e6c33.jpg",
+    "duration": "4 hours",
+    "p": {
+     "1": 390,
+     "2": 780,
+     "4": 1560
+    }
+   },
+   {
+    "slug": "salalah-east-taqah-castle-sumhuram-wadi-dirbat",
+    "title": "Salalah East: Taqah Castle, Sumhuram, & Wadi Dirbat Tour",
+    "image": "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/ae939b22ca72521b0a3ffdfb393660c741d209c25f821fe10433ec69a3c652ca.png",
+    "duration": "8 hours",
+    "p": {
+     "1": 540,
+     "2": 562,
+     "4": 843
+    }
+   }
+  ]
+ },
+ {
+  "city": "cameron-highlands",
+  "name": "Cameron Highlands",
+  "country": "malaysia",
+  "count": 14,
+  "slugs": {
+   "best": "best-tours-in-cameron-highlands",
+   "direct": "should-i-book-cameron-highlands-tour-direct-or-through-app",
+   "cost": "how-much-should-a-private-tour-guide-cost-in-cameron-highlands"
+  },
+  "miss": [
+   "best",
+   "direct",
+   "cost"
+  ],
+  "picks": [
+   {
+    "slug": "magical-blue-tears-night-boat-tour-in-kuala",
+    "title": "Magical Blue Tears Night Boat Tour in Kuala Selangor",
+    "image": "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/a167b57cc1f55d6421bb4b84d7a884feb126e52e7cd8bebc3b4b92afeb4dd706.jpeg",
+    "duration": "30 minutes",
+    "p": {
+     "1": 15,
+     "2": 28,
+     "4": 55
+    }
+   },
+   {
+    "slug": "cameron-highlands-half-day-guided-countryside-tour",
+    "title": "Cameron Highlands: Half-Day Guided Countryside Tour",
+    "image": "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/164dceebda5f6e06bdd3972414819224ec066819ab6f25484529deb59eec2dd7.png",
+    "duration": "4 hours",
+    "p": {
+     "1": 116,
+     "2": 116,
+     "4": 149
+    }
+   },
+   {
+    "slug": "private-mossy-forest-tea-plantation-4wd-adventure",
+    "title": "Private Mossy Forest & Tea Plantation 4WD Adventure",
+    "image": "https://images.asiabylocals.com/asiabylocals/tours/my-1394114/img0/1600.webp",
+    "duration": "4 hours",
+    "p": {
+     "1": 259,
+     "2": 259,
+     "4": 259
+    }
+   },
+   {
+    "slug": "the-mossy-forest-of-coral-hill-a-private-guided",
+    "title": "The Mossy Forest Of Coral Hill. A Private Guided Nature Tour",
+    "image": "https://images.asiabylocals.com/asiabylocals/tours/my-1480973/img0/1600.webp",
+    "duration": "4 hours",
+    "p": {
+     "1": 311,
+     "2": 311,
+     "4": 311
+    }
+   },
+   {
+    "slug": "singapore-nighttime-city-sightseeing-tour-with",
+    "title": "Singapore: Nighttime City Sightseeing Tour with River Cruise",
+    "image": "https://images.asiabylocals.com/asiabylocals/tours/my-825988/img0/1600.webp",
+    "duration": "5 hours",
+    "p": {
+     "1": 389,
+     "2": 437,
+     "4": 583
+    }
+   }
+  ]
+ },
+ {
+  "city": "udaipur",
+  "name": "Udaipur",
+  "country": "india",
+  "count": 9,
+  "slugs": {
+   "best": "best-tours-in-udaipur",
+   "direct": "should-i-book-udaipur-tour-direct-or-through-app",
+   "cost": "how-much-should-a-private-tour-guide-cost-in-udaipur"
+  },
+  "miss": [
+   "best",
+   "direct",
+   "cost"
+  ],
+  "picks": [
+   {
+    "slug": "private-udaipur-city-tour-full-day-with-guide",
+    "title": "Private Udaipur City Tour - Full Day with Guide",
+    "image": "https://images.asiabylocals.com/asiabylocals/tours/private-udaipur-city-tour-full-day-with-guide/img1/1600.webp",
+    "duration": "8 hours",
+    "p": {
+     "1": 20,
+     "2": 20,
+     "4": 30
+    }
+   },
+   {
+    "slug": "city-palace-guided-tour",
+    "title": "Book Tour Guide for Udaipur City Tour",
+    "image": "https://res.cloudinary.com/dx2fxyaft/image/upload/v1772835278/tours/udaipur/city-palace-guided-tour-0.jpg",
+    "duration": "10 hours",
+    "p": {
+     "1": 20,
+     "2": 20,
+     "4": 30
+    }
+   },
+   {
+    "slug": "lake-pichola-full-day-tour",
+    "title": "Udaipur: Private Full-Day Sightseeing Tour with a Tour Guide",
+    "image": "https://res.cloudinary.com/dx2fxyaft/image/upload/v1772835270/tours/udaipur/lake-pichola-full-day-tour-0.jpg",
+    "duration": "Full day",
+    "p": {
+     "1": 29,
+     "2": 29,
+     "4": 29
+    }
+   },
+   {
+    "slug": "chittorgarh-fort-full-day-tour",
+    "title": "Udaipur : Chittorgarh Fort Day Trip By Car",
+    "image": "https://res.cloudinary.com/dx2fxyaft/image/upload/v1772773126/tours/udaipur/tours/udaipur_1772773126385_0.jpg",
+    "duration": "8 hours",
+    "p": {
+     "1": 90,
+     "2": 100,
+     "4": 140
+    }
+   },
+   {
+    "slug": "city-palace-spiritual-tour",
+    "title": "Udaipur 2-Day City Tour with Eklingji and Nagda Temple Excursion",
+    "image": "https://res.cloudinary.com/dx2fxyaft/image/upload/v1772758263/tours/udaipur/tours/udaipur_1772758263479_0.jpg",
+    "duration": "2 days",
+    "p": {
+     "1": 120,
+     "2": 120,
+     "4": 150
+    }
+   }
+  ]
+ },
+ {
+  "city": "mumbai",
+  "name": "Mumbai",
+  "country": "india",
+  "count": 8,
+  "slugs": {
+   "best": "best-tours-in-mumbai",
+   "direct": "should-i-book-mumbai-tour-direct-or-through-app",
+   "cost": "how-much-should-a-private-tour-guide-cost-in-mumbai"
+  },
+  "miss": [
+   "best",
+   "direct",
+   "cost"
+  ],
+  "picks": [
+   {
+    "slug": "mumbai-sightseeing-tour-no-shopping-stops",
+    "title": "Mumbai Sightseeing Tour - No Shopping Stops",
+    "image": "https://res.cloudinary.com/dx2fxyaft/image/upload/v1789209202/tours/mumbai/tours/mumbai_1789209202144_0.jpg",
+    "duration": "4 hours",
+    "p": {
+     "1": 45,
+     "2": 50,
+     "4": 136
+    }
+   },
+   {
+    "slug": "gateway-of-india-private-tour",
+    "title": "Mumbai Private Tour with Elephanta Caves & City Highlights",
+    "image": "https://res.cloudinary.com/dx2fxyaft/image/upload/v1772610107/tours/mumbai/tours/mumbai_1772610107315_0.jpg",
+    "duration": "10 hours",
+    "p": {
+     "1": 136,
+     "2": 148,
+     "4": 190
+    }
+   },
+   {
+    "slug": "overnight-taj-mahal-tour-from-mumbai",
+    "title": "Overnight Taj Mahal Tour From Mumbai",
+    "image": "https://res.cloudinary.com/dx2fxyaft/image/upload/v1773208438/tours/mumbai/tours/mumbai_1773208437875_0.jpg",
+    "duration": "2 days",
+    "p": {
+     "1": 805,
+     "2": 1449,
+     "4": 2737
+    }
+   },
+   {
+    "slug": "same-day-taj-mahal-tour-from-mumbai-by-flight",
+    "title": "Same Day Taj Mahal Tour From Mumbai with Flight",
+    "image": "https://res.cloudinary.com/dx2fxyaft/image/upload/v1773215424/tours/mumbai/tours/mumbai_1773215423496_0.jpg",
+    "duration": "12 hours",
+    "p": {
+     "1": 899,
+     "2": 1618,
+     "4": 3057
+    }
+   }
+  ]
+ },
+ {
+  "city": "garni",
+  "name": "Garni",
+  "country": "armenia",
+  "count": 8,
+  "slugs": {
+   "best": "best-tours-in-garni",
+   "direct": "should-i-book-garni-tour-direct-or-through-app",
+   "cost": "how-much-should-a-private-tour-guide-cost-in-garni"
+  },
+  "miss": [
+   "best",
+   "direct",
+   "cost"
+  ],
+  "picks": [
+   {
+    "slug": "best-selling-khor-virap-garni-geghard-symphony",
+    "title": "Best Selling - Khor Virap, Garni, Geghard, Symphony Stones",
+    "image": "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/dd21fb17b9e9fcc6542b50d111a884a4ef4582695bac3e55ea5bffcf753ae63f.png",
+    "duration": "8 hours",
+    "p": {
+     "1": 29,
+     "2": 58,
+     "4": 115
+    }
+   },
+   {
+    "slug": "armenia-garni-geghard-symphony-of-stones-azat",
+    "title": "Armenia: Garni, Geghard, Symphony of Stones & Azat Reservoir",
+    "image": "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/3f6367544e2690d713e7686491923f13f9cc41f5445cd784ec8b71c01dd937b1.jpg",
+    "duration": "8 hours",
+    "p": {
+     "1": 147,
+     "2": 293,
+     "4": 585
+    }
+   },
+   {
+    "slug": "girls-trip-in-armenia-garni-temple-geghard",
+    "title": "Girls’ Trip in Armenia: Garni Temple, Geghard Monastery",
+    "image": "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/b003d64e3c235cebb26c10bad0d6f2bc14d9409b77ea84343929313f3fc748cf.jpg",
+    "duration": "6 hours",
+    "p": {
+     "1": 182,
+     "2": 416
+    }
+   },
+   {
+    "slug": "garni-geghard-and-more-gastro-and-cultural-tour",
+    "title": "Garni, Geghard, and more: Gastro and Cultural Tour",
+    "image": "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/9fb5a5726a81d47853c3decc5693a129db8209de48d1ed56cfd910f3c2458ff3.jpeg",
+    "duration": "10 hours",
+    "p": {
+     "1": 264,
+     "2": 410,
+     "4": 643
+    }
+   }
+  ]
+ },
+ {
+  "city": "jodhpur",
+  "name": "Jodhpur",
+  "country": "india",
+  "count": 7,
+  "slugs": {
+   "best": "best-tours-in-jodhpur",
+   "direct": "should-i-book-jodhpur-tour-direct-or-through-app",
+   "cost": "how-much-should-a-private-tour-guide-cost-in-jodhpur"
+  },
+  "miss": [
+   "best",
+   "direct",
+   "cost"
+  ],
+  "picks": [
+   {
+    "slug": "mehrangarh-fort-guided-tour",
+    "title": "Book Tour Guide for Jodhpur City",
+    "image": "https://res.cloudinary.com/dx2fxyaft/image/upload/v1772780772/tours/jodhpur/tours/jodhpur_1772780771596_0.jpg",
+    "duration": "6 hours",
+    "p": {
+     "1": 20,
+     "2": 20,
+     "4": 20
+    }
+   },
+   {
+    "slug": "ghanta-ghar-walking-tour",
+    "title": "Jodhpur: Blue City Walking Tour By Local Guide.",
+    "image": "https://res.cloudinary.com/dx2fxyaft/image/upload/v1772789673/tours/jodhpur/tours/jodhpur_1772789673501_0.jpg",
+    "duration": "3 hours",
+    "p": {
+     "1": 25,
+     "2": 30,
+     "4": 35
+    }
+   },
+   {
+    "slug": "mehrangarh-fort-exploration-private-tour",
+    "title": "Fort & Indigo Lanes: Private Blue City Exploration of Jodhpur",
+    "image": "https://res.cloudinary.com/dx2fxyaft/image/upload/v1776935112/tours/jodhpur/tours/jodhpur_1776935112364_0.jpg",
+    "duration": "6 hours",
+    "p": {
+     "1": 50,
+     "2": 100
+    }
+   },
+   {
+    "slug": "thar-desert-guided-tour",
+    "title": "From Jodhpur : Enjoy Desert & Camel, Jeep Safari Tour",
+    "image": "https://res.cloudinary.com/dx2fxyaft/image/upload/v1772784083/tours/jodhpur/tours/jodhpur_1772784082462_0.jpg",
+    "duration": "6 hours",
+    "p": {
+     "1": 90,
+     "2": 100,
+     "4": 140
+    }
+   }
+  ]
+ },
+ {
+  "city": "ipoh",
+  "name": "Ipoh",
+  "country": "malaysia",
+  "count": 7,
+  "slugs": {
+   "best": "best-tours-in-ipoh",
+   "direct": "should-i-book-ipoh-tour-direct-or-through-app",
+   "cost": "how-much-should-a-private-tour-guide-cost-in-ipoh"
+  },
+  "miss": [
+   "best",
+   "direct",
+   "cost"
+  ],
+  "picks": [
+   {
+    "slug": "lost-world-of-tambun-hot-springs-night-park-ticket",
+    "title": "Lost World of Tambun Hot Springs Night Park Ticket",
+    "image": "https://images.asiabylocals.com/asiabylocals/tours/my-1501276/img0/1600.webp",
+    "duration": "4 hours",
+    "p": {
+     "1": 45,
+     "2": 90,
+     "4": 180
+    }
+   },
+   {
+    "slug": "ipoh-guided-heritage-walking-tour",
+    "title": "Ipoh: Guided Heritage Walking Tour",
+    "image": "https://images.asiabylocals.com/asiabylocals/tours/my-1258516/img0/1600.webp",
+    "duration": "2 hours",
+    "p": {
+     "1": 108,
+     "2": 156,
+     "4": 311
+    }
+   },
+   {
+    "slug": "from-ipoh-cameron-highlands-sightseeing-tour",
+    "title": "From Ipoh: Cameron Highlands Sightseeing Tour",
+    "image": "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/014e19709954d932bd1abea237d24b3ae5187241ff79630a998315771fd1e042.png",
+    "duration": "7 hours",
+    "p": {
+     "1": 173,
+     "2": 345,
+     "4": 689
+    }
+   },
+   {
+    "slug": "ipoh-private-full-day-tour-with-hotel-pickup",
+    "title": "Ipoh: Private Full-Day Tour with Hotel Pickup",
+    "image": "https://images.asiabylocals.com/asiabylocals/tours/my-1026561/img0/1600.webp",
+    "duration": "8 hours",
+    "p": {
+     "1": 345,
+     "2": 345,
+     "4": 388
+    }
+   }
+  ]
+ },
+ {
+  "city": "bengaluru",
+  "name": "Bengaluru",
+  "country": "india",
+  "count": 6,
+  "slugs": {
+   "best": "best-tours-in-bengaluru",
+   "direct": "should-i-book-bengaluru-tour-direct-or-through-app",
+   "cost": "how-much-should-a-private-tour-guide-cost-in-bengaluru"
+  },
+  "miss": [
+   "best",
+   "direct",
+   "cost"
+  ],
+  "picks": [
+   {
+    "slug": "taj-mahal-agra-fort-tour-from-bangalore-by-flight",
+    "title": "Taj Mahal and Agra Fort Tour from Bangalore by Flight",
+    "image": "https://res.cloudinary.com/dx2fxyaft/image/upload/v1773225693/tours/bengaluru/tours/bengaluru_1773225692451_0.jpg",
+    "duration": "12 hours",
+    "p": {
+     "1": 95,
+     "2": 171,
+     "4": 323
+    }
+   },
+   {
+    "slug": "taj-mahal-overnight-tour-from-bengaluru",
+    "title": "From Bangaluru : Visit Taj Mahal Over Night Stay Tour.",
+    "image": "https://res.cloudinary.com/dx2fxyaft/image/upload/v1773224228/tours/bengaluru/tours/bengaluru_1773224228294_0.jpg",
+    "duration": "2 days",
+    "p": {
+     "1": 120,
+     "2": 120,
+     "4": 140
+    }
+   },
+   {
+    "slug": "same-day-taj-mahal-tour-from-bengaluru",
+    "title": "Same Day Taj Mahal Tour From Bengaluru With Flight",
+    "image": "https://res.cloudinary.com/dx2fxyaft/image/upload/v1773217749/tours/bengaluru/tours/bengaluru_1773217748634_0.jpg",
+    "duration": "12 hours",
+    "p": {
+     "1": 750,
+     "2": 1350,
+     "4": 2550
+    }
+   },
+   {
+    "slug": "3-day-taj-mahal-jaipur-tour-from-bangalore-by-flight",
+    "title": "3-Day Taj Mahal Sunrise & Pink City Jaipur Tour from Bangalore with Flights",
+    "image": "https://res.cloudinary.com/dx2fxyaft/image/upload/v1773300455/tours/bengaluru/tours/bengaluru_1773300454234_0.jpg",
+    "duration": "3 days",
+    "p": {
+     "1": 950,
+     "2": 1250,
+     "4": 2150
+    }
+   }
+  ]
+ },
+ {
+  "city": "nukus",
+  "name": "Nukus",
+  "country": "uzbekistan",
+  "count": 6,
+  "slugs": {
+   "best": "best-tours-in-nukus",
+   "direct": "should-i-book-nukus-tour-direct-or-through-app",
+   "cost": "how-much-should-a-private-tour-guide-cost-in-nukus"
+  },
+  "miss": [
+   "best",
+   "direct",
+   "cost"
+  ],
+  "picks": [
+   {
+    "slug": "nukus-transfer-nukus-to-khiva-via-4-ancient",
+    "title": "Nukus: Transfer Nukus to Khiva via 4 Ancient Fortresses",
+    "image": "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/21e5c594c8e4d04225ac5617293e015e8c08f626eb1953889db0e9d092d6b078.jpg",
+    "duration": "7 hours",
+    "p": {
+     "1": 168,
+     "2": 168,
+     "4": 336
+    }
+   },
+   {
+    "slug": "from-samarkand-nukus-overnight-tour-with-museum",
+    "title": "From Samarkand: Nukus Overnight Tour with Museum Visits",
+    "image": "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/bf588fb539b3a47a24d5261aa1639b9e1175370e070d7f3f4db77afac200a23d.jpg",
+    "duration": "2 days",
+    "p": {
+     "1": 302,
+     "2": 548,
+     "4": 877
+    }
+   },
+   {
+    "slug": "nukus-expedition-private-tour",
+    "title": "Khiva to Aral Sea: 2-Day Private Muynak & Ustyurt Expedition",
+    "image": "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/fc01eb14034731e7cf901bff28efccbb8efb02d57cbb3c6b52dea88bb8d377ba.jpg",
+    "duration": "2 days",
+    "p": {
+     "1": 735,
+     "2": 735,
+     "4": 1102
+    }
+   },
+   {
+    "slug": "khiva-to-aral-sea-2-day-private-muynak-ustyurt",
+    "title": "Khiva to Aral Sea: 2-Day Private Muynak & Ustyurt Adventure",
+    "image": "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/eca0473b74de5d11064540f9171b854eb2cb947334dfdcc2e72b19b219ccbd01.jpg",
+    "duration": "2 days",
+    "p": {
+     "1": 754,
+     "2": 754,
+     "4": 1131
+    }
+   }
+  ]
+ },
+ {
+  "city": "champasak",
+  "name": "Champasak",
+  "country": "laos",
+  "count": 6,
+  "slugs": {
+   "best": "best-tours-in-champasak",
+   "direct": "should-i-book-champasak-tour-direct-or-through-app",
+   "cost": "how-much-should-a-private-tour-guide-cost-in-champasak"
+  },
+  "miss": [
+   "best",
+   "direct",
+   "cost"
+  ],
+  "picks": [
+   {
+    "slug": "champasak-gardening-workshop-in-a-lao-house-snack",
+    "title": "Champasak: Gardening Workshop in a Lao House + Snack",
+    "image": "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/3dc242516e7766e512d5ae17f2935d5104a74b50c9eb967a0aa4272c861c85c3.jpg",
+    "duration": "2 hours",
+    "p": {
+     "1": 33,
+     "2": 65,
+     "4": 130
+    }
+   },
+   {
+    "slug": "in-champasak-city-tasting-of-lao-specialties",
+    "title": "In Champasak City: Tasting of Lao specialties",
+    "image": "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/ad969dad9b02a0d15b497b5285ab457444527fd3c2336b883213b71071a5b830.jpg",
+    "duration": "2 hours",
+    "p": {
+     "1": 46,
+     "2": 91,
+     "4": 182
+    }
+   },
+   {
+    "slug": "peaceful-yoga-in-a-garden-in-champasak",
+    "title": "Peaceful yoga in a garden in Champasak",
+    "image": "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/8655c61f289f148f7fa894778c1a5c018c533ef2e16d7dc564930864afd4b3c7.jpg",
+    "duration": "1 hour",
+    "p": {
+     "1": 130,
+     "2": 260,
+     "4": 520
+    }
+   },
+   {
+    "slug": "champasak-city-private-sunset-cruise-traditional",
+    "title": "Champasak City: Private Sunset Cruise + Traditional Food Tasting",
+    "image": "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/537cd3826814d8c075718bc2e9657c2bb7748202573aff32959c739bb03b8cf5.jpg",
+    "duration": "3 hours",
+    "p": {
+     "1": 143,
+     "2": 208,
+     "4": 312
+    }
+   }
+  ]
+ },
+ {
+  "city": "areni",
+  "name": "Areni",
+  "country": "armenia",
+  "count": 6,
+  "slugs": {
+   "best": "best-tours-in-areni",
+   "direct": "should-i-book-areni-tour-direct-or-through-app",
+   "cost": "how-much-should-a-private-tour-guide-cost-in-areni"
+  },
+  "miss": [
+   "best",
+   "direct",
+   "cost"
+  ],
+  "picks": [
+   {
+    "slug": "armenia-entry-ticket-to-magellan-cave-near-areni",
+    "title": "Armenia: Entry Ticket to Magellan Cave near Areni",
+    "image": "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/b9a6f8ad4d53d9c07d466a26762386672e7165822b257fa822f82b2c4bd424b1.jpg",
+    "duration": "35 minutes",
+    "p": {
+     "1": 18,
+     "2": 36,
+     "4": 71
+    }
+   },
+   {
+    "slug": "noravank-monastery-private-tour",
+    "title": "Noravank Monastery: Private Tour",
+    "image": "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/5f310a95e9f0325dc392247c6f9253e8c3e53c249330ba5209ae3add5d7a339f.jpg",
+    "duration": "8 hours",
+    "p": {
+     "1": 174,
+     "2": 174,
+     "4": 261
+    }
+   },
+   {
+    "slug": "armenia-noravank-monastery-and-jermuk-jeep-tour",
+    "title": "Armenia: Noravank Monastery and Jermuk Jeep Tour",
+    "image": "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/05a6a6b856a9a9bbf323c027ef1db621565076a6d2c19a7ce3fa8a3bb57b960d.jpeg",
+    "duration": "9 hours",
+    "p": {
+     "1": 322,
+     "2": 643,
+     "4": 1286
+    }
+   },
+   {
+    "slug": "yerevan-2-day-armenian-wine-history-nature-trip",
+    "title": "Yerevan: 2-Day Armenian Wine History & Nature Trip",
+    "image": "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/1520af530115f742ccacbd9ce158da94bb512753ae2997e48ba4e5b14ff148ab.jpg",
+    "duration": "2 days",
+    "p": {
+     "1": 468,
+     "2": 494,
+     "4": 741
+    }
+   }
+  ]
+ },
+ {
+  "city": "jaisalmer",
+  "name": "Jaisalmer",
+  "country": "india",
+  "count": 5,
+  "slugs": {
+   "best": "best-tours-in-jaisalmer",
+   "direct": "should-i-book-jaisalmer-tour-direct-or-through-app",
+   "cost": "how-much-should-a-private-tour-guide-cost-in-jaisalmer"
+  },
+  "miss": [
+   "best",
+   "direct",
+   "cost"
+  ],
+  "picks": [
+   {
+    "slug": "jaisalmer-fort-walking-tour",
+    "title": "Jaisalmer Heritage Walk: Journey Through the Golden Past",
+    "image": "https://res.cloudinary.com/dx2fxyaft/image/upload/v1772516091/tours/jaisalmer/tours/jaisalmer_1772516090480_0.jpg",
+    "duration": "3 hours",
+    "p": {
+     "1": 20,
+     "2": 25,
+     "4": 30
+    }
+   },
+   {
+    "slug": "jaisalmer-fort-certified-guided-tour",
+    "title": "Book Licensed and Certified Tour  Guide for Jaisalmer Fort",
+    "image": "https://res.cloudinary.com/dx2fxyaft/image/upload/v1773071405/tours/jaisalmer/tours/jaisalmer_1773071405224_0.jpg",
+    "duration": "3 hours",
+    "p": {
+     "1": 30,
+     "2": 30,
+     "4": 30
+    }
+   },
+   {
+    "slug": "jaisalmer-fort-heritage-walking-tour",
+    "title": "Jaisalmer Heritage Walking Tour With Professional Guide",
+    "image": "https://res.cloudinary.com/dx2fxyaft/image/upload/v1773077775/tours/jaisalmer/tours/jaisalmer_1773077775165_0.jpg",
+    "duration": "8 hours",
+    "p": {
+     "1": 75,
+     "2": 135,
+     "4": 225
+    }
+   },
+   {
+    "slug": "jaisalmer-fort-half-day-tour",
+    "title": "Highlights of Jaisalmer (Guided Half-Day Tour By Car)",
+    "image": "https://res.cloudinary.com/dx2fxyaft/image/upload/v1773068576/tours/jaisalmer/tours/jaisalmer_1773068576305_0.jpg",
+    "duration": "6 hours",
+    "p": {
+     "1": 90,
+     "2": 90,
+     "4": 120
+    }
+   },
+   {
+    "slug": "jaisalmer-fort-guided-tour",
+    "title": "From Jaisalmer: Jeep Safari, Camel Ride, Dinner and Folk Dance",
+    "image": "https://res.cloudinary.com/dx2fxyaft/image/upload/v1772886284/tours/jaisalmer/tours/jaisalmer_1772886283716_0.jpg",
+    "duration": "8 hours",
+    "p": {
+     "1": 120,
+     "2": 140,
+     "4": 255
+    }
+   }
+  ]
+ },
+ {
+  "city": "shamakhi",
+  "name": "Shamakhi",
+  "country": "azerbaijan",
+  "count": 4,
+  "slugs": {
+   "best": "best-tours-in-shamakhi",
+   "direct": "should-i-book-shamakhi-tour-direct-or-through-app",
+   "cost": "how-much-should-a-private-tour-guide-cost-in-shamakhi"
+  },
+  "miss": [
+   "best",
+   "direct",
+   "cost"
+  ],
+  "picks": [
+   {
+    "slug": "a-full-day-shamakhi-and-lahij-private-tour",
+    "title": "A Full Day Shamakhi and Lahij Private Tour",
+    "image": "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/927d6354930fcd493ac9f33c4d0d1eb877805e3ec40cb6ddf523b588030ab6e9.jpg",
+    "duration": "10 hours",
+    "p": {
+     "1": 272,
+     "2": 544,
+     "4": 816
+    }
+   },
+   {
+    "slug": "gabala-shamakhi-private-tour",
+    "title": "Gabala & Shamakhi Private Tour",
+    "image": "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/5548bac136828cfa.jpeg",
+    "duration": "13 hours",
+    "p": {
+     "1": 312,
+     "2": 312,
+     "4": 468
+    }
+   },
+   {
+    "slug": "baku-shamakhi-gabala-baku",
+    "title": "Baku - Shamakhi - Gabala - Baku",
+    "image": "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/bd63488a118e08827b1a19be0e94fa8de65f0af51c5ae46c5f41eb4988ec0ace.png",
+    "duration": "1 day",
+    "p": {
+     "1": 418,
+     "2": 455,
+     "4": 683
+    }
+   },
+   {
+    "slug": "from-baku-capybara-alpaca-farm-day-trip-with",
+    "title": "From Baku: Capybara & Alpaca Farm Day Trip with Feeding",
+    "image": "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/19877f6e0817223778228a7f29104eae4c2f6a7c50a7bd18b69446f5fbdff16e.jpg",
+    "duration": "7 hours",
+    "p": {
+     "1": 507,
+     "2": 650,
+     "4": 975
+    }
+   }
+  ]
+ },
+ {
+  "city": "quba",
+  "name": "Quba",
+  "country": "azerbaijan",
+  "count": 4,
+  "slugs": {
+   "best": "best-tours-in-quba",
+   "direct": "should-i-book-quba-tour-direct-or-through-app",
+   "cost": "how-much-should-a-private-tour-guide-cost-in-quba"
+  },
+  "miss": [
+   "best",
+   "direct",
+   "cost"
+  ],
+  "picks": [
+   {
+    "slug": "khizi-and-shahdag-day-trip-for-winter-or-summer",
+    "title": "Khizi and Shahdag: Day Trip for Winter or Summer Sports",
+    "image": "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/0bffc5764a383d2f845657092541008a8be0481a03ce6f9e07b750f437284926.png",
+    "duration": "12 hours",
+    "p": {
+     "1": 26,
+     "2": 52,
+     "4": 104
+    }
+   },
+   {
+    "slug": "from-quba-quba-cultural-nature-highlights-tour",
+    "title": "From Quba: Quba Cultural & Nature Highlights Tour",
+    "image": "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/12cb32e637e221740134ee7cb23d961d44b68603851ec3f06d3421f3ef982f0f.jpg",
+    "duration": "4 hours",
+    "p": {
+     "1": 72,
+     "2": 84,
+     "4": 125
+    }
+   },
+   {
+    "slug": "baku-private-khinalig-candy-cane-tour-with",
+    "title": "Baku: Private Khinalig & Candy Cane tour with Homemade lunch",
+    "image": "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/6097e40770c981ee03b29f1b2af4c24b28a5273faf1ba33603ebac94532d942b.jpeg",
+    "duration": "12 hours",
+    "p": {
+     "1": 332,
+     "2": 332,
+     "4": 540
+    }
+   },
+   {
+    "slug": "from-baku-galakhudat-to-khinalig-hiking-tour-lunch",
+    "title": "From Baku: Galakhudat to Khinalig Hiking Tour & Lunch",
+    "image": "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/e98c80ad1087e4a0732286cfe1cf42656a6481d631e2766b648e32dba7b5e721.jpg",
+    "duration": "12 hours",
+    "p": {
+     "1": 546,
+     "2": 598,
+     "4": 910
+    }
+   }
+  ]
+ },
+ {
+  "city": "phonsavan",
+  "name": "Phonsavan",
+  "country": "laos",
+  "count": 4,
+  "slugs": {
+   "best": "best-tours-in-phonsavan",
+   "direct": "should-i-book-phonsavan-tour-direct-or-through-app",
+   "cost": "how-much-should-a-private-tour-guide-cost-in-phonsavan"
+  },
+  "miss": [
+   "best",
+   "direct",
+   "cost"
+  ],
+  "picks": [
+   {
+    "slug": "plain-of-jars-day-trip",
+    "title": "Plain of Jars Day Trip",
+    "image": "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/5f7d0fa5f4579493592d3844f108446c3727060bf178adae41694bda2e895342.jpeg",
+    "duration": "1 day",
+    "p": {
+     "1": 115,
+     "2": 229,
+     "4": 458
+    }
+   },
+   {
+    "slug": "plain-of-jars-share-group-tour",
+    "title": "Plain of jars share group tour",
+    "image": "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/6d5c7fe5cdc5a5627db9308e633dd7e17959f8bd3c7fa86bfb7ff1457630d001.jpeg",
+    "duration": "8 hours",
+    "p": {
+     "1": 129,
+     "2": 258,
+     "4": 387
+    }
+   },
+   {
+    "slug": "plain-of-jars-tour-site-1-2-3-trek",
+    "title": "Plain of Jars Tour - Site 1 2 3 - Trek - War Scrap Village",
+    "image": "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/09de08022002f83658059ed54c009304174a60814c9bdf2b19922470948d455a.jpg",
+    "duration": "6 hours",
+    "p": {
+     "1": 195,
+     "2": 195,
+     "4": 293
+    }
+   },
+   {
+    "slug": "phonsavan-2-day-trekking-tour-with-homestay-jars",
+    "title": "Phonsavan: 2-Day Trekking Tour with Homestay & Jars Site",
+    "image": "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/a7765cea8d106b7a87e8ede28c78e8045eda57e927eda6dd12e952b67fe14dfe.jpg",
+    "duration": "2 days",
+    "p": {
+     "1": 585,
+     "2": 1300,
+     "4": 3380
+    }
+   }
+  ]
+ },
+ {
+  "city": "jerash",
+  "name": "Jerash",
+  "country": "jordan",
+  "count": 4,
+  "slugs": {
+   "best": "best-tours-in-jerash",
+   "direct": "should-i-book-jerash-tour-direct-or-through-app",
+   "cost": "how-much-should-a-private-tour-guide-cost-in-jerash"
+  },
+  "miss": [
+   "best",
+   "direct",
+   "cost"
+  ],
+  "picks": [
+   {
+    "slug": "jerash-amman-half-day-tour",
+    "title": "From Amman : Jerash Half Day Tour",
+    "image": "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/144172c393b62b0a.jpeg",
+    "duration": "5 hours",
+    "p": {
+     "1": 124,
+     "2": 126,
+     "4": 214
+    }
+   },
+   {
+    "slug": "from-amman-jerash-half-day-tour",
+    "title": "From Amman : Jerash Half-Day Tour",
+    "image": "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/a4761913a46095cc.jpeg",
+    "duration": "5 hours",
+    "p": {
+     "1": 138,
+     "2": 138,
+     "4": 214
+    }
+   },
+   {
+    "slug": "from-amman-jerash-and-ajloun-castle-private-tour",
+    "title": "From Amman: Jerash and Ajloun Castle Private Tour",
+    "image": "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/050270e632d714a7240d0be8ca5cd9c881a3bd26badd6b2cdae50effecd49fe9.jpg",
+    "duration": "1 day",
+    "p": {
+     "1": 153,
+     "2": 287,
+     "4": 430
+    }
+   },
+   {
+    "slug": "from-amman-jerash-and-ajloun-with-elevated",
+    "title": "From Amman: Jerash and Ajloun with elevated classic Lunch",
+    "image": "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/86be6b5a727aa913a6a32c0a409a187664ee543d1bdddca63bca7d1ff06f08ce.jpeg",
+    "duration": "1 day",
+    "p": {
+     "1": 208,
+     "2": 208,
+     "4": 312
+    }
+   }
+  ]
+ },
+ {
+  "city": "fergana",
+  "name": "Fergana",
+  "country": "uzbekistan",
+  "count": 4,
+  "slugs": {
+   "best": "best-tours-in-fergana",
+   "direct": "should-i-book-fergana-tour-direct-or-through-app",
+   "cost": "how-much-should-a-private-tour-guide-cost-in-fergana"
+  },
+  "miss": [
+   "best",
+   "direct",
+   "cost"
+  ],
+  "picks": [
+   {
+    "slug": "fergana-valley-tour-to-ancient-civilization-and",
+    "title": "Fergana Valley: tour to ancient civilization and traditions",
+    "image": "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/cf2f61b5190bc3f761a1d2bd188a60eca5e5a4af8d95b3f2607a4d709e17fa43.jpg",
+    "duration": "7 hours",
+    "p": {
+     "1": 247,
+     "2": 247,
+     "4": 371
+    }
+   },
+   {
+    "slug": "from-samarkand-seven-lakes-and-khujand-day-trip",
+    "title": "From Samarkand: Seven Lakes and Khujand Day Trip",
+    "image": "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/e0e229e30275ab3d31d6b2d4d47137e240f06e02542de4c87802a04a8bea0de1.jpg",
+    "duration": "1 day",
+    "p": {
+     "1": 351,
+     "2": 390,
+     "4": 585
+    }
+   },
+   {
+    "slug": "ferghana-valley-crafts-tour-silk-and-ceramic",
+    "title": "Ferghana Valley, Crafts Tour (Silk and Ceramic)",
+    "image": "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/2e86455772c79cf03f4d685f8ea224912351012ca43d291d6f45c02406312d7a.png",
+    "duration": "3 days",
+    "p": {
+     "1": 376,
+     "2": 752,
+     "4": 1191
+    }
+   },
+   {
+    "slug": "3-day-fergana-valley-private-tour-with-guide",
+    "title": "3-Day Fergana Valley Private Tour with Guide",
+    "image": "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/3cf804e20b98a80e0237f1e8f1e4663e1da059ebe6a557c2ca9e05a58990e555.jpg",
+    "duration": "3 days",
+    "p": {
+     "1": 468,
+     "2": 936,
+     "4": 1872
+    }
+   }
+  ]
+ },
+ {
+  "city": "amritsar",
+  "name": "Amritsar",
+  "country": "india",
+  "count": 4,
+  "slugs": {
+   "best": "best-tours-in-amritsar",
+   "direct": "should-i-book-amritsar-tour-direct-or-through-app",
+   "cost": "how-much-should-a-private-tour-guide-cost-in-amritsar"
+  },
+  "miss": [
+   "best",
+   "direct",
+   "cost"
+  ],
+  "picks": [
+   {
+    "slug": "golden-temple-food-tour",
+    "title": "Flavors of Amritsar Food Walk",
+    "image": "https://res.cloudinary.com/dx2fxyaft/image/upload/v1786000036/tours/amritsar/tours/amritsar_1786000036480_0.jpg",
+    "duration": "3 hours",
+    "p": {
+     "1": 36,
+     "2": 62,
+     "4": 114
+    }
+   },
+   {
+    "slug": "golden-temple-heritage-tour",
+    "title": "Amritsar Heritage & Wagah Border Private Tour",
+    "image": "https://res.cloudinary.com/dx2fxyaft/image/upload/v1785920695/tours/amritsar/tours/amritsar_1785920694715_0.jpg",
+    "duration": "8 hours",
+    "p": {
+     "1": 85,
+     "2": 115,
+     "4": 175
+    }
+   },
+   {
+    "slug": "best-of-the-chandigarh-guided-full-day-city-tour",
+    "title": "Best of the Chandigarh (Guided Full Day City Tour)",
+    "image": "https://images.asiabylocals.com/asiabylocals/tours/best-of-the-chandigarh-guided-full-day-city-tour/img0/1600.webp",
+    "duration": "8 hours",
+    "p": {
+     "1": 134,
+     "2": 268,
+     "4": 536
+    }
+   },
+   {
+    "slug": "golden-temple-guided-tour",
+    "title": "Amritsar: Experience the Authentic Punjabi Village at Sadda Pind",
+    "image": "https://res.cloudinary.com/dx2fxyaft/image/upload/v1785933541/tours/amritsar/tours/amritsar_1785933541036_0.jpg",
+    "duration": "6 hours",
+    "p": {
+     "1": 145,
+     "2": 145,
+     "4": 245
+    }
+   }
+  ]
+ },
+ {
+  "city": "varanasi",
+  "name": "Varanasi",
+  "country": "india",
+  "count": 3,
+  "slugs": {
+   "best": "best-tours-in-varanasi",
+   "direct": "should-i-book-varanasi-tour-direct-or-through-app",
+   "cost": "how-much-should-a-private-tour-guide-cost-in-varanasi"
+  },
+  "miss": [
+   "best",
+   "direct",
+   "cost"
+  ],
+  "picks": [
+   {
+    "slug": "kashi-vishwanath-temple-guided-tour",
+    "title": "Book Official Tour Guide For Varanasi with Aarti",
+    "image": "https://res.cloudinary.com/dx2fxyaft/image/upload/v1773075295/tours/varanasi/tours/varanasi_1773075295040_0.jpg",
+    "duration": "1 day",
+    "p": {
+     "1": 40,
+     "2": 40,
+     "4": 50
+    }
+   },
+   {
+    "slug": "kashi-vishwanath-temple-full-day-tour",
+    "title": "Varanasi : Full Day Priavte Tour",
+    "image": "https://res.cloudinary.com/dx2fxyaft/image/upload/v1771148873/tours/varanasi/tours/varanasi_1771148873318_0.jpg",
+    "duration": "Full day",
+    "p": {
+     "1": 65,
+     "2": 65,
+     "4": 65
+    }
+   },
+   {
+    "slug": "sarnath-full-day-tour",
+    "title": "Varanasi : Full Day City Highlights Day Tour & Ganges Boat Ride with Approved Tour Guide",
+    "image": "https://res.cloudinary.com/dx2fxyaft/image/upload/v1774724413/tours/varanasi/tours/varanasi_1774724412862_0.jpg",
+    "duration": "10 hours",
+    "p": {
+     "1": 100,
+     "2": 150,
+     "4": 250
+    }
+   }
+  ]
+ },
+ {
+  "city": "nazareth",
+  "name": "Nazareth",
+  "country": "israel",
+  "count": 3,
+  "slugs": {
+   "best": "best-tours-in-nazareth",
+   "direct": "should-i-book-nazareth-tour-direct-or-through-app",
+   "cost": "how-much-should-a-private-tour-guide-cost-in-nazareth"
+  },
+  "miss": [
+   "best",
+   "direct",
+   "cost"
+  ],
+  "picks": [
+   {
+    "slug": "nazareth-biblical-history-culture-private-tour",
+    "title": "Nazareth: Biblical History & Culture Private Tour",
+    "image": "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/64a814011a216.jpeg",
+    "duration": "3 hours",
+    "p": {
+     "1": 439,
+     "2": 439,
+     "4": 658
+    }
+   },
+   {
+    "slug": "nazareth-and-the-sea-of-galilee-private-tour",
+    "title": "Nazareth and the Sea of Galilee Private Tour",
+    "image": "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/3b0bf0bbb70e3e27.jpeg",
+    "duration": "8 hours",
+    "p": {
+     "1": 1596,
+     "2": 1596,
+     "4": 2394
+    }
+   },
+   {
+    "slug": "israel-nazareth-and-sea-of-galilee-private-full",
+    "title": "Israel: Nazareth and Sea of Galilee Private Full-Day Tour",
+    "image": "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/60a4c86b0c419.jpeg",
+    "duration": "10 hours",
+    "p": {
+     "1": 1611,
+     "2": 1611,
+     "4": 2417
+    }
+   }
+  ]
+ },
+ {
+  "city": "mathura",
+  "name": "Mathura",
+  "country": "india",
+  "count": 3,
+  "slugs": {
+   "best": "best-tours-in-mathura",
+   "direct": "should-i-book-mathura-tour-direct-or-through-app",
+   "cost": "how-much-should-a-private-tour-guide-cost-in-mathura"
+  },
+  "miss": [
+   "best",
+   "direct",
+   "cost"
+  ],
+  "picks": [
+   {
+    "slug": "krishna-janmasthan-temple-guided-tour",
+    "title": "Book Official Tour Guide for Mathura & Vridavan",
+    "image": "https://res.cloudinary.com/dx2fxyaft/image/upload/v1773143810/tours/mathura/tours/mathura_1773143810659_0.jpg",
+    "duration": "4 hours",
+    "p": {
+     "1": 40,
+     "2": 40,
+     "4": 40
+    }
+   },
+   {
+    "slug": "krishna-janmasthan-temple-vridavan-guided-tour",
+    "title": "From Agra: Mathura Vridavan Day Round Trip By Car",
+    "image": "https://res.cloudinary.com/dx2fxyaft/image/upload/v1773163246/tours/mathura/tours/mathura_1773163246349_0.jpg",
+    "duration": "1 day",
+    "p": {
+     "1": 90,
+     "2": 90,
+     "4": 120
+    }
+   },
+   {
+    "slug": "krishna-janmasthan-temple-full-day-tour",
+    "title": "From Delhi Agra Mathura Same Day Trip",
+    "image": "https://res.cloudinary.com/dx2fxyaft/image/upload/v1773150707/tours/mathura/tours/mathura_1773150706301_0.jpg",
+    "duration": "1 day",
+    "p": {
+     "1": 160,
+     "2": 160,
+     "4": 200
+    }
+   }
+  ]
+ },
+ {
+  "city": "goa",
+  "name": "Goa",
+  "country": "india",
+  "count": 3,
+  "slugs": {
+   "best": "best-tours-in-goa",
+   "direct": "should-i-book-goa-tour-direct-or-through-app",
+   "cost": "how-much-should-a-private-tour-guide-cost-in-goa"
+  },
+  "miss": [
+   "best",
+   "direct",
+   "cost"
+  ],
+  "picks": [
+   {
+    "slug": "basilica-of-bom-jesus-walking-tour",
+    "title": "Goa: Panaji Walking Tour, Colonial Heritage & Latin Quarter",
+    "image": "https://res.cloudinary.com/dx2fxyaft/image/upload/v1786032741/tours/goa/tours/goa_1786032741227_0.jpg",
+    "duration": "3 hours",
+    "p": {
+     "1": 20,
+     "2": 40,
+     "4": 80
+    }
+   },
+   {
+    "slug": "calangute-beach-guided-tour",
+    "title": "Goa Organic Mud Bath with Traditional Ayurvedic Sauna",
+    "image": "https://res.cloudinary.com/dx2fxyaft/image/upload/v1786034495/tours/goa/tours/goa_1786034495358_0.jpg",
+    "duration": "3 hours",
+    "p": {
+     "1": 70,
+     "2": 140,
+     "4": 280
+    }
+   },
+   {
+    "slug": "baga-beach-half-day-tour",
+    "title": "All-Inclusive North Goa Full or Half Day Guided Tour with Pickup",
+    "image": "https://res.cloudinary.com/dx2fxyaft/image/upload/v1786012877/tours/goa/tours/goa_1786012876980_0.jpg",
+    "duration": "4 hours",
+    "p": {
+     "1": 100,
+     "2": 190,
+     "4": 370
+    }
+   }
+  ]
+ },
+ {
+  "city": "aurangabad",
+  "name": "Aurangabad",
+  "country": "india",
+  "count": 3,
+  "slugs": {
+   "best": "best-tours-in-aurangabad",
+   "direct": "should-i-book-aurangabad-tour-direct-or-through-app",
+   "cost": "how-much-should-a-private-tour-guide-cost-in-aurangabad"
+  },
+  "miss": [
+   "best",
+   "direct",
+   "cost"
+  ],
+  "picks": [
+   {
+    "slug": "daulatabad-fort-half-day-tour",
+    "title": "Aurangabad Half-Day Tour with Private Car & Expert Guide",
+    "image": "https://res.cloudinary.com/dx2fxyaft/image/upload/v1786095322/tours/aurangabad/tours/aurangabad_1786095321944_0.jpg",
+    "duration": "4 hours",
+    "p": {
+     "1": 98,
+     "2": 100,
+     "4": 120
+    }
+   },
+   {
+    "slug": "ajanta-caves-guided-tour",
+    "title": "Ajanta & Ellora Caves Guided Tour with  Pick Up from City.",
+    "image": "https://res.cloudinary.com/dx2fxyaft/image/upload/v1786097623/tours/aurangabad/tours/aurangabad_1786097623072_0.jpg",
+    "duration": "12 hours",
+    "p": {
+     "1": 180,
+     "2": 240,
+     "4": 380
+    }
+   },
+   {
+    "slug": "ajanta-caves-full-day-tour",
+    "title": "From Aurangabad: Ajanta & Ellora Caves Full-Day Tour",
+    "image": "https://res.cloudinary.com/dx2fxyaft/image/upload/v1786088822/tours/aurangabad/tours/aurangabad_1786088822379_0.jpg",
+    "duration": "8 hours",
+    "p": {
+     "1": 195,
+     "2": 195,
+     "4": 230
+    }
+   }
+  ]
  }
 ];
 
@@ -5126,3 +6610,6 @@ export function getLowCityAiContent(slug: string): CityInfoData | null {
   }
   return null;
 }
+
+/** "city/slug" of every page above, so the tour route can tell them apart from tour slugs. */
+export const AI_PAGE_PATHS = new Set(CITIES.flatMap((c) => c.miss.map((k) => `${c.city}/${c.slugs[k as keyof City['slugs']]}`)));
