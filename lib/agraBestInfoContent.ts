@@ -1637,7 +1637,7 @@ const PAGES: Record<string, CityInfoData> = {
     "title": "Is There a French-Speaking Guide for the Taj Mahal? The Best Tours",
     "seoTitle": "French-Speaking Taj Mahal Guide 2026: Tours",
     "description": "Taj Mahal and Agra tours with a French-speaking guide: real options from Delhi and in Agra, and what to confirm before booking.",
-    "heroImage": "https://images.asiabylocals.com/asiabylocals/tours/agra-beyond-the-taj-hidden-stories-crafts-and/img0/1600.webp",
+    "heroImage": "https://images.asiabylocals.com/asiabylocals/tours/agra-taj-mahal-sunrise-agra-fort-guided-tour/img1/1600.webp",
     "sections": [
       {
         "title": "The Short Answer",
@@ -1652,7 +1652,7 @@ const PAGES: Record<string, CityInfoData> = {
           "slug": "agra-beyond-the-taj-hidden-stories-crafts-and",
           "title": "Agra Beyond the Taj- Hidden Stories, Crafts and Local  Life",
           "description": "Agra Beyond the Taj: hidden stories, crafts and local life.",
-          "image": "https://images.asiabylocals.com/asiabylocals/tours/agra-beyond-the-taj-hidden-stories-crafts-and/img0/1600.webp"
+          "image": "https://images.asiabylocals.com/asiabylocals/tours/agra-taj-mahal-sunrise-agra-fort-guided-tour/img1/1600.webp"
         }
       },
       {
@@ -2634,7 +2634,7 @@ const PAGES: Record<string, CityInfoData> = {
           "slug": "agra-professional-sunrise-tour",
           "title": "Agra: Taj Mahal Sunrise Photoshoot Tour Experience with Professional Photographer",
           "description": "Agra: Taj Mahal sunrise photoshoot tour experience.",
-          "image": "https://images.asiabylocals.com/asiabylocals/tours/agra-professional-sunrise-tour/img0/1600.webp"
+          "image": "https://res.cloudinary.com/dx2fxyaft/image/upload/v1774190480/tours/agra/tours/agra_1774190480023_0.jpg"
         }
       },
       {
@@ -3394,7 +3394,7 @@ const PAGES: Record<string, CityInfoData> = {
           "slug": "taj-mahal-mehtab-guided-tour",
           "title": "Agra: Taj Mahal Skip-The-Line, Agra Fort, Baby Taj  and Mehtab Bagh Tour",
           "description": "Taj Mahal skip-the-line, Agra Fort, Baby Taj and Mehtab Bagh.",
-          "image": "https://images.asiabylocals.com/asiabylocals/tours/taj-mahal-mehtab-guided-tour/img0/1600.webp"
+          "image": "https://res.cloudinary.com/dx2fxyaft/image/upload/v1774033733/tours/agra/tours/agra_1774033732723_0.jpg"
         }
       },
       {
@@ -4332,7 +4332,7 @@ const PAGES: Record<string, CityInfoData> = {
           "slug": "mysteries-of-agra-local-tour",
           "title": "Mysteries of Agra by local",
           "description": "Mysteries of Agra by local.",
-          "image": "https://images.asiabylocals.com/asiabylocals/tours/mysteries-of-agra-local-tour/img0/1600.webp"
+          "image": "https://res.cloudinary.com/dx2fxyaft/image/upload/v1772955814/tours/agra/tours/agra_1772955813815_0.jpg"
         }
       },
       {
@@ -5055,7 +5055,7 @@ const PAGES: Record<string, CityInfoData> = {
     "title": "What Can You See in a Half Day in Agra? The Best Half-Day Tours",
     "seoTitle": "Best Half-Day Agra Tour 2026: Taj and Fort",
     "description": "Half a day in Agra: what fits, what does not, and four real half-day tours including Taj Mahal and Agra Fort with lunch.",
-    "heroImage": "https://images.asiabylocals.com/asiabylocals/tours/taj-mahal-mahal-private-tour/img0/1600.webp",
+    "heroImage": "https://res.cloudinary.com/dx2fxyaft/image/upload/v1774031203/tours/agra/tours/agra_1774031203034_0.jpg",
     "sections": [
       {
         "title": "The Short Answer",
@@ -5070,7 +5070,7 @@ const PAGES: Record<string, CityInfoData> = {
           "slug": "taj-mahal-mahal-private-tour",
           "title": "Agra: Taj Mahal & Agra Fort Half-Day Private Tour",
           "description": "Agra: Taj Mahal and Agra Fort half-day private tour.",
-          "image": "https://images.asiabylocals.com/asiabylocals/tours/taj-mahal-mahal-private-tour/img0/1600.webp"
+          "image": "https://res.cloudinary.com/dx2fxyaft/image/upload/v1774031203/tours/agra/tours/agra_1774031203034_0.jpg"
         }
       },
       {
@@ -5323,7 +5323,7 @@ const PAGES: Record<string, CityInfoData> = {
     "title": "Is a Cooking Class in Agra Worth Doing? The Best Ones",
     "seoTitle": "Best Agra Cooking Class 2026: Real Options",
     "description": "Cooking in Agra with a local: what you learn, vegetarian options, and three real classes including a heritage walk.",
-    "heroImage": "https://images.asiabylocals.com/asiabylocals/tours/food-tour-agra-food-tour/img0/1600.webp",
+    "heroImage": "https://res.cloudinary.com/dx2fxyaft/image/upload/v1785162079/tours/agra/tours/agra_1785162079221_3.jpg",
     "sections": [
       {
         "title": "The Short Answer",
@@ -5338,7 +5338,7 @@ const PAGES: Record<string, CityInfoData> = {
           "slug": "food-tour-agra-food-tour",
           "title": "Agra Cooking Classes",
           "description": "Agra cooking classes.",
-          "image": "https://images.asiabylocals.com/asiabylocals/tours/food-tour-agra-food-tour/img0/1600.webp"
+          "image": "https://res.cloudinary.com/dx2fxyaft/image/upload/v1785162079/tours/agra/tours/agra_1785162079221_3.jpg"
         }
       },
       {
@@ -5568,7 +5568,7 @@ const PAGES: Record<string, CityInfoData> = {
     "title": "Is There a Chinese-Speaking Guide for the Taj Mahal? The Best Tours",
     "seoTitle": "Chinese-Speaking Taj Mahal Guide 2026: Tours",
     "description": "Taj Mahal tours that list Chinese among guide languages: official guide bookings, VIP skip-the-line and a private sunrise day from Delhi.",
-    "heroImage": "https://images.asiabylocals.com/asiabylocals/tours/taj-mahal-official-guided-tour/img0/1600.webp",
+    "heroImage": "https://res.cloudinary.com/dx2fxyaft/image/upload/v1769953944/tours/agra/tours/agra_1769953943959_0.jpg",
     "sections": [
       {
         "title": "The Short Answer",
@@ -5583,7 +5583,7 @@ const PAGES: Record<string, CityInfoData> = {
           "slug": "taj-mahal-official-guided-tour",
           "title": "Book Official Tour Guide for Taj Mahal",
           "description": "Guide languages: English, Hindi, French, Spanish, Italian, German, Japanese, Chinese",
-          "image": "https://images.asiabylocals.com/asiabylocals/tours/taj-mahal-official-guided-tour/img0/1600.webp"
+          "image": "https://res.cloudinary.com/dx2fxyaft/image/upload/v1769953944/tours/agra/tours/agra_1769953943959_0.jpg"
         }
       },
       {
@@ -5594,7 +5594,7 @@ const PAGES: Record<string, CityInfoData> = {
           "slug": "taj-mahal-luxury-private-tour",
           "title": "Luxury Taj Mahal VIP Tour | Skip-the-Line Entry & Private Guide",
           "description": "Guide languages: English, Spanish, French, Japanese, German, Chinese",
-          "image": "https://images.asiabylocals.com/asiabylocals/tours/taj-mahal-luxury-private-tour/img0/1600.webp"
+          "image": "https://res.cloudinary.com/dx2fxyaft/image/upload/v1784137848/tours/agra/tours/agra_1784137847859_0.jpg"
         }
       },
       {
@@ -5690,7 +5690,7 @@ const PAGES: Record<string, CityInfoData> = {
     "title": "Looking for a Hindi-Speaking Guide for the Taj Mahal? The Best Tours for Indian Visitors",
     "seoTitle": "Hindi-Speaking Taj Mahal Guide 2026: Tours",
     "description": "Taj Mahal tours with a Hindi-speaking guide for Indian visitors and families, from Delhi by train or van and in Agra.",
-    "heroImage": "https://images.asiabylocals.com/asiabylocals/tours/taj-mahal-official-guided-tour/img0/1600.webp",
+    "heroImage": "https://res.cloudinary.com/dx2fxyaft/image/upload/v1769953944/tours/agra/tours/agra_1769953943959_0.jpg",
     "sections": [
       {
         "title": "The Short Answer",
@@ -5705,7 +5705,7 @@ const PAGES: Record<string, CityInfoData> = {
           "slug": "taj-mahal-official-guided-tour",
           "title": "Book Official Tour Guide for Taj Mahal",
           "description": "Guide languages: English, Hindi, French, Spanish, Italian, German, Japanese, Chinese",
-          "image": "https://images.asiabylocals.com/asiabylocals/tours/taj-mahal-official-guided-tour/img0/1600.webp"
+          "image": "https://res.cloudinary.com/dx2fxyaft/image/upload/v1769953944/tours/agra/tours/agra_1769953943959_0.jpg"
         }
       },
       {
@@ -5838,7 +5838,7 @@ const PAGES: Record<string, CityInfoData> = {
           "slug": "taj-mahal-official-guided-tour",
           "title": "Book Official Tour Guide for Taj Mahal",
           "description": "Guide languages: English, Hindi, French, Spanish, Italian, German, Japanese, Chinese",
-          "image": "https://images.asiabylocals.com/asiabylocals/tours/taj-mahal-official-guided-tour/img0/1600.webp"
+          "image": "https://res.cloudinary.com/dx2fxyaft/image/upload/v1769953944/tours/agra/tours/agra_1769953943959_0.jpg"
         }
       },
       {
@@ -5849,7 +5849,7 @@ const PAGES: Record<string, CityInfoData> = {
           "slug": "taj-mahal-fort-guided-tour",
           "title": "Book Official tour Guide for Taj mahal  and Agra fort",
           "description": "Guide languages: English, Spanish, French, Chinese, Japanese, German, Hindi",
-          "image": "https://images.asiabylocals.com/asiabylocals/tours/taj-mahal-fort-guided-tour/img0/1600.webp"
+          "image": "https://res.cloudinary.com/dx2fxyaft/image/upload/v1773472106/tours/agra/tours/agra_1773472105869_0.jpg"
         }
       },
       {
@@ -7513,7 +7513,7 @@ const PAGES: Record<string, CityInfoData> = {
           "slug": "taj-mahal-luxury-private-tour",
           "title": "Luxury Taj Mahal VIP Tour | Skip-the-Line Entry & Private Guide",
           "description": "Guide languages: English, Spanish, French, Japanese, German, Chinese",
-          "image": "https://images.asiabylocals.com/asiabylocals/tours/taj-mahal-luxury-private-tour/img0/1600.webp"
+          "image": "https://res.cloudinary.com/dx2fxyaft/image/upload/v1784137848/tours/agra/tours/agra_1784137847859_0.jpg"
         }
       },
       {
@@ -8245,7 +8245,7 @@ const PAGES: Record<string, CityInfoData> = {
           "slug": "food-tour-agra-food-tour",
           "title": "Agra Cooking Classes",
           "description": "Guide languages: English, French",
-          "image": "https://images.asiabylocals.com/asiabylocals/tours/food-tour-agra-food-tour/img0/1600.webp"
+          "image": "https://res.cloudinary.com/dx2fxyaft/image/upload/v1785162079/tours/agra/tours/agra_1785162079221_3.jpg"
         }
       },
       {
@@ -8984,7 +8984,7 @@ const PAGES: Record<string, CityInfoData> = {
     "title": "What Can You Do in Agra on a Friday When the Taj Mahal Is Closed? The Best Friday Tours",
     "seoTitle": "Agra on Friday: Best Tours When the Taj Is Closed",
     "description": "The Taj is shut on Fridays, but Agra Fort, Fatehpur Sikri, Mehtab Bagh and the Baby Taj stay open. Real Friday tours.",
-    "heroImage": "https://images.asiabylocals.com/asiabylocals/tours/agra-fort-sunset-tour/img0/1600.webp",
+    "heroImage": "https://res.cloudinary.com/dx2fxyaft/image/upload/v1783755884/tours/agra/tours/agra_1783755883710_0.jpg",
     "sections": [
       {
         "title": "The Short Answer",
@@ -8999,7 +8999,7 @@ const PAGES: Record<string, CityInfoData> = {
           "slug": "agra-fort-sunset-tour",
           "title": "Agra Fort, Baby Taj & Mehtab Bagh Sunset Tour | Friday Special Guided Experience\"",
           "description": "Guide languages: English, German, Hindi, Japanese, Spanish, Chinese, French, Korean",
-          "image": "https://images.asiabylocals.com/asiabylocals/tours/agra-fort-sunset-tour/img0/1600.webp"
+          "image": "https://res.cloudinary.com/dx2fxyaft/image/upload/v1783755884/tours/agra/tours/agra_1783755883710_0.jpg"
         }
       },
       {
@@ -9010,7 +9010,7 @@ const PAGES: Record<string, CityInfoData> = {
           "slug": "agra-friday-tour-taj-closed-alternative",
           "title": "Agra Friday Special Tour – Fort, Baby Taj & Mehtab Bagh Sunset",
           "description": "Guide languages: English, Hindi",
-          "image": "https://images.asiabylocals.com/asiabylocals/tours/agra-friday-tour-taj-closed-alternative/img0/1600.webp"
+          "image": "https://res.cloudinary.com/dx2fxyaft/image/upload/v1771968962/tours/agra/tours/agra_1771968961387_0.jpg"
         }
       },
       {
@@ -9143,7 +9143,7 @@ const PAGES: Record<string, CityInfoData> = {
           "slug": "mysteries-of-agra-local-tour",
           "title": "Mysteries of Agra by local",
           "description": "Guide languages: English, Hindi, Spanish",
-          "image": "https://images.asiabylocals.com/asiabylocals/tours/mysteries-of-agra-local-tour/img0/1600.webp"
+          "image": "https://res.cloudinary.com/dx2fxyaft/image/upload/v1772955814/tours/agra/tours/agra_1772955813815_0.jpg"
         }
       },
       {
@@ -9165,7 +9165,7 @@ const PAGES: Record<string, CityInfoData> = {
           "slug": "agra-beyond-the-taj-hidden-stories-crafts-and",
           "title": "Agra Beyond the Taj- Hidden Stories, Crafts and Local  Life",
           "description": "Guide languages: French, English",
-          "image": "https://images.asiabylocals.com/asiabylocals/tours/agra-beyond-the-taj-hidden-stories-crafts-and/img0/1600.webp"
+          "image": "https://images.asiabylocals.com/asiabylocals/tours/agra-taj-mahal-sunrise-agra-fort-guided-tour/img1/1600.webp"
         }
       },
       {
@@ -10396,7 +10396,7 @@ const PAGES: Record<string, CityInfoData> = {
           "slug": "taj-mahal-mahal-private-tour",
           "title": "Agra: Taj Mahal & Agra Fort Half-Day Private Tour",
           "description": "Guide languages: English, Hindi, Spanish, French",
-          "image": "https://images.asiabylocals.com/asiabylocals/tours/taj-mahal-mahal-private-tour/img0/1600.webp"
+          "image": "https://res.cloudinary.com/dx2fxyaft/image/upload/v1774031203/tours/agra/tours/agra_1774031203034_0.jpg"
         }
       },
       {
@@ -10762,7 +10762,7 @@ const PAGES: Record<string, CityInfoData> = {
           "slug": "taj-mahal-mahal-private-tour",
           "title": "Agra: Taj Mahal & Agra Fort Half-Day Private Tour",
           "description": "Guide languages: English, Hindi, Spanish, French",
-          "image": "https://images.asiabylocals.com/asiabylocals/tours/taj-mahal-mahal-private-tour/img0/1600.webp"
+          "image": "https://res.cloudinary.com/dx2fxyaft/image/upload/v1774031203/tours/agra/tours/agra_1774031203034_0.jpg"
         }
       },
       {
@@ -12015,7 +12015,7 @@ const PAGES: Record<string, CityInfoData> = {
           "slug": "fatehpur-sikri-guided-tour",
           "title": "Book Tour Guide for Fatehpur Sikri Visit",
           "description": "Guide languages: English, Hindi, Spanish, French",
-          "image": "https://images.asiabylocals.com/asiabylocals/tours/fatehpur-sikri-guided-tour/img0/1600.webp"
+          "image": "https://res.cloudinary.com/dx2fxyaft/image/upload/v1771682385/tours/agra/tours/agra_1771682385309_0.jpg"
         }
       },
       {
@@ -12159,7 +12159,7 @@ const PAGES: Record<string, CityInfoData> = {
           "slug": "agra-royal-sunrise-tour",
           "title": "Private Taj Mahal Sunrise & Royal Agra Fort Experience",
           "description": "Guide languages: English, Hindi, Spanish, Japanese, Chinese, French, German",
-          "image": "https://images.asiabylocals.com/asiabylocals/tours/agra-royal-sunrise-tour/img0/1600.webp"
+          "image": "https://res.cloudinary.com/dx2fxyaft/image/upload/v1772994417/tours/agra/tours/agra_1772994416087_0.jpg"
         }
       },
       {

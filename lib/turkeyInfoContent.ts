@@ -294,7 +294,7 @@ export function getTurkeyInfoContent(slug: string): CityInfoData | null {
           {
             title: "Timing Your Visit and What's Nearby",
             content: "Arrive early, ideally close to opening, both for lighter crowds in the courtyards and for better light for photos from the palace's sea-facing terraces, which offer one of the best Bosphorus and Golden Horn views in the old city. The palace sits directly adjacent to **Hagia Sophia**, making it a natural pairing for a single Sultanahmet-focused morning or early afternoon, and the **Gülhane Park** gardens just outside the palace walls are a pleasant, free green space to decompress afterward.\n\nBudget at least half a day if combining Topkapi with the Harem and the nearby sights rather than treating it as a quick one-hour stop — the courtyards alone cover significant ground.",
-            tourCard: { slug: "topkapi-palace-and-harem-guided-tour-skip-the", title: "Topkapi Palace and Harem Guided Tour - Skip-the-Ticket-Line", description: "A guided walk through both the palace and the Harem with skip-the-line access included.", price: "From $111", duration: "3 hours", rating: "4.6", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/a9a09db283609975ebf57a5a1422ca4c72c3c832788fbc63ca83d424dff0c92a.jpg" },
+            tourCard: { slug: "topkapi-palace-and-harem-guided-tour-skip-the", title: "Topkapi Palace and Harem Guided Tour - Skip-the-Ticket-Line", description: "A guided walk through both the palace and the Harem with skip-the-line access included.", price: "From $111", duration: "3 hours", rating: "4.6", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/ec951886142879af4d838d8396e689a98994cb685ca4e9da1208d9ebb5ec3c03.png" },
           },
         ],
         faqs: [
@@ -555,7 +555,7 @@ export function getTurkeyInfoContent(slug: string): CityInfoData | null {
       return {
         title: "The Perfect 7-Day Istanbul Itinerary (2026): A Full Week Done Right",
         description: "A week in Istanbul has room for the historic core, both bazaars, the Bosphorus, the Princes' Islands and a genuine day trip beyond the city — here's how to structure it.",
-        heroImage: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/a9a09db283609975ebf57a5a1422ca4c72c3c832788fbc63ca83d424dff0c92a.jpg",
+        heroImage: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/7dce1fb9359283d0f2ef437993d4fdb236299fb361df04830647c2ec795368bd.jpeg",
         sections: [
           {
             title: "Days 1-3: Follow the 3-Day Core",
@@ -831,7 +831,7 @@ export function getTurkeyInfoContent(slug: string): CityInfoData | null {
       return {
         title: "Istanbul Rainy Day Activities 2026: What Actually Works When the Weather Turns",
         description: "Istanbul's winter and shoulder-season rain doesn't need to derail a trip — here's exactly what holds up indoors, from the Grand Bazaar to a proper hamam afternoon.",
-        heroImage: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/a9a09db283609975ebf57a5a1422ca4c72c3c832788fbc63ca83d424dff0c92a.jpg",
+        heroImage: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/6f51ede38c484185c85fbf3347226eddd9923c790f209ea14676749868dbf23f.jpg",
         fastFacts: [
           { icon: "CloudRain", label: "When rain is likeliest", value: "Winter (December-February) carries the heaviest rain risk of the year" },
           { icon: "ShoppingBag", label: "Best covered activity", value: "The Grand Bazaar and Spice Bazaar — both fully covered, dry regardless of weather" },

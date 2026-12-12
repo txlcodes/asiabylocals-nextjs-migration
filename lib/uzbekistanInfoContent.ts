@@ -12,7 +12,7 @@ export function getUzbekistanInfoContent(slug: string): CityInfoData | null {
                 title: "Best Tours in Samarkand — 2026, Honestly Compared",
                 seoTitle: "Best Tours in Samarkand 2026: Top-Rated Picks by Category",
                 description: "The best Samarkand tours for 2026, picked by category — Registan walking tours, Silk Road history, local crafts and day trips — with real prices and an honest note on how we chose them.",
-                heroImage: "https://images.asiabylocals.com/asiabylocals/tours/samarkand-private-full-day-city-tour-with-guide/img0/1600.webp",
+                heroImage: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/f59862ed5bcfa316b1b797634f0aca5a0d0b8659c2b352b1241ec008311c39c0.jpeg",
                 sections: [
                     {
                         title: "The Short Answer",
@@ -137,7 +137,7 @@ export function getUzbekistanInfoContent(slug: string): CityInfoData | null {
                     {
                         title: "Best Private Mountain Day Trip",
                         content: "For travellers who want the full mountain circuit without sharing a group schedule, this private all-mountains day trip covers Chimgan, Amirsoy and Charvak Lake at your own pace, with more time at whichever stop interests you most.",
-                        tourCard: { slug: "tashkent-all-the-best-mountains-in-one-private", title: "Tashkent: All the Best Mountains in One Private Day Trip", description: "A private version of the full mountain circuit, paced to what you want to see most.", price: "From $194", duration: "8 hours", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/bf6b8056eff6f8c8ba07d1b24a554dbba90e03b830f75bc0fb9c1d8e4fcdf658.jpg" },
+                        tourCard: { slug: "tashkent-all-the-best-mountains-in-one-private", title: "Tashkent: All the Best Mountains in One Private Day Trip", description: "A private version of the full mountain circuit, paced to what you want to see most.", price: "From $194", duration: "8 hours", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/531b7a8b084681b067c5c001e591bb4e049b87810cd015451ba14423b1bcd819.jpg" },
                     },
                     {
                         title: "Best for Wine: Chimgan + Winery Combo",
@@ -192,7 +192,7 @@ export function getUzbekistanInfoContent(slug: string): CityInfoData | null {
                     {
                         title: "If You Want It Private",
                         content: "A private version of the full mountain circuit means no group schedule to follow — useful if you want extra time at Amirsoy's cable car or a longer stop at Charvak Lake's viewpoints.",
-                        tourCard: { slug: "tashkent-all-the-best-mountains-in-one-private", title: "Tashkent: All the Best Mountains in One Private Day Trip", description: "A private day trip through the full mountain region at your own pace.", price: "From $194", duration: "8 hours", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/bf6b8056eff6f8c8ba07d1b24a554dbba90e03b830f75bc0fb9c1d8e4fcdf658.jpg" },
+                        tourCard: { slug: "tashkent-all-the-best-mountains-in-one-private", title: "Tashkent: All the Best Mountains in One Private Day Trip", description: "A private day trip through the full mountain region at your own pace.", price: "From $194", duration: "8 hours", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/3bef62569908e8f8a00b41f20c44ac012a32c3aa2cbf8511d7c159e71d969e36.jpg" },
                     },
                     {
                         title: "If You Want Wine Added",

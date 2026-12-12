@@ -1368,7 +1368,7 @@ export function getThailandInfoContent(slug: string): CityInfoData | null {
                     {
                         title: "If you want the tuk-tuk transport included",
                         content: "This pairs the food stops with tuk-tuk rides between them, which is genuinely useful since Chinatown's best stalls are spread further apart than they look on a map, and it's simply more fun after dark.",
-                        tourCard: { slug: "bangkok-street-food-tuk-tuk-night-tour", title: "Bangkok After Dark: Street Food & Tuk-Tuk Night Tour with 10+ Tastings", description: "Tuk-tuk rides between Chinatown's best night-market stalls.", price: "From $88", duration: "4 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/bangkok-street-food-tuk-tuk-night-tour/img0/1600.webp" },
+                        tourCard: { slug: "bangkok-street-food-tuk-tuk-night-tour", title: "Bangkok After Dark: Street Food & Tuk-Tuk Night Tour with 10+ Tastings", description: "Tuk-tuk rides between Chinatown's best night-market stalls.", price: "From $88", duration: "4 hours", image: "https://res.cloudinary.com/dx2fxyaft/image/upload/v1773771521/tours/bangkok/midnight_food_1773771520629_1.jpg" },
                     },
                     {
                         title: "If you don't eat meat: a vegan-specific tour",

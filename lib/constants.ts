@@ -50,12 +50,12 @@ export const CITIES: CityData[] = [
   { id: 'nagoya', name: 'Nagoya', image: 'https://images.asiabylocals.com/asiabylocals/tours/shirakawa-go-and-hida-takayama-full-day-trip/img0/1600.webp', localAngle: 'Castle & Day Trips', guidesCount: 119 },
   { id: 'uluwatu', name: 'Uluwatu', image: 'https://images.asiabylocals.com/asiabylocals/tours/kecak-fire-dance-show-and-uluwatu-temple-entry-ticket/img0/1600.webp', localAngle: 'Cliff Temples & Kecak', guidesCount: 85 },
   { id: 'canggu', name: 'Canggu', image: 'https://images.asiabylocals.com/asiabylocals/tours/bali-private-surf-lesson-with-surf-photos-and-videos/img0/1600.webp', localAngle: 'Surf, Sunsets & Rice Fields', guidesCount: 77 },
-  { id: 'abu-dhabi', name: 'Abu Dhabi', image: 'https://images.asiabylocals.com/asiabylocals/tours/abu-dhabi-stand-up-paddle-boarding-guided-tour/img0/1600.webp', localAngle: 'Grand Mosque & Desert', guidesCount: 76 },
+  { id: 'abu-dhabi', name: 'Abu Dhabi', image: 'https://images.asiabylocals.com/asiabylocals/tours/uae-915807/img0/1600.webp', localAngle: 'Grand Mosque & Desert', guidesCount: 76 },
   { id: 'mount-fuji', name: 'Mount Fuji', image: 'https://images.asiabylocals.com/asiabylocals/tours/small-group-mt-fuji-lake-tanuki-and-makaino-farm-day-tour/img0/1600.webp', localAngle: 'Iconic Peak & Lakes', guidesCount: 66 },
   { id: 'mirissa', name: 'Mirissa', image: 'https://images.asiabylocals.com/asiabylocals/tours/sl-858113/img0/1600.webp', localAngle: 'Whale Watching & Beaches', guidesCount: 63 },
   { id: 'bentota', name: 'Bentota', image: 'https://images.asiabylocals.com/asiabylocals/tours/sl-894605/img0/1600.webp', localAngle: 'River Safari & Beaches', guidesCount: 31 },
   { id: 'hakone', name: 'Hakone', image: 'https://images.asiabylocals.com/asiabylocals/tours/hakone-hachiri-old-tokaido-highway-hiking-tour-by-local-operator/img0/1600.webp', localAngle: 'Hot Springs & Fuji Views', guidesCount: 30 },
-  { id: 'negombo', name: 'Negombo', image: 'https://images.asiabylocals.com/asiabylocals/tours/negombo-sunset-lagoon-safari-with-fishermen/img0/1600.webp', localAngle: 'Lagoon & Fishing Village', guidesCount: 27 },
+  { id: 'negombo', name: 'Negombo', image: 'https://images.asiabylocals.com/asiabylocals/tours/sl-974576/img0/1600.webp', localAngle: 'Lagoon & Fishing Village', guidesCount: 27 },
   { id: 'nuwara-eliya', name: 'Nuwara Eliya', image: 'https://res.cloudinary.com/dx2fxyaft/image/upload/v1781173161/cities/nuwara-eliya.jpg', localAngle: 'Tea Country Highlands', guidesCount: 21 },
 ];
 export const ATTRACTIONS: AttractionData[] = [
