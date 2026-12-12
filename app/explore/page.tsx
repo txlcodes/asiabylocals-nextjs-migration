@@ -1,3 +1,4 @@
+import { getItinerarySlugs } from '@/lib/japanItineraries';
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import * as C from '@/lib/constants';
@@ -41,7 +42,9 @@ export default function ExplorePage() {
         <section key={country} className="mb-12">
           <h2 className="text-2xl font-black text-[#001A33] mb-4">
             <Link href={`/${country}`} className="hover:text-[#10B981]">{country === 'indonesia' ? 'Bali (Indonesia)' : countryDisplayName(country)}</Link>
-            {' '}<Link href={`/${country}/itineraries`} className="text-[14px] font-semibold text-[#10B981] ml-3">Itineraries</Link>
+            {getItinerarySlugs(country).length > 0 && (
+              <>{' '}<Link href={`/${country}/itineraries`} className="text-[14px] font-semibold text-[#10B981] ml-3">Itineraries</Link></>
+            )}
           </h2>
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
             {byCountry[country].sort().map((city) => (

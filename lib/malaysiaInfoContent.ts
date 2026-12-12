@@ -1463,7 +1463,7 @@ export function getMalaysiaInfoContent(slug: string): CityInfoData | null {
                     {
                         title: "Best for Culture: Orangutan + Bidayuh Longhouse",
                         content: "This pairs the Semenggoh visit with a Bidayuh longhouse experience, a good fit for travellers who want both wildlife and an indigenous-culture stop in one trip.",
-                        tourCard: { slug: "kuching-semenggoh-orangutan-bidayuh-longhouse", title: "Kuching: Semenggoh Orangutan & Bidayuh Longhouse", description: "Orangutan viewing combined with a Bidayuh longhouse visit.", price: "From $341", duration: "7 hours", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/eed031ecf5eb2ec6802302ab237caf9bd1133a4123f45fa7c9fec5d3e9beab95.png" },
+                        tourCard: { slug: "kuching-semenggoh-orangutan-bidayuh-longhouse", title: "Kuching: Semenggoh Orangutan & Bidayuh Longhouse", description: "Orangutan viewing combined with a Bidayuh longhouse visit.", price: "From $341", duration: "7 hours", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/591985678b457afa16c8c68ce9db5bf9c10cfad2527c9c1a42ccc6c21eb2b544.png" },
                     },
                     {
                         title: "Best Full-Day Combo: + Sarawak Cultural Village",
@@ -2722,9 +2722,9 @@ export function getMalaysiaInfoContent(slug: string): CityInfoData | null {
                 title: "Is the Proboscis Monkey, Firefly & Eco Farm Day Tour Worth It?",
                 seoTitle: "Kota Kinabalu Proboscis Monkey Firefly Tour 2026 | Honest Review",
                 description: "An honest look at this combined proboscis monkey, firefly, and eco farm day tour from Kota Kinabalu, distinct from the city's other firefly river cruise options.",
-                heroImage: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/3684e5c2b77a1588c4adcd69f86813ef35bbbf963e4d28f1b64913237923a4b8.jpg",
+                heroImage: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/b951d2b1bfa26334d3702af9d47a46b9c53220d9a9f7796926b243e9b97e7d25.jpg",
                 sections: [
-                    { title: "The Short Answer", content: "This combines proboscis monkey spotting (a species native to Borneo) with a firefly viewing and an eco farm stop, a fuller day than a standalone firefly river cruise.", tourCard: { slug: "kota-kinabalu-proboscis-monkey-firefly-eco-farm", title: "Kota Kinabalu Proboscis Monkey, Firefly & Eco Farm Day Tour", description: "A combined proboscis monkey, firefly, and eco farm day tour.", price: "From $113", duration: "6.5 hours", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/3684e5c2b77a1588c4adcd69f86813ef35bbbf963e4d28f1b64913237923a4b8.jpg" } },
+                    { title: "The Short Answer", content: "This combines proboscis monkey spotting (a species native to Borneo) with a firefly viewing and an eco farm stop, a fuller day than a standalone firefly river cruise.", tourCard: { slug: "kota-kinabalu-proboscis-monkey-firefly-eco-farm", title: "Kota Kinabalu Proboscis Monkey, Firefly & Eco Farm Day Tour", description: "A combined proboscis monkey, firefly, and eco farm day tour.", price: "From $113", duration: "6.5 hours", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/b951d2b1bfa26334d3702af9d47a46b9c53220d9a9f7796926b243e9b97e7d25.jpg" } },
                     { title: "Practical Tips", content: "Proboscis monkeys are most active and visible in the late afternoon, which is also when this tour times its wildlife viewing before the evening firefly segment." }
                 ],
                 faqs: [

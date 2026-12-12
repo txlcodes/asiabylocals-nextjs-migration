@@ -994,7 +994,7 @@ export function getQatarInfoContent(slug: string): CityInfoData | null {
       return {
         title: "Doha Weekend Guide 2026: A Friday-Saturday Itinerary That Actually Works",
         description: "Qatar's weekend runs Friday-Saturday, not the Western Saturday-Sunday — here's how to structure a short Doha weekend around the city's real rhythm.",
-        heroImage: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/202cab29b2b52f9ebf0f406d1a14f73ea0daa20f7124e88bd43053521f5b7d0fbf.jpeg",
+        heroImage: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/e061cd673bbe6c88d438ea9298370e739a77294c146a4958b5b6d63c49b5f7ae.jpeg",
         fastFacts: [
           { icon: "Calendar", label: "The weekend", value: "Friday-Saturday, not Saturday-Sunday — this shifts business hours and Friday mosque timing" },
           { icon: "Clock", label: "Friday mornings", value: "Many businesses open later on Fridays; Friday midday is mosque prayer time citywide" },

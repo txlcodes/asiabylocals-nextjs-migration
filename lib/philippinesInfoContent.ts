@@ -1022,7 +1022,7 @@ export function getPhilippinesInfoContent(slug: string): CityInfoData | null {
       return {
         title: "Cebu Waterfalls Guide 2026: Kawasan, Tumalog, Twin Falls and More Compared",
         description: "From Kawasan's canyoneering route to Tumalog's curtain-style falls and Twin Falls near Moalboal — here's how Cebu's main waterfalls actually differ.",
-        heroImage: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/251f11cb53903c84ea5c2149952270a2ecf7199dc730d1f2f3c9f56790115f6a.png",
+        heroImage: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/a24aab179e35f7863c1d35677e99b4442c6304f000df3da253757cce8073f8fb.png",
         fastFacts: [
           { icon: "Droplet", label: "Most adventurous", value: "Kawasan Falls — full canyoneering route with jumps and rappels" },
           { icon: "Droplet", label: "Easiest access, most photogenic", value: "Tumalog Falls — a wide, curtain-style waterfall near Oslob" },

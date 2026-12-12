@@ -388,7 +388,7 @@ export function getMaldivesInfoContent(slug: string): CityInfoData | null {
       return {
         title: "Maldives Sandbank Tour Guide 2026: Picnics, Snorkeling and the Perfect Private-Island Illusion",
         description: "A Maldives sandbank trip puts you on a strip of sand with nothing around but water and sky — here's what to expect, from shared day trips to private charters.",
-        heroImage: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/1924f20a37f738bb04eacde2488f45c7cdf598f3cdb79feaffa46a90a9291c.jpg",
+        heroImage: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/6c5a9cf22188890a08f7f8fbb4df290feeaf2d6db16d4a4b627d88ec70f001a6.jpg",
         fastFacts: [
           { icon: "MapPin", label: "What it is", value: "A small, uninhabited sand formation rising above the lagoon, usually reachable only by boat" },
           { icon: "Fish", label: "Usual pairing", value: "Snorkeling at a nearby reef, often combined with a sunset cruise or dolphin watching" },

@@ -7,7 +7,7 @@ export function getLaosInfoContent(slug: string): CityInfoData | null {
                 title: "Which Is the Best Kuang Si Waterfall Tour from Luang Prabang?",
                 seoTitle: "Best Kuang Si Waterfall Tour 2026 | Honest Comparison",
                 description: "Compare real Kuang Si Waterfall tours from Luang Prabang — from a $33 half-day visit to combos with jungle rafting, picnic lunch, sunset cruises, and village treks.",
-                heroImage: "https://images.asiabylocals.com/asiabylocals/tours/luang-prabang/kuang-si.webp",
+                heroImage: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/7308e7aea97bd6d48f7fdf6a2687e0462a2a6575b2358dc50444b465cc763733.jpeg",
                 sections: [
                     { title: "The Short Answer", content: "Kuang Si's tiered turquoise pools are Luang Prabang's single biggest draw, and most tours simply differ in what else gets bundled in — rafting, a picnic lunch, or a sunset cruise on the way back.", tourCard: { slug: "waterfall-morning-morning-tour", title: "Half Day to Kuang Si Waterfall - Morning / Afternoon", description: "A straightforward half-day visit to Kuang Si Waterfall.", price: "From $33", duration: "4.5 hours" } },
                     { title: "Cheapest: Half-Day Waterfall Visit", content: "At $33, this covers just the waterfall visit without extra activities — the simplest way to see Kuang Si.", tourCard: { slug: "waterfall-morning-morning-tour", title: "Half Day to Kuang Si Waterfall - Morning / Afternoon", description: "The budget half-day waterfall visit.", price: "From $33", duration: "4.5 hours" } },
@@ -33,7 +33,7 @@ export function getLaosInfoContent(slug: string): CityInfoData | null {
                 title: "Which Is the Best Alms Giving Ceremony Tour in Luang Prabang?",
                 seoTitle: "Best Alms Giving Ceremony Tour 2026 | Honest Comparison",
                 description: "Compare real alms giving (Tak Bat) ceremony tours in Luang Prabang — from a basic $24 ceremony and market visit to breakfast and Kuang Si combos.",
-                heroImage: "https://images.asiabylocals.com/asiabylocals/tours/luang-prabang/alms.webp",
+                heroImage: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/75173890ba927890f4d39e9e0bf368ee72ee9a2874f3ea156179afa521483909.jpeg",
                 sections: [
                     { title: "The Short Answer", content: "The dawn alms-giving ceremony, where saffron-robed monks walk the streets collecting rice from kneeling locals, is one of Luang Prabang's most photographed traditions. Most tours pair it with the morning market.", tourCard: { slug: "luang-prabang-alms-giving-ceremony-morning-market", title: "Luang Prabang: Alms Giving Ceremony & Morning Market Tour", description: "The ceremony paired with a morning market visit.", price: "From $24", duration: "3 hours" } },
                     { title: "Cheapest: Ceremony & Morning Market", content: "At $24, this is the standard entry-level way to experience the ceremony respectfully with a guide.", tourCard: { slug: "luang-prabang-alms-giving-ceremony-morning-market", title: "Luang Prabang: Alms Giving Ceremony & Morning Market Tour", description: "The budget ceremony and market combo.", price: "From $24", duration: "3 hours" } },
@@ -58,7 +58,7 @@ export function getLaosInfoContent(slug: string): CityInfoData | null {
                 title: "Which Is the Best Mekong Sunset Cruise in Luang Prabang?",
                 seoTitle: "Best Mekong Sunset Cruise Luang Prabang 2026 | Comparison",
                 description: "Compare real Mekong sunset cruises in Luang Prabang — from a $25 cruise with Lao food and drink to tasting dinners and Baci ceremony combos.",
-                heroImage: "https://images.asiabylocals.com/asiabylocals/tours/luang-prabang/sunset-cruise.webp",
+                heroImage: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/c47d1bbe271ef82cbef9080157695e1959d1d53fe04a11d281cf32e299921b34.jpeg",
                 sections: [
                     { title: "The Short Answer", content: "A Mekong sunset cruise is one of the simplest, most relaxed ways to end a day in Luang Prabang — most versions include some food and drink, and the differences come down to how much is included.", tourCard: { slug: "luang-prabang-two-river-sunset-cruise-lao-food", title: "Luang Prabang: Two-River Sunset Cruise, Lao Food & Drink", description: "A sunset cruise covering two rivers with Lao food and drink.", price: "From $25", duration: "2 hours" } },
                     { title: "Cheapest: Two-River Cruise with Food & Drink", content: "At $25, this covers the river scenery plus food and drink at a good value.", tourCard: { slug: "luang-prabang-two-river-sunset-cruise-lao-food", title: "Luang Prabang: Two-River Sunset Cruise, Lao Food & Drink", description: "The budget-friendly sunset cruise option.", price: "From $25", duration: "2 hours" } },
@@ -83,7 +83,7 @@ export function getLaosInfoContent(slug: string): CityInfoData | null {
                 title: "Which Is the Best Pak Ou Caves Tour from Luang Prabang?",
                 seoTitle: "Best Pak Ou Caves Tour 2026 | Honest Comparison",
                 description: "Compare real Pak Ou Caves tours from Luang Prabang — from a $59 half-day Mekong cruise to combos with Kuang Si Falls and village visits.",
-                heroImage: "https://images.asiabylocals.com/asiabylocals/tours/luang-prabang/pak-ou.webp",
+                heroImage: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/3ac5785f82f08b260aae7a6729b088ef471776c7c48f79bc06e96b7c815f087f.jpg",
                 sections: [
                     { title: "The Short Answer", content: "Pak Ou Caves house thousands of Buddha statues left by pilgrims over centuries, reached by boat up the Mekong. Most tours are half-day cruises, with some extending into full-day combos with Kuang Si Falls.", tourCard: { slug: "luang-prabang-afternoon-morning-tour", title: "Half Day Mekong Cruise to Pak Ou Caves-Morning or Afternoon", description: "A half-day Mekong cruise to Pak Ou Caves.", price: "From $59", duration: "5.5 hours" } },
                     { title: "Cheapest: Half-Day Cruise", content: "At $59, this is the standard, lowest-priced way to visit the caves by boat.", tourCard: { slug: "luang-prabang-afternoon-morning-tour", title: "Half Day Mekong Cruise to Pak Ou Caves-Morning or Afternoon", description: "The budget half-day cave cruise.", price: "From $59", duration: "5.5 hours" } },
@@ -108,7 +108,7 @@ export function getLaosInfoContent(slug: string): CityInfoData | null {
                 title: "Which Is the Best Cooking Class in Luang Prabang?",
                 seoTitle: "Best Cooking Class Luang Prabang 2026 | Honest Comparison",
                 description: "Compare real Lao cooking classes in Luang Prabang — farm-to-table, vegetarian, royal palace, and market-to-Mekong boat versions.",
-                heroImage: "https://images.asiabylocals.com/asiabylocals/tours/luang-prabang/cooking.webp",
+                heroImage: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/8612ed2320d79db3f19390df4e6f3d7ce8628c314c5fb60c8b7b79ea0a323786.jpg",
                 sections: [
                     { title: "The Short Answer", content: "Lao cooking classes in Luang Prabang usually start with a market visit, then move to a farm or riverside kitchen — the differences come down to setting (farm, former royal palace, boat) and whether vegetarian options are the focus.", tourCard: { slug: "luang-prabang-authentic-lao-farm-to-table-cooking", title: "Luang Prabang: Authentic Lao Farm-to-Table Cooking Class", description: "A farm-to-table cooking class covering market shopping through cooking.", price: "From $59", duration: "4 hours" } },
                     { title: "Cheapest Standard Option: Farm-to-Table Class", content: "At $59, this is the standard, most straightforward farm-based class.", tourCard: { slug: "luang-prabang-authentic-lao-farm-to-table-cooking", title: "Luang Prabang: Authentic Lao Farm-to-Table Cooking Class", description: "The budget-friendly standard farm cooking class.", price: "From $59", duration: "4 hours" } },
@@ -132,7 +132,7 @@ export function getLaosInfoContent(slug: string): CityInfoData | null {
                 title: "Which Is the Best Food Tour in Luang Prabang?",
                 seoTitle: "Best Food Tour Luang Prabang 2026 | Honest Comparison",
                 description: "Compare real food tours in Luang Prabang — all offering 15+ tastings, differing in storytelling angle and bakery/market stops.",
-                heroImage: "https://images.asiabylocals.com/asiabylocals/tours/luang-prabang/food-tour.webp",
+                heroImage: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/0f5a6bc733a505b70b1d7c8ea89128147d8e9204cfe010fb815e65ef363e8eca.jpg",
                 sections: [
                     { title: "The Short Answer", content: "Luang Prabang's food tours mostly share the same 15+ tastings format at local stalls and eateries — the differences are in framing (hidden gems/local stories, bakery stops, or unlimited beer) rather than drastically different stops.", tourCard: { slug: "luang-prabang-tastings-food-tour", title: "Luang Prabang: Mekong Meals Food Tour with 15+ Tastings", description: "A food tour with 15+ tastings across local spots.", price: "From $59", duration: "4 hours" } },
                     { title: "Best for Storytelling: Hidden Food Gems & Local Stories", content: "This version leans into the stories behind each dish and stall, good for travellers who want context along with the food.", tourCard: { slug: "luang-prabang-hidden-food-gems-local-stories-15", title: "Luang Prabang: Hidden Food Gems, Local Stories & 15 Tastings", description: "A food tour emphasizing stories behind each dish.", price: "From $59", duration: "4 hours" } },
@@ -155,7 +155,7 @@ export function getLaosInfoContent(slug: string): CityInfoData | null {
                 title: "Which Is the Best Nong Khiaw Trekking & Camping Tour from Luang Prabang?",
                 seoTitle: "Best Nong Khiaw Trek & Camping Tour 2026 | Comparison",
                 description: "Compare real multi-day Nong Khiaw trekking and camping tours from Luang Prabang — from a 2-day camping trip to a 3-day cloud-camping trek with kayaking.",
-                heroImage: "https://images.asiabylocals.com/asiabylocals/tours/luang-prabang/nong-khiaw.webp",
+                heroImage: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/cc21741e87e18a3c4d19d9c1f6b684fabc7f888471e2faa27d4a80e158c6ec76.jpeg",
                 sections: [
                     { title: "The Short Answer", content: "Nong Khiaw's dramatic limestone karst scenery is Laos's answer to Vietnam's Ha Long Bay, and multi-day treks here range from a straightforward 2-day camping trip to a longer 3-day cloud-camping and kayaking adventure.", tourCard: { slug: "luang-prabang-overnight-evening-tour", title: "Luang Prabang: Nong Khiaw Overnight Camping 2 Days 1 Night", description: "A 2-day, 1-night Nong Khiaw camping trip.", price: "From $65", duration: "2 days" } },
                     { title: "Cheapest: 2-Day Overnight Camping", content: "At $65, this is the lowest-priced way to experience Nong Khiaw's scenery with an overnight camp.", tourCard: { slug: "luang-prabang-overnight-evening-tour", title: "Luang Prabang: Nong Khiaw Overnight Camping 2 Days 1 Night", description: "The budget 2-day Nong Khiaw camping trip.", price: "From $65", duration: "2 days" } },
@@ -179,7 +179,7 @@ export function getLaosInfoContent(slug: string): CityInfoData | null {
                 title: "Which Is the Best Slow Boat Transfer To/From Luang Prabang?",
                 seoTitle: "Best Slow Boat Transfer Luang Prabang 2026 | Comparison",
                 description: "Compare real slow boat transfer routes to and from Luang Prabang — the classic 2-day Huay Xai route and the newer Chiangrai connection.",
-                heroImage: "https://images.asiabylocals.com/asiabylocals/tours/luang-prabang/slow-boat.webp",
+                heroImage: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/1f7a9411bee2a39d3721a9eb3aaba431cf2a3e94aa765068d64da894b518ef3c.jpeg",
                 sections: [
                     { title: "The Short Answer", content: "The Mekong slow boat is a classic, scenic way to travel between Luang Prabang and the Thai border region, taking 2 days with an overnight stop — a slower but far more scenic alternative to flying or the bus.", tourCard: { slug: "from-luang-prabang-2-day-slow-boat-transfer-to", title: "From Luang Prabang: 2-Day Slow Boat Transfer to Huay Xai", description: "A classic 2-day slow boat from Luang Prabang to Huay Xai.", price: "From $59", duration: "2 days" } },
                     { title: "Best for Heading to Thailand: Luang Prabang to Huay Xai", content: "This is the standard direction most travellers take, continuing on to Thailand after reaching Huay Xai at the border.", tourCard: { slug: "from-luang-prabang-2-day-slow-boat-transfer-to", title: "From Luang Prabang: 2-Day Slow Boat Transfer to Huay Xai", description: "The standard Luang Prabang to Huay Xai slow boat.", price: "From $59", duration: "2 days" } },
@@ -202,7 +202,7 @@ export function getLaosInfoContent(slug: string): CityInfoData | null {
                 title: "Which Is the Best City & Heritage Tour in Luang Prabang?",
                 seoTitle: "Best City Heritage Tour Luang Prabang 2026 | Comparison",
                 description: "Compare real city and heritage tours in Luang Prabang — from a quick heritage walk to full-day temple, museum, and Phousi Hill combos.",
-                heroImage: "https://images.asiabylocals.com/asiabylocals/tours/luang-prabang/heritage.webp",
+                heroImage: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/33b12600cb248715b2b3d521068e41ce388183eb43cf1bc345dba47c900e35dc.jpeg",
                 sections: [
                     { title: "The Short Answer", content: "Luang Prabang's UNESCO-listed old town is compact and walkable, and city/heritage tours range from a quick introduction to a full day covering temples, the National Museum, and sunset from Mount Phousi.", tourCard: { slug: "luang-prabang-prabang-heritage-tour", title: "Luang Prabang:1 Hour Heritage Tour,snacks,drinks,pick-up", description: "A quick 1-hour heritage tour with snacks and drinks.", price: "From $46", duration: "2 hours" } },
                     { title: "Quickest Introduction: 1-Hour Heritage Tour", content: "A short, efficient orientation to the old town, good if you're short on time but still want local guiding.", tourCard: { slug: "luang-prabang-prabang-heritage-tour", title: "Luang Prabang:1 Hour Heritage Tour,snacks,drinks,pick-up", description: "The quickest heritage orientation tour.", price: "From $46", duration: "2 hours" } },
@@ -226,7 +226,7 @@ export function getLaosInfoContent(slug: string): CityInfoData | null {
                 title: "Are Luang Prabang's Weaving and Craft Workshops Worth It?",
                 seoTitle: "Luang Prabang Craft Workshops 2026 | Honest Review",
                 description: "An honest look at Luang Prabang's traditional craft workshops — Katu weaving, Saa paper-making, and mulberry lantern-making.",
-                heroImage: "https://images.asiabylocals.com/asiabylocals/tours/luang-prabang/weaving.webp",
+                heroImage: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/b78f3f9ac2770c26db41b844cbde27efe51296cd217f5c32a7b146dd65681511.jpeg",
                 sections: [
                     { title: "The Short Answer", content: "Luang Prabang has several hands-on traditional craft workshops, each teaching a different local skill rather than competing on the same experience.", tourCard: { slug: "luang-prabang-workshop-guided-tour", title: "Luang Prabang: Katu Weaving Workshop - 3 hours", description: "A 3-hour traditional Katu weaving workshop.", price: "From $72", duration: "3 hours" } },
                     { title: "Weaving: Katu Weaving Workshop", content: "Learn traditional Katu textile weaving hands-on, a genuine ethnic-minority craft specific to the region.", tourCard: { slug: "luang-prabang-workshop-guided-tour", title: "Luang Prabang: Katu Weaving Workshop - 3 hours", description: "A hands-on Katu weaving workshop.", price: "From $72", duration: "3 hours" } },
@@ -249,7 +249,7 @@ export function getLaosInfoContent(slug: string): CityInfoData | null {
                 title: "Which Is the Best Village Trekking Tour from Luang Prabang?",
                 seoTitle: "Best Village Trekking Tour 2026 | Honest Comparison",
                 description: "Compare real village trekking tours from Luang Prabang — Hmong villages, Khmu culture visits, and remote village day trips.",
-                heroImage: "https://images.asiabylocals.com/asiabylocals/tours/luang-prabang/village.webp",
+                heroImage: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/7308e7aea97bd6d48f7fdf6a2687e0462a2a6575b2358dc50444b465cc763733.jpeg",
                 sections: [
                     { title: "The Short Answer", content: "Several ethnic-minority villages near Luang Prabang are reachable on a day trip, each offering a different cultural angle — Hmong, Khmu, or a more general remote village experience.", tourCard: { slug: "luang-prabang-authentic-remote-village-day-trip", title: "Luang Prabang: Authentic Remote Village Day Trip", description: "A day trip to a remote village near Luang Prabang.", price: "From $85", duration: "7 hours" } },
                     { title: "Best for Culture: Khmu Culture Tour", content: "This focuses specifically on meeting Khmu families and learning about their culture, a more intimate format than a general village visit.", tourCard: { slug: "luang-prabang-khmu-culture-tour-to-meet-local", title: "Luang Prabang: Khmu Culture Tour to Meet Local Families", description: "A cultural visit to meet Khmu families.", price: "From $98", duration: "4 hours" } },
@@ -272,7 +272,7 @@ export function getLaosInfoContent(slug: string): CityInfoData | null {
                 title: "Is a Paramotor Flight Over Luang Prabang Worth It?",
                 seoTitle: "Luang Prabang Paramotor Flight 2026 | Honest Review",
                 description: "An honest look at paramotor flights over Luang Prabang — a short but genuinely unique way to see the city and Mekong from the air.",
-                heroImage: "https://images.asiabylocals.com/asiabylocals/tours/luang-prabang/paramotor.webp",
+                heroImage: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/7308e7aea97bd6d48f7fdf6a2687e0462a2a6575b2358dc50444b465cc763733.jpeg",
                 sections: [
                     { title: "The Short Answer", content: "A paramotor flight is a short powered-paraglider ride over Luang Prabang and the Mekong, offering aerial views you can't get any other way in this city — genuinely unique, though brief.", tourCard: { slug: "luang-prabang-private-paramotor-flight-city-hotel", title: "Luang Prabang: Private Paramotor Flight & City Hotel Pickup", description: "A private paramotor flight over the city with hotel pickup.", price: "From $221", duration: "15 minutes" } },
                     { title: "Alternative: Paramotor Flight with Hotel Pickup", content: "A near-identical option with the same hotel pickup convenience, essentially the same experience from a different operator.", tourCard: { slug: "luang-prabang-paramotor-guided-tour", title: "Luang Prabang：Paramotor Flight with Hotel Pickup", description: "A paramotor flight with hotel pickup included.", price: "From $242", duration: "15 minutes" } },
@@ -293,7 +293,7 @@ export function getLaosInfoContent(slug: string): CityInfoData | null {
                 title: "Which Is the Best Private Full-Day Tour in Luang Prabang?",
                 seoTitle: "Best Private Full-Day Tour Luang Prabang 2026 | Comparison",
                 description: "Compare real private full-day tours in Luang Prabang — from a tailor-made day with a local guide to full-day city tours with airport transfers.",
-                heroImage: "https://images.asiabylocals.com/asiabylocals/tours/luang-prabang/private-tour.webp",
+                heroImage: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/7308e7aea97bd6d48f7fdf6a2687e0462a2a6575b2358dc50444b465cc763733.jpeg",
                 sections: [
                     { title: "The Short Answer", content: "Private full-day tours in Luang Prabang let you set your own pace and pick your own stops with a dedicated local guide, rather than following a fixed group itinerary.", tourCard: { slug: "tailor-made-luang-prabang-private-day-tour-with-a", title: "Tailor-made Luang Prabang Private Day Tour with a Local Guide", description: "A fully customizable private day tour with a local guide.", price: "From $215", duration: "8 hours" } },
                     { title: "Most Flexible: Tailor-Made Private Day Tour", content: "This is explicitly built around your preferences rather than a fixed route, the most flexible private option.", tourCard: { slug: "tailor-made-luang-prabang-private-day-tour-with-a", title: "Tailor-made Luang Prabang Private Day Tour with a Local Guide", description: "The most customizable private day tour option.", price: "From $215", duration: "8 hours" } },
@@ -315,7 +315,7 @@ export function getLaosInfoContent(slug: string): CityInfoData | null {
             return {
                 title: "Luang Prabang Travel Guide 2026",
                 description: "Laos's former royal capital blends French-colonial architecture, dozens of Buddhist temples, and the Mekong River — here's what first-timers need to know.",
-                heroImage: "https://images.asiabylocals.com/asiabylocals/tours/luang-prabang/city.webp",
+                heroImage: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/7308e7aea97bd6d48f7fdf6a2687e0462a2a6575b2358dc50444b465cc763733.jpeg",
                 sections: [
                     { title: "Why Visit Luang Prabang", content: "A UNESCO World Heritage old town, the dawn alms-giving ceremony, Kuang Si Waterfall, and Pak Ou Caves make this one of Southeast Asia's most atmospheric small cities — genuinely walkable and calm compared to bigger regional hubs." },
                     { title: "Getting Around", content: "The old town is entirely walkable; tuk-tuks handle anything further, and most day trips (Kuang Si, Pak Ou Caves) are easiest as organized tours given the boat/road logistics involved." }
@@ -330,7 +330,7 @@ export function getLaosInfoContent(slug: string): CityInfoData | null {
             return {
                 title: "Best Time to Visit Luang Prabang",
                 description: "Luang Prabang has a clear dry and wet season split, unlike much of equatorial Southeast Asia.",
-                heroImage: "https://images.asiabylocals.com/asiabylocals/tours/luang-prabang/city.webp",
+                heroImage: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/7308e7aea97bd6d48f7fdf6a2687e0462a2a6575b2358dc50444b465cc763733.jpeg",
                 sections: [
                     { title: "Seasonal Overview", content: "November-February is cool and dry, the most comfortable and popular time to visit. March-May gets hot, sometimes with haze from agricultural burning. The wet season (June-October) brings regular afternoon rain but lush green scenery and fewer crowds." }
                 ],
@@ -344,7 +344,7 @@ export function getLaosInfoContent(slug: string): CityInfoData | null {
             return {
                 title: "Luang Prabang 1-Day Itinerary",
                 description: "A realistic one-day plan for Luang Prabang if you're short on time.",
-                heroImage: "https://images.asiabylocals.com/asiabylocals/tours/luang-prabang/city.webp",
+                heroImage: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/7308e7aea97bd6d48f7fdf6a2687e0462a2a6575b2358dc50444b465cc763733.jpeg",
                 sections: [
                     { title: "Dawn", content: "Start at the alms-giving ceremony at dawn, then wander the morning market before it closes." },
                     { title: "Midday", content: "Visit the old town's main temples and the National Museum, then climb Mount Phousi for the view." },
@@ -360,7 +360,7 @@ export function getLaosInfoContent(slug: string): CityInfoData | null {
             return {
                 title: "Laos Visa Guide for Tourists (Luang Prabang)",
                 description: "Visa requirements for visiting Luang Prabang and Laos.",
-                heroImage: "https://images.asiabylocals.com/asiabylocals/tours/luang-prabang/city.webp",
+                heroImage: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/7308e7aea97bd6d48f7fdf6a2687e0462a2a6575b2358dc50444b465cc763733.jpeg",
                 sections: [
                     { title: "Visa Requirements", content: "Many nationalities can get a visa on arrival at Luang Prabang International Airport or Laos's land borders, or apply for an e-visa in advance. Check Laos's official immigration requirements for your specific nationality before travel, since rules vary and change." }
                 ],
@@ -373,7 +373,7 @@ export function getLaosInfoContent(slug: string): CityInfoData | null {
             return {
                 title: "Luang Prabang Food Guide",
                 description: "What to eat in Luang Prabang, from riverside night market stalls to French-colonial bakeries.",
-                heroImage: "https://images.asiabylocals.com/asiabylocals/tours/luang-prabang/city.webp",
+                heroImage: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/7308e7aea97bd6d48f7fdf6a2687e0462a2a6575b2358dc50444b465cc763733.jpeg",
                 sections: [
                     { title: "Local Specialties", content: "Try laap (minced meat salad), sticky rice, Mekong river weed snacks (khai pen), and the city's distinctive French-colonial bakery scene — a holdover from the colonial era that's genuinely good." },
                     { title: "Where to Eat", content: "The night market food section and local noodle shops offer the best value; a dedicated food tour is a good way to sample widely without guessing." }
@@ -388,7 +388,7 @@ export function getLaosInfoContent(slug: string): CityInfoData | null {
             return {
                 title: "Is Luang Prabang Safe for Tourists?",
                 description: "An honest look at safety in Luang Prabang for visitors.",
-                heroImage: "https://images.asiabylocals.com/asiabylocals/tours/luang-prabang/city.webp",
+                heroImage: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/7308e7aea97bd6d48f7fdf6a2687e0462a2a6575b2358dc50444b465cc763733.jpeg",
                 sections: [
                     { title: "The Short Answer", content: "Luang Prabang is one of the safer, calmer cities in Southeast Asia for tourists — violent crime is rare. The main real risks are road safety (scooter rentals, uneven pavements) and river/waterfall safety at Kuang Si and during boat trips." },
                     { title: "Practical Tips", content: "Wear a helmet if renting a scooter, be cautious swimming at waterfalls after heavy rain (currents can be stronger than they look), and use reputable boat operators for river trips." }
@@ -403,7 +403,7 @@ export function getLaosInfoContent(slug: string): CityInfoData | null {
             return {
                 title: "Luang Prabang Alms Giving Etiquette Guide",
                 description: "How to respectfully observe or participate in Luang Prabang's dawn alms-giving ceremony.",
-                heroImage: "https://images.asiabylocals.com/asiabylocals/tours/luang-prabang/alms.webp",
+                heroImage: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/75173890ba927890f4d39e9e0bf368ee72ee9a2874f3ea156179afa521483909.jpeg",
                 sections: [
                     { title: "Etiquette Basics", content: "Dress modestly with shoulders and knees covered, stay quiet, don't use flash photography, don't touch the monks, and if you don't plan to give alms yourself, observe quietly from the side rather than crowding the procession. Buy offerings from a legitimate vendor, not aggressive street sellers pushing low-quality rice at inflated prices." }
                 ],
@@ -418,14 +418,14 @@ export function getLaosInfoContent(slug: string): CityInfoData | null {
                 title: "Which Is the Best Hot Air Balloon Tour in Vang Vieng?",
                 seoTitle: "Best Hot Air Balloon Tour Vang Vieng 2026 | Comparison",
                 description: "Compare real hot air balloon rides in Vang Vieng — from a $220 sunrise/sunset flight to combos with kayaking, paramotor, and longtail boat rides.",
-                heroImage: "https://images.asiabylocals.com/asiabylocals/tours/laos/vang-vieng-balloon.webp",
+                heroImage: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/1cbad1ab587ecceec9f6880c55bfe2b82f9e1c143022e5a1f8063b177711a23a.jpeg",
                 sections: [
-                    { title: "The Short Answer", content: "Vang Vieng's karst limestone scenery is one of the best hot air balloon backdrops in Southeast Asia, and most flights run at sunrise or sunset for the best light. Standalone flights and combo days with kayaking or paramotor are the two main paths.", tourCard: { slug: "vang-vieng-hot-air-balloon-ride-at-sunrise-or", title: "Vang Vieng: Hot Air Balloon Ride at Sunrise or Sunset", description: "A standalone hot air balloon flight timed for sunrise or sunset.", price: "From $228", duration: "30 minutes", image: "https://images.asiabylocals.com/asiabylocals/tours/laos/vang-vieng-balloon.webp" } },
-                    { title: "Cheapest: Sunrise or Sunset Ride", content: "At $228, this is the standard standalone balloon flight — pick sunrise or sunset depending on your schedule.", tourCard: { slug: "vang-vieng-hot-air-balloon-ride-at-sunrise-or", title: "Vang Vieng: Hot Air Balloon Ride at Sunrise or Sunset", description: "The standard standalone sunrise/sunset flight.", price: "From $228", duration: "30 minutes", image: "https://images.asiabylocals.com/asiabylocals/tours/laos/vang-vieng-balloon.webp" } },
-                    { title: "Best with Hotel Pickup: Ride with City Hotel Pickup", content: "This bundles hotel pickup directly into the flight booking, one less logistics step on an early-morning or sunset schedule.", tourCard: { slug: "vang-vieng-hot-air-balloon-ride-with-city-hotel", title: "Vang Vieng: Hot Air Balloon Ride with City Hotel Pickup", description: "A balloon ride with hotel pickup included.", price: "From $224", duration: "2 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/laos/vang-vieng-balloon.webp" } },
-                    { title: "Best Combo: + Kayaking", content: "Pairs the balloon ride with a kayaking session on the Nam Song, combining the valley's two signature activities in one day.", tourCard: { slug: "vang-vieng-kayaking-hot-air-balloon-with-hotel", title: "Vang Vieng: Kayaking & Hot Air Balloon with Hotel Pick-Up", description: "A combo day of kayaking and a hot air balloon ride.", price: "From $221", duration: "3.5 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/laos/vang-vieng-balloon.webp" } },
-                    { title: "Best Full-Day Combo: Balloon, Kayak, Zipline & Lagoon", content: "The most activity-packed version, fitting the balloon ride alongside kayaking, ziplining, and a Blue Lagoon stop into one full day.", tourCard: { slug: "vang-vieng-hot-air-balloon-kayak-zipline-blue", title: "Vang Vieng: Hot Air Balloon, Kayak, Zipline, Blue Lagoon 2 Tour", description: "A full-day combo of balloon, kayak, zipline, and Blue Lagoon.", price: "From $242", duration: "1 day", image: "https://images.asiabylocals.com/asiabylocals/tours/laos/vang-vieng-balloon.webp" } },
-                    { title: "Best for a Longer Trip: 2-Day Balloon & Paramotor Adventure", content: "For travellers who want to spread the balloon and paramotor experiences across two days rather than packing everything into one.", tourCard: { slug: "vang-vieng-2-day-adventure-with-hot-air-balloon", title: "Vang Vieng: 2-Day Adventure with Hot Air Balloon & Paramotor", description: "A 2-day adventure combining a balloon ride and paramotor flight.", price: "From $402", duration: "2 days", image: "https://images.asiabylocals.com/asiabylocals/tours/laos/vang-vieng-balloon.webp" } },
+                    { title: "The Short Answer", content: "Vang Vieng's karst limestone scenery is one of the best hot air balloon backdrops in Southeast Asia, and most flights run at sunrise or sunset for the best light. Standalone flights and combo days with kayaking or paramotor are the two main paths.", tourCard: { slug: "vang-vieng-hot-air-balloon-ride-at-sunrise-or", title: "Vang Vieng: Hot Air Balloon Ride at Sunrise or Sunset", description: "A standalone hot air balloon flight timed for sunrise or sunset.", price: "From $228", duration: "30 minutes", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/1cbad1ab587ecceec9f6880c55bfe2b82f9e1c143022e5a1f8063b177711a23a.jpeg" } },
+                    { title: "Cheapest: Sunrise or Sunset Ride", content: "At $228, this is the standard standalone balloon flight — pick sunrise or sunset depending on your schedule.", tourCard: { slug: "vang-vieng-hot-air-balloon-ride-at-sunrise-or", title: "Vang Vieng: Hot Air Balloon Ride at Sunrise or Sunset", description: "The standard standalone sunrise/sunset flight.", price: "From $228", duration: "30 minutes", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/531905050e43a4b8bf4837cce803a467747271f1a613fc7f44eb4d247f4b7452.jpg" } },
+                    { title: "Best with Hotel Pickup: Ride with City Hotel Pickup", content: "This bundles hotel pickup directly into the flight booking, one less logistics step on an early-morning or sunset schedule.", tourCard: { slug: "vang-vieng-hot-air-balloon-ride-with-city-hotel", title: "Vang Vieng: Hot Air Balloon Ride with City Hotel Pickup", description: "A balloon ride with hotel pickup included.", price: "From $224", duration: "2 hours", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/dc08f06a2fe93f3f016f3731f4830298cef97d8a75797ddf2b24b7a7e13c4e4c.png" } },
+                    { title: "Best Combo: + Kayaking", content: "Pairs the balloon ride with a kayaking session on the Nam Song, combining the valley's two signature activities in one day.", tourCard: { slug: "vang-vieng-kayaking-hot-air-balloon-with-hotel", title: "Vang Vieng: Kayaking & Hot Air Balloon with Hotel Pick-Up", description: "A combo day of kayaking and a hot air balloon ride.", price: "From $221", duration: "3.5 hours", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/39d899f0d69e5392711a43297412eb4c458ce3212d7c5d71c8d5c365e7abb85b.png" } },
+                    { title: "Best Full-Day Combo: Balloon, Kayak, Zipline & Lagoon", content: "The most activity-packed version, fitting the balloon ride alongside kayaking, ziplining, and a Blue Lagoon stop into one full day.", tourCard: { slug: "vang-vieng-hot-air-balloon-kayak-zipline-blue", title: "Vang Vieng: Hot Air Balloon, Kayak, Zipline, Blue Lagoon 2 Tour", description: "A full-day combo of balloon, kayak, zipline, and Blue Lagoon.", price: "From $242", duration: "1 day", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/bf38a93d6b6d528659d7f88f41ba5d4306f8bf16fd7a4e4b28abfb875cf1e6e7.png" } },
+                    { title: "Best for a Longer Trip: 2-Day Balloon & Paramotor Adventure", content: "For travellers who want to spread the balloon and paramotor experiences across two days rather than packing everything into one.", tourCard: { slug: "vang-vieng-2-day-adventure-with-hot-air-balloon", title: "Vang Vieng: 2-Day Adventure with Hot Air Balloon & Paramotor", description: "A 2-day adventure combining a balloon ride and paramotor flight.", price: "From $402", duration: "2 days", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/aa5041e6b5f6c94dae6ed8aec492f40c92cdaaeeb03a6a1ad73b84c3d8421312.png" } },
                     { title: "Practical Tips", content: "Balloon flights are weather-dependent and can be cancelled or rescheduled on short notice if winds pick up — avoid booking on your last morning in Vang Vieng if you can. Sunrise flights tend to have calmer air than sunset." }
                 ],
                 faqs: [
@@ -440,13 +440,13 @@ export function getLaosInfoContent(slug: string): CityInfoData | null {
                 title: "Which Is the Best Blue Lagoon Tour in Vang Vieng?",
                 seoTitle: "Best Blue Lagoon Tour Vang Vieng 2026 | Comparison",
                 description: "Compare real Blue Lagoon tours in Vang Vieng — from a focused viewpoint-and-lagoon trip to full-day combos with kayaking, caves, and ziplining.",
-                heroImage: "https://images.asiabylocals.com/asiabylocals/tours/laos/vang-vieng-bluelagoon.webp",
+                heroImage: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/1e2cc8e3be83dd436f9fe9c64b7a161f28f6657f3614ec5fb473b5d76073e889.jpg",
                 sections: [
-                    { title: "The Short Answer", content: "Vang Vieng has multiple numbered 'Blue Lagoons' (1, 2, 3), each a swimmable turquoise pool, and tours typically pair a specific lagoon with a viewpoint hike or cave visit nearby.", tourCard: { slug: "vang-vieng-namxay-viewpoint-blue-lagoon-1", title: "Vang Vieng: Namxay Viewpoint, Blue Lagoon 1 & Phoukham Cave", description: "Blue Lagoon 1 paired with the Namxay Viewpoint hike and a cave visit.", price: "From $38", duration: "4 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/laos/vang-vieng-bluelagoon.webp" } },
-                    { title: "Cheapest: Namxay Viewpoint & Lagoon 1", content: "At $38, this is the lowest-priced way to combine a viewpoint hike, Blue Lagoon 1, and a cave stop.", tourCard: { slug: "vang-vieng-namxay-viewpoint-blue-lagoon-1", title: "Vang Vieng: Namxay Viewpoint, Blue Lagoon 1 & Phoukham Cave", description: "Budget viewpoint and lagoon combo.", price: "From $38", duration: "4 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/laos/vang-vieng-bluelagoon.webp" } },
-                    { title: "Best for Lagoon 3: Pha Hor Kham Viewpoint & Cave", content: "This version focuses on Lagoon 3 instead, paired with the Pha Hor Kham viewpoint and a cave stop — a quieter alternative to the more crowded Lagoon 1.", tourCard: { slug: "vang-vieng-pha-hor-kham-viewpoint-cave-blue", title: "Vang Vieng: Pha Hor Kham Viewpoint, Cave & Blue Lagoon 3", description: "Blue Lagoon 3 with the Pha Hor Kham viewpoint.", price: "From $65", duration: "4 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/laos/vang-vieng-bluelagoon.webp" } },
-                    { title: "Best with Tubing: Waterfall, Tubing, Angel Cave & Lagoon 3", content: "Adds river tubing and a waterfall stop to the Lagoon 3 and cave combo, for a more varied adventure day.", tourCard: { slug: "vang-vieng-waterfall-tubing-angel-cave-blue", title: "Vang Vieng: Waterfall, Tubing, Angel Cave & Blue Lagoon3", description: "Lagoon 3 combined with tubing and a waterfall stop.", price: "From $156", duration: "1 day", image: "https://images.asiabylocals.com/asiabylocals/tours/laos/vang-vieng-bluelagoon.webp" } },
-                    { title: "Most Active: Zipline, Kayak, Nam Xay & Lagoon 2 + Optional Paramotor", content: "The most activity-dense version, combining ziplining, kayaking, and the Nam Xay viewpoint with Lagoon 2, plus an optional paramotor add-on.", tourCard: { slug: "vang-vieng-zipline-kayak-nam-xay-lagoon-2", title: "Vang Vieng: Zipline, Kayak, Nam Xay, Lagoon 2 & Optional Paramotor", description: "A fully-loaded day combining zipline, kayak, viewpoint, and lagoon.", price: "From $77", duration: "1 day", image: "https://images.asiabylocals.com/asiabylocals/tours/laos/vang-vieng-bluelagoon.webp" } },
+                    { title: "The Short Answer", content: "Vang Vieng has multiple numbered 'Blue Lagoons' (1, 2, 3), each a swimmable turquoise pool, and tours typically pair a specific lagoon with a viewpoint hike or cave visit nearby.", tourCard: { slug: "vang-vieng-namxay-viewpoint-blue-lagoon-1", title: "Vang Vieng: Namxay Viewpoint, Blue Lagoon 1 & Phoukham Cave", description: "Blue Lagoon 1 paired with the Namxay Viewpoint hike and a cave visit.", price: "From $38", duration: "4 hours", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/1e2cc8e3be83dd436f9fe9c64b7a161f28f6657f3614ec5fb473b5d76073e889.jpg" } },
+                    { title: "Cheapest: Namxay Viewpoint & Lagoon 1", content: "At $38, this is the lowest-priced way to combine a viewpoint hike, Blue Lagoon 1, and a cave stop.", tourCard: { slug: "vang-vieng-namxay-viewpoint-blue-lagoon-1", title: "Vang Vieng: Namxay Viewpoint, Blue Lagoon 1 & Phoukham Cave", description: "Budget viewpoint and lagoon combo.", price: "From $38", duration: "4 hours", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/2c45e8911d291cc3583e9d6f476518d0f3b4a30a7ba920dabaee6b346767cfcb.jpg" } },
+                    { title: "Best for Lagoon 3: Pha Hor Kham Viewpoint & Cave", content: "This version focuses on Lagoon 3 instead, paired with the Pha Hor Kham viewpoint and a cave stop — a quieter alternative to the more crowded Lagoon 1.", tourCard: { slug: "vang-vieng-pha-hor-kham-viewpoint-cave-blue", title: "Vang Vieng: Pha Hor Kham Viewpoint, Cave & Blue Lagoon 3", description: "Blue Lagoon 3 with the Pha Hor Kham viewpoint.", price: "From $65", duration: "4 hours", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/6024c238d4481e4a19a6399c7960c0a8cf2f1151524b6413e7b863998a243411.png" } },
+                    { title: "Best with Tubing: Waterfall, Tubing, Angel Cave & Lagoon 3", content: "Adds river tubing and a waterfall stop to the Lagoon 3 and cave combo, for a more varied adventure day.", tourCard: { slug: "vang-vieng-waterfall-tubing-angel-cave-blue", title: "Vang Vieng: Waterfall, Tubing, Angel Cave & Blue Lagoon3", description: "Lagoon 3 combined with tubing and a waterfall stop.", price: "From $156", duration: "1 day", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/08ce56f608defbe6fd8d543e22f86f6a23e789fb70684f2125619ab7dd5fad0a.jpg" } },
+                    { title: "Most Active: Zipline, Kayak, Nam Xay & Lagoon 2 + Optional Paramotor", content: "The most activity-dense version, combining ziplining, kayaking, and the Nam Xay viewpoint with Lagoon 2, plus an optional paramotor add-on.", tourCard: { slug: "vang-vieng-zipline-kayak-nam-xay-lagoon-2", title: "Vang Vieng: Zipline, Kayak, Nam Xay, Lagoon 2 & Optional Paramotor", description: "A fully-loaded day combining zipline, kayak, viewpoint, and lagoon.", price: "From $77", duration: "1 day", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/35ef0a42d97112598de9e905297e8e83feed95e999f95e0da8733c2d7fdc8231.png" } },
                     { title: "Practical Tips", content: "Lagoon 1 is the most famous and most crowded — Lagoon 2 and 3 are quieter alternatives with similar turquoise water if you want fewer crowds. Bring a swimsuit and water shoes since the lagoon floors can be rocky." }
                 ],
                 faqs: [
@@ -461,13 +461,13 @@ export function getLaosInfoContent(slug: string): CityInfoData | null {
                 title: "Which Is the Best Paramotor Tour in Vang Vieng?",
                 seoTitle: "Best Paramotor Tour Vang Vieng 2026 | Comparison",
                 description: "Compare real paramotor (powered paragliding) flights in Vang Vieng — from a $206 short experience to longer sky tours and multi-activity combos.",
-                heroImage: "https://images.asiabylocals.com/asiabylocals/tours/laos/vang-vieng-paramotor.webp",
+                heroImage: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/ecf6cab1c9a3b03ebb026af1b50307fe890a5d341088436175534ad678eba03e.png",
                 sections: [
-                    { title: "The Short Answer", content: "Paramotor flights give an aerial view of Vang Vieng's karst scenery similar to a hot air balloon but faster and more maneuverable, since it's a powered paraglider rather than a free-floating balloon.", tourCard: { slug: "vang-vieng-paramotor-experience-with-hotel-pickup", title: "Vang Vieng: Paramotor Experience with Hotel Pickup", description: "A short paramotor flight with hotel pickup included.", price: "From $206", duration: "15 minutes", image: "https://images.asiabylocals.com/asiabylocals/tours/laos/vang-vieng-paramotor.webp" } },
-                    { title: "Cheapest: Paramotor Experience with Pickup", content: "At $206, this is the standard entry-level paramotor flight with hotel pickup bundled in.", tourCard: { slug: "vang-vieng-paramotor-experience-with-hotel-pickup", title: "Vang Vieng: Paramotor Experience with Hotel Pickup", description: "The budget standard flight.", price: "From $206", duration: "15 minutes", image: "https://images.asiabylocals.com/asiabylocals/tours/laos/vang-vieng-paramotor.webp" } },
-                    { title: "Best for a Longer Flight: Paramotor Sky Tour", content: "A longer flight than the base option, giving more time in the air over the valley.", tourCard: { slug: "vang-vieng-paramotor-sky-tour-with-hotel-pickup", title: "Vang Vieng: Paramotor Sky Tour with Hotel Pickup", description: "A longer paramotor sky tour.", price: "From $220", duration: "1.5 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/laos/vang-vieng-paramotor.webp" } },
-                    { title: "Best Combo: + Longtail Boat", content: "Pairs the paramotor flight with a longtail boat ride on the Nam Song, combining an air and water perspective in one outing.", tourCard: { slug: "vang-vieng-longtail-boat-paramotor-hotel-pick-up", title: "Vang Vieng: Longtail boat & Paramotor & hotel pick-up", description: "A paramotor flight combined with a longtail boat ride.", price: "From $218", duration: "2.5 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/laos/vang-vieng-paramotor.webp" } },
-                    { title: "Most Active: Paramotor, 2 Caves, Zipline, Kayak & Lagoon", content: "The most activity-packed paramotor day, adding two caves, ziplining, kayaking, and a lagoon stop.", tourCard: { slug: "vang-viengparamotor-2caves-zipline-kayak-lagoon-3", title: "Vang Vieng: Paramotor, 2Caves, Zipline, Kayak, lagoon 3", description: "A fully-loaded paramotor adventure day.", price: "From $259", duration: "1 day", image: "https://images.asiabylocals.com/asiabylocals/tours/laos/vang-vieng-paramotor.webp" } },
+                    { title: "The Short Answer", content: "Paramotor flights give an aerial view of Vang Vieng's karst scenery similar to a hot air balloon but faster and more maneuverable, since it's a powered paraglider rather than a free-floating balloon.", tourCard: { slug: "vang-vieng-paramotor-experience-with-hotel-pickup", title: "Vang Vieng: Paramotor Experience with Hotel Pickup", description: "A short paramotor flight with hotel pickup included.", price: "From $206", duration: "15 minutes", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/ecf6cab1c9a3b03ebb026af1b50307fe890a5d341088436175534ad678eba03e.png" } },
+                    { title: "Cheapest: Paramotor Experience with Pickup", content: "At $206, this is the standard entry-level paramotor flight with hotel pickup bundled in.", tourCard: { slug: "vang-vieng-paramotor-experience-with-hotel-pickup", title: "Vang Vieng: Paramotor Experience with Hotel Pickup", description: "The budget standard flight.", price: "From $206", duration: "15 minutes", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/a4ffa58535cd700d7b350728ce273efaf0f6bc41abe17ca3c89352e958db314c.png" } },
+                    { title: "Best for a Longer Flight: Paramotor Sky Tour", content: "A longer flight than the base option, giving more time in the air over the valley.", tourCard: { slug: "vang-vieng-paramotor-sky-tour-with-hotel-pickup", title: "Vang Vieng: Paramotor Sky Tour with Hotel Pickup", description: "A longer paramotor sky tour.", price: "From $220", duration: "1.5 hours", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/9df43c4b5c5ec26bb6ea5db271f9fcfce18e395cee93ea20a6a35b652e96b954.jpg" } },
+                    { title: "Best Combo: + Longtail Boat", content: "Pairs the paramotor flight with a longtail boat ride on the Nam Song, combining an air and water perspective in one outing.", tourCard: { slug: "vang-vieng-longtail-boat-paramotor-hotel-pick-up", title: "Vang Vieng: Longtail boat & Paramotor & hotel pick-up", description: "A paramotor flight combined with a longtail boat ride.", price: "From $218", duration: "2.5 hours", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/9d480ead2c97957074e97dbbe14fccd10af1e573f2cc76e13cd4ac9075f7235d.png" } },
+                    { title: "Most Active: Paramotor, 2 Caves, Zipline, Kayak & Lagoon", content: "The most activity-packed paramotor day, adding two caves, ziplining, kayaking, and a lagoon stop.", tourCard: { slug: "vang-viengparamotor-2caves-zipline-kayak-lagoon-3", title: "Vang Vieng: Paramotor, 2Caves, Zipline, Kayak, lagoon 3", description: "A fully-loaded paramotor adventure day.", price: "From $259", duration: "1 day", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/60b0e63ea9b3410c51c690ea56d1d60aa12f4689b3016b0de7c3915b6dc31e93.png" } },
                     { title: "Practical Tips", content: "Paramotor flights are also weather-dependent like balloon rides — morning slots tend to have calmer air. If you're nervous about flying, the shorter 15-minute options are a lower-commitment way to try it." }
                 ],
                 faqs: [
@@ -482,13 +482,13 @@ export function getLaosInfoContent(slug: string): CityInfoData | null {
                 title: "Which Is the Best Kayaking & Cave Tour in Vang Vieng?",
                 seoTitle: "Best Kayaking Cave Tour Vang Vieng 2026 | Comparison",
                 description: "Compare real kayaking and cave combo tours on the Nam Song river in Vang Vieng, from a half-day option to full zipline/lagoon combos.",
-                heroImage: "https://images.asiabylocals.com/asiabylocals/tours/laos/vang-vieng-kayak.webp",
+                heroImage: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/0e33468a108e0410c80d0e0480ca6cea540c1a5b1f003028fc0eefa41053d937.png",
                 sections: [
-                    { title: "The Short Answer", content: "Kayaking on the Nam Song is almost always paired with a cave stop (Tham Chang being the most common), since the river route passes right by several cave entrances.", tourCard: { slug: "vang-vieng-half-day-kayak-cave-adventure", title: "Vang Vieng: Half day-Kayak & Cave Adventure", description: "A half-day kayaking and cave combo.", price: "From $43", duration: "3 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/laos/vang-vieng-kayak.webp" } },
-                    { title: "Cheapest: Half-Day Kayak & Cave", content: "At $43, this covers a half-day of kayaking plus a cave stop, the simplest version of the combo.", tourCard: { slug: "vang-vieng-half-day-kayak-cave-adventure", title: "Vang Vieng: Half day-Kayak & Cave Adventure", description: "The budget half-day option.", price: "From $43", duration: "3 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/laos/vang-vieng-kayak.webp" } },
-                    { title: "Best Focused River Trip: Nam Song River Kayak Tour", content: "This keeps the focus purely on the river paddle itself, without necessarily stopping for extra cave/lagoon detours.", tourCard: { slug: "vang-vieng-nam-song-river-kayak-tour", title: "Vang Vieng: Nam Song River Kayak Tour", description: "A focused river kayaking tour.", price: "From $44", duration: "4 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/laos/vang-vieng-kayak.webp" } },
-                    { title: "Best with More Stops: Kayak, Water Cave, Tham Chang & Blue Lagoon", content: "Adds a water cave and the Blue Lagoon to the standard kayak-and-cave route, covering more ground in one outing.", tourCard: { slug: "vang-viengkayakingwater-cavetham-chang-caveblue", title: "Vang Vieng: Kayaking & Water Cave & Tham Chang Cave & Blue Lagoon 2", description: "Kayaking combined with multiple caves and the Blue Lagoon.", price: "From $30", duration: "3 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/laos/vang-vieng-kayak.webp" } },
-                    { title: "Most Active: Kayaking, Zipline, Water Cave & Tham Chang", content: "This adds ziplining to the kayak-and-cave mix, for travellers who want an adrenaline element alongside the paddling.", tourCard: { slug: "vang-vieng-kayaking-zipline-water-cave-tham-chang", title: "Vang Vieng: Kayaking, Zipline, Water Cave & Tham Chang tour", description: "Kayaking and caves combined with ziplining.", price: "From $64", duration: "1 day", image: "https://images.asiabylocals.com/asiabylocals/tours/laos/vang-vieng-kayak.webp" } },
+                    { title: "The Short Answer", content: "Kayaking on the Nam Song is almost always paired with a cave stop (Tham Chang being the most common), since the river route passes right by several cave entrances.", tourCard: { slug: "vang-vieng-half-day-kayak-cave-adventure", title: "Vang Vieng: Half day-Kayak & Cave Adventure", description: "A half-day kayaking and cave combo.", price: "From $43", duration: "3 hours", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/0e33468a108e0410c80d0e0480ca6cea540c1a5b1f003028fc0eefa41053d937.png" } },
+                    { title: "Cheapest: Half-Day Kayak & Cave", content: "At $43, this covers a half-day of kayaking plus a cave stop, the simplest version of the combo.", tourCard: { slug: "vang-vieng-half-day-kayak-cave-adventure", title: "Vang Vieng: Half day-Kayak & Cave Adventure", description: "The budget half-day option.", price: "From $43", duration: "3 hours", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/5bd9a1970dc3c2b751539da2e3db300df795f4958db8253fa552ff42aa4d3899.png" } },
+                    { title: "Best Focused River Trip: Nam Song River Kayak Tour", content: "This keeps the focus purely on the river paddle itself, without necessarily stopping for extra cave/lagoon detours.", tourCard: { slug: "vang-vieng-nam-song-river-kayak-tour", title: "Vang Vieng: Nam Song River Kayak Tour", description: "A focused river kayaking tour.", price: "From $44", duration: "4 hours", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/5de60cb1e9554.jpeg" } },
+                    { title: "Best with More Stops: Kayak, Water Cave, Tham Chang & Blue Lagoon", content: "Adds a water cave and the Blue Lagoon to the standard kayak-and-cave route, covering more ground in one outing.", tourCard: { slug: "vang-viengkayakingwater-cavetham-chang-caveblue", title: "Vang Vieng: Kayaking & Water Cave & Tham Chang Cave & Blue Lagoon 2", description: "Kayaking combined with multiple caves and the Blue Lagoon.", price: "From $30", duration: "3 hours", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/70a55f0ddd883648e6c033ecd38da6c957ce27720ff5587cb090b9906c040486.png" } },
+                    { title: "Most Active: Kayaking, Zipline, Water Cave & Tham Chang", content: "This adds ziplining to the kayak-and-cave mix, for travellers who want an adrenaline element alongside the paddling.", tourCard: { slug: "vang-vieng-kayaking-zipline-water-cave-tham-chang", title: "Vang Vieng: Kayaking, Zipline, Water Cave & Tham Chang tour", description: "Kayaking and caves combined with ziplining.", price: "From $64", duration: "1 day", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/a2589981369c0d00573c9651c52851df15cc3bdede64bc87c11381e4fc913814.png" } },
                     { title: "Practical Tips", content: "The Nam Song's water level varies seasonally — the dry season (roughly November-April) has calmer, shallower water than the wet season's faster current. Wear quick-dry clothing and secure your phone/camera in a waterproof bag." }
                 ],
                 faqs: [
@@ -503,9 +503,9 @@ export function getLaosInfoContent(slug: string): CityInfoData | null {
                 title: "Is Nam Song River Tubing Worth It in Vang Vieng?",
                 seoTitle: "Vang Vieng Tubing 2026 | Honest Review",
                 description: "An honest look at Nam Song river tubing, Vang Vieng's most famous (and historically controversial) activity.",
-                heroImage: "https://images.asiabylocals.com/asiabylocals/tours/laos/vang-vieng-tubing.webp",
+                heroImage: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/e3f647306522a5cc7b7c8483520ce0e1051e7024a149d6f5054b0b6dd0ff87b1.jpg",
                 sections: [
-                    { title: "The Short Answer", content: "Tubing — floating down the Nam Song in an inflatable tube — is Vang Vieng's signature activity and still worth doing for the scenery, though it's far tamer today than its party-heavy reputation from a decade ago after safety crackdowns closed most riverside bars.", tourCard: { slug: "nam-song-river-tubing-experience-with-hotel-pickup", title: "Nam Song River Tubing Experience with Hotel Pickup", description: "A standard tubing trip down the Nam Song with hotel pickup.", price: "From $82", duration: "4 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/laos/vang-vieng-tubing.webp" } },
+                    { title: "The Short Answer", content: "Tubing — floating down the Nam Song in an inflatable tube — is Vang Vieng's signature activity and still worth doing for the scenery, though it's far tamer today than its party-heavy reputation from a decade ago after safety crackdowns closed most riverside bars.", tourCard: { slug: "nam-song-river-tubing-experience-with-hotel-pickup", title: "Nam Song River Tubing Experience with Hotel Pickup", description: "A standard tubing trip down the Nam Song with hotel pickup.", price: "From $82", duration: "4 hours", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/e3f647306522a5cc7b7c8483520ce0e1051e7024a149d6f5054b0b6dd0ff87b1.jpg" } },
                     { title: "Practical Tips", content: "Wear a life jacket even though the current is generally gentle, secure valuables in a dry bag or leave them at your hotel, and check the current season's water level — tubing can be suspended during very low or very high water." }
                 ],
                 faqs: [
@@ -519,9 +519,9 @@ export function getLaosInfoContent(slug: string): CityInfoData | null {
                 title: "Is Village Trekking Worth It in Vang Vieng?",
                 seoTitle: "Vang Vieng Village Trekking 2026 | Honest Review",
                 description: "An honest look at Hmong village trekking tours around Vang Vieng.",
-                heroImage: "https://images.asiabylocals.com/asiabylocals/tours/laos/vang-vieng-village.webp",
+                heroImage: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/f93b2dc9b75ba568d072baa921cbafbf36515b7a2d2a4143bed24b7cda505258.jpg",
                 sections: [
-                    { title: "The Short Answer", content: "This full-day trek visits a Hmong hill-tribe village with a picnic lunch included, giving a genuine look at rural Laotian life away from Vang Vieng's adventure-sports strip.", tourCard: { slug: "vang-vieng-hmong-village-trekking-tour-with", title: "Vang Vieng: Hmong Village Trekking Tour with Picnic Lunch", description: "A full-day trek to a Hmong hill-tribe village with lunch.", price: "From $195", duration: "1 day", image: "https://images.asiabylocals.com/asiabylocals/tours/laos/vang-vieng-village.webp" } },
+                    { title: "The Short Answer", content: "This full-day trek visits a Hmong hill-tribe village with a picnic lunch included, giving a genuine look at rural Laotian life away from Vang Vieng's adventure-sports strip.", tourCard: { slug: "vang-vieng-hmong-village-trekking-tour-with", title: "Vang Vieng: Hmong Village Trekking Tour with Picnic Lunch", description: "A full-day trek to a Hmong hill-tribe village with lunch.", price: "From $195", duration: "1 day", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/f93b2dc9b75ba568d072baa921cbafbf36515b7a2d2a4143bed24b7cda505258.jpg" } },
                     { title: "Practical Tips", content: "Wear sturdy walking shoes and modest clothing out of respect for the village you're visiting — ask your guide about any specific local customs before arriving." }
                 ],
                 faqs: [
@@ -535,9 +535,9 @@ export function getLaosInfoContent(slug: string): CityInfoData | null {
                 title: "Is Go Karting Worth It in Vang Vieng?",
                 seoTitle: "Vang Vieng Go Karting 2026 | Honest Review",
                 description: "An honest look at go-karting as an add-on activity in Vang Vieng.",
-                heroImage: "https://images.asiabylocals.com/asiabylocals/tours/laos/vang-vieng-karting.webp",
+                heroImage: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/c0d96f9c9cfbabef678ad79804635de7c75eaac639518976b0235429f0ea7ba0.png",
                 sections: [
-                    { title: "The Short Answer", content: "Go-karting shows up here mostly as an add-on to bigger multi-activity days (paired with ziplining, kayaking, or paramotor) rather than a standalone attraction — worth it if it's bundled into a combo day you're already doing.", tourCard: { slug: "vang-vieng-ziplinekayakinggo-karting", title: "Vang Vieng: Zipline, Kayaking, Go Karting", description: "A combo day including zipline, kayaking, and go-karting.", price: "From $141", duration: "1 day", image: "https://images.asiabylocals.com/asiabylocals/tours/laos/vang-vieng-karting.webp" } },
+                    { title: "The Short Answer", content: "Go-karting shows up here mostly as an add-on to bigger multi-activity days (paired with ziplining, kayaking, or paramotor) rather than a standalone attraction — worth it if it's bundled into a combo day you're already doing.", tourCard: { slug: "vang-vieng-ziplinekayakinggo-karting", title: "Vang Vieng: Zipline, Kayaking, Go Karting", description: "A combo day including zipline, kayaking, and go-karting.", price: "From $141", duration: "1 day", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/c0d96f9c9cfbabef678ad79804635de7c75eaac639518976b0235429f0ea7ba0.png" } },
                     { title: "Practical Tips", content: "If go-karting itself isn't your main interest, look for it bundled into a combo day rather than booking it as a standalone activity." }
                 ],
                 faqs: [
@@ -550,9 +550,9 @@ export function getLaosInfoContent(slug: string): CityInfoData | null {
                 title: "Is Paragliding Worth It in Vang Vieng?",
                 seoTitle: "Vang Vieng Paragliding 2026 | Honest Review",
                 description: "An honest look at the paragliding flight experience in Vang Vieng, distinct from powered paramotor flights.",
-                heroImage: "https://images.asiabylocals.com/asiabylocals/tours/laos/vang-vieng-paragliding.webp",
+                heroImage: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/380e9c7803c69c2de826c8a0d1f5a2490467f8ac66c2f5e39ade00ef098db5f4.jpg",
                 sections: [
-                    { title: "The Short Answer", content: "Unlike paramotor (which has an engine), this is unpowered paragliding — typically launched from a hillside and gliding down over the valley, a quieter and shorter flight experience.", tourCard: { slug: "vang-vieng-paragliding-flight-experience", title: "Vang Vieng: Paragliding Flight Experience", description: "An unpowered paragliding flight over the valley.", price: "From $260", duration: "15 minutes", image: "https://images.asiabylocals.com/asiabylocals/tours/laos/vang-vieng-paragliding.webp" } },
+                    { title: "The Short Answer", content: "Unlike paramotor (which has an engine), this is unpowered paragliding — typically launched from a hillside and gliding down over the valley, a quieter and shorter flight experience.", tourCard: { slug: "vang-vieng-paragliding-flight-experience", title: "Vang Vieng: Paragliding Flight Experience", description: "An unpowered paragliding flight over the valley.", price: "From $260", duration: "15 minutes", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/380e9c7803c69c2de826c8a0d1f5a2490467f8ac66c2f5e39ade00ef098db5f4.jpg" } },
                     { title: "Practical Tips", content: "Paragliding depends on wind conditions more than paramotor does, since there's no engine to compensate — flights may be rescheduled if conditions aren't right." }
                 ],
                 faqs: [
@@ -566,9 +566,9 @@ export function getLaosInfoContent(slug: string): CityInfoData | null {
                 title: "Is Rock Climbing Worth It in Vang Vieng?",
                 seoTitle: "Vang Vieng Rock Climbing 2026 | Honest Review",
                 description: "An honest look at rock climbing in Vang Vieng's karst limestone cliffs.",
-                heroImage: "https://images.asiabylocals.com/asiabylocals/tours/laos/vang-vieng-climbing.webp",
+                heroImage: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/49fc0f56f35760c5ff91fa975e747eefc2340760c199045834021cc004bbefa6.jpeg",
                 sections: [
-                    { title: "The Short Answer", content: "Vang Vieng's limestone karst cliffs are genuinely well-regarded for climbing, with routes suited to beginners and experienced climbers alike — worth it if climbing is already an interest, rather than a first-time activity to try cold.", tourCard: { slug: "vangvieng-climbing-ballon-area", title: "Vangvieng Climbing & Ballon Area", description: "A rock climbing experience in Vang Vieng's karst cliffs.", price: "From $78", duration: "8 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/laos/vang-vieng-climbing.webp" } },
+                    { title: "The Short Answer", content: "Vang Vieng's limestone karst cliffs are genuinely well-regarded for climbing, with routes suited to beginners and experienced climbers alike — worth it if climbing is already an interest, rather than a first-time activity to try cold.", tourCard: { slug: "vangvieng-climbing-ballon-area", title: "Vangvieng Climbing & Ballon Area", description: "A rock climbing experience in Vang Vieng's karst cliffs.", price: "From $78", duration: "8 hours", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/49fc0f56f35760c5ff91fa975e747eefc2340760c199045834021cc004bbefa6.jpeg" } },
                     { title: "Practical Tips", content: "Dry season (roughly November-April) has better rock conditions than the wet season, when limestone can get slick." }
                 ],
                 faqs: [
@@ -582,9 +582,9 @@ export function getLaosInfoContent(slug: string): CityInfoData | null {
                 title: "Is the Vang Vieng Food Tour Worth It?",
                 seoTitle: "Vang Vieng Food Tour 2026 | Honest Review",
                 description: "An honest look at Vang Vieng's multi-tasting food tour.",
-                heroImage: "https://images.asiabylocals.com/asiabylocals/tours/laos/vang-vieng-food.webp",
+                heroImage: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/0387a86d0f7fdbd459ad6b7e3c54aba76fc1489c9d54f84840c0a49f5660a3ea.jpeg",
                 sections: [
-                    { title: "The Short Answer", content: "This tour packs in 12+ tastings across local eateries, a good way to sample Laotian food broadly without committing to a single restaurant for your whole evening.", tourCard: { slug: "vang-vieng-plates-12-tastings-food-tour", title: "Vang Vieng Plates 12+ Tastings Food Tour", description: "A food tour with 12+ local tastings.", price: "From $52", duration: "3.5 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/laos/vang-vieng-food.webp" } },
+                    { title: "The Short Answer", content: "This tour packs in 12+ tastings across local eateries, a good way to sample Laotian food broadly without committing to a single restaurant for your whole evening.", tourCard: { slug: "vang-vieng-plates-12-tastings-food-tour", title: "Vang Vieng Plates 12+ Tastings Food Tour", description: "A food tour with 12+ local tastings.", price: "From $52", duration: "3.5 hours", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/0387a86d0f7fdbd459ad6b7e3c54aba76fc1489c9d54f84840c0a49f5660a3ea.jpeg" } },
                     { title: "Practical Tips", content: "Come hungry but pace yourself across 12+ stops — this works best as your main evening meal rather than a quick snack stop." }
                 ],
                 faqs: [
@@ -597,9 +597,9 @@ export function getLaosInfoContent(slug: string): CityInfoData | null {
                 title: "Is the Village Cooking Class Worth It in Vang Vieng?",
                 seoTitle: "Vang Vieng Cooking Class 2026 | Honest Review",
                 description: "An honest look at Vang Vieng's village brickmaking workshop and cooking class combo.",
-                heroImage: "https://images.asiabylocals.com/asiabylocals/tours/laos/vang-vieng-cooking.webp",
+                heroImage: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/306df1a0f20c3a72c6d802944505cc39051f6d8a189c3daac9fd582e2ccd104a.png",
                 sections: [
-                    { title: "The Short Answer", content: "This pairs a traditional brickmaking workshop with a hands-on cooking class, a slower-paced cultural activity for travellers who want a break from Vang Vieng's adventure-sports pace.", tourCard: { slug: "vang-vieng-village-brickmaking-workshop-cooking", title: "Vang Vieng: Village Brickmaking Workshop & Cooking Class", description: "A brickmaking workshop combined with a cooking class.", price: "From $124", duration: "6 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/laos/vang-vieng-cooking.webp" } },
+                    { title: "The Short Answer", content: "This pairs a traditional brickmaking workshop with a hands-on cooking class, a slower-paced cultural activity for travellers who want a break from Vang Vieng's adventure-sports pace.", tourCard: { slug: "vang-vieng-village-brickmaking-workshop-cooking", title: "Vang Vieng: Village Brickmaking Workshop & Cooking Class", description: "A brickmaking workshop combined with a cooking class.", price: "From $124", duration: "6 hours", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/306df1a0f20c3a72c6d802944505cc39051f6d8a189c3daac9fd582e2ccd104a.png" } },
                     { title: "Practical Tips", content: "A good day to schedule after a few days of water/adventure activities, as a change of pace." }
                 ],
                 faqs: [
@@ -612,9 +612,9 @@ export function getLaosInfoContent(slug: string): CityInfoData | null {
                 title: "Is the Motorcycle Tour Worth It in Vang Vieng?",
                 seoTitle: "Vang Vieng Motorcycle Tour 2026 | Honest Review",
                 description: "An honest look at Vang Vieng's full-day motorcycle tour with trekking.",
-                heroImage: "https://images.asiabylocals.com/asiabylocals/tours/laos/vang-vieng-motorcycle.webp",
+                heroImage: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/aed22e4bd50c9977d23e55ebf2dfa745b180b7d1400881c3ebf5b5de6a29ec23.png",
                 sections: [
-                    { title: "The Short Answer", content: "This combines a motorcycle ride through the countryside with trekking stops, a good option for travellers who want to cover more ground than walking alone allows while still getting off the main roads.", tourCard: { slug: "vang-vieng-full-day-motorcycle-tour-with-trekking", title: "Vang Vieng: Full-Day Motorcycle Tour with Trekking", description: "A full-day motorcycle tour combined with trekking.", price: "From $168", duration: "5 hours", image: "https://images.asiabylocals.com/asiabylocals/tours/laos/vang-vieng-motorcycle.webp" } },
+                    { title: "The Short Answer", content: "This combines a motorcycle ride through the countryside with trekking stops, a good option for travellers who want to cover more ground than walking alone allows while still getting off the main roads.", tourCard: { slug: "vang-vieng-full-day-motorcycle-tour-with-trekking", title: "Vang Vieng: Full-Day Motorcycle Tour with Trekking", description: "A full-day motorcycle tour combined with trekking.", price: "From $168", duration: "5 hours", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/aed22e4bd50c9977d23e55ebf2dfa745b180b7d1400881c3ebf5b5de6a29ec23.png" } },
                     { title: "Practical Tips", content: "Confirm whether you're riding yourself or on the back of a guide's bike — this affects whether you need a motorcycle license." }
                 ],
                 faqs: [
@@ -627,9 +627,9 @@ export function getLaosInfoContent(slug: string): CityInfoData | null {
                 title: "Which Is the Best Multi-Day Adventure Tour in Vang Vieng?",
                 seoTitle: "Best Multi-Day Adventure Tour Vang Vieng 2026",
                 description: "Compare real multi-day adventure packages in Vang Vieng for travellers who want to spread activities across more than one day.",
-                heroImage: "https://images.asiabylocals.com/asiabylocals/tours/laos/vang-vieng-multiday.webp",
+                heroImage: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/31cda471c71d990776483f8c15e98c316f4391f6f38b6f0188d435615b4c61e0.png",
                 sections: [
-                    { title: "The Short Answer", content: "Most Vang Vieng tours are single-day combos, but a 2-day package exists for travellers who'd rather pace activities like the balloon ride and paramotor flight across two days instead of packing everything into one.", tourCard: { slug: "vang-vieng-2-day-adventure-with-hot-air-balloon", title: "Vang Vieng: 2-Day Adventure with Hot Air Balloon & Paramotor", description: "A 2-day package combining a balloon ride and paramotor flight.", price: "From $402", duration: "2 days", image: "https://images.asiabylocals.com/asiabylocals/tours/laos/vang-vieng-multiday.webp" } },
+                    { title: "The Short Answer", content: "Most Vang Vieng tours are single-day combos, but a 2-day package exists for travellers who'd rather pace activities like the balloon ride and paramotor flight across two days instead of packing everything into one.", tourCard: { slug: "vang-vieng-2-day-adventure-with-hot-air-balloon", title: "Vang Vieng: 2-Day Adventure with Hot Air Balloon & Paramotor", description: "A 2-day package combining a balloon ride and paramotor flight.", price: "From $402", duration: "2 days", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/31cda471c71d990776483f8c15e98c316f4391f6f38b6f0188d435615b4c61e0.png" } },
                     { title: "Practical Tips", content: "Worth it mainly if you want a less rushed pace, or if weather pushes one activity to a backup day — a built-in buffer for weather-dependent flights." }
                 ],
                 faqs: [
@@ -641,7 +641,7 @@ export function getLaosInfoContent(slug: string): CityInfoData | null {
             return {
                 title: "Vang Vieng Travel Guide 2026",
                 description: "Vang Vieng has reinvented itself from its party-town reputation into a genuine adventure-sports hub set among dramatic karst limestone scenery — here's what first-timers need to know.",
-                heroImage: "https://images.asiabylocals.com/asiabylocals/tours/laos/vang-vieng-guide.webp",
+                heroImage: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/7308e7aea97bd6d48f7fdf6a2687e0462a2a6575b2358dc50444b465cc763733.jpeg",
                 sections: [
                     { title: "Why Visit Vang Vieng", content: "Tubing, kayaking, caving, ziplining, hot air ballooning and paramotor flights all converge here against a backdrop of limestone karst peaks — it's Laos's adventure-sports capital, a different pace from Luang Prabang's temples or Vientiane's city life." },
                     { title: "Getting Around", content: "The town itself is small and walkable; most activities require a short tuk-tuk or minivan transfer, usually included in tour pricing." }
@@ -656,7 +656,7 @@ export function getLaosInfoContent(slug: string): CityInfoData | null {
             return {
                 title: "Best Time to Visit Vang Vieng",
                 description: "When to visit Vang Vieng for the best balance of weather and river conditions.",
-                heroImage: "https://images.asiabylocals.com/asiabylocals/tours/laos/vang-vieng-guide.webp",
+                heroImage: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/7308e7aea97bd6d48f7fdf6a2687e0462a2a6575b2358dc50444b465cc763733.jpeg",
                 sections: [
                     { title: "Seasonal Overview", content: "Dry season (November-April) has the most reliable weather for ballooning, paramotor, and climbing, with calmer river conditions for kayaking and tubing. Wet season (May-October) brings faster river currents, better for whitewater-style kayaking but riskier for tubing." }
                 ],
@@ -669,7 +669,7 @@ export function getLaosInfoContent(slug: string): CityInfoData | null {
             return {
                 title: "Vang Vieng 1-Day Itinerary",
                 description: "A realistic one-day plan for Vang Vieng if you only have a single day there.",
-                heroImage: "https://images.asiabylocals.com/asiabylocals/tours/laos/vang-vieng-guide.webp",
+                heroImage: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/7308e7aea97bd6d48f7fdf6a2687e0462a2a6575b2358dc50444b465cc763733.jpeg",
                 sections: [
                     { title: "Morning", content: "Start early with a hot air balloon or paramotor flight to catch the best light over the karst scenery." },
                     { title: "Afternoon", content: "Spend the afternoon kayaking the Nam Song with a cave stop, or head to the Blue Lagoon for a swim." },
@@ -684,7 +684,7 @@ export function getLaosInfoContent(slug: string): CityInfoData | null {
             return {
                 title: "Is Vang Vieng Safe for Tourists?",
                 description: "An honest look at safety in Vang Vieng today, given its past party-town reputation.",
-                heroImage: "https://images.asiabylocals.com/asiabylocals/tours/laos/vang-vieng-guide.webp",
+                heroImage: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/7308e7aea97bd6d48f7fdf6a2687e0462a2a6575b2358dc50444b465cc763733.jpeg",
                 sections: [
                     { title: "The Short Answer", content: "Vang Vieng today is considerably safer than its mid-2000s reputation — most of the dangerous riverside bars and unsafe swings/slides were shut down after a wave of tourist deaths, and the activities now on offer (tubing, kayaking, ballooning) run under more regulated conditions." },
                     { title: "Practical Tips", content: "Wear a life jacket for any water activity, use licensed operators rather than unofficial roadside offers, and don't mix alcohol with adventure activities like kayaking or climbing." }
@@ -699,7 +699,7 @@ export function getLaosInfoContent(slug: string): CityInfoData | null {
             return {
                 title: "Vang Vieng Tubing Safety Guide",
                 description: "Practical safety advice for tubing on the Nam Song river.",
-                heroImage: "https://images.asiabylocals.com/asiabylocals/tours/laos/vang-vieng-guide.webp",
+                heroImage: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/7308e7aea97bd6d48f7fdf6a2687e0462a2a6575b2358dc50444b465cc763733.jpeg",
                 sections: [
                     { title: "Safety Basics", content: "Always wear a life jacket, don't tube alone, avoid tubing right after heavy rain when the current speeds up, and secure your phone/valuables in a waterproof bag or leave them at your hotel. The riverside bar scene that made tubing dangerous a decade ago has largely been shut down, but the current itself still deserves respect." }
                 ],
@@ -712,7 +712,7 @@ export function getLaosInfoContent(slug: string): CityInfoData | null {
             return {
                 title: "Vang Vieng Food Guide",
                 description: "What to eat in Vang Vieng beyond the backpacker-cafe staples.",
-                heroImage: "https://images.asiabylocals.com/asiabylocals/tours/laos/vang-vieng-guide.webp",
+                heroImage: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/7308e7aea97bd6d48f7fdf6a2687e0462a2a6575b2358dc50444b465cc763733.jpeg",
                 sections: [
                     { title: "What to Eat", content: "Local Laotian dishes like laap (minced meat salad) and sticky rice are widely available alongside a large backpacker-cafe scene serving pizza, pancakes, and smoothie bowls. The riverside restaurants tend to have the best views for dinner." }
                 ],
@@ -725,7 +725,7 @@ export function getLaosInfoContent(slug: string): CityInfoData | null {
             return {
                 title: "Vang Vieng Nightlife Guide",
                 description: "What Vang Vieng's nightlife actually looks like today, well past its old party-town peak.",
-                heroImage: "https://images.asiabylocals.com/asiabylocals/tours/laos/vang-vieng-guide.webp",
+                heroImage: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/7308e7aea97bd6d48f7fdf6a2687e0462a2a6575b2358dc50444b465cc763733.jpeg",
                 sections: [
                     { title: "What to Expect", content: "Vang Vieng's nightlife is far more low-key than its mid-2000s reputation — expect riverside restaurants, a handful of bars in the town center, and an early night if you've got an early-morning balloon or paramotor flight booked." }
                 ],

@@ -344,7 +344,7 @@ export function getSouthKoreaInfoContent(slug: string): CityInfoData | null {
       return {
         title: "Seoul Korean BBQ Guide 2026: How It Works, What to Order and the Etiquette",
         description: "Korean BBQ is Seoul's defining meal, but the grilling, side-dish and drinking etiquette trips up first-timers. Here's how a proper meal actually works.",
-        heroImage: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/f4e4466afb1e3eabc616f4cf2f179a87767e7f40e3ea51a22fdc44d677fe15aa.png",
+        heroImage: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/7bc7cb5aa8d14a309b255a6094b1e185b6f2b42cc6e0f2f16bb1c6f38e7a630d.png",
         fastFacts: [
           { icon: "Utensils", label: "What to order", value: "Samgyeopsal (pork belly) or galbi (short rib) are the classic first-timer choices" },
           { icon: "Users", label: "How it's served", value: "Meat grilled tableside, usually by staff or self-grilled, with a spread of banchan (side dishes) included" },
@@ -359,7 +359,7 @@ export function getSouthKoreaInfoContent(slug: string): CityInfoData | null {
           {
             title: "How the Grilling and Wrapping Actually Works",
             content: "At most Korean BBQ restaurants, meat is grilled on a tabletop grill — sometimes by waitstaff who manage the timing and cutting for you, sometimes self-service, depending on the restaurant's style and how busy it is. The classic way to eat it is to wrap a piece of grilled meat in a lettuce leaf (ssam), add a smear of ssamjang (a thick, savory-spicy dipping paste), a sliver of garlic or green chili, and maybe a bit of rice, then eat it in one bite rather than cutting it up on a plate.\n\nMany restaurants set a **minimum order of two servings per table**, not per person, which trips up solo travelers specifically — check this before sitting down if you're dining alone, or look for restaurants explicitly marketed as solo-friendly.",
-            tourCard: { slug: "private-korean-bbq-in-seoul-with-jason-grilled", title: "Private Korean BBQ in Seoul with Jason — Grilled & Explained", description: "A guided BBQ dinner where the grilling, wrapping and ordering etiquette is explained as you go.", price: "From $165", duration: "2 hours", rating: "4.8", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/f4e4466afb1e3eabc616f4cf2f179a87767e7f40e3ea51a22fdc44d677fe15aa.png" },
+            tourCard: { slug: "private-korean-bbq-in-seoul-with-jason-grilled", title: "Private Korean BBQ in Seoul with Jason — Grilled & Explained", description: "A guided BBQ dinner where the grilling, wrapping and ordering etiquette is explained as you go.", price: "From $165", duration: "2 hours", rating: "4.8", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/7bc7cb5aa8d14a309b255a6094b1e185b6f2b42cc6e0f2f16bb1c6f38e7a630d.png" },
           },
           {
             title: "Soju, Somaek and the Drinking Side of the Table",
@@ -637,7 +637,7 @@ export function getSouthKoreaInfoContent(slug: string): CityInfoData | null {
           {
             title: "Changdeokgung and the Secret Garden: The UNESCO Alternative",
             content: "**Changdeokgung**, a UNESCO World Heritage Site, is widely considered the most architecturally and landscape-harmonious of the five, built to follow the natural contours of the land rather than imposing a rigid symmetrical layout the way Gyeongbokgung does. Its attached **Secret Garden (Huwon)**, a rear garden built for royal leisure, requires a **separate timed, guided-entry ticket** capped at a limited number of visitors per session — book this specifically ahead of time, since it's the one part of the Seoul palace circuit that genuinely sells out rather than just getting crowded.\n\nThe pairing of main palace plus Secret Garden makes for a half-day visit on its own, distinct enough from Gyeongbokgung that doing both isn't repetitive.",
-            tourCard: { slug: "seoul-old-town-changdeokgung-palace-bukchon", title: "Seoul Old Town: Changdeokgung Palace & Bukchon Hidden Tour", description: "A guided visit to Changdeokgung paired with Bukchon's hanok alleys right next door.", price: "From $132", duration: "3 hours", rating: "4.7", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/b82d3d3d82b100c9be53e076ef1feabb65eef6bd0182fd78e9a99ee4d8006f0f.jpg" },
+            tourCard: { slug: "seoul-old-town-changdeokgung-palace-bukchon", title: "Seoul Old Town: Changdeokgung Palace & Bukchon Hidden Tour", description: "A guided visit to Changdeokgung paired with Bukchon's hanok alleys right next door.", price: "From $132", duration: "3 hours", rating: "4.7", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/3b824091f1cae4a58688d28a54200512d1e7ec7a7621814a53208eb8ae3849fb.jpg" },
           },
           {
             title: "The Other Three: Changgyeonggung, Deoksugung and Gyeonghuigung",
@@ -778,7 +778,7 @@ export function getSouthKoreaInfoContent(slug: string): CityInfoData | null {
           {
             title: "The City's Coastal Identity, and What Sets It Apart from Seoul",
             content: "Busan is Korea's largest port city and second-largest overall, and its identity is built around that coastline far more than Seoul's river-adjacent but inland character — beaches, a working fish market, a mountainside former-refugee neighborhood turned arts district, and a coastal temple define Busan's sightseeing in a way that has no real Seoul equivalent. The city also carries a distinct Korean War history as the wartime provisional capital and a major refugee destination, which shaped neighborhoods like Gamcheon Culture Village directly.\n\nPace tends to feel slightly slower and less dense than Seoul, and the local Gyeongsang-dialect Korean sounds noticeably different to anyone who's spent time listening to Seoul-dialect Korean first, though this doesn't affect English signage or tourist navigation.",
-            tourCard: { slug: "busan-local-food-experience-korean-pancake-cooking", title: "Busan Local Food Experience & Korean Pancake Cooking", description: "A hands-on introduction to Busan's own food identity, distinct from Seoul's.", price: "From $77", duration: "2 hours", rating: "4.7", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/058ceb394d9c137736b85c72ad83cb6c037275c80186b7ae384baaad3ecd87d9.png" },
+            tourCard: { slug: "busan-local-food-experience-korean-pancake-cooking", title: "Busan Local Food Experience & Korean Pancake Cooking", description: "A hands-on introduction to Busan's own food identity, distinct from Seoul's.", price: "From $77", duration: "2 hours", rating: "4.7", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/fd75880f6db3b29c88ae659c2b46160a091fd7f2e06c0af10372114ac72ea028.jpg" },
           },
           {
             title: "Practical Notes: Entry Rules and Where to Stay",
@@ -802,7 +802,7 @@ export function getSouthKoreaInfoContent(slug: string): CityInfoData | null {
           {
             title: "Morning: Gamcheon Culture Village",
             content: "Start early at **Gamcheon Culture Village**, before both the heat and the crowds build on the steep hillside alleys — the pastel houses photograph best in soft morning light, and the climb is genuinely easier when it isn't baking midday sun. Budget about two hours for a thorough wander, including the small art installations and viewpoints tucked throughout the village.",
-            tourCard: { slug: "beach-train-gamcheon-village-and-oryukdo-skywalk", title: "Beach Train, Gamcheon Village and Oryukdo Skywalk from Busan", description: "A morning combining the village with a scenic coastal beach-train ride.", price: "From $89", duration: "4 hours", rating: "4.6", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/ffce1bd51f5a6df83a4bc835522f7f1a07841578ebaf24e57efbd459d340d927.jpg" },
+            tourCard: { slug: "beach-train-gamcheon-village-and-oryukdo-skywalk", title: "Beach Train, Gamcheon Village and Oryukdo Skywalk from Busan", description: "A morning combining the village with a scenic coastal beach-train ride.", price: "From $89", duration: "4 hours", rating: "4.6", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/a679c2fde2f64e24ab8ea40418d72d3a5e2647ed1a26395b0e9352154075548f.jpg" },
           },
           {
             title: "Midday: Jagalchi Market for Lunch",
@@ -930,7 +930,7 @@ export function getSouthKoreaInfoContent(slug: string): CityInfoData | null {
       return {
         title: "Busan Food Guide 2026: Seafood, Milmyeon and What's Actually Different from Seoul",
         description: "Busan's food identity runs on seafood and its own Korean War-era dishes — here's what to actually eat that you won't get the same way in Seoul.",
-        heroImage: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/058ceb394d9c137736b85c72ad83cb6c037275c80186b7ae384baaad3ecd87d9.png",
+        heroImage: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/fd75880f6db3b29c88ae659c2b46160a091fd7f2e06c0af10372114ac72ea028.jpg",
         fastFacts: [
           { icon: "Fish", label: "Signature category", value: "Fresh seafood, centered on Jagalchi Market" },
           { icon: "Utensils", label: "Local specialty", value: "Milmyeon — cold wheat noodles, a Korean War-era refugee dish" },
@@ -950,7 +950,7 @@ export function getSouthKoreaInfoContent(slug: string): CityInfoData | null {
           {
             title: "Street Food and Where to Find It",
             content: "**Ssiat hotteok**, a version of the sweet filled pancake stuffed with seeds and nuts rather than the more common cinnamon-sugar filling found elsewhere in Korea, is a Busan street-food specialty particularly associated with the BIFF Square area. Beyond that, Busan's markets and beach-area food stalls carry the same broader Korean street-food staples found in Seoul — tteokbokki, fish cakes, hotteok — but seafood-adjacent versions (seafood pancakes, grilled squid) show up more often here given the city's coastal supply.\n\nSeomyeon, Busan's central business and entertainment hub, has the densest concentration of restaurants if you want a wide choice without traveling toward the coast specifically for a meal.",
-            tourCard: { slug: "busan-local-food-experience-korean-pancake-cooking", title: "Busan Local Food Experience & Korean Pancake Cooking", description: "A hands-on cooking session covering Busan's own take on the Korean pancake.", price: "From $77", duration: "2 hours", rating: "4.7", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/058ceb394d9c137736b85c72ad83cb6c037275c80186b7ae384baaad3ecd87d9.png" },
+            tourCard: { slug: "busan-local-food-experience-korean-pancake-cooking", title: "Busan Local Food Experience & Korean Pancake Cooking", description: "A hands-on cooking session covering Busan's own take on the Korean pancake.", price: "From $77", duration: "2 hours", rating: "4.7", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/68c8088375a51ad3c17465c03608f8a140af345682caca2756d4aa1500bbc803.jpg" },
           },
         ],
         faqs: [
@@ -1050,7 +1050,7 @@ export function getSouthKoreaInfoContent(slug: string): CityInfoData | null {
           {
             title: "Best Food Experience",
             content: "A **Korean pancake cooking session** paired with other Busan-specific dishes is a hands-on introduction to the city's own food identity — distinct from Seoul's, built around milmyeon (cold wheat noodles) and dwaeji gukbap, both Korean War-era dishes specific to Busan.",
-            tourCard: { slug: "busan-local-food-experience-korean-pancake-cooking", title: "Busan Local Food Experience & Korean Pancake Cooking", description: "A hands-on introduction to Busan's own food identity, distinct from Seoul's.", price: "From $77", duration: "2 hours", rating: "4.7", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/058ceb394d9c137736b85c72ad83cb6c037275c80186b7ae384baaad3ecd87d9.png" },
+            tourCard: { slug: "busan-local-food-experience-korean-pancake-cooking", title: "Busan Local Food Experience & Korean Pancake Cooking", description: "A hands-on introduction to Busan's own food identity, distinct from Seoul's.", price: "From $77", duration: "2 hours", rating: "4.7", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/16c2b2f94479f0f5d6534327cf7e85f70a5d0390703c5a846517ae53d1952223.jpg" },
           },
           {
             title: "Best Evening Experience",
@@ -1333,12 +1333,12 @@ export function getSouthKoreaInfoContent(slug: string): CityInfoData | null {
       return {
         title: "Is the Nami Island Day Trip Worth It from Seoul?",
         description: "An honest look at the Nami Island, Petite France, and Gangchon Railbike day trip from Seoul.",
-        heroImage: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/27c029b48e05133ecaec4e7dab954711fd1da1d0b4a6f683f1f11222235484b8.png",
+        heroImage: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/2afbf86b5c56b72eb7286b946c85328fa4de5f0ab27f84879248982352386ffe.png",
         sections: [
           {
             title: "The Short Answer",
             content: "Nami Island, famous as a K-drama filming location with its tree-lined paths, is paired here with the themed Petite France village and a scenic Gangchon railbike ride — a full day outside the city covering several distinct attractions.",
-            tourCard: { slug: "nami-island-petite-france-and-gangchon-railbike", title: "Nami Island, Petite France and Gangchon Railbike from Seoul", description: "A day trip to Nami Island, Petite France, and the Gangchon Railbike.", price: "From $103", duration: "10 hours", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/27c029b48e05133ecaec4e7dab954711fd1da1d0b4a6f683f1f11222235484b8.png" },
+            tourCard: { slug: "nami-island-petite-france-and-gangchon-railbike", title: "Nami Island, Petite France and Gangchon Railbike from Seoul", description: "A day trip to Nami Island, Petite France, and the Gangchon Railbike.", price: "From $103", duration: "10 hours", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/2afbf86b5c56b72eb7286b946c85328fa4de5f0ab27f84879248982352386ffe.png" },
           },
           {
             title: "Practical Tips",

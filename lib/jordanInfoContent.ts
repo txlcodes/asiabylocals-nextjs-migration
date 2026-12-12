@@ -101,9 +101,9 @@ export function getJordanInfoContent(slug: string): CityInfoData | null {
             return {
                 title: "Is the Golf Cart Tour of Petra Worth It?",
                 description: "An honest look at touring Petra by golf cart instead of walking — who it actually suits.",
-                heroImage: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/0695d0e0ac6e89d236684bc37a7dec6d8633589cd74b4c8a9c860010d3552e7e.jpg",
+                heroImage: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/7454b36fb90ae59f9ae66b146d7f4a2aa5ae00c206b46a327887c80f2981ae8e.jpg",
                 sections: [
-                    { title: "The Short Answer", content: "A golf cart tour covers the main accessible stretch of Petra without the walking distance a full visit normally requires — genuinely useful for visitors with mobility limitations or very limited time, less valuable for anyone planning to hike further (like the Monastery), since carts can't go everywhere.", tourCard: { slug: "golf-cart-guided-tour-of-petra-with-hotel-transfer", title: "Golf Cart Guided Tour of Petra with Hotel Transfer", description: "A golf cart tour of Petra's accessible main stretch.", price: "From $325", duration: "2.5 hours", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/0695d0e0ac6e89d236684bc37a7dec6d8633589cd74b4c8a9c860010d3552e7e.jpg" } },
+                    { title: "The Short Answer", content: "A golf cart tour covers the main accessible stretch of Petra without the walking distance a full visit normally requires — genuinely useful for visitors with mobility limitations or very limited time, less valuable for anyone planning to hike further (like the Monastery), since carts can't go everywhere.", tourCard: { slug: "golf-cart-guided-tour-of-petra-with-hotel-transfer", title: "Golf Cart Guided Tour of Petra with Hotel Transfer", description: "A golf cart tour of Petra's accessible main stretch.", price: "From $325", duration: "2.5 hours", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/7454b36fb90ae59f9ae66b146d7f4a2aa5ae00c206b46a327887c80f2981ae8e.jpg" } },
                     { title: "Practical Tips", content: "Carts can't reach the Monastery or other elevated trails — this covers the Siq and Treasury area, not the full site." }
                 ],
                 faqs: [
@@ -224,7 +224,7 @@ export function getJordanInfoContent(slug: string): CityInfoData | null {
                 heroImage: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/76433eb77106281c9bbe908f1e343337826492a3430326c6d763f6bf395bdc33.jpeg",
                 sections: [
                     { title: "The Short Answer", content: "Wadi Rum is a natural add-on from Petra, usually done as a jeep tour through the desert's rock formations, with the choice being a shorter trip with a meal or a full overnight camp experience.", tourCard: { slug: "wadi-rum-jeep-tour-and-zarb-dinner-or-lunch", title: "Wadi Rum: Jeep Tour and Zarb Dinner or Lunch with Pickup", description: "A Wadi Rum jeep tour with a traditional zarb meal included.", price: "From $104", duration: "2 hours", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/76433eb77106281c9bbe908f1e343337826492a3430326c6d763f6bf395bdc33.jpeg" } },
-                    { title: "Best for the Full Experience: Overnight Jeep Tour", content: "This extends the jeep tour into a full day with an overnight desert camp stay and three meals, the fuller Wadi Rum experience rather than a quick visit.", tourCard: { slug: "wadi-rum-full-day-jeep-tour-with-overnight-and", title: "Wadi Rum: Full-Day Jeep Tour with Overnight and 3 Meals", description: "A full-day Wadi Rum jeep tour with an overnight camp stay and 3 meals.", price: "From $85", duration: "1 day", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/79873ca1c2ee583cfce908c252aaf0dd24331ceb1c16f0a247c58bacf1c21e4c.jpg" } },
+                    { title: "Best for the Full Experience: Overnight Jeep Tour", content: "This extends the jeep tour into a full day with an overnight desert camp stay and three meals, the fuller Wadi Rum experience rather than a quick visit.", tourCard: { slug: "wadi-rum-full-day-jeep-tour-with-overnight-and", title: "Wadi Rum: Full-Day Jeep Tour with Overnight and 3 Meals", description: "A full-day Wadi Rum jeep tour with an overnight camp stay and 3 meals.", price: "From $85", duration: "1 day", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/cad9c26d64e62f39c4712e3ea61c3805c860130b020396e3a3736244bb9a255b.jpg" } },
                     { title: "Practical Tips", content: "A zarb dinner — meat and vegetables slow-cooked underground in sand — is a genuine Bedouin tradition worth seeking out specifically if your tour offers it as an option." }
                 ],
                 faqs: [
@@ -307,7 +307,7 @@ export function getJordanInfoContent(slug: string): CityInfoData | null {
                 title: "Which Is the Best Wadi Rum Half-Day Jeep Tour from Aqaba?",
                 seoTitle: "Best Wadi Rum Half-Day Jeep Tour 2026 | Comparison",
                 description: "Compare real half-day Wadi Rum jeep tours from Aqaba — from a budget morning/sunset tour to private and sandboarding-added options.",
-                heroImage: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/placeholder-wadirum.jpg",
+                heroImage: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/9d3b78421869e6196ce723ec87d25950a4b664dcdb839573aed7f1f1b487f64b.jpg",
                 sections: [
                     { title: "The Short Answer", content: "Half-day jeep tours cover Wadi Rum's main rock formations, canyons, and a Bedouin tea stop in 4 hours or less — the standard way to see the desert without an overnight stay.", tourCard: { slug: "wadi-rum-desert-half-day-jeep-tour-morning-or", title: "Wadi Rum Desert: Half Day Jeep Tour (Morning or Sunset)", description: "A standard half-day jeep tour, bookable morning or sunset.", price: "From $52", duration: "4 hours" } },
                     { title: "Cheapest: Morning or Sunset Jeep Tour", content: "At $52, this covers the core half-day route with a choice of morning or sunset timing.", tourCard: { slug: "wadi-rum-desert-half-day-jeep-tour-morning-or", title: "Wadi Rum Desert: Half Day Jeep Tour (Morning or Sunset)", description: "The budget half-day jeep tour.", price: "From $52", duration: "4 hours" } },
@@ -326,7 +326,7 @@ export function getJordanInfoContent(slug: string): CityInfoData | null {
                 title: "Which Is the Best Wadi Rum Full-Day Jeep Tour from Aqaba?",
                 seoTitle: "Best Wadi Rum Full-Day Jeep Tour 2026 | Comparison",
                 description: "Compare real full-day Wadi Rum jeep tours — from a budget lunch-included tour to hiking and rock-climbing combos.",
-                heroImage: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/placeholder-wadirum.jpg",
+                heroImage: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/9d3b78421869e6196ce723ec87d25950a4b664dcdb839573aed7f1f1b487f64b.jpg",
                 sections: [
                     { title: "The Short Answer", content: "Full-day tours cover more of Wadi Rum's hidden valleys and canyons than a half-day trip, usually with a Bedouin lunch included.", tourCard: { slug: "wadi-rum-full-day-jeep-tour-with-lunch", title: "Wadi Rum: Full-Day Jeep Tour with Lunch", description: "A full day of jeep touring with lunch included.", price: "From $96", duration: "1 day" } },
                     { title: "Cheapest: Full-Day Jeep with Lunch", content: "At $96, this covers a full day of jeep touring and a Bedouin lunch.", tourCard: { slug: "wadi-rum-full-day-jeep-tour-with-lunch", title: "Wadi Rum: Full-Day Jeep Tour with Lunch", description: "The budget full-day jeep tour.", price: "From $96", duration: "1 day" } },
@@ -345,7 +345,7 @@ export function getJordanInfoContent(slug: string): CityInfoData | null {
                 title: "Which Is the Best Wadi Rum Overnight Camp Tour?",
                 seoTitle: "Best Wadi Rum Overnight Camp Tour 2026 | Comparison",
                 description: "Compare real overnight Wadi Rum desert camp tours — from a budget camp stay to deluxe tents and multi-night wilderness packages.",
-                heroImage: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/placeholder-wadirum.jpg",
+                heroImage: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/9d3b78421869e6196ce723ec87d25950a4b664dcdb839573aed7f1f1b487f64b.jpg",
                 sections: [
                     { title: "The Short Answer", content: "An overnight stay is the real way to experience Wadi Rum — camps range from basic Bedouin tents to deluxe private setups, with stargazing as the common highlight after dark.", tourCard: { slug: "wadi-rum-jeep-tour-1-night-hostel-stay-with", title: "Wadi Rum: Jeep Tour & 1-Night Hostel Stay with Breakfast", description: "A jeep tour with a budget overnight camp stay.", price: "From $72", duration: "4 hours" } },
                     { title: "Cheapest: Jeep Tour & 1-Night Hostel Stay", content: "At $72, this is the lowest-priced way to combine a jeep tour with an overnight desert stay.", tourCard: { slug: "wadi-rum-jeep-tour-1-night-hostel-stay-with", title: "Wadi Rum: Jeep Tour & 1-Night Hostel Stay with Breakfast", description: "Budget overnight jeep + camp combo.", price: "From $72", duration: "4 hours" } },
@@ -364,7 +364,7 @@ export function getJordanInfoContent(slug: string): CityInfoData | null {
                 title: "Which Is the Best Wadi Rum Sandboarding Tour?",
                 seoTitle: "Best Wadi Rum Sandboarding Tour 2026 | Comparison",
                 description: "Compare real sandboarding tours in Wadi Rum — from a short dedicated session to full jeep tours with sandboarding added.",
-                heroImage: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/placeholder-wadirum.jpg",
+                heroImage: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/9d3b78421869e6196ce723ec87d25950a4b664dcdb839573aed7f1f1b487f64b.jpg",
                 sections: [
                     { title: "The Short Answer", content: "Sandboarding in Wadi Rum is almost always bundled into a jeep tour rather than booked standalone — the red dunes here are genuinely good for it.", tourCard: { slug: "wadi-rum-sandboarding-camel-riding-1-hour-by-jeep", title: "WADI RUM: SANDBOARDING, Camel riding, 1 hour _By Jeep", description: "A short sandboarding and camel-riding combo.", price: "From $24", duration: "1 hour" } },
                     { title: "Cheapest: Sandboarding & Camel Riding Combo", content: "At $24, this is the lowest-priced way to try sandboarding alongside a short camel ride.", tourCard: { slug: "wadi-rum-sandboarding-camel-riding-1-hour-by-jeep", title: "WADI RUM: SANDBOARDING, Camel riding, 1 hour _By Jeep", description: "Budget sandboarding + camel combo.", price: "From $24", duration: "1 hour" } },
@@ -382,7 +382,7 @@ export function getJordanInfoContent(slug: string): CityInfoData | null {
                 title: "Which Is the Best Wadi Rum Camel Ride Tour?",
                 seoTitle: "Best Wadi Rum Camel Ride Tour 2026 | Comparison",
                 description: "Compare real camel riding tours in Wadi Rum — from a basic half-day ride to tea-tasting and camel-communication class combos.",
-                heroImage: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/placeholder-wadirum.jpg",
+                heroImage: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/9d3b78421869e6196ce723ec87d25950a4b664dcdb839573aed7f1f1b487f64b.jpg",
                 sections: [
                     { title: "The Short Answer", content: "Camel riding is a classic, slower-paced way to see Wadi Rum compared to a jeep, and most tours pair it with Bedouin tea.", tourCard: { slug: "wadirumhalf-day-camel-tour-with-jeep-4x4", title: "Wadirum:Half-Day Camel Tour with Jeep 4x4", description: "A half-day combining camel riding with a jeep tour.", price: "From $20", duration: "1 hour" } },
                     { title: "Cheapest: Half-Day Camel Tour with Jeep", content: "At $20, this combines camel riding with jeep transport at the lowest price.", tourCard: { slug: "wadirumhalf-day-camel-tour-with-jeep-4x4", title: "Wadirum:Half-Day Camel Tour with Jeep 4x4", description: "Budget camel + jeep combo.", price: "From $20", duration: "1 hour" } },
@@ -401,7 +401,7 @@ export function getJordanInfoContent(slug: string): CityInfoData | null {
                 title: "Is Wadi Rum Stargazing Worth It?",
                 seoTitle: "Wadi Rum Stargazing 2026 | Honest Review",
                 description: "An honest look at Wadi Rum's dedicated stargazing tours, away from the standard jeep-tour stargazing stop.",
-                heroImage: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/placeholder-wadirum.jpg",
+                heroImage: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/9d3b78421869e6196ce723ec87d25950a4b664dcdb839573aed7f1f1b487f64b.jpg",
                 sections: [
                     { title: "The Short Answer", content: "Wadi Rum has near-zero light pollution, making it genuinely one of the best stargazing spots accessible from Aqaba — a dedicated stargazing tour with telescopes goes well beyond the quick look-up moment most jeep tours include.", tourCard: { slug: "guided-stargazing-telescopes-souvenir-photo-in", title: "Guided Stargazing, Telescopes & Souvenir Photo in Wadi Rum", description: "A dedicated telescope-based stargazing tour.", price: "From $77", duration: "2 hours" } },
                     { title: "Practical Tips", content: "Go on a clear, moonless night for the best views — ask your operator about the lunar calendar before booking a specific date." }
@@ -417,7 +417,7 @@ export function getJordanInfoContent(slug: string): CityInfoData | null {
                 title: "Which Is the Best Wadi Rum Hiking Tour?",
                 seoTitle: "Best Wadi Rum Hiking Tour 2026 | Comparison",
                 description: "Compare real Wadi Rum hiking tours — from the Jebel al-Hash day hike to summiting Jordan's highest peak, Jebel Umm ad Dami.",
-                heroImage: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/placeholder-wadirum.jpg",
+                heroImage: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/9d3b78421869e6196ce723ec87d25950a4b664dcdb839573aed7f1f1b487f64b.jpg",
                 sections: [
                     { title: "The Short Answer", content: "Wadi Rum's hiking ranges from an easy day hike to a serious summit attempt on Jordan's highest peak — pick based on your fitness and how much of a challenge you want.", tourCard: { slug: "jabal-al-hash-hike-and-white-desert-lunch", title: "Jabal Al-Hash Hike and White Desert Lunch", description: "A moderate day hike with a desert lunch.", price: "From $98", duration: "4.5 hours" } },
                     { title: "Moderate Option: Jabal Al-Hash Hike with Lunch", content: "A manageable day hike suited to most fitness levels, finishing with a desert lunch.", tourCard: { slug: "jabal-al-hash-hike-and-white-desert-lunch", title: "Jabal Al-Hash Hike and White Desert Lunch", description: "A moderate day hike with lunch.", price: "From $98", duration: "4.5 hours" } },
@@ -436,7 +436,7 @@ export function getJordanInfoContent(slug: string): CityInfoData | null {
                 title: "Is the Wadi Rum Hot Air Balloon Flight Worth It?",
                 seoTitle: "Wadi Rum Hot Air Balloon 2026 | Honest Review",
                 description: "An honest look at Wadi Rum's sunrise hot air balloon flight with breakfast.",
-                heroImage: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/placeholder-wadirum.jpg",
+                heroImage: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/9d3b78421869e6196ce723ec87d25950a4b664dcdb839573aed7f1f1b487f64b.jpg",
                 sections: [
                     { title: "The Short Answer", content: "Seeing Wadi Rum's red rock formations from above at sunrise is a genuinely different perspective from any ground-level jeep or camel tour, and this is one of the few places in the region offering it.", tourCard: { slug: "hot-air-balloon-flight-sunrise-breakfast-in-wadi", title: "Hot Air Balloon Flight, Sunrise & Breakfast in Wadi Rum", description: "A sunrise hot air balloon flight with breakfast.", price: "From $519", duration: "5 hours" } },
                     { title: "Practical Tips", content: "Balloon flights are weather-dependent and can be cancelled on short notice for wind — build a buffer day into your itinerary if possible." }
@@ -452,7 +452,7 @@ export function getJordanInfoContent(slug: string): CityInfoData | null {
                 title: "Which Is the Best Scuba Diving Tour in Aqaba?",
                 seoTitle: "Best Scuba Diving Tour Aqaba 2026 | Comparison",
                 description: "Compare real Red Sea scuba diving tours from Aqaba — from a guided beginner dive to boat-based multi-dive trips.",
-                heroImage: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/placeholder-aqaba.jpg",
+                heroImage: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/f878be1325d0cc357836a83f0047c08f21af41de80e5fe60d797af52258ca0a3.jpg",
                 sections: [
                     { title: "The Short Answer", content: "Aqaba's Red Sea coral reefs are a genuine diving draw, and tours range from a single guided shore dive to full boat trips with multiple dives.", tourCard: { slug: "aqaba-guided-scuba-diving-experience-with", title: "Aqaba: Guided Scuba Diving Experience with Instructor", description: "A guided scuba diving experience with an instructor.", price: "From $65", duration: "2 hours" } },
                     { title: "Cheapest: Guided Scuba Diving Experience", content: "At $65, this is the lowest-priced guided dive with an instructor.", tourCard: { slug: "aqaba-guided-scuba-diving-experience-with", title: "Aqaba: Guided Scuba Diving Experience with Instructor", description: "Budget guided dive.", price: "From $65", duration: "2 hours" } },
@@ -471,7 +471,7 @@ export function getJordanInfoContent(slug: string): CityInfoData | null {
                 title: "Which Is the Best Snorkeling Tour in Aqaba?",
                 seoTitle: "Best Snorkeling Tour Aqaba 2026 | Comparison",
                 description: "Compare real Red Sea snorkeling tours from Aqaba — from a basic guided trip to glass-boat and buffet-lunch combos.",
-                heroImage: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/placeholder-aqaba.jpg",
+                heroImage: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/f878be1325d0cc357836a83f0047c08f21af41de80e5fe60d797af52258ca0a3.jpg",
                 sections: [
                     { title: "The Short Answer", content: "Aqaba's shallow reefs make it easy for non-divers to see coral and fish while snorkeling, and tours range from a simple guided trip to boat-based options with lunch.", tourCard: { slug: "snorkeling-trip-with-pick-up-and-guide", title: "Snorkeling trip with pick up and guide", description: "A guided snorkeling trip with hotel pickup.", price: "From $48", duration: "2 hours" } },
                     { title: "Cheapest: Snorkeling Trip with Pickup and Guide", content: "At $48, this is the lowest-priced guided snorkeling trip with pickup included.", tourCard: { slug: "snorkeling-trip-with-pick-up-and-guide", title: "Snorkeling trip with pick up and guide", description: "Budget guided snorkeling trip.", price: "From $48", duration: "2 hours" } },
@@ -490,7 +490,7 @@ export function getJordanInfoContent(slug: string): CityInfoData | null {
                 title: "Which Is the Best Sunset Cruise in Aqaba?",
                 seoTitle: "Best Sunset Cruise Aqaba 2026 | Comparison",
                 description: "Compare real Red Sea sunset cruises from Aqaba — from a shared cruise with a meal to private boat charters.",
-                heroImage: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/placeholder-aqaba.jpg",
+                heroImage: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/f878be1325d0cc357836a83f0047c08f21af41de80e5fe60d797af52258ca0a3.jpg",
                 sections: [
                     { title: "The Short Answer", content: "Aqaba's Red Sea sunsets, with Egypt and Saudi Arabia's coastlines visible across the water, are worth seeing from a boat — options range from a shared cruise with a meal to a fully private charter.", tourCard: { slug: "sea-breeze-sunset-cruise-with-meal-in-aqaba-red", title: "Sea Breeze Sunset Cruise with Meal in Aqaba Red Sea", description: "A shared sunset cruise with a meal included.", price: "From $26", duration: "2 hours" } },
                     { title: "Cheapest: Sea Breeze Sunset Cruise with Meal", content: "At $26, this is the lowest-priced sunset cruise with a meal included.", tourCard: { slug: "sea-breeze-sunset-cruise-with-meal-in-aqaba-red", title: "Sea Breeze Sunset Cruise with Meal in Aqaba Red Sea", description: "Budget shared sunset cruise.", price: "From $26", duration: "2 hours" } },
@@ -509,7 +509,7 @@ export function getJordanInfoContent(slug: string): CityInfoData | null {
                 title: "Is the Aqaba Flyboard Experience Worth It?",
                 seoTitle: "Aqaba Flyboard Experience 2026 | Honest Review",
                 description: "An honest look at the Aqaba Red Sea flyboard experience.",
-                heroImage: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/placeholder-aqaba.jpg",
+                heroImage: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/f878be1325d0cc357836a83f0047c08f21af41de80e5fe60d797af52258ca0a3.jpg",
                 sections: [
                     { title: "The Short Answer", content: "Flyboarding uses a water-jet-powered board to lift you above the Red Sea's surface — a genuinely different, more adrenaline-focused activity than the area's snorkeling and diving options.", tourCard: { slug: "aqaba-red-sea-flyboard-experience", title: "Aqaba: Red Sea Flyboard Experience", description: "A water-jet flyboarding experience.", price: "From $189", duration: "3 hours" } },
                     { title: "Practical Tips", content: "No prior experience is needed — instructors handle the basics before you go up, but expect a learning curve in the first few minutes." }
@@ -525,7 +525,7 @@ export function getJordanInfoContent(slug: string): CityInfoData | null {
                 title: "Which Is the Best Aqaba to Wadi Rum Day Trip?",
                 seoTitle: "Best Aqaba to Wadi Rum Day Trip 2026 | Comparison",
                 description: "Compare real Aqaba-to-Wadi Rum transfer-and-tour packages that combine getting there with a jeep tour.",
-                heroImage: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/placeholder-wadirum.jpg",
+                heroImage: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/9d3b78421869e6196ce723ec87d25950a4b664dcdb839573aed7f1f1b487f64b.jpg",
                 sections: [
                     { title: "The Short Answer", content: "Since Wadi Rum is about an hour from Aqaba, most day-trip packages bundle the transfer with a jeep tour rather than leaving you to arrange transport separately.", tourCard: { slug: "from-aqaba-jeep-tour-to-wadi-rum-desert", title: "From Aqaba: Jeep Tour to Wadi Rum Desert", description: "A transfer-and-jeep-tour package from Aqaba to Wadi Rum.", price: "From $268", duration: "5 hours" } },
                     { title: "Best Private Option: One-Day Private Tour from Aqaba to Wadi Rum", content: "A private version of the transfer-and-tour combo, giving more flexibility on timing.", tourCard: { slug: "one-day-private-tour-from-aqaba-to-wadi-rum", title: "One-day private tour from Aqaba to Wadi Rum site", description: "A private Aqaba-to-Wadi Rum day trip.", price: "From $328", duration: "10 hours" } },
@@ -542,7 +542,7 @@ export function getJordanInfoContent(slug: string): CityInfoData | null {
                 title: "Is the Wadi Al Mujib and Dead Sea Tour from Aqaba Worth It?",
                 seoTitle: "Wadi Al Mujib Dead Sea Tour from Aqaba 2026 | Review",
                 description: "An honest look at the Wadi Al Mujib and Dead Sea panoramic day trip from Aqaba.",
-                heroImage: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/placeholder-deadsea.jpg",
+                heroImage: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/445c2d2311c8ee83b4df63391a8da12d2affd58c390159162f6d28f252ff14f8.jpg",
                 sections: [
                     { title: "The Short Answer", content: "This is a long day trip that covers Wadi Al Mujib's canyon scenery and the Dead Sea's famous floating experience — worth it if you have a full day free and want to see both without a separate overnight trip north.", tourCard: { slug: "wadi-al-mujib-and-dead-sea-panoramic-tour-from", title: "Wadi Al Mujib and Dead Sea Panoramic Tour from Aqaba", description: "A long day trip covering Wadi Al Mujib and the Dead Sea.", price: "From $325", duration: "11 hours" } },
                     { title: "Practical Tips", content: "This is a genuinely long day (around 11 hours) given the distance from Aqaba — worth it mainly if you don't have time to visit the Dead Sea region separately from Amman." }
@@ -557,7 +557,7 @@ export function getJordanInfoContent(slug: string): CityInfoData | null {
             return {
                 title: "Aqaba Travel Guide 2026",
                 description: "Jordan's only coastal city is best known as the gateway to Wadi Rum and the Red Sea's diving and snorkeling — here's what first-timers need to know.",
-                heroImage: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/placeholder-aqaba.jpg",
+                heroImage: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/f878be1325d0cc357836a83f0047c08f21af41de80e5fe60d797af52258ca0a3.jpg",
                 sections: [
                     { title: "Why Visit Aqaba", content: "Most visitors use Aqaba as a base for Wadi Rum desert tours and Red Sea diving/snorkeling, though the city itself has a walkable old town and castle worth a short visit." },
                     { title: "Getting Around", content: "Taxis and hotel transfers cover the city; for Wadi Rum or Petra day trips, a bundled tour is simpler than arranging transport separately." }
@@ -572,7 +572,7 @@ export function getJordanInfoContent(slug: string): CityInfoData | null {
             return {
                 title: "Best Time to Visit Aqaba",
                 description: "Aqaba's desert-adjacent climate makes timing matter more here than in most Jordan destinations.",
-                heroImage: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/placeholder-aqaba.jpg",
+                heroImage: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/f878be1325d0cc357836a83f0047c08f21af41de80e5fe60d797af52258ca0a3.jpg",
                 sections: [
                     { title: "Weather Patterns", content: "Summer (June-August) in Aqaba and Wadi Rum is extremely hot, often exceeding 40°C in the desert — spring (March-May) and autumn (September-November) are far more comfortable for jeep tours and hiking." }
                 ],
@@ -585,7 +585,7 @@ export function getJordanInfoContent(slug: string): CityInfoData | null {
             return {
                 title: "Is Aqaba Safe for Tourists?",
                 description: "An honest look at safety in Aqaba and Wadi Rum for visitors.",
-                heroImage: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/placeholder-aqaba.jpg",
+                heroImage: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/f878be1325d0cc357836a83f0047c08f21af41de80e5fe60d797af52258ca0a3.jpg",
                 sections: [
                     { title: "The Short Answer", content: "Aqaba and Wadi Rum are generally very safe for tourists, including solo travellers, with a well-established tourism infrastructure. Standard precautions apply, same as any destination." }
                 ],
@@ -598,7 +598,7 @@ export function getJordanInfoContent(slug: string): CityInfoData | null {
             return {
                 title: "Aqaba Diving Guide",
                 description: "What to know before diving Aqaba's Red Sea reefs.",
-                heroImage: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/placeholder-aqaba.jpg",
+                heroImage: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/f878be1325d0cc357836a83f0047c08f21af41de80e5fe60d797af52258ca0a3.jpg",
                 sections: [
                     { title: "What to Expect", content: "Aqaba's reefs include coral gardens and an intentionally sunk shipwreck, with generally calm, clear water year-round and good visibility compared to many Red Sea sites further south." }
                 ],
@@ -611,7 +611,7 @@ export function getJordanInfoContent(slug: string): CityInfoData | null {
             return {
                 title: "Aqaba Food Guide",
                 description: "What to eat in Aqaba, Jordan's main coastal city.",
-                heroImage: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/placeholder-aqaba.jpg",
+                heroImage: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/f878be1325d0cc357836a83f0047c08f21af41de80e5fe60d797af52258ca0a3.jpg",
                 sections: [
                     { title: "Local Specialties", content: "Fresh seafood is the obvious specialty given Aqaba's Red Sea location, alongside standard Jordanian staples like mansaf and mezze. Many Wadi Rum jeep tours also include Bedouin-style zarb (a traditional underground-cooked meal) as part of overnight camp packages." }
                 ],
@@ -625,7 +625,7 @@ export function getJordanInfoContent(slug: string): CityInfoData | null {
             return {
                 title: "Aqaba to Petra: How to Get There",
                 description: "How to travel between Aqaba and Petra, Jordan's two biggest southern tourist draws.",
-                heroImage: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/placeholder-petra.jpg",
+                heroImage: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/929dac986dd37ebc79ccf19eec23e4f76c8d8d3e6af5d9838a92d6e175939006.jpg",
                 sections: [
                     { title: "Getting There", content: "Petra is roughly a 1.5-2 hour drive from Aqaba. Most visitors book a bundled day-tour transfer rather than arranging a taxi or rental car separately, since it also covers entrance logistics." }
                 ],
@@ -865,9 +865,9 @@ export function getJordanInfoContent(slug: string): CityInfoData | null {
                 title: "Is an As-Salt Day Trip from Amman Worth It?",
                 seoTitle: "As-Salt Day Trip from Amman 2026 | Honest Review",
                 description: "An honest look at As-Salt, Jordan's lesser-known Ottoman-era hill town, as a day trip from Amman.",
-                heroImage: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/cbdf5309b8e25ac8a52c3fd953ee0052451a05c69ce391000603d22d349154fb.png",
+                heroImage: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/fc04999b7df70c20982035d3bccb6589b586627c1a1a20b4807363031bcef9d7.jpg",
                 sections: [
-                    { title: "The Short Answer", content: "As-Salt is a UNESCO-listed Ottoman-era hill town close to Amman, far less visited than Jerash or the Dead Sea — worth it specifically for travellers who want a quieter, more local-feeling day away from the bigger-name sites.", tourCard: { slug: "as-salt-city-tour-full-day-from-amman", title: "As-Salt City Tour – Full Day from Amman", description: "A full-day tour of the Ottoman-era hill town of As-Salt.", price: "From $380", duration: "8 hours", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/cbdf5309b8e25ac8a52c3fd953ee0052451a05c69ce391000603d22d349154fb.png" } },
+                    { title: "The Short Answer", content: "As-Salt is a UNESCO-listed Ottoman-era hill town close to Amman, far less visited than Jerash or the Dead Sea — worth it specifically for travellers who want a quieter, more local-feeling day away from the bigger-name sites.", tourCard: { slug: "as-salt-city-tour-full-day-from-amman", title: "As-Salt City Tour – Full Day from Amman", description: "A full-day tour of the Ottoman-era hill town of As-Salt.", price: "From $380", duration: "8 hours", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/fc04999b7df70c20982035d3bccb6589b586627c1a1a20b4807363031bcef9d7.jpg" } },
                     { title: "Alternative: Al-Salt and Downtown Amman Day Trip", content: "This pairs As-Salt with downtown Amman in one day, useful if you want to combine the quieter town with some city time too.", tourCard: { slug: "amman-al-salt-and-downtown-day-trip", title: "Amman: Al-Salt and Downtown Day Trip", description: "As-Salt combined with downtown Amman.", price: "From $248", duration: "7 hours", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/91b6191443cbdc64b265cf30c7a546fef1115212d56567ccbce90322f9932392.jpg" } },
                     { title: "Practical Tips", content: "As-Salt's yellow-limestone architecture and hillside streets are genuinely distinct from Amman's modern concrete sprawl — a good contrast stop if you've already done the bigger sites." }
                 ],
@@ -1167,9 +1167,9 @@ export function getJordanInfoContent(slug: string): CityInfoData | null {
                 title: "Best Ways to Experience Petra Beyond the Ruins Themselves",
                 seoTitle: "Petra Pottery Class & VR Experience 2026",
                 description: "Compare two unusual Petra experiences beyond walking the site itself — a hands-on pottery class with dinner, and a virtual reality recreation of Nabatean daily life.",
-                heroImage: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/86dac525fb1bb7ab16cde4d12998e1491185c0435d1626d91ceee62c3d6f56e4.jpg",
+                heroImage: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/07cdfe3cc428410bb8669c305999e66813827191a7b4dee3635ddd389d3a2c9b.jpg",
                 sections: [
-                    { title: "The Short Answer", content: "Two options go beyond simply walking through the ruins — a hands-on pottery class paired with an Old Town walk and dinner, or a short virtual reality recreation of daily Nabatean life.", tourCard: { slug: "petra-pottery-class-old-town-walk-and-dinner", title: "Petra: Pottery Class, Old Town Walk, and Dinner", description: "A pottery class, Old Town walk, and dinner in Petra.", price: "From $647", duration: "1 day", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/86dac525fb1bb7ab16cde4d12998e1491185c0435d1626d91ceee62c3d6f56e4.jpg" } },
+                    { title: "The Short Answer", content: "Two options go beyond simply walking through the ruins — a hands-on pottery class paired with an Old Town walk and dinner, or a short virtual reality recreation of daily Nabatean life.", tourCard: { slug: "petra-pottery-class-old-town-walk-and-dinner", title: "Petra: Pottery Class, Old Town Walk, and Dinner", description: "A pottery class, Old Town walk, and dinner in Petra.", price: "From $647", duration: "1 day", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/07cdfe3cc428410bb8669c305999e66813827191a7b4dee3635ddd389d3a2c9b.jpg" } },
                     { title: "Quick and Immersive: Virtual Reality Nabateans Experience", content: "A short 20-minute VR experience recreating daily life among the Nabateans who built Petra, a quick add-on rather than a full activity.", tourCard: { slug: "petra-virtual-reality-nabateans-daily-life-3d-8k", title: "Petra: Virtual Reality Nabateans Daily Life 3D 8K", description: "A VR recreation of Nabatean daily life in Petra.", price: "From $20", duration: "20 minutes", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/72f247e1d66e127244e8002b36d518e33bcdae720ef265d92e233f6cb99901ee.jpeg" } },
                     { title: "Practical Tips", content: "The VR experience works well as a short add-on either before or after the main site visit, while the pottery class is a half-day-plus commitment best planned as its own evening." }
                 ],

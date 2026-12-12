@@ -46,7 +46,7 @@ export function getTurkeyInfoContent(slug: string): CityInfoData | null {
       return {
         title: "30+ Best Things to Do in Istanbul (2026): The Complete List",
         description: "From Hagia Sophia's layered history to the Grand Bazaar's 4,000 shops and a sunset Bosphorus cruise — the real list of what's worth your time in Istanbul, organized by neighborhood.",
-        heroImage: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/f5607be4dd08f484cc80fcd27b73def85102de6e9ec8ad711fcfaf0526b2025b.png",
+        heroImage: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/028e42ae6511ee73dfe1c79d70ad49ed07bb85e5dd794dbda6c3d6d940d13eac.png",
         fastFacts: [
           { icon: "Landmark", label: "Top landmark", value: "Hagia Sophia — a Byzantine church, then a mosque, then a museum, and a mosque again since 2020" },
           { icon: "MapPin", label: "Best half-day trip", value: "A Bosphorus cruise, by public ferry or a guided sunset boat" },
@@ -82,7 +82,7 @@ export function getTurkeyInfoContent(slug: string): CityInfoData | null {
       return {
         title: "Istanbul Travel Guide 2026: Everything You Need to Know Before You Go",
         description: "A practical first-time guide to Istanbul — e-Visa rules, the Istanbulkart transit card, currency, language and what makes this city genuinely different from the rest of Europe or the Middle East.",
-        heroImage: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/f5607be4dd08f484cc80fcd27b73def85102de6e9ec8ad711fcfaf0526b2025b.png",
+        heroImage: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/028e42ae6511ee73dfe1c79d70ad49ed07bb85e5dd794dbda6c3d6d940d13eac.png",
         fastFacts: [
           { icon: "Globe", label: "Entry", value: "Most Western nationalities need an e-Visa, applied for online before travel — not visa-free" },
           { icon: "DollarSign", label: "Currency", value: "Turkish Lira (TRY) — cards widely accepted, but small vendors and bazaars often prefer cash" },
@@ -121,7 +121,7 @@ export function getTurkeyInfoContent(slug: string): CityInfoData | null {
           {
             title: "Morning: Hagia Sophia, the Blue Mosque and the Basilica Cistern",
             content: "Start early at **Hagia Sophia** — arriving near opening avoids both the heaviest crowds and the midday prayer-time closures to non-worshippers. Cross Sultanahmet Square to the **Blue Mosque**, then walk a few minutes to the **Basilica Cistern**, a sixth-century underground water reservoir whose columns, dim lighting and reflecting pools make it one of the more atmospheric indoor stops in the old city, famous partly from its James Bond cameo.",
-            tourCard: { slug: "istanbul-5-in-1-hagia-sophia-topkapi-cistern", title: "Istanbul: 5-in-1 Hagia Sophia Topkapi Cistern & Grand Bazaar", description: "A guided morning-to-afternoon loop covering the Sultanahmet core in one booking.", price: "From $116", duration: "6 hours", rating: "4.6", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/f5607be4dd08f484cc80fcd27b73def85102de6e9ec8ad711fcfaf0526b2025b.png" },
+            tourCard: { slug: "istanbul-5-in-1-hagia-sophia-topkapi-cistern", title: "Istanbul: 5-in-1 Hagia Sophia Topkapi Cistern & Grand Bazaar", description: "A guided morning-to-afternoon loop covering the Sultanahmet core in one booking.", price: "From $116", duration: "6 hours", rating: "4.6", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/028e42ae6511ee73dfe1c79d70ad49ed07bb85e5dd794dbda6c3d6d940d13eac.png" },
           },
           {
             title: "Midday: Topkapi Palace and the Grand Bazaar",
@@ -172,7 +172,7 @@ export function getTurkeyInfoContent(slug: string): CityInfoData | null {
       return {
         title: "Turkey Visa Guide 2026: The e-Visa, Who Needs What and How to Apply",
         description: "Turkey isn't visa-free for most Western travelers — the e-Visa is mandatory, and getting the process right before you fly avoids a scramble at check-in. Here's exactly what each traveler actually needs.",
-        heroImage: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/f5607be4dd08f484cc80fcd27b73def85102de6e9ec8ad711fcfaf0526b2025b.png",
+        heroImage: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/028e42ae6511ee73dfe1c79d70ad49ed07bb85e5dd794dbda6c3d6d940d13eac.png",
         fastFacts: [
           { icon: "FileText", label: "Who needs it", value: "Most Western nationalities, including the US, UK, Canada and Australia — Turkey is not visa-free for these passports" },
           { icon: "DollarSign", label: "Typical cost", value: "Roughly USD 20-90 depending on nationality, paid online when applying" },
@@ -1015,7 +1015,7 @@ export function getTurkeyInfoContent(slug: string): CityInfoData | null {
           {
             title: "Saturday: The Sultanahmet Core, Front-Loaded",
             content: "Spend Saturday entirely on the **historic peninsula**: Hagia Sophia and the Blue Mosque first thing in the morning, the Basilica Cistern and Topkapi Palace through midday, and the Grand Bazaar for a late-afternoon haggling session before dinner. This is the same core as the 1-day itinerary, but with a weekend's slightly more relaxed pacing rather than racing against a single sunset deadline.\n\nBook skip-the-line tickets for Topkapi and the Cistern specifically for a weekend trip, since Saturday draws the heaviest combined tourist and local visitor volume of the week at most major sights.",
-            tourCard: { slug: "istanbul-5-in-1-hagia-sophia-topkapi-cistern", title: "Istanbul: 5-in-1 Hagia Sophia Topkapi Cistern & Grand Bazaar", description: "A single guided booking covering the entire Sultanahmet core, well-suited to a tight weekend schedule.", price: "From $116", duration: "6 hours", rating: "4.6", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/f5607be4dd08f484cc80fcd27b73def85102de6e9ec8ad711fcfaf0526b2025b.png" },
+            tourCard: { slug: "istanbul-5-in-1-hagia-sophia-topkapi-cistern", title: "Istanbul: 5-in-1 Hagia Sophia Topkapi Cistern & Grand Bazaar", description: "A single guided booking covering the entire Sultanahmet core, well-suited to a tight weekend schedule.", price: "From $116", duration: "6 hours", rating: "4.6", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/1b44af7231431a022707803dda9ec2ec10f3506f58ffb789c569ee2a46d18375.png" },
           },
           {
             title: "Sunday: Choose One — Bosphorus, Galata or a Hamam",

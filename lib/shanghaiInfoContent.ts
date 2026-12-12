@@ -9,7 +9,7 @@ export function getShanghaiInfoContent(slug: string): CityInfoData | null {
       return {
         title: "Best Time to Visit Shanghai: Weather, Typhoons & Crowds by Month (2026)",
         description: "Shanghai's climate is humid subtropical with a real typhoon season. Spring and autumn are the sweet spots — here's the month-by-month breakdown and the weeks worth avoiding.",
-        heroImage: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/0f00744670e8541da39765d",
+        heroImage: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/0f00744670e8541da39765d8127d11a05848c13c9ce1f2ff8d93fde528e3cc8c.jpg",
         fastFacts: [
           { icon: "Flower", label: "Best months", value: "March-May and September-November" },
           { icon: "CloudRain", label: "Typhoon season", value: "July-September (direct hits rare, heavy rain common)" },
@@ -24,7 +24,7 @@ export function getShanghaiInfoContent(slug: string): CityInfoData | null {
           {
             title: "Summer Heat, Humidity and Typhoons",
             content: "**June through August** is Shanghai's hot season, with daytime temperatures commonly in the low-to-mid 30s°C (high 80s-90s°F) and humidity that makes it feel significantly hotter — this is also the city's rainiest stretch, including a plum-rain period in June that brings extended damp, overcast weather before the full summer heat arrives.\n\n**Typhoon season (July-September)** rarely means a direct, destructive hit on the city itself — Shanghai is more often affected by the heavy rain and wind bands on a typhoon's periphery than a full landfall — but it does mean flight delays, occasional flooding on low-lying streets, and outdoor activities like river cruises or Zhujiajiao boat rides getting cancelled on short notice during active storm warnings. If you're traveling in this window, build in flexibility rather than a tightly packed schedule with no slack days.",
-            tourCard: { slug: "shanghai-river-ferry-and-bund-tour-with-local", title: "Shanghai: River Ferry and Bund Tour with Local English Guide", description: "A good weather-flexible option outside peak storm warnings — the Huangpu stays calmer than the open sea even when a typhoon is nearby.", price: "From $101", duration: "Half day", rating: "4.7", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/0f00744670e8541da39765d" }
+            tourCard: { slug: "shanghai-river-ferry-and-bund-tour-with-local", title: "Shanghai: River Ferry and Bund Tour with Local English Guide", description: "A good weather-flexible option outside peak storm warnings — the Huangpu stays calmer than the open sea even when a typhoon is nearby.", price: "From $101", duration: "Half day", rating: "4.7", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/0f00744670e8541da39765d8127d11a05848c13c9ce1f2ff8d93fde528e3cc8c.jpg" }
           },
           {
             title: "Winter and Crowds",
@@ -43,7 +43,7 @@ export function getShanghaiInfoContent(slug: string): CityInfoData | null {
       return {
         title: "25 Best Things to Do in Shanghai (2026): The Complete List",
         description: "From the Bund's skyline to Zhujiajiao's canals — everything genuinely worth your time in Shanghai, organized by what kind of day you're planning.",
-        heroImage: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/shanghai-bund-skyline",
+        heroImage: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/ff827fc5303a8ce99f3f40df52b26a75e42365ae73d79c93258779b0ae48a0db.jpg",
         sections: [
           {
             title: "The Skyline: Bund, Pudong & Shanghai Tower",
@@ -52,12 +52,12 @@ export function getShanghaiInfoContent(slug: string): CityInfoData | null {
           {
             title: "Old Shanghai: Yu Garden, Old Town & French Concession",
             content: "**Yu Garden** — a Ming dynasty classical garden surrounded by a lively bazaar; go early to see the garden itself before the bazaar crowds peak.\n\n**French Concession** — Shanghai's former French colonial district, now the city's best neighborhood for tree-lined streets, independent cafes and boutique shopping; Wukang Road is its most photographed corner.\n\n**City God Temple** — a Taoist temple adjoining Yu Garden, genuinely active rather than purely a tourist stop.\n\n**Jing'an Temple** — a gold-roofed Buddhist temple that feels startlingly out of place amid Jing'an district's glass office towers, which is exactly why it's worth the stop.",
-            tourCard: { slug: "shanghai-yu-garden-and-city-god-temple-culture", title: "Shanghai: Yu Garden and City God Temple Culture Tour", description: "The old-town pairing done properly — garden and temple together with context, rather than a rushed bazaar walk-through.", price: "From $102", duration: "Half day", rating: "4.7", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/shanghai-yu-garden" }
+            tourCard: { slug: "shanghai-yu-garden-and-city-god-temple-culture", title: "Shanghai: Yu Garden and City God Temple Culture Tour", description: "The old-town pairing done properly — garden and temple together with context, rather than a rushed bazaar walk-through.", price: "From $102", duration: "Half day", rating: "4.7", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/59e546ad1051c7a4eb6ea93ebd859813854bfa0cc37cdfecbdeacaa8e984451c.png" }
           },
           {
             title: "Day Trips and Family Activities",
             content: "**Zhujiajiao water town** — a canal town around an hour from the city, the easiest authentic water-town day trip without the longer haul to Suzhou.\n\n**Suzhou** — a bullet train away (roughly 25-40 minutes depending on the service), home to UNESCO-listed classical gardens and generally considered the better day-trip option if you only have time for one.\n\n**Shanghai Disneyland** — the first Disney park on the Chinese mainland, genuinely worth a dedicated day rather than a half-day add-on.\n\n**ERA Intersection of Time** — Shanghai's resident acrobatics show, a long-running and consistently well-reviewed evening activity.",
-            tourCard: { slug: "modern-suzhou-ancient-water-town-tour-with-boat", title: "Modern Suzhou & Ancient Water Town Tour with Boat Ride", description: "Suzhou's gardens and canals in one day trip from Shanghai, with a boat ride included.", price: "From $440", duration: "Full day", rating: "4.8", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/suzhou-canal" }
+            tourCard: { slug: "modern-suzhou-ancient-water-town-tour-with-boat", title: "Modern Suzhou & Ancient Water Town Tour with Boat Ride", description: "Suzhou's gardens and canals in one day trip from Shanghai, with a boat ride included.", price: "From $440", duration: "Full day", rating: "4.8", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/c925e04a14efb83f1818f652bcb7a3413ffde2990f0bad25c285d694211c205a.png" }
           }
         ],
         faqs: [
@@ -71,7 +71,7 @@ export function getShanghaiInfoContent(slug: string): CityInfoData | null {
       return {
         title: "Shanghai Travel Guide 2026: Everything You Need to Plan Your Trip",
         description: "A practical Shanghai travel guide — getting around, when to go, what to see, and how Shanghai differs from Beijing for first-time China visitors.",
-        heroImage: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/shanghai-bund-night",
+        heroImage: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/2142556d7e53de8f88ad93c38bfe62a57def4fdfa86b874e6e07be2792e3e1f1.jpeg",
         sections: [
           {
             title: "Before You Go",
@@ -84,7 +84,7 @@ export function getShanghaiInfoContent(slug: string): CityInfoData | null {
           {
             title: "What to See",
             content: "The essentials — Bund, Yu Garden, French Concession, Zhujiajiao or Suzhou as a day trip — are covered in our [things to do](/china/shanghai/things-to-do-in-shanghai) guide. If you're deciding between Shanghai and Beijing with limited time for a China trip overall, see our direct [Shanghai vs Beijing](/china/shanghai/shanghai-vs-beijing-which-to-visit) comparison — the short version is that Shanghai is the more modern, walkable, Western-visitor-friendly city, while Beijing has the heavier historic weight with the Great Wall and Forbidden City.",
-            tourCard: { slug: "shanghai-zhujiajiao-french-concession-bund-day", title: "Shanghai: Zhujiajiao, French Concession & Bund Day Tour", description: "A one-day sampler covering the water town, the old colonial district and the skyline — a good first-timer's overview.", price: "From $152", duration: "Full day", rating: "4.7", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/shanghai-zhujiajiao" }
+            tourCard: { slug: "shanghai-zhujiajiao-french-concession-bund-day", title: "Shanghai: Zhujiajiao, French Concession & Bund Day Tour", description: "A one-day sampler covering the water town, the old colonial district and the skyline — a good first-timer's overview.", price: "From $152", duration: "Full day", rating: "4.7", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/f5289f88053c401761de0b2bfb5356a95923802f3accd0f4e26c2e332973397f.jpg" }
           }
         ],
         faqs: [
@@ -98,12 +98,12 @@ export function getShanghaiInfoContent(slug: string): CityInfoData | null {
       return {
         title: "The Perfect 1-Day Shanghai Itinerary",
         description: "A realistic one-day Shanghai plan covering the Bund, Yu Garden and the French Concession without rushing any of them.",
-        heroImage: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/shanghai-yu-garden-bund",
+        heroImage: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/463fac1f1ac4b910643ae5c2d36a9cb724e0f74da2bc9e36587fae3b4bd7b488.png",
         sections: [
           {
             title: "Morning: Old Shanghai",
             content: "**9:00am** — Start at **Yu Garden**, ideally right at opening before the surrounding bazaar fills with both tourists and the day's retail crowd. Budget an hour inside the garden itself.\n**10:30am** — Walk through the **Yu Garden Bazaar** and stop at the adjoining **City God Temple**.\n**12:00pm** — Lunch nearby; the old town has good, casual local food if you skip the tourist-facing restaurants directly on the bazaar's main lane.",
-            tourCard: { slug: "shanghai-yu-garden-and-city-god-temple-culture", title: "Shanghai: Yu Garden and City God Temple Culture Tour", description: "The morning done with context rather than a rushed solo walk through the bazaar crowds.", price: "From $102", duration: "Half day", rating: "4.7", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/shanghai-yu-garden" }
+            tourCard: { slug: "shanghai-yu-garden-and-city-god-temple-culture", title: "Shanghai: Yu Garden and City God Temple Culture Tour", description: "The morning done with context rather than a rushed solo walk through the bazaar crowds.", price: "From $102", duration: "Half day", rating: "4.7", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/c017c4eec561d2c349a3287195baa391a64d70e65227cb607091bef1ae132e36.png" }
           },
           {
             title: "Afternoon: French Concession",
@@ -112,7 +112,7 @@ export function getShanghaiInfoContent(slug: string): CityInfoData | null {
           {
             title: "Evening: The Bund",
             content: "**5:30pm** — Make your way to **the Bund** in time for golden hour and the transition to night, when both the historic Bund buildings and Pudong's skyline across the river light up.\n**7:00pm** — Dinner at a Bund-facing restaurant, or walk across to Pudong for dinner with the reverse view back at the Bund.\n**8:30pm** — A Huangpu River night cruise is the natural close to the day if you haven't done one yet — it's the single most efficient way to see both skylines from the water.",
-            tourCard: { slug: "shanghaivip-huangpu-night-cruise-with-guide-bund", title: "Shanghai: VIP Huangpu Night Cruise with Guide & Bund Views", description: "The evening close to a one-day Shanghai itinerary — both skylines from the water after dark.", price: "From $41", duration: "1-2 hours", rating: "4.6", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/shanghai-night-cruise" }
+            tourCard: { slug: "shanghaivip-huangpu-night-cruise-with-guide-bund", title: "Shanghai: VIP Huangpu Night Cruise with Guide & Bund Views", description: "The evening close to a one-day Shanghai itinerary — both skylines from the water after dark.", price: "From $41", duration: "1-2 hours", rating: "4.6", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/502dc968a5a5e9e47188ca8d4a417a78ead553fb237e81f6190b3e05b227d2a0.png" }
           }
         ],
         faqs: [
@@ -125,7 +125,7 @@ export function getShanghaiInfoContent(slug: string): CityInfoData | null {
       return {
         title: "The Perfect 3-Day Shanghai Itinerary",
         description: "A complete 3-day Shanghai plan — the city center on days one and two, a Suzhou or Zhujiajiao day trip on day three.",
-        heroImage: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/shanghai-skyline-pudong",
+        heroImage: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/47236c98a04f459b5122cfefdd3b6a4c245c0cd612ec00c4b9454a1a62b06952.jpg",
         sections: [
           {
             title: "Day 1: Old Town, French Concession & the Bund",
@@ -134,12 +134,12 @@ export function getShanghaiInfoContent(slug: string): CityInfoData | null {
           {
             title: "Day 2: Pudong Skyline & Shanghai Tower",
             content: "Spend day two on the Pudong side you admired from across the river the night before. Go up the **Shanghai Tower's** observation deck in the morning when visibility is typically best, before afternoon haze builds. In the afternoon, Nanjing Road's pedestrian shopping street connects back toward the Bund if you want a second pass at street level, or the **Jade Buddha Temple** for a quieter, less crowded religious site than Yu Garden's busy old town.",
-            tourCard: { slug: "shanghai-tower-observation-deck-admission-ticket", title: "Shanghai Tower: Observation Deck Admission Ticket", description: "The world's second-tallest building, best visited in the morning before afternoon haze sets in.", price: "From $66", duration: "1-2 hours", rating: "4.7", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/shanghai-tower" }
+            tourCard: { slug: "shanghai-tower-observation-deck-admission-ticket", title: "Shanghai Tower: Observation Deck Admission Ticket", description: "The world's second-tallest building, best visited in the morning before afternoon haze sets in.", price: "From $66", duration: "1-2 hours", rating: "4.7", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/07ff436c9a734507b3c3340b473dd4dcee0338e7b43dd49afd92aa0d4cff802d.png" }
           },
           {
             title: "Day 3: Suzhou or Zhujiajiao",
             content: "Use the third day for a day trip. **Suzhou** is the stronger pick if you want UNESCO-listed classical gardens and have the roughly 25-40 minute bullet train journey each way built into your day — this is the better choice if you can only pick one. **Zhujiajiao** is closer (around an hour) and a good lighter option if you'd rather spend less of the day in transit and more time wandering canals. Either works as a full day with return by early evening.",
-            tourCard: { slug: "private-suzhou-day-trip-from-shanghai-by-bullet", title: "Private Suzhou Day Trip from Shanghai by Bullet Train", description: "The stronger day-trip pick if you can only do one — classical gardens via a fast, comfortable train.", price: "From $585", duration: "Full day", rating: "4.8", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/suzhou-garden" }
+            tourCard: { slug: "private-suzhou-day-trip-from-shanghai-by-bullet", title: "Private Suzhou Day Trip from Shanghai by Bullet Train", description: "The stronger day-trip pick if you can only do one — classical gardens via a fast, comfortable train.", price: "From $585", duration: "Full day", rating: "4.8", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/d0823f098ca65e1ed830720e1577c2425d29fc102476d322ac2b72fdf5cdb1df.png" }
           }
         ],
         faqs: [
@@ -152,7 +152,7 @@ export function getShanghaiInfoContent(slug: string): CityInfoData | null {
       return {
         title: "The Bund, Shanghai: Complete Visitor Guide",
         description: "What the Bund actually is, why it looks the way it does, the best viewpoints on both sides of the river, and when to go for the best light.",
-        heroImage: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/shanghai-bund-skyline",
+        heroImage: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/ff827fc5303a8ce99f3f40df52b26a75e42365ae73d79c93258779b0ae48a0db.jpg",
         fastFacts: [
           { icon: "MapPin", label: "Location", value: "Western bank of the Huangpu River, central Shanghai" },
           { icon: "Clock", label: "Best time", value: "Dusk into early evening, both sides lit" },
@@ -167,7 +167,7 @@ export function getShanghaiInfoContent(slug: string): CityInfoData | null {
           {
             title: "Which Side to Walk and When",
             content: "Most visitors default to walking the Bund promenade itself, looking across at Pudong's skyline — this is the classic photo, especially once the **Oriental Pearl Tower**, **Jin Mao Tower** and **Shanghai Tower** all light up after dark. Fewer visitors realize the reverse view, from Pudong's riverside promenade (near the IFC mall or Lujiazui) looking back at the Bund's historic facades, is arguably just as good and noticeably less crowded.\n\n**Best time**: arrive around 30-45 minutes before sunset to see the transition from daylight to the full night lighting, which generally switches on shortly after dusk. Weekday evenings are meaningfully less crowded than weekends; Chinese public holidays can make the promenade genuinely packed.",
-            tourCard: { slug: "shanghai-the-bund-decoded-archi-economy-politics", title: "Shanghai: The Bund Decoded: Archi, Economy, Politics Stories", description: "A guided walk that explains why the buildings look the way they do, rather than just a photo stop.", price: "From $156", duration: "2-3 hours", rating: "4.7", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/shanghai-bund-walk" }
+            tourCard: { slug: "shanghai-the-bund-decoded-archi-economy-politics", title: "Shanghai: The Bund Decoded: Archi, Economy, Politics Stories", description: "A guided walk that explains why the buildings look the way they do, rather than just a photo stop.", price: "From $156", duration: "2-3 hours", rating: "4.7", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/d470249b64bcdbd15e028053b7332e3e211f6be691da490e17cab27c1134707a.png" }
           },
           {
             title: "Combining the Bund With a Cruise",
@@ -185,7 +185,7 @@ export function getShanghaiInfoContent(slug: string): CityInfoData | null {
       return {
         title: "Shanghai Tower Tickets: Prices, Floors and Is It Worth It",
         description: "Everything to know before booking Shanghai Tower's observation deck — ticket prices, which floor you actually reach, and how it compares to the Oriental Pearl Tower and Jin Mao Tower.",
-        heroImage: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/shanghai-tower-observation",
+        heroImage: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/0f00744670e8541da39765d8127d11a05848c13c9ce1f2ff8d93fde528e3cc8c.jpg",
         fastFacts: [
           { icon: "Building2", label: "Height", value: "World's second-tallest building" },
           { icon: "Ticket", label: "Observation deck ticket", value: "Roughly ¥180-200" },
@@ -200,7 +200,7 @@ export function getShanghaiInfoContent(slug: string): CityInfoData | null {
           {
             title: "Ticket Prices and Booking",
             content: "Observation deck entry generally runs roughly **¥180-200**, noticeably more than either the Jin Mao Tower or Oriental Pearl Tower's equivalent decks, reflecting both its height and its newer, more premium presentation. Advance online booking is recommended, especially on weekends, though it's generally less of a hard sellout risk than Forbidden City tickets in Beijing — same-day tickets are usually available, just with potentially longer queues.\n\nSome evening-specific tickets or combined packages pair the observation deck with a Bund walking tour or river cruise — worth considering if you want the day bookended by the same skyline from two different angles, ground level at the Bund and from 118 floors up.",
-            tourCard: { slug: "shanghai-tower-observation-deck-admission-ticket", title: "Shanghai Tower: Observation Deck Admission Ticket", description: "Standard advance-booked entry to the observation deck near the 118th floor.", price: "From $66", duration: "1-2 hours", rating: "4.7", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/shanghai-tower" }
+            tourCard: { slug: "shanghai-tower-observation-deck-admission-ticket", title: "Shanghai Tower: Observation Deck Admission Ticket", description: "Standard advance-booked entry to the observation deck near the 118th floor.", price: "From $66", duration: "1-2 hours", rating: "4.7", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/0b650f72389b1d9471a65af8cda6af94416c7758c4e237945a374af33412492f.jpeg" }
           },
           {
             title: "Is It Worth It Compared to the Alternatives",
@@ -218,7 +218,7 @@ export function getShanghaiInfoContent(slug: string): CityInfoData | null {
       return {
         title: "Yu Garden, Shanghai: Complete Visitor Guide",
         description: "What to see in Yu Garden, how it differs from the surrounding bazaar, ticket prices and the best time to go before the crowds peak.",
-        heroImage: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/shanghai-yu-garden",
+        heroImage: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/59e546ad1051c7a4eb6ea93ebd859813854bfa0cc37cdfecbdeacaa8e984451c.png",
         fastFacts: [
           { icon: "Ticket", label: "Entry", value: "Around ¥40" },
           { icon: "Clock", label: "Time needed", value: "1-1.5 hours for the garden itself" },
@@ -233,7 +233,7 @@ export function getShanghaiInfoContent(slug: string): CityInfoData | null {
           {
             title: "What to See Inside",
             content: "Highlights include the **Exquisite Jade Rock**, a famous limestone rock formation said to have been intended for the imperial palace before ending up here, the **Grand Rockery**, one of the oldest and largest rock formations of its kind south of the Yangtze, and several pavilions whose carved details reward slow walking rather than a quick pass-through.\n\nBudget around an hour to ninety minutes for the garden itself — it's not large, but the winding layout and crowds (especially midday) make it feel slower to move through than its actual size suggests.",
-            tourCard: { slug: "shanghai-yu-garden-and-city-god-temple-culture", title: "Shanghai: Yu Garden and City God Temple Culture Tour", description: "A guided visit that separates the garden's real history from the surrounding bazaar's commercial noise.", price: "From $102", duration: "Half day", rating: "4.7", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/shanghai-yu-garden" }
+            tourCard: { slug: "shanghai-yu-garden-and-city-god-temple-culture", title: "Shanghai: Yu Garden and City God Temple Culture Tour", description: "A guided visit that separates the garden's real history from the surrounding bazaar's commercial noise.", price: "From $102", duration: "Half day", rating: "4.7", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/a8d0fb2e375e3118855bb32076c59123a61780afe3f49e4f014c1f8329a8849c.png" }
           },
           {
             title: "Tickets and Timing",
@@ -251,7 +251,7 @@ export function getShanghaiInfoContent(slug: string): CityInfoData | null {
       return {
         title: "Zhujiajiao Water Town: Complete Guide to Shanghai's Easiest Day Trip",
         description: "What Zhujiajiao is, how it compares to Suzhou, how to get there, and what's actually worth doing once you arrive.",
-        heroImage: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/zhujiajiao-water-town",
+        heroImage: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/0f00744670e8541da39765d8127d11a05848c13c9ce1f2ff8d93fde528e3cc8c.jpg",
         fastFacts: [
           { icon: "Clock", label: "Distance from Shanghai", value: "Around 1 hour" },
           { icon: "Ticket", label: "Old town entry", value: "Free to walk; individual sites and boat rides ticketed separately" },
@@ -266,7 +266,7 @@ export function getShanghaiInfoContent(slug: string): CityInfoData | null {
           {
             title: "Zhujiajiao vs Suzhou: Which One to Pick",
             content: "If you can only do one water-town-style day trip from Shanghai, the honest comparison is: **Zhujiajiao** is closer, simpler, and a good half-day taste of canal-town atmosphere, but it is smaller and, being so close to Shanghai, noticeably more touristy and commercialized than it might appear in photos. **Suzhou** is further (a 25-40 minute bullet train versus an hour-plus drive or bus to Zhujiajiao) but delivers genuinely more — UNESCO-listed classical gardens, a larger historic old town, and a city that functions as a real destination rather than a single afternoon stop.\n\nOur honest take: if you have a full day to spare, go to Suzhou. If you only have a half day, or you're combining the water town with the French Concession and the Bund in the same day, Zhujiajiao's shorter travel time makes more sense.",
-            tourCard: { slug: "from-shanghai-zhujiajiao-water-town-day-trip-with", title: "From Shanghai: Zhujiajiao Water Town Day Trip with Boat Ride", description: "A standard half-day version including the canal boat ride, built for exactly the shorter-trip case.", price: "From $676", duration: "Half day", rating: "4.7", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/zhujiajiao-boat" }
+            tourCard: { slug: "from-shanghai-zhujiajiao-water-town-day-trip-with", title: "From Shanghai: Zhujiajiao Water Town Day Trip with Boat Ride", description: "A standard half-day version including the canal boat ride, built for exactly the shorter-trip case.", price: "From $676", duration: "Half day", rating: "4.7", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/91a5111c75aad1f5a057a6cc7a293f2d94337c808e9f9957fe249b6fd06bc810.png" }
           },
           {
             title: "Getting There and Practical Tips",
@@ -284,7 +284,7 @@ export function getShanghaiInfoContent(slug: string): CityInfoData | null {
       return {
         title: "Shanghai French Concession Guide: History, Streets & What to See",
         description: "What the French Concession actually was, why it looks different from the rest of Shanghai, and the specific streets worth walking.",
-        heroImage: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/shanghai-french-concession",
+        heroImage: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/0f00744670e8541da39765d8127d11a05848c13c9ce1f2ff8d93fde528e3cc8c.jpg",
         sections: [
           {
             title: "What the French Concession Was",
@@ -293,7 +293,7 @@ export function getShanghaiInfoContent(slug: string): CityInfoData | null {
           {
             title: "The Streets and Corners Worth Seeking Out",
             content: "**Wukang Road** is the single most photographed street, anchored by the distinctive curved Normandie Apartments building at its southern end — genuinely worth the walk even though it's become a popular photo spot and can get crowded.\n\n**Xintiandi** is a redeveloped, more polished and commercialized stretch of restored shikumen (traditional Shanghai row-house) architecture, now packed with restaurants and bars — more a nightlife and dining district than a historic walk, but worth knowing as distinct from the quieter residential streets nearby.\n\n**Tianzifang** is a warren of narrow alleys converted into boutique shops, galleries and cafes within original shikumen housing, with a scrappier, less polished feel than Xintiandi.",
-            tourCard: { slug: "shanghai-former-french-concession-bike-tour-with", title: "Shanghai: Former French Concession Bike Tour with Brunch", description: "Covers more ground than walking alone, with a brunch stop built into the route.", price: "From $323", duration: "Half day", rating: "4.7", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/french-concession-bike" }
+            tourCard: { slug: "shanghai-former-french-concession-bike-tour-with", title: "Shanghai: Former French Concession Bike Tour with Brunch", description: "Covers more ground than walking alone, with a brunch stop built into the route.", price: "From $323", duration: "Half day", rating: "4.7", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/a8ccae98f69726bd1dceea0f0e6987ef6a74315d3e331f4811bc6e9802ecaef9.jpg" }
           },
           {
             title: "How to Spend Time There",
@@ -311,7 +311,7 @@ export function getShanghaiInfoContent(slug: string): CityInfoData | null {
       return {
         title: "Shanghai Food Guide 2026: What to Eat and Where",
         description: "From xiaolongbao to a proper hairy crab dinner — a practical guide to Shanghai's food culture and the dishes worth seeking out.",
-        heroImage: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/shanghai-xiaolongbao",
+        heroImage: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/0f00744670e8541da39765d8127d11a05848c13c9ce1f2ff8d93fde528e3cc8c.jpg",
         sections: [
           {
             title: "Xiaolongbao: Shanghai's Essential Dish",
@@ -320,7 +320,7 @@ export function getShanghaiInfoContent(slug: string): CityInfoData | null {
           {
             title: "Beyond Dumplings: Local Shanghai Cuisine",
             content: "Shanghainese cuisine proper (benbangcai) leans sweeter and richer than much of Chinese cooking, built around soy and sugar-based braising — **hongshao rou** (red-braised pork belly) is the signature dish, along with **drunken chicken**, chilled and steeped in Shaoxing wine, and **hairy crab**, a genuinely seasonal autumn delicacy (roughly October-November) worth timing a trip around if you're a serious food traveler, since it's a completely different experience outside that window.\n\nStreet food and snack culture is strongest in the old-town lanes near Yu Garden and in the French Concession's smaller side streets, away from the more tourist-facing main bazaar stalls.",
-            tourCard: { slug: "shanghai-suzhou-day-trip-with-dumpling-making", title: "Shanghai: Suzhou Day Trip with Dumpling-Making Class", description: "Combines a proper hands-on dumpling lesson with the Suzhou day trip, rather than treating food as an afterthought.", price: "From $494", duration: "Full day", rating: "4.7", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/dumpling-class" }
+            tourCard: { slug: "shanghai-suzhou-day-trip-with-dumpling-making", title: "Shanghai: Suzhou Day Trip with Dumpling-Making Class", description: "Combines a proper hands-on dumpling lesson with the Suzhou day trip, rather than treating food as an afterthought.", price: "From $494", duration: "Full day", rating: "4.7", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/0e4e5279dbacaf80fa7d24b3212d12ccde930404f4c65bfa7fa14c443301868a.jpg" }
           },
           {
             title: "Practical Food Tips",
@@ -338,7 +338,7 @@ export function getShanghaiInfoContent(slug: string): CityInfoData | null {
       return {
         title: "Shanghai Disneyland Guide 2026: Tickets, Tips and What to Prioritize",
         description: "Everything to know before visiting Shanghai Disneyland — the first Disney park on mainland China, including its signature ride not found anywhere else.",
-        heroImage: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/shanghai-disneyland",
+        heroImage: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/0f00744670e8541da39765d8127d11a05848c13c9ce1f2ff8d93fde528e3cc8c.jpg",
         fastFacts: [
           { icon: "Calendar", label: "Opened", value: "2016" },
           { icon: "MapPin", label: "Location", value: "Pudong, roughly 40-60 min from central Shanghai" },
@@ -353,7 +353,7 @@ export function getShanghaiInfoContent(slug: string): CityInfoData | null {
           {
             title: "Tickets and When to Go",
             content: "Tickets are tiered by date (standard vs peak pricing on weekends, holidays and Chinese school breaks), and advance online booking is standard practice — this is a park, not an open-access attraction, and showing up without a pre-purchased ticket on a busy day risks a sold-out gate.\n\n**Weekdays outside Chinese school holidays** are the best time to minimize queues; Chinese public holidays and summer weekends can mean waits well over an hour for the most popular rides, including Tron. Shanghai's queue-jump system (Disney Premier Access, a paid line-skip option) is worth strongly considering for Tron specifically if your visit falls on a busier day.",
-            tourCard: { slug: "shanghai-disneyland-guided-tour-6-hour", title: "Shanghai Disneyland Guided Tour: 6-Hour Group/Private", description: "A guided option for travelers who want ticketing and logistics handled rather than navigating the park's queue systems solo.", price: "From $40", duration: "6 hours", rating: "4.5", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/shanghai-disneyland-tour" }
+            tourCard: { slug: "shanghai-disneyland-guided-tour-6-hour", title: "Shanghai Disneyland Guided Tour: 6-Hour Group/Private", description: "A guided option for travelers who want ticketing and logistics handled rather than navigating the park's queue systems solo.", price: "From $40", duration: "6 hours", rating: "4.5", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/5ac1f33e9a9426ae678b000b4a7806c370f650c26d09aa7903d8810f7ca2b9e3.jpg" }
           },
           {
             title: "Practical Tips",
@@ -371,7 +371,7 @@ export function getShanghaiInfoContent(slug: string): CityInfoData | null {
       return {
         title: "Suzhou Day Trip from Shanghai: Complete Planning Guide",
         description: "How to plan a day trip to Suzhou's classical gardens from Shanghai — train times, which gardens to prioritize, and whether to go independently or with a guide.",
-        heroImage: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/suzhou-garden",
+        heroImage: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/d0823f098ca65e1ed830720e1577c2425d29fc102476d322ac2b72fdf5cdb1df.png",
         fastFacts: [
           { icon: "Train", label: "Travel time", value: "Roughly 25-40 minutes by bullet train from Shanghai" },
           { icon: "Landmark", label: "Highlight", value: "UNESCO-listed classical gardens" },
@@ -386,7 +386,7 @@ export function getShanghaiInfoContent(slug: string): CityInfoData | null {
           {
             title: "Which Gardens to Prioritize",
             content: "Suzhou has multiple classical gardens and you will not see them all in a day — the two most commonly recommended for a first visit are the **Humble Administrator's Garden** (Zhuozheng Yuan), the largest and most celebrated of Suzhou's gardens, and the **Lingering Garden** (Liu Yuan), known for its architectural variety and considered by many garden scholars among the finest examples of the style.\n\nEach garden rewards 1-1.5 hours of unhurried walking; trying to fit three or more into a single day tends to produce a blur of similar-looking rockeries and ponds rather than genuine appreciation of what makes each one distinct. Pick two gardens plus a walk through the old town's canal streets as a realistic full day.",
-            tourCard: { slug: "private-suzhou-highlights-day-tour-from-shanghai", title: "Private Suzhou Highlights Day Tour From Shanghai", description: "A paced day covering the garden highlights without the rush of trying to see everything.", price: "From $572", duration: "Full day", rating: "4.8", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/suzhou-highlights" }
+            tourCard: { slug: "private-suzhou-highlights-day-tour-from-shanghai", title: "Private Suzhou Highlights Day Tour From Shanghai", description: "A paced day covering the garden highlights without the rush of trying to see everything.", price: "From $572", duration: "Full day", rating: "4.8", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/f888d63a4b8c0725e5c19c7f78b0e3002febf5de462459e91303b7e87e98763a.jpg" }
           },
           {
             title: "Independent vs Guided",
@@ -404,7 +404,7 @@ export function getShanghaiInfoContent(slug: string): CityInfoData | null {
       return {
         title: "Shanghai Metro Guide 2026: How to Use the Subway as a Tourist",
         description: "How ticketing and navigation work on Shanghai's metro — one of the largest systems in the world by route length — for foreign visitors.",
-        heroImage: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/shanghai-metro",
+        heroImage: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/0f00744670e8541da39765d8127d11a05848c13c9ce1f2ff8d93fde528e3cc8c.jpg",
         fastFacts: [
           { icon: "Train", label: "Network size", value: "One of the largest metro systems in the world by route length" },
           { icon: "CreditCard", label: "Payment", value: "Alipay/WeChat QR code, Shanghai Public Transportation Card, or contactless bank card on some lines" },
@@ -419,7 +419,7 @@ export function getShanghaiInfoContent(slug: string): CityInfoData | null {
           {
             title: "Navigating the Network",
             content: "All signage and in-train announcements are bilingual in Chinese and English, and station entrances have the same airport-style security bag-scanning common across Chinese metro systems — budget a few extra minutes per trip for this.\n\n**Line 2** is the backbone most tourists end up using most: it runs from **Pudong Airport** through the Lujiazui/Bund financial district area and continues toward **Hongqiao** (the domestic airport and high-speed rail hub for Suzhou day trips), making it genuinely possible to handle most of a Shanghai trip's major transit needs — airport arrival, Bund-area sightseeing, and departure toward Suzhou — on a single line.",
-            tourCard: { slug: "shanghai-former-french-concession-bike-tour-with", title: "Shanghai: Former French Concession Bike Tour with Brunch", description: "A good complement to metro-based sightseeing for the French Concession's smaller streets, which the metro doesn't reach as directly.", price: "From $323", duration: "Half day", rating: "4.7", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/french-concession-bike" }
+            tourCard: { slug: "shanghai-former-french-concession-bike-tour-with", title: "Shanghai: Former French Concession Bike Tour with Brunch", description: "A good complement to metro-based sightseeing for the French Concession's smaller streets, which the metro doesn't reach as directly.", price: "From $323", duration: "Half day", rating: "4.7", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/a04e20ca1a3dec5e8d23bdcde9c73559943aa2bdc3d09cc127f0ce98cb10c5ce.jpg" }
           },
           {
             title: "Practical Tips",
@@ -437,7 +437,7 @@ export function getShanghaiInfoContent(slug: string): CityInfoData | null {
       return {
         title: "Shanghai vs Beijing: Which Should You Visit First?",
         description: "An honest comparison of China's two biggest tourist cities — history, pace, food, logistics — to help decide which to prioritize if you can't do both.",
-        heroImage: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/shanghai-vs-beijing",
+        heroImage: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/0f00744670e8541da39765d8127d11a05848c13c9ce1f2ff8d93fde528e3cc8c.jpg",
         sections: [
           {
             title: "The Short Answer",
@@ -446,7 +446,7 @@ export function getShanghaiInfoContent(slug: string): CityInfoData | null {
           {
             title: "History and Sightseeing",
             content: "**Beijing wins decisively here.** The Great Wall alone is worth the trip for most first-time visitors, and the Forbidden City is the largest and most significant surviving imperial palace complex in the world. Shanghai's historic sites — Yu Garden, the Bund's colonial architecture — are genuinely interesting but operate on a smaller scale and a shorter historic timeline (19th-20th century treaty-port era, versus Beijing's centuries of imperial dynasties).\n\nIf seeing 'the' sites that define historic China matters most to you, Beijing is the clear choice.",
-            tourCard: { slug: "bj-in-a-day-great-wall-forbidden-city-hutong", title: "BJ in a Day: Great Wall, Forbidden City, Hutong & Acrobatics", description: "The case for Beijing in one day — the sites a first-time China visitor is least likely to forgive themselves for skipping.", price: "From $246", duration: "8 hours", rating: "4.7", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/beijing-bj-in-a-day" }
+            tourCard: { slug: "bj-in-a-day-great-wall-forbidden-city-hutong", title: "BJ in a Day: Great Wall, Forbidden City, Hutong & Acrobatics", description: "The case for Beijing in one day — the sites a first-time China visitor is least likely to forgive themselves for skipping.", price: "From $246", duration: "8 hours", rating: "4.7", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/70c602548385993fe63184f846c1d0b664db7cfcd45baf6fc9d31370e08f4080.jpg" }
           },
           {
             title: "Pace, Logistics and Food",

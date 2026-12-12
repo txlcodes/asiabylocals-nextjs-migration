@@ -6,10 +6,10 @@ export function getIsraelInfoContent(slug: string): CityInfoData | null {
             return {
                 title: "Which Is the Best Old City Tour in Jerusalem?",
                 description: "Compare real Jerusalem Old City tours — from a 3-hour circle walk to private tours of all four quarters and a Mount of Olives combo.",
-                heroImage: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/placeholder-jerusalem.jpg",
+                heroImage: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/7b1572cda02ce1d8bea5d51e0047c2749ee4a2d598fd745dee833b2ac019c690.jpeg",
                 sections: [
-                    { title: "The Short Answer", content: "Jerusalem's Old City is divided into four quarters (Jewish, Muslim, Christian, Armenian), and tours differ mainly in whether they cover all four or focus on specific sites like the Mount of Olives.", tourCard: { slug: "jerusalem-old-city-3-hours-circle-walking-tour", title: "Jerusalem: Old City 3 Hours Circle Walking Tour", description: "A standard circular walking tour of the Old City.", price: "From $1239", duration: "3 hours", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/placeholder-jerusalem.jpg" } },
-                    { title: "Best for Full Coverage: All Four Quarters", content: "This explicitly covers all four quarters of the Old City rather than focusing on just one or two.", tourCard: { slug: "jerusalem-old-city-private-tour-of-all-four", title: "Jerusalem Old City: Private Tour of All Four Quarters", description: "A private tour covering all four Old City quarters.", price: "From $1078", duration: "9 hours", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/placeholder-jerusalem.jpg" } },
+                    { title: "The Short Answer", content: "Jerusalem's Old City is divided into four quarters (Jewish, Muslim, Christian, Armenian), and tours differ mainly in whether they cover all four or focus on specific sites like the Mount of Olives.", tourCard: { slug: "jerusalem-old-city-3-hours-circle-walking-tour", title: "Jerusalem: Old City 3 Hours Circle Walking Tour", description: "A standard circular walking tour of the Old City.", price: "From $1239", duration: "3 hours", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/7b1572cda02ce1d8bea5d51e0047c2749ee4a2d598fd745dee833b2ac019c690.jpeg" } },
+                    { title: "Best for Full Coverage: All Four Quarters", content: "This explicitly covers all four quarters of the Old City rather than focusing on just one or two.", tourCard: { slug: "jerusalem-old-city-private-tour-of-all-four", title: "Jerusalem Old City: Private Tour of All Four Quarters", description: "A private tour covering all four Old City quarters.", price: "From $1078", duration: "9 hours", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/ce36a007c3570a0ab6720883964c3f2eacfe345652f18a7aa114021600f426d5.jpg" } },
                     { title: "Best Combo: + Mount of Olives", content: "Pairs the Old City walk with the Mount of Olives viewpoint overlooking it.", tourCard: { slug: "jerusalem-guided-old-city-tour-with-mount-of", title: "Jerusalem: Guided Old City Tour with Mount of Olives Visit", description: "The Old City combined with a Mount of Olives visit.", price: "From $325", duration: "5 hours" } },
                     { title: "Best Flexible Option: Customizable Private Highlights", content: "Lets you customize which highlights to prioritize rather than following a fixed route.", tourCard: { slug: "jerusalem-customizable-private-highlights-walking", title: "Jerusalem: Customizable Private Highlights Walking Tour", description: "A flexible private tour you can customize.", price: "From $263", duration: "3 hours" } },
                     { title: "Best for Sacred Sites: Private Walking Tour", content: "Focused specifically on the Old City's must-see sacred sites rather than general sightseeing.", tourCard: { slug: "jerusalem-private-walking-tour-of-must-see-sacred", title: "Jerusalem: Private Walking Tour of Must-See Sacred Sites", description: "A sacred-sites-focused private walking tour.", price: "From $263", duration: "4 hours" } },
@@ -24,7 +24,7 @@ export function getIsraelInfoContent(slug: string): CityInfoData | null {
             return {
                 title: "Which Is the Best Bethlehem Day Trip from Jerusalem?",
                 description: "Compare real Bethlehem day trips from Jerusalem — from a half-day guided tour to combos with Jericho and the Jordan River.",
-                heroImage: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/placeholder-jerusalem.jpg",
+                heroImage: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/7b1572cda02ce1d8bea5d51e0047c2749ee4a2d598fd745dee833b2ac019c690.jpeg",
                 sections: [
                     { title: "The Short Answer", content: "Bethlehem (in the West Bank) requires a checkpoint crossing, so nearly every tour is guided door-to-door. The main choice is half-day Bethlehem-only versus a fuller day adding Jericho and other sacred sites.", tourCard: { slug: "from-jerusalem-half-day-bethlehem-guided-tour", title: "From Jerusalem: Half-Day Bethlehem Guided Tour", description: "A half-day guided tour to Bethlehem.", price: "From $98", duration: "4 hours" } },
                     { title: "Cheapest: Half-Day Guided Tour", content: "At $98, this is the lowest-priced way to visit Bethlehem with a guide handling checkpoint logistics.", tourCard: { slug: "from-jerusalem-half-day-bethlehem-guided-tour", title: "From Jerusalem: Half-Day Bethlehem Guided Tour", description: "The budget half-day Bethlehem tour.", price: "From $98", duration: "4 hours" } },
@@ -42,7 +42,7 @@ export function getIsraelInfoContent(slug: string): CityInfoData | null {
             return {
                 title: "Which Is the Best Dead Sea Day Trip from Jerusalem?",
                 description: "Compare real Dead Sea day trips from Jerusalem — from a half-day floating-focused trip to combos with Masada and Ein Gedi.",
-                heroImage: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/placeholder-jerusalem.jpg",
+                heroImage: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/7b1572cda02ce1d8bea5d51e0047c2749ee4a2d598fd745dee833b2ac019c690.jpeg",
                 sections: [
                     { title: "The Short Answer", content: "A half-day trip covers just the Dead Sea float; most full-day versions combine it with Masada's clifftop fortress and Ein Gedi's nature reserve, since all three sit along the same route.", tourCard: { slug: "dead-sea-half-day-tour-from-jerusalem", title: "Dead Sea: Half-day Tour from Jerusalem", description: "A half-day trip focused on the Dead Sea float.", price: "From $719", duration: "4.5 hours" } },
                     { title: "Best Full-Day Combo: Masada, Ein Gedi & Dead Sea", content: "The classic full-day combo covering all three major Judean Desert sites.", tourCard: { slug: "jerusalem-masada-ein-gedi-dead-sea-tour", title: "Jerusalem: Masada, Ein Gedi & Dead Sea Tour", description: "The full-day Masada/Ein Gedi/Dead Sea combo.", price: "From $129", duration: "1 day" } },
@@ -59,7 +59,7 @@ export function getIsraelInfoContent(slug: string): CityInfoData | null {
             return {
                 title: "Is a Western Wall Jewish Heritage Tour Worth It in Jerusalem?",
                 description: "An honest look at Jerusalem's Jewish Heritage Tour with Western Wall Visit.",
-                heroImage: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/placeholder-jerusalem.jpg",
+                heroImage: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/7b1572cda02ce1d8bea5d51e0047c2749ee4a2d598fd745dee833b2ac019c690.jpeg",
                 sections: [
                     { title: "The Short Answer", content: "This tour pairs a visit to the Western Wall, one of Judaism's holiest sites, with broader Jewish heritage context — worth it for travellers wanting depth beyond just seeing the wall itself.", tourCard: { slug: "jerusalem-jewish-heritage-tour-with-western-wall", title: "Jerusalem: Jewish Heritage Tour with Western Wall Visit", description: "A Jewish heritage tour including the Western Wall.", price: "From $1299", duration: "7 hours" } }
                 ],
@@ -72,7 +72,7 @@ export function getIsraelInfoContent(slug: string): CityInfoData | null {
             return {
                 title: "Is the City of David & Mount of Olives Tour Worth It?",
                 description: "An honest look at Jerusalem's City of David & Mountain of Olives History Tour.",
-                heroImage: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/placeholder-jerusalem.jpg",
+                heroImage: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/7b1572cda02ce1d8bea5d51e0047c2749ee4a2d598fd745dee833b2ac019c690.jpeg",
                 sections: [
                     { title: "The Short Answer", content: "The City of David is an active archaeological site revealing Jerusalem's earliest history, paired here with the panoramic Mount of Olives viewpoint — a solid pick for history-focused visitors.", tourCard: { slug: "jerusalem-city-of-david-mountain-of-olives", title: "Jerusalem: City of David & Mountain of Olives History Tour", description: "A history tour combining the City of David and Mount of Olives.", price: "From $234", duration: "2 hours" } }
                 ],
@@ -85,7 +85,7 @@ export function getIsraelInfoContent(slug: string): CityInfoData | null {
             return {
                 title: "Is the Mamilla Mall & Mahane Yehuda Market Tour Worth It?",
                 description: "An honest look at Jerusalem's New City Tour of Mamilla Mall and Mehane Yehuda.",
-                heroImage: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/placeholder-jerusalem.jpg",
+                heroImage: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/7b1572cda02ce1d8bea5d51e0047c2749ee4a2d598fd745dee833b2ac019c690.jpeg",
                 sections: [
                     { title: "The Short Answer", content: "This covers Jerusalem's modern side — Mamilla's upscale shopping promenade and Mahane Yehuda's lively food market — a good contrast if you've spent the rest of your trip in the Old City.", tourCard: { slug: "jerusalem-new-city-tour-of-mamilla-mall-and", title: "Jerusalem: New City Tour of Mamilla Mall and Mehane Yehuda", description: "A tour of Jerusalem's modern shopping and market areas.", price: "From $169", duration: "3 hours" } }
                 ],
@@ -98,7 +98,7 @@ export function getIsraelInfoContent(slug: string): CityInfoData | null {
             return {
                 title: "Is the Judean Desert Jeep Adventure Worth It from Jerusalem?",
                 description: "An honest look at the Judean Desert Jeep Adventure from Jerusalem.",
-                heroImage: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/placeholder-jerusalem.jpg",
+                heroImage: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/7b1572cda02ce1d8bea5d51e0047c2749ee4a2d598fd745dee833b2ac019c690.jpeg",
                 sections: [
                     { title: "The Short Answer", content: "A 4x4 jeep tour through the dramatic Judean Desert landscape just outside Jerusalem — a good active option for travellers who've had enough walking tours and want something more adventurous.", tourCard: { slug: "from-jerusalem-judean-desert-jeep-adventure", title: "From Jerusalem: Judean Desert Jeep Adventure", description: "A 4x4 jeep adventure through the Judean Desert.", price: "From $172", duration: "4 hours" } }
                 ],
@@ -111,7 +111,7 @@ export function getIsraelInfoContent(slug: string): CityInfoData | null {
             return {
                 title: "Is Dig for a Day Worth It Near Jerusalem?",
                 description: "An honest look at the Dig for a Day Archaeological Experience near Jerusalem.",
-                heroImage: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/placeholder-jerusalem.jpg",
+                heroImage: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/7b1572cda02ce1d8bea5d51e0047c2749ee4a2d598fd745dee833b2ac019c690.jpeg",
                 sections: [
                     { title: "The Short Answer", content: "This lets you participate in a real archaeological excavation near Jerusalem rather than just viewing sites from the outside — a genuinely hands-on option for history enthusiasts, especially families with curious kids.", tourCard: { slug: "dig-for-a-day-archaeological-experience-near", title: "Dig for a Day Archaeological Experience near Jerusalem", description: "A hands-on archaeological dig experience.", price: "From $660", duration: "3 hours" } }
                 ],
@@ -124,7 +124,7 @@ export function getIsraelInfoContent(slug: string): CityInfoData | null {
             return {
                 title: "Jerusalem Travel Guide 2026",
                 description: "One of the world's most historically layered cities — what first-timers need to know about visiting Jerusalem.",
-                heroImage: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/placeholder-jerusalem.jpg",
+                heroImage: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/7b1572cda02ce1d8bea5d51e0047c2749ee4a2d598fd745dee833b2ac019c690.jpeg",
                 sections: [
                     { title: "Why Visit Jerusalem", content: "Jerusalem's Old City holds sites sacred to Judaism, Christianity, and Islam within walking distance of each other — the Western Wall, Church of the Holy Sepulchre, and Dome of the Rock among them. Bethlehem and the Dead Sea are both easy day trips." },
                     { title: "Getting Around", content: "The Old City is pedestrian-only and best explored on foot or with a guide given its maze-like layout; the light rail and buses cover the newer parts of the city." }
@@ -138,7 +138,7 @@ export function getIsraelInfoContent(slug: string): CityInfoData | null {
             return {
                 title: "Best Time to Visit Jerusalem",
                 description: "When to visit Jerusalem for comfortable weather and manageable crowds.",
-                heroImage: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/placeholder-jerusalem.jpg",
+                heroImage: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/7b1572cda02ce1d8bea5d51e0047c2749ee4a2d598fd745dee833b2ac019c690.jpeg",
                 sections: [
                     { title: "Seasonal Overview", content: "Spring (March-May) and autumn (September-November) offer the most comfortable temperatures. Summer is hot and dry; winter is mild but can see occasional rain and even rare snow. Major religious holidays (Jewish, Christian, Muslim) bring significant crowds and should be factored into timing." }
                 ],
@@ -151,7 +151,7 @@ export function getIsraelInfoContent(slug: string): CityInfoData | null {
             return {
                 title: "Jerusalem 1-Day Itinerary",
                 description: "A realistic one-day plan for Jerusalem's Old City.",
-                heroImage: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/placeholder-jerusalem.jpg",
+                heroImage: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/7b1572cda02ce1d8bea5d51e0047c2749ee4a2d598fd745dee833b2ac019c690.jpeg",
                 sections: [
                     { title: "Morning", content: "Start at the Western Wall and Jewish Quarter, then walk to the Church of the Holy Sepulchre in the Christian Quarter." },
                     { title: "Afternoon", content: "Explore the Muslim Quarter's markets, then head up to the Mount of Olives for panoramic views over the Old City." },
@@ -166,7 +166,7 @@ export function getIsraelInfoContent(slug: string): CityInfoData | null {
             return {
                 title: "Israel Visa Guide for Tourists (Jerusalem)",
                 description: "Visa requirements for visiting Jerusalem and Israel.",
-                heroImage: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/placeholder-jerusalem.jpg",
+                heroImage: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/7b1572cda02ce1d8bea5d51e0047c2749ee4a2d598fd745dee833b2ac019c690.jpeg",
                 sections: [
                     { title: "Visa Requirements", content: "Many nationalities get visa-free entry to Israel for a set period on arrival. Check Israel's official immigration requirements for your specific nationality before travel, since rules vary and change." }
                 ],
@@ -179,7 +179,7 @@ export function getIsraelInfoContent(slug: string): CityInfoData | null {
             return {
                 title: "Is Jerusalem Safe for Tourists?",
                 description: "An honest look at safety in Jerusalem for visitors.",
-                heroImage: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/placeholder-jerusalem.jpg",
+                heroImage: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/7b1572cda02ce1d8bea5d51e0047c2749ee4a2d598fd745dee833b2ac019c690.jpeg",
                 sections: [
                     { title: "The Short Answer", content: "Jerusalem's main tourist areas are generally safe for visitors who stay aware of their surroundings. Regional security conditions can shift, so check current travel advisories for Israel and the West Bank before your trip regardless of how the city feels day to day." }
                 ],
@@ -192,7 +192,7 @@ export function getIsraelInfoContent(slug: string): CityInfoData | null {
             return {
                 title: "Jerusalem Dress Code Guide",
                 description: "What to wear when visiting Jerusalem's religious sites.",
-                heroImage: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/placeholder-jerusalem.jpg",
+                heroImage: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/7b1572cda02ce1d8bea5d51e0047c2749ee4a2d598fd745dee833b2ac019c690.jpeg",
                 sections: [
                     { title: "Dress Code Basics", content: "Modest dress (shoulders and knees covered) is expected at the Western Wall, Church of the Holy Sepulchre, and other religious sites — bring a scarf or light cover-up even in summer heat." }
                 ],
@@ -205,7 +205,7 @@ export function getIsraelInfoContent(slug: string): CityInfoData | null {
             return {
                 title: "Jerusalem Food Guide",
                 description: "What to eat in Jerusalem, from market stalls to traditional dishes.",
-                heroImage: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/placeholder-jerusalem.jpg",
+                heroImage: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/7b1572cda02ce1d8bea5d51e0047c2749ee4a2d598fd745dee833b2ac019c690.jpeg",
                 sections: [
                     { title: "Where and What to Eat", content: "Mahane Yehuda Market is the best place for a hands-on food experience, with everything from fresh produce to ready-to-eat stalls. Try hummus, sabich, and fresh-baked bread from the Old City's bakeries." }
                 ],
@@ -218,7 +218,7 @@ export function getIsraelInfoContent(slug: string): CityInfoData | null {
             return {
                 title: "Jerusalem Public Transport Guide",
                 description: "How to get around Jerusalem without a car.",
-                heroImage: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/placeholder-jerusalem.jpg",
+                heroImage: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/7b1572cda02ce1d8bea5d51e0047c2749ee4a2d598fd745dee833b2ac019c690.jpeg",
                 sections: [
                     { title: "Getting Around", content: "The Old City is pedestrian-only, so walking (or a guided tour) is the only way to see it. The light rail and bus network cover the newer parts of the city efficiently." }
                 ],
@@ -231,7 +231,7 @@ export function getIsraelInfoContent(slug: string): CityInfoData | null {
             return {
                 title: "Jerusalem Old City Quarters Guide",
                 description: "Understanding the four quarters of Jerusalem's Old City.",
-                heroImage: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/placeholder-jerusalem.jpg",
+                heroImage: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/7b1572cda02ce1d8bea5d51e0047c2749ee4a2d598fd745dee833b2ac019c690.jpeg",
                 sections: [
                     { title: "The Four Quarters", content: "The Old City is divided into the Jewish Quarter (Western Wall), Muslim Quarter (Dome of the Rock, markets), Christian Quarter (Church of the Holy Sepulchre), and the smaller Armenian Quarter — each with a distinct character worth exploring separately if you have time." }
                 ],
@@ -244,7 +244,7 @@ export function getIsraelInfoContent(slug: string): CityInfoData | null {
             return {
                 title: "Jerusalem to Tel Aviv: Getting There",
                 description: "How to get from Jerusalem to Tel Aviv, Israel's two largest cities.",
-                heroImage: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/placeholder-jerusalem.jpg",
+                heroImage: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/7b1572cda02ce1d8bea5d51e0047c2749ee4a2d598fd745dee833b2ac019c690.jpeg",
                 sections: [
                     { title: "How to Get There", content: "The train from Jerusalem's Yitzhak Navon station to Tel Aviv takes about an hour and is the most comfortable option; buses are cheaper and run frequently, making a day trip between the two cities easy in either direction." }
                 ],
@@ -257,7 +257,7 @@ export function getIsraelInfoContent(slug: string): CityInfoData | null {
             return {
                 title: "Jerusalem to Bethlehem: Crossing the Checkpoint",
                 description: "What to know about crossing into Bethlehem from Jerusalem.",
-                heroImage: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/placeholder-jerusalem.jpg",
+                heroImage: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/7b1572cda02ce1d8bea5d51e0047c2749ee4a2d598fd745dee833b2ac019c690.jpeg",
                 sections: [
                     { title: "How It Works", content: "Bethlehem is in the West Bank and requires crossing a checkpoint. A guided tour is the simplest way to handle this, since the operator manages the crossing logistics for you — independent travel is possible but less straightforward for first-time visitors." }
                 ],
@@ -270,7 +270,7 @@ export function getIsraelInfoContent(slug: string): CityInfoData | null {
             return {
                 title: "Which Is the Best Jaffa Old City Tour from Tel Aviv?",
                 description: "Compare real Jaffa Old City tours — from a $78 sunset walk to archaeology-focused, flea market, and private storytelling tours.",
-                heroImage: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/placeholder-tel-aviv.jpg",
+                heroImage: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/089b558e1c3d3b69658217b765c55cde52b45a4b07c7d60ad99fcf7c98ad4959.jpeg",
                 sections: [
                     { title: "The Short Answer", content: "Jaffa's old port, flea market, and winding alleys support several different angles on the same compact area — sunset views, archaeology, legends, and food/history combos all cover overlapping ground differently.", tourCard: { slug: "tel-aviv-old-jaffa-sunset-tour-legends-sea-views", title: "Tel Aviv: Old Jaffa Sunset Tour — Legends & Sea Views", description: "A sunset-timed walk through Jaffa with sea views.", price: "From $78", duration: "1.5 hours" } },
                     { title: "Best for Archaeology: Hidden Jaffa", content: "This leans into Jaffa's archaeology and ancient-port history rather than general sightseeing.", tourCard: { slug: "hidden-jaffa-archaeology-art-legends-of-the", title: "Hidden Jaffa: Archaeology, Art & Legends of the Ancient Port", description: "An archaeology-focused walk through Jaffa.", price: "From $78", duration: "1.5 hours" } },
@@ -289,7 +289,7 @@ export function getIsraelInfoContent(slug: string): CityInfoData | null {
             return {
                 title: "Which Is the Best Carmel Market Food Tour in Tel Aviv?",
                 description: "Compare real Carmel Market and Sarona Market food tours in Tel Aviv.",
-                heroImage: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/placeholder-tel-aviv.jpg",
+                heroImage: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/089b558e1c3d3b69658217b765c55cde52b45a4b07c7d60ad99fcf7c98ad4959.jpeg",
                 sections: [
                     { title: "The Short Answer", content: "Carmel Market is Tel Aviv's classic food-tour setting; Sarona Market offers a more modern, upscale alternative.", tourCard: { slug: "carmel-market-food-tour", title: "Carmel Market Food Tour", description: "A food tour through Tel Aviv's classic Carmel Market.", price: "From $98", duration: "2 hours" } },
                     { title: "Best with Neighborhood Context: Carmel Market & Walking Tour", content: "Combines the market with a walk through surrounding neighborhoods.", tourCard: { slug: "tel-aviv-carmel-market-neighborhood-guided", title: "Tel Aviv: Carmel Market & Neighborhood Guided Walking Tour", description: "Carmel Market combined with a neighborhood walk.", price: "From $117", duration: "1.5 hours" } },
@@ -304,7 +304,7 @@ export function getIsraelInfoContent(slug: string): CityInfoData | null {
             return {
                 title: "Which Is the Best Boat Cruise in Tel Aviv?",
                 description: "Compare real Tel Aviv and Jaffa coastline boat cruises, from a quick skyline sail to a private yacht.",
-                heroImage: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/placeholder-tel-aviv.jpg",
+                heroImage: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/089b558e1c3d3b69658217b765c55cde52b45a4b07c7d60ad99fcf7c98ad4959.jpeg",
                 sections: [
                     { title: "The Short Answer", content: "Most Tel Aviv boat cruises cover the same coastline between Tel Aviv and Jaffa, differing mainly in length and whether it's shared or private.", tourCard: { slug: "tel-aviv-sightseeing-cruise-of-tel-aviv-and-jaffa", title: "Tel Aviv: Sightseeing Cruise of Tel Aviv and Jaffa Skyline", description: "A short sightseeing cruise along the Tel Aviv/Jaffa skyline.", price: "From $195", duration: "30 minutes" } },
                     { title: "Best with Water Activities: Skyline Cruise with Stop", content: "Adds a stop for water activities to the standard skyline cruise.", tourCard: { slug: "tel-aviv-skyline-boat-cruise-with-stop-for-water", title: "Tel Aviv: Skyline Boat Cruise with Stop for Water Activities", description: "A skyline cruise with a water-activity stop.", price: "From $169", duration: "2 hours" } },
@@ -320,7 +320,7 @@ export function getIsraelInfoContent(slug: string): CityInfoData | null {
             return {
                 title: "Which Is the Best Bauhaus / White City Tour in Tel Aviv?",
                 description: "Compare real Bauhaus architecture tours of Tel Aviv's UNESCO-listed White City.",
-                heroImage: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/placeholder-tel-aviv.jpg",
+                heroImage: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/089b558e1c3d3b69658217b765c55cde52b45a4b07c7d60ad99fcf7c98ad4959.jpeg",
                 sections: [
                     { title: "The Short Answer", content: "Tel Aviv's White City has the world's largest concentration of Bauhaus buildings — a dedicated architecture tour or a combo with Old Jaffa and Neve Tzedek are the two real options.", tourCard: { slug: "tel-aviv-bauhaus-white-city-tour", title: "Tel Aviv Bauhaus White City Tour", description: "A dedicated Bauhaus architecture tour of the White City.", price: "From $195", duration: "2 hours" } },
                     { title: "Best Combo: + Old Jaffa & Neve Tzedek Private Tour", content: "Combines the Bauhaus White City with Old Jaffa and Neve Tzedek in one private day.", tourCard: { slug: "tel-aviv-old-jaffa-white-city-neve-tzedek-private", title: "Tel Aviv: Old Jaffa, White City & Neve Tzedek Private Tour", description: "A private combo of three of Tel Aviv's architectural/historic districts.", price: "From $573", duration: "4 hours" } },
@@ -334,7 +334,7 @@ export function getIsraelInfoContent(slug: string): CityInfoData | null {
             return {
                 title: "Which Is the Best Caesarea, Haifa & Acre Day Trip from Tel Aviv?",
                 description: "Compare real day trips from Tel Aviv to Caesarea, Haifa, and Acre.",
-                heroImage: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/placeholder-tel-aviv.jpg",
+                heroImage: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/089b558e1c3d3b69658217b765c55cde52b45a4b07c7d60ad99fcf7c98ad4959.jpeg",
                 sections: [
                     { title: "The Short Answer", content: "This classic northern-coast day trip is available either as a Russian-language group tour or a private day tour.", tourCard: { slug: "caesarea-haifa-and-acre-private-day-tour", title: "Caesarea, Haifa, and Acre - Private Day Tour", description: "A private day trip covering Caesarea, Haifa, and Acre.", price: "From $1050", duration: "8 hours" } },
                     { title: "Russian-Language Group Option", content: "The same route run as a group tour conducted in Russian.", tourCard: { slug: "from-tel-aviv-area-caesarea-haifa-and-acre-tour", title: "From Tel Aviv Area: Caesarea, Haifa and Acre Tour in Russian", description: "A Russian-language group tour of the same route.", price: "From $117", duration: "6 hours" } },
@@ -348,7 +348,7 @@ export function getIsraelInfoContent(slug: string): CityInfoData | null {
             return {
                 title: "Which Is the Best Beach Activity in Tel Aviv?",
                 description: "Compare real Tel Aviv beach club activities — surfboard/boogie board rental, kayak rental, and surfing lessons.",
-                heroImage: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/placeholder-tel-aviv.jpg",
+                heroImage: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/089b558e1c3d3b69658217b765c55cde52b45a4b07c7d60ad99fcf7c98ad4959.jpeg",
                 sections: [
                     { title: "The Short Answer", content: "Tel Aviv's beach clubs offer rental and lesson options for the same stretch of coastline — the choice is mainly about whether you want to rent gear or be taught.", tourCard: { slug: "tel-aviv-surf-board-or-boogie-board-rental-at", title: "Tel Aviv: Surf Board or Boogie Board Rental at Beach Club", description: "Board rental at a Tel Aviv beach club.", price: "From $26", duration: "1 hour" } },
                     { title: "Best for Flat Water: Kayak Rental", content: "A calmer-water alternative to surfing for exploring the coastline.", tourCard: { slug: "tel-aviv-kayak-rental-at-beach-club", title: "Tel Aviv: Kayak Rental at Beach Club", description: "Kayak rental at a Tel Aviv beach club.", price: "From $65", duration: "1 hour" } },
@@ -363,7 +363,7 @@ export function getIsraelInfoContent(slug: string): CityInfoData | null {
             return {
                 title: "Which Is the Best Private City Tour in Tel Aviv?",
                 description: "Compare real private sightseeing tours of Tel Aviv and Jaffa.",
-                heroImage: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/placeholder-tel-aviv.jpg",
+                heroImage: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/089b558e1c3d3b69658217b765c55cde52b45a4b07c7d60ad99fcf7c98ad4959.jpeg",
                 sections: [
                     { title: "The Short Answer", content: "Private city tours here mostly cover the same highlights — Jaffa, the beach promenade, Rothschild, Dizengoff — differing in format (walking, car, or VIP).", tourCard: { slug: "tel-aviv-must-see-attractions-private-walking-tour", title: "Tel Aviv: Must-See Attractions Private Walking Tour", description: "A private walking tour of Tel Aviv's main sights.", price: "From $263", duration: "3 hours" } },
                     { title: "Best with a Driver: Private Highlights Tour", content: "Covers more ground by car with a private driver rather than walking.", tourCard: { slug: "tel-aviv-private-highlights-tour-with-driver", title: "Tel Aviv: Private Highlights Tour with Driver", description: "A private driven highlights tour.", price: "From $518", duration: "2 hours" } },
@@ -378,7 +378,7 @@ export function getIsraelInfoContent(slug: string): CityInfoData | null {
             return {
                 title: "Which Is the Best Neve Tzedek Tour in Tel Aviv?",
                 description: "Compare real tours of Neve Tzedek, Tel Aviv's oldest and most artsy neighborhood.",
-                heroImage: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/placeholder-tel-aviv.jpg",
+                heroImage: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/089b558e1c3d3b69658217b765c55cde52b45a4b07c7d60ad99fcf7c98ad4959.jpeg",
                 sections: [
                     { title: "The Short Answer", content: "Neve Tzedek's narrow lanes and galleries support both a general cultural walk and an art-focused version.", tourCard: { slug: "tel-aviv-neve-tzedek-cultural-walking-tour", title: "Tel Aviv: Neve Tzedek Cultural Walking Tour", description: "A cultural walking tour of Neve Tzedek.", price: "From $130", duration: "1.5 hours" } },
                     { title: "Best for Art: Neve Tzedek Art Tour", content: "Focuses specifically on the neighborhood's art galleries and scene.", tourCard: { slug: "tel-aviv-art-tour-of-neve-tzedek", title: "Tel Aviv Art Tour of Neve Tzedek", description: "An art-focused tour of Neve Tzedek.", price: "From $189", duration: "2 hours" } },
@@ -392,7 +392,7 @@ export function getIsraelInfoContent(slug: string): CityInfoData | null {
             return {
                 title: "Is the Masada & Dead Sea Day Trip from Tel Aviv Worth It?",
                 description: "An honest look at the Masada & Dead Sea private day trip from Tel Aviv.",
-                heroImage: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/placeholder-tel-aviv.jpg",
+                heroImage: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/089b558e1c3d3b69658217b765c55cde52b45a4b07c7d60ad99fcf7c98ad4959.jpeg",
                 sections: [
                     { title: "The Short Answer", content: "This combines Masada's clifftop ruins with floating in the Dead Sea in one long private day — worth it if both are on your list, since they're normally visited together anyway.", tourCard: { slug: "masada-dead-sea-private-day-trip", title: "Masada & Dead Sea Private Day Trip", description: "A private day trip to Masada and the Dead Sea.", price: "From $1050", duration: "8.5 hours" } }
                 ],
@@ -405,7 +405,7 @@ export function getIsraelInfoContent(slug: string): CityInfoData | null {
             return {
                 title: "Is the Golan Heights Day Trip from Tel Aviv Worth It?",
                 description: "An honest look at the private Golan Heights day tour from Tel Aviv.",
-                heroImage: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/placeholder-tel-aviv.jpg",
+                heroImage: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/089b558e1c3d3b69658217b765c55cde52b45a4b07c7d60ad99fcf7c98ad4959.jpeg",
                 sections: [
                     { title: "The Short Answer", content: "A long day given the distance, but it covers Israel's northern border region and Golan's volcanic landscape that nothing closer to Tel Aviv replicates.", tourCard: { slug: "golan-heights-private-day-tour", title: "Golan Heights Private Day Tour", description: "A private day tour of the Golan Heights.", price: "From $1050", duration: "9 hours" } }
                 ],
@@ -418,7 +418,7 @@ export function getIsraelInfoContent(slug: string): CityInfoData | null {
             return {
                 title: "Is the Central Israel Wineries Tour Worth It?",
                 description: "An honest look at the private Wineries of Central Israel tour from Tel Aviv.",
-                heroImage: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/placeholder-tel-aviv.jpg",
+                heroImage: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/089b558e1c3d3b69658217b765c55cde52b45a4b07c7d60ad99fcf7c98ad4959.jpeg",
                 sections: [
                     { title: "The Short Answer", content: "Israel's wine regions are less known internationally but genuinely worth visiting if wine is a priority for your trip — this private tour covers several central-region wineries in one day.", tourCard: { slug: "wineries-of-central-israel-private-tour", title: "Wineries of Central Israel private tour", description: "A private tour of central Israel's wineries.", price: "From $1494", duration: "7 hours" } }
                 ],
@@ -431,7 +431,7 @@ export function getIsraelInfoContent(slug: string): CityInfoData | null {
             return {
                 title: "Is the Bethlehem Day Trip from Tel Aviv Worth It?",
                 description: "An honest look at the private half-day Bethlehem tour from Tel Aviv.",
-                heroImage: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/placeholder-tel-aviv.jpg",
+                heroImage: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/089b558e1c3d3b69658217b765c55cde52b45a4b07c7d60ad99fcf7c98ad4959.jpeg",
                 sections: [
                     { title: "The Short Answer", content: "Bethlehem (in the West Bank) requires crossing a checkpoint, so a guided private tour handling logistics is the practical way to visit for most travellers based in Tel Aviv.", tourCard: { slug: "bethlehem-private-guided-tour-for-half-day-from", title: "Bethlehem: Private Guided Tour for half day from Tel Aviv", description: "A private half-day guided tour to Bethlehem.", price: "From $2537", duration: "4 hours" } }
                 ],
@@ -444,7 +444,7 @@ export function getIsraelInfoContent(slug: string): CityInfoData | null {
             return {
                 title: "Is the Tel Aviv Pub Crawl Worth It?",
                 description: "An honest look at Tel Aviv's pub crawl and nightlife tour.",
-                heroImage: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/placeholder-tel-aviv.jpg",
+                heroImage: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/089b558e1c3d3b69658217b765c55cde52b45a4b07c7d60ad99fcf7c98ad4959.jpeg",
                 sections: [
                     { title: "The Short Answer", content: "A guided pub crawl is a good way to quickly find Tel Aviv's nightlife scene without research, especially for solo travellers wanting company.", tourCard: { slug: "tel-aviv-pub-crawl-and-nightlife-tour-with-shots", title: "Tel Aviv: Pub Crawl and Nightlife Tour with Shots", description: "A guided pub crawl through Tel Aviv's nightlife.", price: "From $34", duration: "4 hours" } }
                 ],
@@ -457,7 +457,7 @@ export function getIsraelInfoContent(slug: string): CityInfoData | null {
             return {
                 title: "Is the Tel Aviv Coffee Culture Tour Worth It?",
                 description: "An honest look at Tel Aviv's guided coffee culture tour with tastings.",
-                heroImage: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/placeholder-tel-aviv.jpg",
+                heroImage: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/089b558e1c3d3b69658217b765c55cde52b45a4b07c7d60ad99fcf7c98ad4959.jpeg",
                 sections: [
                     { title: "The Short Answer", content: "Tel Aviv has a genuinely strong café culture, and this tour is a pleasant, low-key way to sample it with some context rather than just wandering into cafés at random.", tourCard: { slug: "tel-aviv-guided-coffee-culture-tour-with-tastings", title: "Tel Aviv: Guided Coffee Culture Tour with Tastings", description: "A guided tour of Tel Aviv's coffee culture with tastings.", price: "From $93", duration: "2 hours" } }
                 ],
@@ -470,7 +470,7 @@ export function getIsraelInfoContent(slug: string): CityInfoData | null {
             return {
                 title: "Is the Tel Aviv Scavenger Hunt Worth It?",
                 description: "An honest look at Tel Aviv's scavenger hunt adventure with riddles and challenges.",
-                heroImage: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/placeholder-tel-aviv.jpg",
+                heroImage: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/089b558e1c3d3b69658217b765c55cde52b45a4b07c7d60ad99fcf7c98ad4959.jpeg",
                 sections: [
                     { title: "The Short Answer", content: "A fun, active alternative to a standard walking tour, good for groups or families who want a game-like way to explore the city rather than just listening to a guide.", tourCard: { slug: "tel-aviv-scavenger-hunt-adventure-with-riddles", title: "Tel Aviv: Scavenger Hunt Adventure with Riddles & Challenges", description: "A scavenger-hunt-style exploration of Tel Aviv.", price: "From $315", duration: "2 hours" } }
                 ],
@@ -483,7 +483,7 @@ export function getIsraelInfoContent(slug: string): CityInfoData | null {
             return {
                 title: "Tel Aviv Travel Guide 2026",
                 description: "Israel's beach-and-nightlife city, with Jaffa's old port on its doorstep — what first-timers should know.",
-                heroImage: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/placeholder-tel-aviv.jpg",
+                heroImage: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/089b558e1c3d3b69658217b765c55cde52b45a4b07c7d60ad99fcf7c98ad4959.jpeg",
                 sections: [
                     { title: "Why Visit Tel Aviv", content: "Tel Aviv combines a long Mediterranean beach promenade, UNESCO-listed Bauhaus architecture, and a strong food and nightlife scene, with the ancient port of Jaffa right at its southern edge." },
                     { title: "Getting Around", content: "Tel Aviv is flat and bike-friendly (Tel-O-Fun bike share is widely used); the city centre is also very walkable, with buses and taxis covering anything further." }
@@ -497,7 +497,7 @@ export function getIsraelInfoContent(slug: string): CityInfoData | null {
             return {
                 title: "Best Time to Visit Tel Aviv",
                 description: "When to visit Tel Aviv for the best weather and beach conditions.",
-                heroImage: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/placeholder-tel-aviv.jpg",
+                heroImage: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/089b558e1c3d3b69658217b765c55cde52b45a4b07c7d60ad99fcf7c98ad4959.jpeg",
                 sections: [
                     { title: "Seasonal Overview", content: "April-June and September-October offer warm but not extreme heat with good beach weather. July-August is hot and humid but peak beach season; winter (December-February) is mild and rainy, less ideal for beach time." }
                 ],
@@ -510,7 +510,7 @@ export function getIsraelInfoContent(slug: string): CityInfoData | null {
             return {
                 title: "Tel Aviv 1-Day Itinerary",
                 description: "A realistic one-day plan for Tel Aviv.",
-                heroImage: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/placeholder-tel-aviv.jpg",
+                heroImage: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/089b558e1c3d3b69658217b765c55cde52b45a4b07c7d60ad99fcf7c98ad4959.jpeg",
                 sections: [
                     { title: "Morning", content: "Start at Carmel Market, then walk into Neve Tzedek's art galleries and boutiques." },
                     { title: "Afternoon", content: "Head to Old Jaffa for its port, flea market, and sea views." },
@@ -525,7 +525,7 @@ export function getIsraelInfoContent(slug: string): CityInfoData | null {
             return {
                 title: "Is Tel Aviv Safe for Tourists?",
                 description: "An honest look at safety in Tel Aviv for visitors.",
-                heroImage: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/placeholder-tel-aviv.jpg",
+                heroImage: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/089b558e1c3d3b69658217b765c55cde52b45a4b07c7d60ad99fcf7c98ad4959.jpeg",
                 sections: [
                     { title: "The Short Answer", content: "Tel Aviv is generally safe for tourists in the main city areas, with standard city-travel precautions. Regional security conditions can shift, so check current travel advisories for Israel before your trip regardless of how safe the city itself feels day to day." }
                 ],
@@ -538,7 +538,7 @@ export function getIsraelInfoContent(slug: string): CityInfoData | null {
             return {
                 title: "Tel Aviv to Jerusalem: Getting There",
                 description: "How to get from Tel Aviv to Jerusalem, Israel's two largest cities.",
-                heroImage: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/placeholder-tel-aviv.jpg",
+                heroImage: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/089b558e1c3d3b69658217b765c55cde52b45a4b07c7d60ad99fcf7c98ad4959.jpeg",
                 sections: [
                     { title: "How to Get There", content: "Tel Aviv and Jerusalem are about an hour apart by train or bus, making a day trip in either direction easy. The train from Tel Aviv HaHagana or Savidor Center to Jerusalem Yitzhak Navon station is the most comfortable option; buses are cheaper and run frequently." }
                 ],

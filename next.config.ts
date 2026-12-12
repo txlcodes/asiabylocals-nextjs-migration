@@ -19,6 +19,12 @@ const nextConfig: NextConfig = {
     cpus: 1,
   },
 
+  // Without this, Next streams metadata for on-demand pages (every /fr, /de,
+  // /es, /it, /zh tour and guide) and the canonical tag lands in <body>, where
+  // Google ignores it: "Duplicate without user-selected canonical" in GSC.
+  // Matching every user agent keeps metadata in <head>.
+  htmlLimitedBots: /.*/,
+
   images: {
     // Skip on-demand optimization in dev only — optimizing many remote images live
     // hangs `next dev`. Production keeps optimization (pre-cached at the edge).
@@ -81,7 +87,15 @@ const nextConfig: NextConfig = {
         },
       ]);
 
-    return inEveryLanguage([
+    // There is no translated home or cruises page, yet translated breadcrumbs
+    // link to /fr, /de... and Google filed those as 404s. Kept outside
+    // inEveryLanguage, which would add a second language prefix.
+    const untranslatedPages: Rule[] = [
+      { source: '/:lang(fr|de|es|it|zh)', destination: '/', permanent: true },
+      { source: '/:lang(fr|de|es|it|zh)/cruises-and-yachts', destination: '/cruises-and-yachts', permanent: true },
+    ];
+
+    return untranslatedPages.concat(inEveryLanguage([
       // Retired page: send visitors and old links to the home page.
       { source: '/getyourguide-viator-alternative', destination: '/', permanent: true },
       // "Bali" is the island, not a city: its hub is the country page.
@@ -151,7 +165,7 @@ const nextConfig: NextConfig = {
         destination: `/:country/:city/${newSlug}`,
         permanent: true,
       })),
-    ]);
+    ]));
   },
 
   // Headers for SEO & security

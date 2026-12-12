@@ -43,7 +43,7 @@ export function getBeijingInfoContent(slug: string): CityInfoData | null {
       return {
         title: "Which Section of the Great Wall Should You Visit From Beijing? (2026)",
         description: "Badaling, Mutianyu, Jinshanling or Jiankou — an honest comparison of distance, crowds, restoration level and difficulty to help you pick the right Great Wall section for your trip from Beijing.",
-        heroImage: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/5c6c2e541f4e7c143070d03",
+        heroImage: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/5c6c2e541f4e7c143070d03efbeec3a1f451ef08959fc429af0a414419a1cc46.jpg",
         fastFacts: [
           { icon: "MapPin", label: "Closest to Beijing", value: "Badaling (~80 km, ~1.5-2 hr)" },
           { icon: "Star", label: "Best overall balance", value: "Mutianyu" },
@@ -58,7 +58,7 @@ export function getBeijingInfoContent(slug: string): CityInfoData | null {
           {
             title: "Picking by Trip Type",
             content: "**First-time visitor with one day in Beijing, wants the classic photo without the crowd crush:** Mutianyu. It's the section most private tours default to for exactly this reason.\n\n**Traveling with elderly relatives or young kids, limited mobility:** Badaling, specifically because it has the most infrastructure — cable car, toboggan slide down, paved sections, food stalls — even though it's the most crowded. The convenience outweighs the crowd for this group.\n\n**Serious hikers who want a proper trek and don't mind rough terrain:** Jinshanling, or Jiankou only with a guide, the right boots, and realistic expectations about risk — sections of unrestored wall collapse in places and there are no safety rails.\n\n**Visiting on a weekend or Chinese public holiday:** avoid Badaling entirely regardless of which category you fall into; it becomes genuinely unpleasant, not just busy. Mutianyu or Jinshanling absorb crowds far better.\n\nA growing number of operators now sell 'off-peak' Mutianyu slots timed for early morning entry or late-afternoon last entry, specifically to dodge the midday tour-bus wave — worth paying the small premium for if your main goal is photos without strangers in every frame.",
-            tourCard: { slug: "off-peak-mutianyu-great-wall-tour-early", title: "Off-Peak Mutianyu Great Wall Tour: Early Morning/Last Entry", description: "Timed specifically around the tour-bus crowd wave at Mutianyu — early morning or last-entry slots for a quieter Wall.", price: "From $181", duration: "Half day", rating: "4.8", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/5c6c2e541f4e7c143070d03" }
+            tourCard: { slug: "off-peak-mutianyu-great-wall-tour-early", title: "Off-Peak Mutianyu Great Wall Tour: Early Morning/Last Entry", description: "Timed specifically around the tour-bus crowd wave at Mutianyu — early morning or last-entry slots for a quieter Wall.", price: "From $181", duration: "Half day", rating: "4.8", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/5c6c2e541f4e7c143070d03efbeec3a1f451ef08959fc429af0a414419a1cc46.jpg" }
           },
           {
             title: "Getting There and What to Bring",
@@ -77,7 +77,7 @@ export function getBeijingInfoContent(slug: string): CityInfoData | null {
       return {
         title: "Mutianyu vs Badaling: Which Great Wall Section to Choose",
         description: "The two most popular Great Wall day trips from Beijing, compared head to head on distance, crowds, restoration, facilities and price — with a clear recommendation for most travelers.",
-        heroImage: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/5c6c2e541f4e7c143070d03",
+        heroImage: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/5c6c2e541f4e7c143070d03efbeec3a1f451ef08959fc429af0a414419a1cc46.jpg",
         fastFacts: [
           { icon: "Clock", label: "Distance from Beijing", value: "Both roughly 70-90 km, 1.5-2 hr by road" },
           { icon: "Users", label: "Crowd level", value: "Badaling significantly busier most weekends" },
@@ -92,7 +92,7 @@ export function getBeijingInfoContent(slug: string): CityInfoData | null {
           {
             title: "Getting There: Badaling's Rail Advantage",
             content: "Badaling has one real logistical edge: a direct high-speed rail connection from Beijing North Railway Station, with a journey time of roughly 20-30 minutes, making it the only Great Wall section genuinely practical to visit independently without a car or tour. If you want to DIY this trip without booking a tour, Badaling via train is the most straightforward option.\n\nMutianyu has no rail station nearby and is reached by private car, tour van, or a public bus plus transfer combination that eats most of a morning. For most visitors this means Mutianyu is effectively a tour or private-car day, while Badaling can be done solo. If independence matters more to you than crowd levels, that tips the decision toward Badaling regardless of the crowd difference.",
-            tourCard: { slug: "beijing-mutianyu-great-wall-bus-tour-with-guide", title: "Beijing: Mutianyu Great Wall Bus Tour with Guide", description: "A straightforward guided bus day to Mutianyu that removes the transport problem without the cost of a private car.", price: "From $16", duration: "Full day", rating: "4.6", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/68cf1ea2154466309633bfd" }
+            tourCard: { slug: "beijing-mutianyu-great-wall-bus-tour-with-guide", title: "Beijing: Mutianyu Great Wall Bus Tour with Guide", description: "A straightforward guided bus day to Mutianyu that removes the transport problem without the cost of a private car.", price: "From $16", duration: "Full day", rating: "4.6", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/8e22513aa880d5ef6717e0a56de96279d37e1aabef607e1876dbae25002c307a.jpg" }
           },
           {
             title: "The Verdict",
@@ -111,7 +111,7 @@ export function getBeijingInfoContent(slug: string): CityInfoData | null {
       return {
         title: "Forbidden City Tickets Guide 2026: Prices, Booking Rules and What Actually Sells Out",
         description: "How to book Forbidden City tickets, what they cost in peak and low season, why it closes Mondays, and the easy mistakes — like forgetting the real-name booking rule — that get travelers turned away at the gate.",
-        heroImage: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/91fe6e96cc216fe2cce77c3",
+        heroImage: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/91fe6e96cc216fe2cce77c30fa22485f1f1fccb91a850c5583cf703fdbdda943.jpg",
         fastFacts: [
           { icon: "Ticket", label: "Peak season (Apr-Oct)", value: "Around ¥60" },
           { icon: "Ticket", label: "Low season (Nov-Mar)", value: "Around ¥40" },
@@ -126,7 +126,7 @@ export function getBeijingInfoContent(slug: string): CityInfoData | null {
           {
             title: "Prices, Hours and the Monday Closure",
             content: "Entry runs on a two-tier seasonal price: roughly **¥60 in peak season** (April through October) and roughly **¥40 in low season** (November through March). These are base palace-grounds entry prices; several halls and exhibition areas inside — the Treasure Gallery, the Clock and Watch Gallery, the Hall of Martial Valor — charge a small additional fee on top and are ticketed separately, so budget a little more if you want to see everything rather than just walk the main axis.\n\nThe Forbidden City is **closed every Monday** except during national holiday weeks, when it switches its closure to another day instead — always check the specific week rather than assuming Monday is a universal rule, because holiday-week schedules get republished and can catch out visitors who checked a generic rule online months earlier. Opening hours are typically 8:30am to 4:30pm (last entry around 3:30-4pm) in peak months, with shorter winter hours — build in a full morning at minimum, since rushing the main halls alone takes 2-3 hours and most visitors spend 3-4.",
-            tourCard: { slug: "forbidden-city-entry-ticket-with-optional-guided", title: "Forbidden City Entry Ticket with Optional Guided Tour", description: "Pre-booked entry that handles the passport-reservation requirement for you, with an optional guide if you want context on each hall.", price: "From $23", duration: "Flexible", rating: "4.6", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/add00cf78fed65721b700cf" }
+            tourCard: { slug: "forbidden-city-entry-ticket-with-optional-guided", title: "Forbidden City Entry Ticket with Optional Guided Tour", description: "Pre-booked entry that handles the passport-reservation requirement for you, with an optional guide if you want context on each hall.", price: "From $23", duration: "Flexible", rating: "4.6", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/a62473e3c8338421585879539f612cc0081b58f5712ca1f9006354747b343dc8.jpg" }
           },
           {
             title: "What's Worth Pairing It With",
@@ -154,12 +154,12 @@ export function getBeijingInfoContent(slug: string): CityInfoData | null {
           {
             title: "Option A: The Great Wall Day",
             content: "**7:00am** — Early pickup, essential for beating both traffic and crowds at the Wall.\n**9:00-9:30am** — Arrive Mutianyu (or Badaling if you want the train option). Walk and/or cable car up, 2-3 hours on the Wall itself.\n**Early afternoon** — Lunch, usually included on guided day trips, then the drive back.\n**4:00-5:00pm** — Back in central Beijing with the evening free for a hutong wander or dinner.\n\nThis is the version worth prioritizing if the Great Wall is the single thing you came to see — which for most first-time visitors, it is.",
-            tourCard: { slug: "off-peak-mutianyu-great-wall-tour-early", title: "Off-Peak Mutianyu Great Wall Tour: Early Morning/Last Entry", description: "Timed to the exact rhythm this itinerary needs — early entry before the crowd wave, back in the city by late afternoon.", price: "From $181", duration: "Half day", rating: "4.8", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/5c6c2e541f4e7c143070d03" }
+            tourCard: { slug: "off-peak-mutianyu-great-wall-tour-early", title: "Off-Peak Mutianyu Great Wall Tour: Early Morning/Last Entry", description: "Timed to the exact rhythm this itinerary needs — early entry before the crowd wave, back in the city by late afternoon.", price: "From $181", duration: "Half day", rating: "4.8", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/17bc96286e63d5c2a1432b8ee0af59a308b0dff49a7b51e15edbd55746a1c927.jpg" }
           },
           {
             title: "Option B: The Imperial City Day",
             content: "**8:30am** — Tiananmen Square, before the midday heat and crowds build.\n**9:30am-12:30pm** — Forbidden City (book the specific timed entry in advance — see our ticket guide). Budget 3 hours for the main axis.\n**1:30pm** — Lunch near Jingshan Park, then climb the hill for the best photo of the palace's roofline.\n**3:00-4:30pm** — Temple of Heaven, a very different, more peaceful architectural complex a short taxi ride south.\n**Evening** — A hutong dinner walk through the lanes around Nanluoguxiang or Shichahai, Beijing's most atmospheric old neighborhoods.\n\nThis day stays entirely within the city, uses no long highway transfers, and gives each site real time rather than a drive-by.",
-            tourCard: { slug: "beijing-hutong-drum-tower-fortune-temple-tour", title: "Beijing Hutong, Drum Tower & Fortune Temple Tour", description: "The evening-appropriate close to the imperial-city day — old lanes, the Drum Tower, and a temple most tourists miss entirely.", price: "From $78", duration: "Half day", rating: "4.7", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/9179579e8225c71c901c7ad" }
+            tourCard: { slug: "beijing-hutong-drum-tower-fortune-temple-tour", title: "Beijing Hutong, Drum Tower & Fortune Temple Tour", description: "The evening-appropriate close to the imperial-city day — old lanes, the Drum Tower, and a temple most tourists miss entirely.", price: "From $78", duration: "Half day", rating: "4.7", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/9179579e8225c71c901c7ad6004d8d01ddbcd9f6d8e724591630b62afeb4bd12.jpg" }
           }
         ],
         faqs: [
@@ -173,7 +173,7 @@ export function getBeijingInfoContent(slug: string): CityInfoData | null {
       return {
         title: "The Perfect 3-Day Beijing Itinerary: Great Wall, Forbidden City & Hutongs",
         description: "A field-tested 3-day Beijing plan — imperial sites on day one, the Great Wall on day two, hutongs and food culture on day three — built around real travel times, not a wishlist.",
-        heroImage: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/91fe6e96cc216fe2cce77c3",
+        heroImage: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/91fe6e96cc216fe2cce77c30fa22485f1f1fccb91a850c5583cf703fdbdda943.jpg",
         sections: [
           {
             title: "Why Three Days Is the Right Minimum",
@@ -182,17 +182,17 @@ export function getBeijingInfoContent(slug: string): CityInfoData | null {
           {
             title: "Day 1: The Imperial Axis",
             content: "Tiananmen Square at opening, then the **Forbidden City** (book ahead — tickets sell out) for a full 3-hour visit, lunch near Jingshan Park with the climb up for the palace-roof photo, then the **Temple of Heaven** in the afternoon — a genuinely different architectural mood, built for Ming and Qing emperors' annual harvest prayers rather than daily rule. Close with a sunset walk through Qianmen Street.",
-            tourCard: { slug: "beijing-temple-of-heaven-detective-tour-with", title: "Beijing: Temple of Heaven Detective Tour with Tickets", description: "A game-format guided visit that keeps the Temple of Heaven's history engaging rather than a straight lecture — tickets included.", price: "From $81", duration: "Half day", rating: "4.6", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/0cab3f" }
+            tourCard: { slug: "beijing-temple-of-heaven-detective-tour-with", title: "Beijing: Temple of Heaven Detective Tour with Tickets", description: "A game-format guided visit that keeps the Temple of Heaven's history engaging rather than a straight lecture — tickets included.", price: "From $81", duration: "Half day", rating: "4.6", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/ec005fc3591f57639882ee8910e3834d8fdcb751382e8ad1f2fdfcd0364250b2.jpg" }
           },
           {
             title: "Day 2: The Great Wall",
             content: "Full day at **Mutianyu** — early departure, 2-3 hours on the wall, lunch, return by late afternoon. If you have energy left, a quiet hutong dinner; if not, an early night, because day 2 of most Beijing trips is physically the most demanding, between the walking at the wall and the drive.",
-            tourCard: { slug: "beijing-mutianyu-great-wall-private-photo-tour", title: "Beijing: Mutianyu Great Wall Private Photo Tour with Guide", description: "A private, paced-for-you version of the Wall day, with a guide who knows where the empty stretches are for photos.", price: "From $566", duration: "Full day", rating: "4.9", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/5c6c2e541f4e7c143070d03" }
+            tourCard: { slug: "beijing-mutianyu-great-wall-private-photo-tour", title: "Beijing: Mutianyu Great Wall Private Photo Tour with Guide", description: "A private, paced-for-you version of the Wall day, with a guide who knows where the empty stretches are for photos.", price: "From $566", duration: "Full day", rating: "4.9", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/cd6ad6594dedcd57a6f1a8a58e09f207742180393e892470210abf4ea9511daf.jpg" }
           },
           {
             title: "Day 3: Summer Palace, Hutongs & Food",
             content: "Morning at the **Summer Palace** — the Qing dynasty's lakeside retreat, large enough that a rushed visit does it a disservice; budget 2-3 hours minimum for Kunming Lake and Longevity Hill. Afternoon in the hutongs around Nanluoguxiang and the Drum and Bell Towers, with a dumpling or home-cooking class as the day's anchor rather than a standard restaurant meal — it's consistently the highest-rated single activity among travelers who've done both. Close with Peking duck, Beijing's one unmissable dish, ideally at a restaurant specializing in the wood-fired version rather than the mass hotel-buffet version.",
-            tourCard: { slug: "beijing-dumpling-making-class-with-local-host", title: "Beijing: Dumpling-Making Class with Local Host", description: "Hands-on, in a local home rather than a tourist kitchen — the kind of afternoon that turns into the trip's best memory.", price: "From $117", duration: "3 hours", rating: "4.9", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/68cf1ea2154466309633bfd" }
+            tourCard: { slug: "beijing-dumpling-making-class-with-local-host", title: "Beijing: Dumpling-Making Class with Local Host", description: "Hands-on, in a local home rather than a tourist kitchen — the kind of afternoon that turns into the trip's best memory.", price: "From $117", duration: "3 hours", rating: "4.9", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/68cf1ea2154466309633bfd1163ce0d2069191423d51d4d84c9163641d13b9f8.png" }
           }
         ],
         faqs: [
@@ -206,7 +206,7 @@ export function getBeijingInfoContent(slug: string): CityInfoData | null {
       return {
         title: "25 Best Things to Do in Beijing (2026): A Local's Honest List",
         description: "Beyond the Great Wall and Forbidden City — the full range of what's actually worth your time in Beijing, from imperial sites to hutong food culture to the 798 Art Zone.",
-        heroImage: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/9179579e8225c71c901c7ad",
+        heroImage: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/9179579e8225c71c901c7ad6004d8d01ddbcd9f6d8e724591630b62afeb4bd12.jpg",
         sections: [
           {
             title: "Imperial & Historic Beijing",
@@ -215,12 +215,12 @@ export function getBeijingInfoContent(slug: string): CityInfoData | null {
           {
             title: "Neighborhoods & Living Culture",
             content: "**Hutongs** — the old courtyard-house lane neighborhoods, best explored around Nanluoguxiang, Shichahai lake and the Drum and Bell Towers; a rickshaw or e-bike tour covers more ground than walking alone.\n\n**798 Art Zone** — a former military-electronics factory complex converted into Beijing's contemporary art district, with galleries, street art and a noticeably younger, more design-forward energy than the historic sites.\n\n**Wangfujing and Qianmen Street** — Beijing's classic shopping streets, good for a sense of the modern city without leaving the center.\n\n**Beijing Hutong, Drum Tower & Fortune Temple** — a half-day guided loop that strings the lane neighborhoods together with a stop at a lesser-known fortune-telling temple most visitors never find on their own.",
-            tourCard: { slug: "beijing-forbidden-city-and-798-art-zone-guided", title: "Beijing: Forbidden City and 798 Art Zone Guided Day Tour", description: "Imperial history in the morning, contemporary art in the afternoon — the sharpest contrast in a single Beijing day.", price: "From $402", duration: "Full day", rating: "4.7", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/91fe6e96cc216fe2cce77c3" }
+            tourCard: { slug: "beijing-forbidden-city-and-798-art-zone-guided", title: "Beijing: Forbidden City and 798 Art Zone Guided Day Tour", description: "Imperial history in the morning, contemporary art in the afternoon — the sharpest contrast in a single Beijing day.", price: "From $402", duration: "Full day", rating: "4.7", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/91fe6e96cc216fe2cce77c30fa22485f1f1fccb91a850c5583cf703fdbdda943.jpg" }
           },
           {
             title: "Food, Craft & Hands-On Experiences",
             content: "**Peking duck** — book a restaurant specializing in the wood-fired roasting method, not a hotel buffet version.\n\n**A dumpling or home-cooking class** — consistently rated by past visitors as the single best half-day activity in the city, because it's hosted in a real home rather than a commercial kitchen.\n\n**Paper-cutting and tea tasting** — a traditional craft workshop with a local artist, a quiet counterpoint to the big historic sites.\n\n**National Art Museum of China and the China Science and Technology Museum** — both excellent, both chronically under-visited by tourists racing between the Wall and the Palace.\n\n**Chairman Mao Memorial Hall** — a sobering, free-entry site requiring ID and advance online reservation, still visited daily by long lines of Chinese citizens — worth seeing for what it reveals about how modern China relates to its own history.",
-            tourCard: { slug: "beijing-chinese-home-cooking-class-with-local-host", title: "Beijing: Chinese Home Cooking Class with Local Host", description: "A real family kitchen, not a tourist cooking studio — market shopping, then cooking a full home-style meal together.", price: "From $117", duration: "3 hours", rating: "4.9", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/ed259f9300e7ac7505eb8a1" }
+            tourCard: { slug: "beijing-chinese-home-cooking-class-with-local-host", title: "Beijing: Chinese Home Cooking Class with Local Host", description: "A real family kitchen, not a tourist cooking studio — market shopping, then cooking a full home-style meal together.", price: "From $117", duration: "3 hours", rating: "4.9", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/ed259f9300e7ac7505eb8a1da660d0c793532c56d403e34f704f87579f3ad71f.png" }
           }
         ],
         faqs: [
@@ -234,7 +234,7 @@ export function getBeijingInfoContent(slug: string): CityInfoData | null {
       return {
         title: "Beijing Travel Guide 2026: Everything You Need to Plan Your Trip",
         description: "A practical, no-fluff Beijing travel guide — visas, getting around, when to go, what to see, and the mistakes first-time visitors most commonly make.",
-        heroImage: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/91fe6e96cc216fe2cce77c3",
+        heroImage: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/91fe6e96cc216fe2cce77c30fa22485f1f1fccb91a850c5583cf703fdbdda943.jpg",
         sections: [
           {
             title: "Before You Go: Visas and Timing",
@@ -261,7 +261,7 @@ export function getBeijingInfoContent(slug: string): CityInfoData | null {
       return {
         title: "Beijing Subway Guide 2026: How to Use the Metro as a Tourist",
         description: "How ticketing, payment and navigation actually work on the Beijing subway for foreign visitors — QR codes, the Yikatong card, and which lines matter most for tourists.",
-        heroImage: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/9179579e8225c71c901c7ad",
+        heroImage: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/9179579e8225c71c901c7ad6004d8d01ddbcd9f6d8e724591630b62afeb4bd12.jpg",
         fastFacts: [
           { icon: "Train", label: "Network size", value: "One of the largest metro systems in the world by length" },
           { icon: "CreditCard", label: "Payment", value: "Alipay/WeChat QR code, or a Yikatong transit card" },
@@ -276,7 +276,7 @@ export function getBeijingInfoContent(slug: string): CityInfoData | null {
           {
             title: "Navigating the System",
             content: "Station and train signage is bilingual throughout — Chinese and English — with all announcements also given in English, so the system itself is more foreign-visitor-friendly than its reputation suggests. Every station entrance has an **airport-style security check** with bag X-ray scanning, which is standard across the whole network and adds a few minutes to every trip; budget for it rather than being surprised by the queue.\n\nLine 1 runs east-west roughly along Chang'an Avenue past Tiananmen Square; Line 2 loops the old city wall boundary; Line 8 runs past the Olympic sites in the north. For most tourist itineraries, the central loop lines (1, 2) plus a taxi or Didi for the final stretch to specific sites covers the bulk of what you need — the subway doesn't go anywhere near the Great Wall sections, which require a car or tour regardless.",
-            tourCard: { slug: "beijing-hutong-drum-tower-fortune-temple-tour", title: "Beijing Hutong, Drum Tower & Fortune Temple Tour", description: "A guided half-day that removes the navigation question entirely for the old-lane neighborhoods near Line 2's northern stations.", price: "From $78", duration: "Half day", rating: "4.7", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/9179579e8225c71c901c7ad" }
+            tourCard: { slug: "beijing-hutong-drum-tower-fortune-temple-tour", title: "Beijing Hutong, Drum Tower & Fortune Temple Tour", description: "A guided half-day that removes the navigation question entirely for the old-lane neighborhoods near Line 2's northern stations.", price: "From $78", duration: "Half day", rating: "4.7", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/b0e82e98a44a35aac4757b0713f6ef93903a286ed3ad2440cd092237426011b8.jpg" }
           },
           {
             title: "Practical Tips",
@@ -294,7 +294,7 @@ export function getBeijingInfoContent(slug: string): CityInfoData | null {
       return {
         title: "Temple of Heaven, Beijing: Complete Visitor Guide",
         description: "What the Temple of Heaven actually is, why it looks so different from the Forbidden City, ticket prices, and how much time to budget — plus why it's one of Beijing's most underrated sites.",
-        heroImage: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/0cab3f",
+        heroImage: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/ec005fc3591f57639882ee8910e3834d8fdcb751382e8ad1f2fdfcd0364250b2.jpg",
         fastFacts: [
           { icon: "Ticket", label: "Entry (through-ticket)", value: "Around ¥34-35 in peak season" },
           { icon: "Clock", label: "Time needed", value: "1.5-2.5 hours" },
@@ -309,7 +309,7 @@ export function getBeijingInfoContent(slug: string): CityInfoData | null {
           {
             title: "What to See Inside",
             content: "Beyond the Hall of Prayer for Good Harvests, the complex includes the **Echo Wall**, a circular wall famous for carrying a whispered voice clearly to the opposite side (though modern crowd noise makes this harder to test than guidebooks suggest), the **Circular Mound Altar**, an open-air three-tiered marble platform where the actual sacrificial rituals were performed, and the surrounding **cypress grove**, some trees centuries old, that makes the walk between structures genuinely peaceful compared to the Forbidden City's more processional, crowd-managed feel.\n\nThe park around the temple complex is also where many older Beijing residents gather daily for tai chi, ballroom dancing and card games — arriving mid-morning rather than at opening sometimes means seeing more local life, not less.",
-            tourCard: { slug: "beijing-temple-of-heaven-detective-tour-with", title: "Beijing: Temple of Heaven Detective Tour with Tickets", description: "A game-format guided visit using the complex's history and layout as the backdrop — tickets included, no separate booking needed.", price: "From $81", duration: "Half day", rating: "4.6", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/0cab3f" }
+            tourCard: { slug: "beijing-temple-of-heaven-detective-tour-with", title: "Beijing: Temple of Heaven Detective Tour with Tickets", description: "A game-format guided visit using the complex's history and layout as the backdrop — tickets included, no separate booking needed.", price: "From $81", duration: "Half day", rating: "4.6", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/96222ab1cbf38a46139f9acd16c8235bc1b84398fc6489e85bf1253cce04be07.jpg" }
           },
           {
             title: "Tickets and Timing",
@@ -328,7 +328,7 @@ export function getBeijingInfoContent(slug: string): CityInfoData | null {
       return {
         title: "Summer Palace, Beijing: Complete Guide to Kunming Lake and Longevity Hill",
         description: "Everything to know about the Summer Palace — the Qing dynasty's imperial retreat, why it was looted and rebuilt, ticket prices, and how to see it without rushing.",
-        heroImage: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/beijing-lama-temple-summer-palace",
+        heroImage: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/8bae735321fd7015973eef7e8423b08fe9c67fa5760c58f3812d5901db7e8383.jpg",
         fastFacts: [
           { icon: "Ticket", label: "Entry (through-ticket)", value: "Around ¥60 in peak season" },
           { icon: "Clock", label: "Time needed", value: "2.5-4 hours" },
@@ -343,7 +343,7 @@ export function getBeijingInfoContent(slug: string): CityInfoData | null {
           {
             title: "What to See and How Long It Takes",
             content: "The **Long Corridor**, a roughly 728-meter covered walkway along the lake's north shore painted with thousands of individual scenes from Chinese mythology and literature, is the site's signature feature and worth slowing down for rather than walking through quickly. **Longevity Hill** rewards the climb with the Tower of Buddhist Incense, visible across much of the lake, and a genuinely good overview of the whole complex from its base.\n\nBudget 2.5 to 4 hours — more than the Temple of Heaven, less than a full Forbidden City day, but enough that trying to combine it with the Forbidden City or Great Wall on the same day means rushing one or both. Many visitors underestimate the walking distance around the lake itself; it is a large site and comfortable shoes matter here as much as anywhere else in Beijing.",
-            tourCard: { slug: "beijing-private-tour-with-forbidden-city-and", title: "Beijing: Private Tour with Forbidden City and Summer Palace", description: "A private, paced day covering both the Forbidden City and Summer Palace for travelers short on time who still want proper time at each.", price: "From $1157", duration: "Full day", rating: "4.9", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/beijing-lama-temple-summer-palace" }
+            tourCard: { slug: "beijing-private-tour-with-forbidden-city-and", title: "Beijing: Private Tour with Forbidden City and Summer Palace", description: "A private, paced day covering both the Forbidden City and Summer Palace for travelers short on time who still want proper time at each.", price: "From $1157", duration: "Full day", rating: "4.9", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/8bae735321fd7015973eef7e8423b08fe9c67fa5760c58f3812d5901db7e8383.jpg" }
           },
           {
             title: "Getting There and Tickets",
@@ -361,7 +361,7 @@ export function getBeijingInfoContent(slug: string): CityInfoData | null {
       return {
         title: "Hutong Tours in Beijing: What They Are and Which Ones Are Worth It",
         description: "What a hutong actually is, why these old lane neighborhoods are disappearing, and how to tell a genuinely good hutong tour from a rickshaw-and-gift-shop loop.",
-        heroImage: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/9179579e8225c71c901c7ad",
+        heroImage: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/9179579e8225c71c901c7ad6004d8d01ddbcd9f6d8e724591630b62afeb4bd12.jpg",
         sections: [
           {
             title: "What a Hutong Actually Is",
@@ -370,7 +370,7 @@ export function getBeijingInfoContent(slug: string): CityInfoData | null {
           {
             title: "What Separates a Good Tour From a Bad One",
             content: "The low-value version of a hutong tour is a quick rickshaw loop that stops at a single courtyard house set up as a gift shop, with a ten-minute tea-pouring demonstration clearly aimed at a sales pitch rather than genuine cultural content — this exists in abundance and is worth avoiding.\n\nThe better version goes further than the postcard lanes: it includes a stop at the **Drum Tower** or **Bell Tower** (both genuinely interesting, used historically to mark time for the whole city), takes you to a less-touristed fortune-telling temple most visitors never find alone, or builds the walk around food — a dumpling-making class in an actual family home being the single highest-rated activity among past visitors to Beijing according to repeat survey data, consistently outscoring the big-ticket paid attractions.",
-            tourCard: { slug: "beijing-hutong-drum-tower-fortune-temple-tour", title: "Beijing Hutong, Drum Tower & Fortune Temple Tour", description: "The version of a hutong tour that goes past the postcard lanes — a fortune temple and the Drum Tower most rickshaw loops skip entirely.", price: "From $78", duration: "Half day", rating: "4.7", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/9179579e8225c71c901c7ad" }
+            tourCard: { slug: "beijing-hutong-drum-tower-fortune-temple-tour", title: "Beijing Hutong, Drum Tower & Fortune Temple Tour", description: "The version of a hutong tour that goes past the postcard lanes — a fortune temple and the Drum Tower most rickshaw loops skip entirely.", price: "From $78", duration: "Half day", rating: "4.7", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/cdc610625b7e71c2f2f7e95579671449cdb85cee281b069951b4578ef249e0ac.jpg" }
           },
           {
             title: "Doing It Independently",
@@ -388,7 +388,7 @@ export function getBeijingInfoContent(slug: string): CityInfoData | null {
       return {
         title: "Beijing Food Guide 2026: What to Eat and Where",
         description: "From Peking duck to dumplings to street-food alleys — a practical guide to Beijing's food scene, including the dishes worth planning a specific meal around.",
-        heroImage: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/ed259f9300e7ac7505eb8a1",
+        heroImage: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/ed259f9300e7ac7505eb8a1da660d0c793532c56d403e34f704f87579f3ad71f.png",
         sections: [
           {
             title: "Peking Duck: The One Dish Worth Planning Around",
@@ -397,7 +397,7 @@ export function getBeijingInfoContent(slug: string): CityInfoData | null {
           {
             title: "Beyond Duck: Dumplings, Noodles and Street Food",
             content: "**Jiaozi (dumplings)** are the everyday staple, and a hands-on dumpling-making class with a local host is, by a wide margin, the single most highly rated activity among past Beijing visitors — not a paid attraction, a cooking class, which says something about how much the food culture itself is the draw.\n\n**Zhajiangmian** (noodles in fermented soybean paste) is Beijing's classic everyday noodle dish, worth seeking out at a no-frills local spot rather than a tourist-facing restaurant. Street-food alleys and night markets have been cleaned up significantly compared to a decade ago — the famous scorpion-and-insect skewer stalls near Wangfujing are more spectacle than genuinely representative local eating, worth seeing once but not the best measure of Beijing's actual food culture.",
-            tourCard: { slug: "beijing-dumpling-making-class-with-local-host", title: "Beijing: Dumpling-Making Class with Local Host", description: "Hands-on in a real home kitchen — consistently the highest-rated single activity among past Beijing visitors.", price: "From $117", duration: "3 hours", rating: "4.9", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/68cf1ea2154466309633bfd" }
+            tourCard: { slug: "beijing-dumpling-making-class-with-local-host", title: "Beijing: Dumpling-Making Class with Local Host", description: "Hands-on in a real home kitchen — consistently the highest-rated single activity among past Beijing visitors.", price: "From $117", duration: "3 hours", rating: "4.9", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/2ac770d9252da63163816e2d9bb50c5f44ca60a9b339b5931a209c57ef453500.png" }
           },
           {
             title: "A Practical Food Day",
@@ -416,7 +416,7 @@ export function getBeijingInfoContent(slug: string): CityInfoData | null {
       return {
         title: "Beijing Air Quality: When to Visit to Avoid the Smog",
         description: "An honest look at Beijing's air pollution patterns by season — why winter is worst, why autumn is the real sweet spot, and how to check the AQI before you commit to an outdoor day.",
-        heroImage: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/beijing-skyline",
+        heroImage: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/4ce263efd999b914659be6bde3adcf832d8e41381c62bde3c0e645486797b944.jpg",
         fastFacts: [
           { icon: "Wind", label: "Best air quality months", value: "September-October (autumn)" },
           { icon: "AlertTriangle", label: "Worst air quality months", value: "November-February (coal heating season)" },
@@ -431,7 +431,7 @@ export function getBeijingInfoContent(slug: string): CityInfoData | null {
           {
             title: "Why Autumn Is the Real Answer",
             content: "**September and October** are consistently when Beijing's air is at its best — heating season hasn't started, summer's heat and humidity have broken, and the city tends to get clearer, windier weather that disperses pollution rather than trapping it. This is also, not coincidentally, when most seasoned Beijing travelers and photographers specifically plan Great Wall trips, since clear-sky days at Mutianyu or Jinshanling in October produce the kind of photo that a hazy July day simply cannot.\n\n**Spring (March-May)** is a reasonable second choice — generally better than winter, though spring also brings occasional dust storms blown in from Mongolia and northern China's deserts, a separate weather phenomenon from urban smog that can spike particulate readings for a day or two at a time.",
-            tourCard: { slug: "off-peak-mutianyu-great-wall-tour-early", title: "Off-Peak Mutianyu Great Wall Tour: Early Morning/Last Entry", description: "Best booked for an autumn clear-sky day if your dates are flexible — this is when Great Wall photos actually look like the postcards.", price: "From $181", duration: "Half day", rating: "4.8", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/5c6c2e541f4e7c143070d03" }
+            tourCard: { slug: "off-peak-mutianyu-great-wall-tour-early", title: "Off-Peak Mutianyu Great Wall Tour: Early Morning/Last Entry", description: "Best booked for an autumn clear-sky day if your dates are flexible — this is when Great Wall photos actually look like the postcards.", price: "From $181", duration: "Half day", rating: "4.8", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/213832277db8195b9fcf1fa72f3efc75a0d3e36c8910d293f8d4adb6312f1e4e.jpg" }
           },
           {
             title: "Checking the AQI and What to Do on a Bad Day",
@@ -451,27 +451,27 @@ export function getBeijingInfoContent(slug: string): CityInfoData | null {
         title: "Best Tours in Beijing — 2026, Honestly Compared",
         seoTitle: "Best Tours in Beijing 2026: Top-Rated Picks by Category",
         description: "The best Beijing tours for 2026, picked by category — the Great Wall at Mutianyu, the Forbidden City, the hutongs, Temple of Heaven and a one-day highlights loop — with real prices and an honest note on how we chose them.",
-        heroImage: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/5c6c2e541f4e7c143070d03",
+        heroImage: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/5c6c2e541f4e7c143070d03efbeec3a1f451ef08959fc429af0a414419a1cc46.jpg",
         sections: [
           {
             title: "The Short Answer",
             content: "For a first and only Great Wall visit, **choose Mutianyu** over Badaling — it has the same cable car, chairlift and toboggan options, with noticeably fewer tour-bus crowds. Timing your visit off-peak (early morning or last entry) matters more than which section you pick.\n\nBelow is our honest, by-category breakdown — real tours, real prices, no inflated ratings.",
-            tourCard: { slug: "off-peak-mutianyu-great-wall-tour-early", title: "Off-Peak Mutianyu Great Wall Tour: Early Morning/Last Entry", description: "Timed specifically around the tour-bus crowd wave at Mutianyu — early morning or last-entry slots for a quieter Wall.", price: "From $181", duration: "Half day", rating: "4.8", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/5c6c2e541f4e7c143070d03" },
+            tourCard: { slug: "off-peak-mutianyu-great-wall-tour-early", title: "Off-Peak Mutianyu Great Wall Tour: Early Morning/Last Entry", description: "Timed specifically around the tour-bus crowd wave at Mutianyu — early morning or last-entry slots for a quieter Wall.", price: "From $181", duration: "Half day", rating: "4.8", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/819eebb54769a4683ae7211be9af3f727c6dcb12ce8fe1da9414bfd1be24a5a4.jpg" },
           },
           {
             title: "Best Imperial Palace Experience: Forbidden City",
             content: "The **Forbidden City** requires a passport-linked advance reservation that trips up a lot of independent travellers — a pre-booked ticket, with an optional guide for context on each hall, removes that booking risk entirely.",
-            tourCard: { slug: "forbidden-city-entry-ticket-with-optional-guided", title: "Forbidden City Entry Ticket with Optional Guided Tour", description: "Pre-booked entry that handles the passport-reservation requirement for you, with an optional guide if you want context on each hall.", price: "From $23", duration: "Flexible", rating: "4.6", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/add00cf78fed65721b700cf" },
+            tourCard: { slug: "forbidden-city-entry-ticket-with-optional-guided", title: "Forbidden City Entry Ticket with Optional Guided Tour", description: "Pre-booked entry that handles the passport-reservation requirement for you, with an optional guide if you want context on each hall.", price: "From $23", duration: "Flexible", rating: "4.6", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/189d0405e5001650d2efa4828ac7ea7f8e0d268fc5d30a13a5f5509e0340d3aa.jpg" },
           },
           {
             title: "Best Evening Experience: Hutongs",
             content: "A **hutong, Drum Tower and Fortune Temple tour** through Beijing's old lanes around Nanluoguxiang or Shichahai is the evening-appropriate close to an imperial-city day, and covers a temple most tourists miss entirely.",
-            tourCard: { slug: "beijing-hutong-drum-tower-fortune-temple-tour", title: "Beijing Hutong, Drum Tower & Fortune Temple Tour", description: "Old lanes, the Drum Tower, and a temple most tourists miss entirely.", price: "From $78", duration: "Half day", rating: "4.7", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/9179579e8225c71c901c7ad" },
+            tourCard: { slug: "beijing-hutong-drum-tower-fortune-temple-tour", title: "Beijing Hutong, Drum Tower & Fortune Temple Tour", description: "Old lanes, the Drum Tower, and a temple most tourists miss entirely.", price: "From $78", duration: "Half day", rating: "4.7", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/748205a7edee1862c33731c53ed9da0fc8d0a47d8d4fdd7c84afd9088a1718fb.jpg" },
           },
           {
             title: "Best for Curious Travellers: Temple of Heaven",
             content: "A **game-format detective tour** at the Temple of Heaven keeps the complex's history engaging rather than a straight lecture — a different, more peaceful architectural counterpoint to the Forbidden City.",
-            tourCard: { slug: "beijing-temple-of-heaven-detective-tour-with", title: "Beijing: Temple of Heaven Detective Tour with Tickets", description: "A game-format guided visit that keeps the Temple of Heaven's history engaging rather than a straight lecture — tickets included.", price: "From $81", duration: "Half day", rating: "4.6", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/0cab3f" },
+            tourCard: { slug: "beijing-temple-of-heaven-detective-tour-with", title: "Beijing: Temple of Heaven Detective Tour with Tickets", description: "A game-format guided visit that keeps the Temple of Heaven's history engaging rather than a straight lecture — tickets included.", price: "From $81", duration: "Half day", rating: "4.6", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/a9e7b60d52c6d3b553f9e89533f51c149087ae05c9782a97e8e1da89f6b4e9ce.jpg" },
           },
           {
             title: "Best for a Short Trip: One-Day Highlights",
@@ -514,12 +514,12 @@ export function getBeijingInfoContent(slug: string): CityInfoData | null {
         title: "Should You Book a Beijing Tour Direct or Through an App?",
         seoTitle: "Direct vs. App: How to Actually Book a Beijing Tour",
         description: "Direct-with-the-operator vs. booking through an app matters less than whether a real person answers your specific question before you pay. Here's how to tell the difference in Beijing.",
-        heroImage: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/5c6c2e541f4e7c143070d03",
+        heroImage: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/5c6c2e541f4e7c143070d03efbeec3a1f451ef08959fc429af0a414419a1cc46.jpg",
         sections: [
           {
             title: "The Real Question Isn't \"Direct or App\"",
             content: "Plenty of Beijing tour operators will tell you to book direct to skip platform fees, and every big app will tell you their vetting and support make booking through them safer. Both miss what actually matters: **can you get a specific question answered by a real person before you pay?**\n\nA Great Wall trip or a Forbidden City visit involves real logistics — the passport-linked reservation requirement, how far the drive to Mutianyu actually is. If nobody confirms those details until after you've paid, it doesn't matter whether you found the booking through an operator's own contact or a polished app — you're booking blind either way.",
-            tourCard: { slug: "off-peak-mutianyu-great-wall-tour-early", title: "Off-Peak Mutianyu Great Wall Tour: Early Morning/Last Entry", description: "Ask about the exact pickup time and drive length before you book.", price: "From $181", duration: "Half day", rating: "4.8", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/5c6c2e541f4e7c143070d03" },
+            tourCard: { slug: "off-peak-mutianyu-great-wall-tour-early", title: "Off-Peak Mutianyu Great Wall Tour: Early Morning/Last Entry", description: "Ask about the exact pickup time and drive length before you book.", price: "From $181", duration: "Half day", rating: "4.8", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/257e3bb313b28f1fa734703fdb97b27e1be08ccccf7447cc43b10b836704b561.jpg" },
           },
           {
             title: "What \"Direct\" Actually Protects You From",
@@ -532,7 +532,7 @@ export function getBeijingInfoContent(slug: string): CityInfoData | null {
           {
             title: "How This Works With AsiaByLocals",
             content: "On AsiaByLocals, every Beijing tour — the [best tours in Beijing](/china/beijing/best-tours-in-beijing), the Mutianyu Great Wall trip, the Forbidden City visit — can be questioned on WhatsApp (+91 84495 38716) or email before you book. We confirm with the local operator directly and refund in full if they can't take your date. We're not claiming to be the cheapest option in Beijing; several of our tours are also run by the same operators through other platforms. What we commit to is answering honestly, before you pay, by a real person — see our [full trust and licensing FAQ](/about-us) for how we're set up.",
-            tourCard: { slug: "forbidden-city-entry-ticket-with-optional-guided", title: "Forbidden City Entry Ticket with Optional Guided Tour", description: "Ask whether your passport details need to be submitted in advance before booking.", price: "From $23", duration: "Flexible", rating: "4.6", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/add00cf78fed65721b700cf" },
+            tourCard: { slug: "forbidden-city-entry-ticket-with-optional-guided", title: "Forbidden City Entry Ticket with Optional Guided Tour", description: "Ask whether your passport details need to be submitted in advance before booking.", price: "From $23", duration: "Flexible", rating: "4.6", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/5c570500e18e1c9a237860fb734bfdaa060a0a6b4f5e662e22d878ab8b4c0831.jpg" },
           },
         ],
         faqs: [
@@ -559,12 +559,12 @@ export function getBeijingInfoContent(slug: string): CityInfoData | null {
         title: "How Much Should a Private Tour Guide Cost in Beijing?",
         seoTitle: "Beijing Private Guide Prices 2026 — What's Reasonable",
         description: "Real price ranges for a private guide and car in Beijing in 2026, by tour length and type, so you know what's fair before you book.",
-        heroImage: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/5c6c2e541f4e7c143070d03",
+        heroImage: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/5c6c2e541f4e7c143070d03efbeec3a1f451ef08959fc429af0a414419a1cc46.jpg",
         sections: [
           {
             title: "The Short Answer",
             content: "A **private Mutianyu Great Wall day tour with guide and car** typically runs **$389-553 for 1-2 people**, roughly doubling per added traveller up to a point. A **private day combining the Forbidden City, Summer Palace and a lake cruise** runs **$605 flat for 1-2 people**. A **private day trip to Chengde** (a longer-distance site) runs **$535 solo**, stepping up with group size. A **multi-day private tour** (4 days with guide) runs **$1,709 solo**, scaling roughly linearly per added traveller since it includes extended guiding time each day.",
-            tourCard: { slug: "beijing-mutianyu-great-wall-private-tour-cable-car", title: "Beijing: Mutianyu Great Wall Private Tour & Cable Car", description: "A real example of standard private day-tour pricing with guide and car.", price: "From $389", duration: "Full day", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/5c6c2e541f4e7c143070d03" },
+            tourCard: { slug: "beijing-mutianyu-great-wall-private-tour-cable-car", title: "Beijing: Mutianyu Great Wall Private Tour & Cable Car", description: "A real example of standard private day-tour pricing with guide and car.", price: "From $389", duration: "Full day", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/7bb213eb1e0558084a4e606ac254496bf17d830809d0a59635b6646499acc69b.jpg" },
           },
           {
             title: "Why Beijing Private Tours Cost More Than Some Destinations",
@@ -577,7 +577,7 @@ export function getBeijingInfoContent(slug: string): CityInfoData | null {
           {
             title: "How to Get a Fair Price",
             content: "Ask the operator directly whether you're getting a separate guide and driver or one combined role, and how the cable car or high-speed rail (if relevant) is handled. On AsiaByLocals, every Beijing tour's price breakdown can be questioned on WhatsApp (+91 84495 38716) or email before you book, and a real person will explain honestly what drives the cost. See our [full trust FAQ](/about-us) for how that works, or browse [all Beijing tours](/china/beijing) to compare real, current prices directly.",
-            tourCard: { slug: "private-tour-forbidden-city-summer-palace-lake", title: "Private Tour: Forbidden City, Summer Palace & Lake Cruise", description: "A real example of flat pricing for 1-2 people on a multi-site private day.", price: "From $605", duration: "Full day", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/5c6c2e541f4e7c143070d03" },
+            tourCard: { slug: "private-tour-forbidden-city-summer-palace-lake", title: "Private Tour: Forbidden City, Summer Palace & Lake Cruise", description: "A real example of flat pricing for 1-2 people on a multi-site private day.", price: "From $605", duration: "Full day", image: "https://cdn.getyourguide.com/image/format=auto,quality=90/tour_img/27f7e72b1ae79e3dbceb794093ec462983a7d35cdd14febea75a90c457c2e964.jpg" },
           },
         ],
         faqs: [
