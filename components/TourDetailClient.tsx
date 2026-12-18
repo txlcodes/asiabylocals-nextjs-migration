@@ -1820,6 +1820,36 @@ const TourDetailClient: React.FC<TourDetailClientProps> = ({ tour: initialTour, 
                     </p>
                   </div>
 
+                  {/* Official Taj Mahal rates, source tajmahal.gov.in, checked 19 Dec 2026 */}
+                  {tour.slug === 'taj-mahal-entry-ticket' && !lang && (
+                    <div className="mb-8">
+                      <h2 className="text-2xl font-black text-[#001A33] mb-4">Taj Mahal Ticket Price</h2>
+                      <div className="overflow-x-auto">
+                        <table className="w-full text-left text-sm border border-gray-200">
+                          <thead className="bg-gray-50 text-[#001A33]">
+                            <tr>
+                              <th className="p-3 border-b border-gray-200">Visitor</th>
+                              <th className="p-3 border-b border-gray-200">Entry</th>
+                              <th className="p-3 border-b border-gray-200">With main mausoleum</th>
+                            </tr>
+                          </thead>
+                          <tbody>
+                            <tr><td className="p-3 border-b border-gray-100">Foreign tourist</td><td className="p-3 border-b border-gray-100">₹1,100</td><td className="p-3 border-b border-gray-100">₹1,300</td></tr>
+                            <tr><td className="p-3 border-b border-gray-100">SAARC and BIMSTEC citizen</td><td className="p-3 border-b border-gray-100">₹540</td><td className="p-3 border-b border-gray-100">₹740</td></tr>
+                            <tr><td className="p-3 border-b border-gray-100">Indian citizen</td><td className="p-3 border-b border-gray-100">₹50</td><td className="p-3 border-b border-gray-100">₹250</td></tr>
+                            <tr><td className="p-3">Child under 15</td><td className="p-3">Free</td><td className="p-3">Ask at the gate</td></tr>
+                          </tbody>
+                        </table>
+                      </div>
+                      <p className="mt-3 text-sm text-gray-600">
+                        Official rates from tajmahal.gov.in, checked December 2026. Closed on Fridays. The price in the booking box is for our booking service and differs from the official gate rate.
+                      </p>
+                      <p className="mt-2 text-sm">
+                        <a href="/india/agra/taj-mahal-official-guided-tour" className="font-bold text-[#10B981] underline">Want a guide inside? See the Taj Mahal guided tour</a>
+                      </p>
+                    </div>
+                  )}
+
                   {/* Highlights Section */}
                   {tour.highlights && Array.isArray(tour.highlights) && tour.highlights.length > 0 && (
                     <div className="mb-8 pt-12">
