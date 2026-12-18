@@ -79,7 +79,9 @@ function showNotification(message: string, type: 'success' | 'error' = 'success'
 function getAuthHeaders() {
   return {
     'Content-Type': 'application/json',
-    'x-admin-auth': 'authenticated',
+    'x-admin-auth': (() => {
+      try { return JSON.parse(localStorage.getItem('admin') || '{}').token || ''; } catch { return ''; }
+    })(),
   };
 }
 
@@ -199,6 +201,7 @@ function AdminLoginView({ onLoginSuccess }: { onLoginSuccess: () => void }) {
           JSON.stringify({
             authenticated: true,
             username: data.username,
+            token: data.token,
             loginTime: new Date().toISOString(),
           }),
         );

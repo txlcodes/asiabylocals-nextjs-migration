@@ -833,10 +833,12 @@ interface SupplierDashboardProps {
   onLogout: () => void;
 }
 
+const supplierAuth = (): Record<string, string> => ({ Authorization: `Bearer ${localStorage.getItem('supplierToken') || ''}` });
+
 export default function SupplierDashboard({ supplier, onLogout }: SupplierDashboardProps) {
   const [currentSupplier, setCurrentSupplier] = React.useState(supplier);
   // Guard: Check if supplier exists BEFORE any state initialization
-  if (!supplier || !supplier.id) {
+  if (!supplier || !supplier.id || (typeof window !== 'undefined' && !localStorage.getItem('supplierToken'))) {
     console.error('SupplierDashboard: supplier is not defined or missing id');
     return (
       <div className="min-h-screen bg-gray-50 flex items-center justify-center">
@@ -1130,7 +1132,8 @@ export default function SupplierDashboard({ supplier, onLogout }: SupplierDashbo
       const response = await fetch(url, {
         method: 'GET',
         headers: {
-          'Content-Type': 'application/json'
+          'Content-Type': 'application/json',
+          ...supplierAuth(),
         },
         signal: AbortSignal.timeout(10000) // 10 second timeout
       });
@@ -1336,7 +1339,7 @@ export default function SupplierDashboard({ supplier, onLogout }: SupplierDashbo
     setIsLoadingPayment(true);
     try {
       const API_URL = process.env.NEXT_PUBLIC_API_URL || (typeof window !== 'undefined' ? window.location.origin : 'http://localhost:3001');
-      const response = await fetch(`${API_URL}/api/suppliers/${supplier.id}/payment-details`);
+      const response = await fetch(`${API_URL}/api/suppliers/${supplier.id}/payment-details`, { headers: supplierAuth() });
       const data = await response.json();
       if (data.success && data.paymentDetails) {
         setPaymentDetails(data.paymentDetails);
@@ -1369,7 +1372,7 @@ export default function SupplierDashboard({ supplier, onLogout }: SupplierDashbo
     if (!supplier?.id) return;
     try {
       const API_URL = process.env.NEXT_PUBLIC_API_URL || (typeof window !== 'undefined' ? window.location.origin : 'http://localhost:3001');
-      const response = await fetch(`${API_URL}/api/suppliers/${supplier.id}/earnings`);
+      const response = await fetch(`${API_URL}/api/suppliers/${supplier.id}/earnings`, { headers: supplierAuth() });
       const data = await response.json();
       if (data.success) {
         setEarnings(data.earnings);
@@ -1436,6 +1439,7 @@ export default function SupplierDashboard({ supplier, onLogout }: SupplierDashbo
         method: 'PUT',
         headers: {
           'Content-Type': 'application/json',
+          ...supplierAuth(),
         },
         body: JSON.stringify({
           paymentMethod: paymentFormData.paymentMethod,
@@ -1476,7 +1480,7 @@ export default function SupplierDashboard({ supplier, onLogout }: SupplierDashbo
     setIsLoadingBookings(true);
     try {
       const API_URL = process.env.NEXT_PUBLIC_API_URL || (typeof window !== 'undefined' ? window.location.origin : 'http://localhost:3001');
-      const response = await fetch(`${API_URL}/api/suppliers/${supplier.id}/bookings`);
+      const response = await fetch(`${API_URL}/api/suppliers/${supplier.id}/bookings`, { headers: supplierAuth() });
       const data = await response.json();
       if (data.success) {
         setBookings(data.bookings || []);
@@ -1597,7 +1601,7 @@ export default function SupplierDashboard({ supplier, onLogout }: SupplierDashbo
       const API_URL = process.env.NEXT_PUBLIC_API_URL || (typeof window !== 'undefined' ? window.location.origin : 'http://localhost:3001');
       const response = await fetch(`${API_URL}/api/suppliers/${currentSupplier.id}/profile`, {
         method: 'PATCH',
-        headers: { 'Content-Type': 'application/json' },
+        headers: { 'Content-Type': 'application/json', ...supplierAuth() },
         body: JSON.stringify({
           fullName: profileData.fullName,
           phone: profileData.phone,

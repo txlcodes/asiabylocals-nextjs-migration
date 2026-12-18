@@ -98,6 +98,7 @@ function SupplierLoginContent({ onClose, onLoginSuccess, onCreateAccount }: Supp
       }
 
       if (data.success) {
+        localStorage.setItem('supplierToken', data.token || '');
         localStorage.setItem('supplier', JSON.stringify(data.supplier));
         onLoginSuccess();
       } else {
