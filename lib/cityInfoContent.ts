@@ -1,3 +1,6 @@
+import { withMorePicks } from './aiPagesMorePicks';
+import { getSearchListContent, withSearchLinks } from './aiPagesSearchLists';
+import { getPrivateVsGroupContent } from './aiPagesPrivateVsGroup';
 import { getLowCityAiContent } from './aiPagesLowCities';
 import { getThailandInfoContent } from './thailandInfoContent';
 import { getMalaysiaInfoContent } from './malaysiaInfoContent';
@@ -78,6 +81,13 @@ export interface CityInfoData {
 }
 
 export function getCityInfoContent(slug: string): CityInfoData | null {
+    return getSearchListContent(slug) ?? withSearchLinks(slug, withMorePicks(slug, getBaseCityInfoContent(slug)));
+}
+
+function getBaseCityInfoContent(slug: string): CityInfoData | null {
+    const privateVsGroupPage = getPrivateVsGroupContent(slug);
+    if (privateVsGroupPage) return privateVsGroupPage;
+
     const lowCityAiPage = getLowCityAiContent(slug);
     if (lowCityAiPage) return lowCityAiPage;
 

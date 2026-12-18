@@ -1,5 +1,7 @@
 import { Metadata } from 'next';
 import { notFound, permanentRedirect } from 'next/navigation';
+import { PRIVATE_VS_GROUP_PATHS } from '@/lib/aiPagesPrivateVsGroup';
+import { SEARCH_LIST_PATHS } from '@/lib/aiPagesSearchLists';
 import { AI_PAGE_PATHS } from '@/lib/aiPagesLowCities';
 import { CITY_URL_MAP } from '@/lib/cityCountryMap';
 import { DUPLICATE_CANONICAL_MAP } from '@/lib/duplicateCanonical';
@@ -117,7 +119,7 @@ const SEO_DESCRIPTION_OVERRIDES: Record<string, string> = {
 
 function isInfoSlug(city: string, slug: string): boolean {
   const c = city.toLowerCase();
-  if (AI_PAGE_PATHS.has(`${c}/${slug}`)) return true;
+  if (AI_PAGE_PATHS.has(`${c}/${slug}`) || PRIVATE_VS_GROUP_PATHS.has(`${c}/${slug}`) || SEARCH_LIST_PATHS.has(`${c}/${slug}`)) return true;
   if (c === 'ubud') return UBUD_INFO_SLUGS.includes(slug);
   if (c === 'canggu') return CANGGU_INFO_SLUGS.includes(slug);
   if (c === 'uluwatu') return ULUWATU_INFO_SLUGS.includes(slug);

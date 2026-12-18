@@ -1,3 +1,4 @@
+import { SEARCH_LIST_URLS } from './aiPagesSearchLists';
 import { translatedLangs } from '@/lib/translations';
 import { isDuplicateSlug } from '@/lib/duplicateCanonical';
 import { MetadataRoute } from 'next';
@@ -1779,6 +1780,52 @@ async function buildAllEntries(): Promise<MetadataRoute.Sitemap> {
     priority: 0.75,
   }));
 
+  const searchListPages = SEARCH_LIST_URLS.map(p => ({ url: `${BASE_URL}${p}`, lastModified: new Date(), changeFrequency: 'monthly' as const, priority: 0.8 }));
+
+  const privateVsGroupPages = [
+    '/uae/abu-dhabi/private-vs-group-tour-in-abu-dhabi',
+    '/india/agra/private-vs-group-tour-in-agra',
+    '/kazakhstan/almaty/private-vs-group-tour-in-almaty',
+    '/azerbaijan/baku/private-vs-group-tour-in-baku',
+    '/china/beijing/private-vs-group-tour-in-beijing',
+    '/south-korea/busan/private-vs-group-tour-in-busan',
+    '/thailand/chiang-mai/private-vs-group-tour-in-chiang-mai',
+    '/vietnam/da-nang/private-vs-group-tour-in-da-nang',
+    '/india/delhi/private-vs-group-tour-in-delhi',
+    '/qatar/doha/private-vs-group-tour-in-doha',
+    '/uae/dubai/private-vs-group-tour-in-dubai',
+    '/vietnam/hanoi/private-vs-group-tour-in-hanoi',
+    '/japan/hiroshima/private-vs-group-tour-in-hiroshima',
+    '/vietnam/ho-chi-minh-city/private-vs-group-tour-in-ho-chi-minh-city',
+    '/vietnam/hoi-an/private-vs-group-tour-in-hoi-an',
+    '/hong-kong/hongkong/private-vs-group-tour-in-hongkong',
+    '/turkey/istanbul/private-vs-group-tour-in-istanbul',
+    '/india/jaipur/private-vs-group-tour-in-jaipur',
+    '/nepal/kathmandu/private-vs-group-tour-in-kathmandu',
+    '/malaysia/kuala-lumpur/private-vs-group-tour-in-kuala-lumpur',
+    '/japan/kyoto/private-vs-group-tour-in-kyoto',
+    '/malaysia/langkawi/private-vs-group-tour-in-langkawi',
+    '/bahrain/manama/private-vs-group-tour-in-manama',
+    '/japan/mount-fuji/private-vs-group-tour-in-mount-fuji',
+    '/oman/muscat/private-vs-group-tour-in-muscat',
+    '/japan/nara/private-vs-group-tour-in-nara',
+    '/japan/osaka/private-vs-group-tour-in-osaka',
+    '/saudi-arabia/riyadh/private-vs-group-tour-in-riyadh',
+    '/uzbekistan/samarkand/private-vs-group-tour-in-samarkand',
+    '/vietnam/sapa/private-vs-group-tour-in-sapa',
+    '/japan/sapporo/private-vs-group-tour-in-sapporo',
+    '/south-korea/seoul/private-vs-group-tour-in-seoul',
+    '/cambodia/siem-reap/private-vs-group-tour-in-siem-reap',
+    '/sri-lanka/sigiriya/private-vs-group-tour-in-sigiriya',
+    '/singapore/singapore/private-vs-group-tour-in-singapore',
+    '/georgia/tbilisi/private-vs-group-tour-in-tbilisi',
+    '/japan/tokyo/private-vs-group-tour-in-tokyo',
+    '/indonesia/ubud/private-vs-group-tour-in-ubud',
+    '/indonesia/uluwatu/private-vs-group-tour-in-uluwatu',
+    '/laos/vientiane/private-vs-group-tour-in-vientiane',
+    '/armenia/yerevan/private-vs-group-tour-in-yerevan',
+  ].map(path => ({ url: `${BASE_URL}${path}`, lastModified: new Date(), changeFrequency: 'monthly' as const, priority: 0.7 }));
+
   const lowCityAiPages = [
     ...['best-tours-in-madaba', 'should-i-book-madaba-tour-direct-or-through-app', 'how-much-should-a-private-tour-guide-cost-in-madaba'].map(slug => ({ url: `${BASE_URL}/jordan/madaba/${slug}`, lastModified: new Date(), changeFrequency: 'monthly' as const, priority: 0.7 })),
     ...['best-tours-in-mirbat', 'should-i-book-mirbat-tour-direct-or-through-app', 'how-much-should-a-private-tour-guide-cost-in-mirbat'].map(slug => ({ url: `${BASE_URL}/oman/mirbat/${slug}`, lastModified: new Date(), changeFrequency: 'monthly' as const, priority: 0.7 })),
@@ -1876,7 +1923,7 @@ async function buildAllEntries(): Promise<MetadataRoute.Sitemap> {
     ...['best-tours-in-ulaanbaatar', 'should-i-book-ulaanbaatar-tour-direct-or-through-app', 'how-much-should-a-private-tour-guide-cost-in-ulaanbaatar'].map(slug => ({ url: `${BASE_URL}/mongolia/ulaanbaatar/${slug}`, lastModified: new Date(), changeFrequency: 'monthly' as const, priority: 0.7 })),
   ];
 
-  const all = [...staticPages, ...lowCityAiPages, ...agraInfoPages, ...delhiInfoPages, ...jaipurInfoPages, ...kashmirInfoPages, ...beijingInfoPages, ...shanghaiInfoPages, ...hongKongInfoPages, ...taiwanInfoPages, ...seoulInfoPages, ...busanInfoPages, ...istanbulInfoPages, ...dohaInfoPages, ...maleInfoPages, ...samarkandInfoPages, ...tashkentInfoPages, ...bukharaInfoPages, ...khivaInfoPages, ...manilaInfoPages, ...cebuInfoPages, ...phuketInfoPages, ...bangkokInfoPages, ...chiangMaiInfoPages, ...pattayaInfoPages, ...krabiInfoPages, ...siemReapInfoPages, ...phnomPenhInfoPages, ...tokyoInfoPages, ...kyotoInfoPages, ...osakaInfoPages, ...hiroshimaInfoPages, ...sapporoInfoPages, ...naraInfoPages, ...nagoyaInfoPages, ...hakoneInfoPages, ...mountFujiInfoPages, ...colomboInfoPages, ...kandyInfoPages, ...sigiriyaInfoPages, ...mirissaInfoPages, ...bentotaInfoPages, ...nuwaraEliyaInfoPages, ...negomboInfoPages, ...dubaiInfoPages, ...haLongInfoPages, ...hanoiInfoPages, ...sapaInfoPages, ...hoiAnInfoPages, ...ubudInfoPages, ...cangguInfoPages, ...uluwatuInfoPages, ...nusaPenidaInfoPages, ...daNangInfoPages, ...hoChiMinhCityInfoPages, ...kualaLumpurInfoPages, ...penangInfoPages, ...langkawiInfoPages, ...malaccaInfoPages, ...kotaKinabaluInfoPages, ...kuchingInfoPages, ...johorBahruInfoPages, ...kathmanduInfoPages, ...tbilisiInfoPages, ...muscatInfoPages, ...yerevanInfoPages, ...petraInfoPages, ...ammanInfoPages, ...aqabaInfoPages, ...bakuInfoPages, ...singaporeInfoPages, ...luangPrabangInfoPages, ...riyadhInfoPages, ...jeddahInfoPages, ...alulaInfoPages, ...vientianeInfoPages, ...vangViengInfoPages, ...almatyInfoPages, ...ulaanbaatarInfoPages, ...jerusalemInfoPages, ...telAvivInfoPages, ...thimphuInfoPages, ...paroInfoPages, ...kuwaitCityInfoPages, ...manamaInfoPages, ...baghdadInfoPages, ...beirutInfoPages, ...dilijanInfoPages, ...gyumriInfoPages, ...shekiInfoPages, ...astanaInfoPages, ...shymkentInfoPages, ...khasabInfoPages, ...nizwaInfoPages, ...borjomiInfoPages, ...haifaInfoPages, ...eilatInfoPages, ...pokharaInfoPages, ...batumiInfoPages, ...kutaisiInfoPages, ...salalahInfoPages, ...bhaktapurInfoPages, ...lumbiniInfoPages, ...kazbegiInfoPages, ...mestiaInfoPages, ...wadiRumInfoPages, ...pakseInfoPages, ...nongKhiawInfoPages, ...meccaInfoPages, ...medinaInfoPages,
+  const all = [...staticPages, ...lowCityAiPages, ...searchListPages, ...privateVsGroupPages, ...agraInfoPages, ...delhiInfoPages, ...jaipurInfoPages, ...kashmirInfoPages, ...beijingInfoPages, ...shanghaiInfoPages, ...hongKongInfoPages, ...taiwanInfoPages, ...seoulInfoPages, ...busanInfoPages, ...istanbulInfoPages, ...dohaInfoPages, ...maleInfoPages, ...samarkandInfoPages, ...tashkentInfoPages, ...bukharaInfoPages, ...khivaInfoPages, ...manilaInfoPages, ...cebuInfoPages, ...phuketInfoPages, ...bangkokInfoPages, ...chiangMaiInfoPages, ...pattayaInfoPages, ...krabiInfoPages, ...siemReapInfoPages, ...phnomPenhInfoPages, ...tokyoInfoPages, ...kyotoInfoPages, ...osakaInfoPages, ...hiroshimaInfoPages, ...sapporoInfoPages, ...naraInfoPages, ...nagoyaInfoPages, ...hakoneInfoPages, ...mountFujiInfoPages, ...colomboInfoPages, ...kandyInfoPages, ...sigiriyaInfoPages, ...mirissaInfoPages, ...bentotaInfoPages, ...nuwaraEliyaInfoPages, ...negomboInfoPages, ...dubaiInfoPages, ...haLongInfoPages, ...hanoiInfoPages, ...sapaInfoPages, ...hoiAnInfoPages, ...ubudInfoPages, ...cangguInfoPages, ...uluwatuInfoPages, ...nusaPenidaInfoPages, ...daNangInfoPages, ...hoChiMinhCityInfoPages, ...kualaLumpurInfoPages, ...penangInfoPages, ...langkawiInfoPages, ...malaccaInfoPages, ...kotaKinabaluInfoPages, ...kuchingInfoPages, ...johorBahruInfoPages, ...kathmanduInfoPages, ...tbilisiInfoPages, ...muscatInfoPages, ...yerevanInfoPages, ...petraInfoPages, ...ammanInfoPages, ...aqabaInfoPages, ...bakuInfoPages, ...singaporeInfoPages, ...luangPrabangInfoPages, ...riyadhInfoPages, ...jeddahInfoPages, ...alulaInfoPages, ...vientianeInfoPages, ...vangViengInfoPages, ...almatyInfoPages, ...ulaanbaatarInfoPages, ...jerusalemInfoPages, ...telAvivInfoPages, ...thimphuInfoPages, ...paroInfoPages, ...kuwaitCityInfoPages, ...manamaInfoPages, ...baghdadInfoPages, ...beirutInfoPages, ...dilijanInfoPages, ...gyumriInfoPages, ...shekiInfoPages, ...astanaInfoPages, ...shymkentInfoPages, ...khasabInfoPages, ...nizwaInfoPages, ...borjomiInfoPages, ...haifaInfoPages, ...eilatInfoPages, ...pokharaInfoPages, ...batumiInfoPages, ...kutaisiInfoPages, ...salalahInfoPages, ...bhaktapurInfoPages, ...lumbiniInfoPages, ...kazbegiInfoPages, ...mestiaInfoPages, ...wadiRumInfoPages, ...pakseInfoPages, ...nongKhiawInfoPages, ...meccaInfoPages, ...medinaInfoPages,
     ...abuDhabiInfoPages,
     ...galleInfoPages, ...ellaInfoPages, ...itineraryPages, ...goldenTriangle, ...cityHubPages, ...countryRootPages, ...tourPages];
 
